@@ -126,6 +126,7 @@ a { color: inherit; }
 .outline-link.active { color: var(--brand-deep); background: var(--brand-pale); font-weight: 740; }
 .note-topic-list { display: grid; gap: 3px; }
 .note-topic-link { display: block; font-size: 12px; font-weight: 650; overflow-wrap: anywhere; }
+.mobile-note-contents { display: none; }
 .outline-number { color: #91a7aa; font-size: 10px; flex: none; min-width: 25px; }
 .outline-link.active .outline-number { color: var(--brand); }
 .outline-empty { padding: 12px; color: var(--muted); font-size: 12px; }
@@ -256,6 +257,15 @@ a { color: inherit; }
 @media (max-width: 660px) {
   .study-layout { display: block; }
   .outline-card { position: static; max-height: 240px; margin-bottom: 16px; }
+  .notes-layout .notes-outline { position: sticky; top: 70px; z-index: 25; max-height: none; padding: 9px 11px; }
+  .mobile-note-contents { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 36px; padding: 5px 8px; border: 0; background: transparent; color: var(--brand-deep); font-size: 12px; font-weight: 760; text-align: left; }
+  .mobile-note-contents svg { width: 17px; height: 17px; }
+  .mobile-note-contents span { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .notes-layout .notes-outline .outline-top, .notes-layout .notes-outline .outline-list { display: none; }
+  .notes-layout .notes-outline.is-open .outline-top, .notes-layout .notes-outline.is-open .outline-list { display: block; }
+  .notes-layout .notes-outline.is-open .outline-top { padding-top: 10px; }
+  .notes-layout .notes-outline.is-open .outline-list { max-height: 42vh; overflow-y: auto; }
+  .notes-layout .reader-body [id] { scroll-margin-top: 140px; }
   .page-header { display: block; }
   .page-header .header-actions { margin-top: 16px; }
   .page-header h1 { font-size: 27px; }

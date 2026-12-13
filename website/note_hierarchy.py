@@ -127,9 +127,10 @@ def join_topic_lines(first: str, continuation: str) -> str:
 
 
 def structure_page(
-    html: str, page: int, native: dict[int, tuple[float, str]], bullets: list[dict]
+    html: str, page: int, native: dict[int, tuple[float, str]], bullets: list[dict],
+    *, stack: list[tuple[int, float, str]] | None = None, close_at_end: bool = True,
 ) -> tuple[str, list[dict]]:
-    """Nest source bullet items and return the page's first-level topics."""
+    """Nest source bullets; optionally keep lists open into the next page."""
     bullet_by_line = {}
     for bullet in bullets:
         if bullet.get("kind", "line") != "line":
@@ -142,7 +143,8 @@ def structure_page(
         bullet_by_line[index] = bullet
 
     result = []
-    stack: list[tuple[int, float, str]] = []
+    if stack is None:
+        stack = []
     topics = []
     seen = set()
     pending_topic = None
@@ -217,7 +219,8 @@ def structure_page(
             block = re.sub(r"^<p\b", f'<p style="margin-left: {min(indent, 8):g}{unit}"',
                            block, count=1)
         result.append(block)
-    close_lists()
+    if close_at_end:
+        close_lists()
     missing = set(bullet_by_line) - seen
     if missing:
         raise ValueError(f"Source page {page}: {len(missing)} bullet anchors missing in HTML")

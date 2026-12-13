@@ -14,10 +14,10 @@ computer only by default. To use another port, pass `--port 8080`.
 
 The site has three work areas:
 
-- **Notes:** all five note books, with the source PDFs' bullet nesting restored
-  in the reader. The left contents panel lists the first-level topic titles
-  and jumps to the matching source page and heading. Tables, formulas, and
-  diagrams are rendered in the browser.
+- **Notes:** each of the five note books reads as one continuous page, with the
+  source PDFs' bullet nesting restored. The left contents panel lists the
+  first-level topic titles and scrolls to each topic in that page. Tables,
+  formulas, and diagrams are rendered in the browser.
 - **Tests:** six question banks, retaining their learning-module sections and
   shared case material. A multiple-choice answer with a reliable source key is
   graded as soon as it is submitted, then the correct answer and solution are

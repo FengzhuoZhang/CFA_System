@@ -1,8 +1,9 @@
-"""Convert the five proofread LaTeX note files into page-addressable HTML.
+"""Convert the five proofread LaTeX note files into continuous HTML notes.
 
 Run from any directory with `python3 website/build_notes.py`. Pandoc is needed
-only when rebuilding content, not when serving the website. Formulas are emitted
-as native MathML so the reader works without a remote JavaScript dependency.
+only when rebuilding content, not when serving the website. Each note also
+retains source-page anchors for older links. Formulas are emitted as native
+MathML so the reader works without a remote JavaScript dependency.
 """
 
 from __future__ import annotations
@@ -345,11 +346,12 @@ def build_one(note_id: str, title: str, filename: str, expected_pages: int,
     if html_tables != source_tables:
         raise ValueError(f"{filename}: {source_tables} source tables, {html_tables} HTML tables")
 
+    page_bodies = list(page_chunks(html, expected_pages))
     sections = []
     section = None
     outline = []
     current_topic = None
-    for number, body in page_chunks(html, expected_pages):
+    for number, body in page_bodies:
         chapter = chapter_on_page(body)
         if section is None or (chapter and chapter != section["title"]):
             section = {
@@ -382,10 +384,36 @@ def build_one(note_id: str, title: str, filename: str, expected_pages: int,
     if not outline:
         raise ValueError(f"{filename}: no first-level topics found in PDF bullet map")
 
+    # A source PDF page can end inside a nested bullet item. Build a second,
+    # continuous reading fragment with the same list stack across page breaks.
+    # Keep the individually balanced page fragments above for compatibility.
+    continuous_stack = []
+    full_parts = []
+    full_outline = []
+    for number, body in page_bodies:
+        full_parts.append(f'<span id="source-page-{number}" class="source-page-anchor"></span>')
+        part, topics = structure_page(
+            body, number, native_lines.get(number, {}),
+            bullet_pages.get(str(number), []), stack=continuous_stack,
+            close_at_end=number == expected_pages,
+        )
+        full_parts.append(part)
+        full_outline.extend(topics)
+    full_html = "\n".join(full_parts)
+    if full_outline != outline:
+        raise ValueError(f"{filename}: continuous topic outline differs from page outline")
+    if plain_html(full_html) != plain_html("\n".join(body for _, body in page_bodies)):
+        raise ValueError(f"{filename}: continuous list reconstruction changed text")
+    if full_html.count("<ul") != full_html.count("</ul>") or \
+       full_html.count("<li") != full_html.count("</li>"):
+        raise ValueError(f"{filename}: unbalanced continuous lists")
+    if continuous_stack:
+        raise ValueError(f"{filename}: continuous list stack was not closed")
+
     print(f"{title}: {expected_pages} pages, {len(sections)} sections, "
           f"{len(outline)} topics, {source_tables} tables, {source_images} pictures")
     return {"id": note_id, "title": title, "sections": sections,
-            "outline": outline}
+            "outline": outline, "full_html": full_html}
 
 
 def main() -> None:

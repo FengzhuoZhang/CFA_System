@@ -51,8 +51,8 @@
     return text.length > length ? `${text.slice(0, length).trimEnd()}…` : text;
   }
 
-  function noteHash(doc, page, item = '') {
-    return `#notes?doc=${encodeURIComponent(doc)}${page != null ? `&page=${encodeURIComponent(page)}` : ''}${item ? `&item=${encodeURIComponent(item)}` : ''}`;
+  function noteHash(doc, item = '') {
+    return `#notes?doc=${encodeURIComponent(doc)}${item ? `&item=${encodeURIComponent(item)}` : ''}`;
   }
 
   function testHash(bank, section, question) {
@@ -182,6 +182,46 @@
     }
   }
 
+  function scrollToNoteTarget(params, smooth = false) {
+    const reader = document.querySelector('.reader-body[data-note-id]');
+    if (!reader) return;
+    const contents = document.querySelector('.notes-outline');
+    contents?.classList.remove('is-open');
+    contents?.querySelector('[data-action="toggle-note-contents"]')?.setAttribute('aria-expanded', 'false');
+    const item = params.get('item');
+    const page = params.get('page');
+    const anchor = item && document.getElementById(item)?.closest('.reader-body') === reader
+      ? item : page ? `source-page-${page}` : '';
+    const target = anchor ? document.getElementById(anchor) : null;
+    if (target && reader.contains(target)) {
+      target.scrollIntoView({ block: 'start', behavior: smooth ? 'smooth' : 'instant' });
+    } else if (!item && !page) {
+      window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'instant' });
+    }
+    requestAnimationFrame(updateActiveNoteTopic);
+  }
+
+  function updateActiveNoteTopic() {
+    if (state.activeView !== 'notes') return;
+    const reader = document.querySelector('.reader-body[data-note-id]');
+    const links = [...document.querySelectorAll('.note-topic-link[data-topic-anchor]')];
+    if (!reader || !links.length) return;
+    const threshold = window.matchMedia('(max-width: 660px)').matches ? 150 : 125;
+    let activeIndex = 0;
+    for (let index = 0; index < links.length; index += 1) {
+      const target = document.getElementById(links[index].dataset.topicAnchor);
+      if (!target || !reader.contains(target)) continue;
+      if (target.getBoundingClientRect().top > threshold) break;
+      activeIndex = index;
+    }
+    links.forEach((link, index) => {
+      const active = index === activeIndex;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
   function errorMain(error) {
     setMain(`<div class="empty-state"><div class="empty-illustration">!</div><h2>Content could not be loaded</h2><p>${esc(error.message || error)}</p><button class="secondary-button" type="button" data-action="retry-route">Try again</button></div>`);
   }
@@ -202,44 +242,35 @@
     if (seq !== state.routeSeq) return;
     const sections = doc.sections || [];
     const entries = sections.flatMap(section => (section.pages || []).map(page => ({ page, section })));
-    const requested = params.get('page');
-    const index = Math.max(0, entries.findIndex(entry => String(entry.page.number) === String(requested || entries[0]?.page.number)));
-    const entry = entries[index];
-    if (!entry) return setMain('<div class="empty-state"><h2>This note is empty</h2></div>', seq);
+    if (!entries.length) return setMain('<div class="empty-state"><h2>This note is empty</h2></div>', seq);
     const noteSelect = `<select class="select-input" aria-label="Choose note" data-select="note">${summaries.map(item => `<option value="${esc(item.id)}" ${item.id === docId ? 'selected' : ''}>${esc(item.title)}</option>`).join('')}</select>`;
+    const pageNumbers = new Set(entries.map(entry => String(entry.page.number)));
     const noteTopics = Array.isArray(doc.outline)
-      ? doc.outline.filter(item => item && item.title && entries.some(entry => String(entry.page.number) === String(item.page)))
+      ? doc.outline.filter(item => item && item.title && pageNumbers.has(String(item.page)))
       : [];
     const requestedItem = params.get('item');
-    const exactTopic = requestedItem ? noteTopics.findIndex(item => String(item.page) === String(entry.page.number) && item.anchor === requestedItem) : -1;
-    const firstTopicOnPage = noteTopics.findIndex(item => String(item.page) === String(entry.page.number));
-    const previousTopic = noteTopics.reduce((found, item, position) => Number(item.page) < Number(entry.page.number) ? position : found, -1);
-    const activeTopic = exactTopic >= 0 ? exactTopic : firstTopicOnPage >= 0 ? firstTopicOnPage : previousTopic;
+    const activeTopic = requestedItem ? noteTopics.findIndex(item => item.anchor === requestedItem) : 0;
     const outline = noteTopics.length
       ? `<nav class="note-topic-list" aria-label="Top-level note topics">${noteTopics.map((item, position) => {
         const active = position === activeTopic;
-        return `<a class="outline-link note-topic-link${active ? ' active' : ''}" href="${noteHash(docId, item.page, item.anchor)}" ${active ? 'aria-current="location"' : ''}>${esc(item.title)}</a>`;
+        return `<a class="outline-link note-topic-link${active ? ' active' : ''}" data-topic-anchor="${esc(item.anchor)}" href="${noteHash(docId, item.anchor)}" ${active ? 'aria-current="location"' : ''}>${esc(item.title)}</a>`;
       }).join('')}</nav>`
-      : sections.map(section => {
-        const open = (section.pages || []).some(page => String(page.number) === String(entry.page.number));
-        const links = (section.pages || []).map(page => `<a class="outline-link${String(page.number) === String(entry.page.number) ? ' active' : ''}" href="${noteHash(docId, page.number)}" ${String(page.number) === String(entry.page.number) ? 'aria-current="page"' : ''}><span class="outline-number">${esc(page.number)}</span><span>${esc(page.title || `Page ${page.number}`)}</span></a>`).join('');
-        return `<details class="outline-section" ${open ? 'open' : ''}><summary>${esc(section.title)}</summary><div class="outline-items">${links}</div></details>`;
-      }).join('');
-    const previous = entries[index - 1];
-    const next = entries[index + 1];
-    const header = pageHeader('Notes / Reading', doc.title, `${entries.length} source pages · ${noteTopics.length ? `${noteTopics.length} topics` : `${sections.length} sections`}`, `<span class="pill accent">Page ${esc(entry.page.number)} of ${entries.length}</span>`);
-    setMain(`${header}<div class="study-layout">
-      <aside class="outline-card" aria-label="Notes contents"><div class="outline-top"><p class="outline-heading">Choose a note</p>${noteSelect}</div><div class="outline-list">${outline}</div></aside>
-      <article class="reader-card"><div class="reader-head"><div><p class="eyebrow" style="margin:0">${esc(entry.section.title)}</p><h2>${esc(entry.page.title || `Source page ${entry.page.number}`)}</h2></div><span class="pill">Source page ${esc(entry.page.number)}</span></div>
-        <div class="reader-body rich-content">${entry.page.html || '<p>No content on this page.</p>'}</div>
-        <div class="reader-footer"><a class="secondary-button" href="${previous ? noteHash(docId, previous.page.number) : '#'}" ${previous ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>${icon('back', 'button-icon')} Previous</a><a class="secondary-button" href="${next ? noteHash(docId, next.page.number) : '#'}" ${next ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>Next ${icon('arrow', 'button-icon')}</a></div>
+      : `<nav class="note-topic-list" aria-label="Note sections">${sections.map(section => {
+        const first = section.pages?.[0];
+        return first ? `<a class="outline-link note-topic-link" href="${noteHash(docId, `source-page-${first.number}`)}">${esc(section.title)}</a>` : '';
+      }).join('')}</nav>`;
+    const fullHtml = doc.full_html || entries.map(entry =>
+      `<div id="source-page-${esc(entry.page.number)}">${entry.page.html || ''}</div>`).join('\n');
+    const header = pageHeader('Notes / Reading', doc.title, `${noteTopics.length ? `${noteTopics.length} topics` : `${sections.length} sections`} · Continuous note`);
+    setMain(`${header}<div class="study-layout notes-layout">
+      <aside class="outline-card notes-outline" aria-label="Notes contents"><button class="mobile-note-contents" type="button" data-action="toggle-note-contents" aria-controls="note-outline-list" aria-expanded="false">${icon('menu')} Contents <span>${esc(noteTopics.length || sections.length)}</span></button><div class="outline-top"><p class="outline-heading">Choose a note</p>${noteSelect}</div><div class="outline-list" id="note-outline-list">${outline}</div></aside>
+      <article class="reader-card continuous-reader" aria-label="Complete note">
+        <div class="reader-body rich-content" data-note-id="${esc(docId)}">${fullHtml}</div>
       </article>
     </div>`, seq);
-    if (exactTopic >= 0) requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
       if (seq !== state.routeSeq) return;
-      const reader = document.querySelector('.reader-body');
-      const target = document.getElementById(requestedItem);
-      if (target && reader?.contains(target)) target.scrollIntoView({ block: 'start', behavior: 'instant' });
+      scrollToNoteTarget(params);
     });
   }
 
@@ -397,6 +428,13 @@
     const seq = ++state.routeSeq;
     const { name, params } = routeParts();
     const view = ['notes', 'tests', 'wrong', 'wrong-exam', 'history'].includes(name) ? name : 'notes';
+    const currentReader = document.querySelector('.reader-body[data-note-id]');
+    const selectedNote = params.get('doc') || state.catalog?.notes?.[0]?.id;
+    if (view === 'notes' && state.activeView === 'notes' &&
+        currentReader?.dataset.noteId === selectedNote) {
+      scrollToNoteTarget(params, true);
+      return;
+    }
     state.activeView = view;
     state.activeQuestion = null;
     renderShell(view);
@@ -521,9 +559,20 @@
   });
 
   document.addEventListener('click', async event => {
+    const topic = event.target.closest('.note-topic-link');
+    if (topic && event.button === 0 && !event.metaKey && !event.ctrlKey &&
+        !event.shiftKey && !event.altKey && topic.getAttribute('href') === location.hash) {
+      event.preventDefault();
+      scrollToNoteTarget(routeParts().params, true);
+      return;
+    }
     const target = event.target.closest('[data-action]');
     if (!target) return;
     const action = target.dataset.action;
+    if (action === 'toggle-note-contents') {
+      const open = target.closest('.notes-outline')?.classList.toggle('is-open');
+      target.setAttribute('aria-expanded', String(Boolean(open)));
+    }
     if (action === 'toggle-nav') document.getElementById('app-shell')?.classList.toggle('nav-open');
     if (action === 'close-nav') document.getElementById('app-shell')?.classList.remove('nav-open');
     if (action === 'retry-route') route();
@@ -571,6 +620,14 @@
   });
 
   window.addEventListener('hashchange', route);
+  let noteScrollFrame = 0;
+  window.addEventListener('scroll', () => {
+    if (noteScrollFrame) return;
+    noteScrollFrame = requestAnimationFrame(() => {
+      noteScrollFrame = 0;
+      updateActiveNoteTopic();
+    });
+  }, { passive: true });
 
   (async () => {
     app.innerHTML = '<div class="loading-screen"><span class="spinner" aria-hidden="true"></span><span>Opening study desk…</span></div>';
