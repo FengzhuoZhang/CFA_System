@@ -1,0 +1,729 @@
+Core 1 Asset Allocation 题库
+Source tokens: 22326; LaTeX tokens: 22206; exact aligned tokens: 21907
+Difference blocks: 121
+
+[1] delete source line 114, LaTeX line 132 (4 → 0 tokens)
+  Context before: cambo and the chief economist cambo's forecasting approach
+  Source: chief economist's forecasting approach
+  LaTeX: ∅
+  Context after: strengths the leading indicator-based approach is simple since
+
+[2] replace source line 116, LaTeX line 134 (1 → 2 tokens)
+  Context before: approach chief economist's forecasting approach strengths the leading
+  Source: indicator-based
+  LaTeX: indicator based
+  Context after: approach is simple since it requires following a
+
+[3] delete source line 116, LaTeX line 134 (14 → 0 tokens)
+  Context before: requires following a limited number of economic financial
+  Source: variables econometric models can be quite robust and can examine impact of many potential
+  LaTeX: ∅
+  Context after: variables can focus on individual or composite variables
+
+[4] delete source line 117, LaTeX line 136 (14 → 0 tokens)
+  Context before: that are readily available and easy to track
+  Source: new data may be collected and consistently used within models to quickly generate output
+  LaTeX: ∅
+  Context after: focuses on identifying forecasting turning points in the
+
+[5] insert source line 118, LaTeX line 139 (0 → 33 tokens)
+  Context before: identifying forecasting turning points in the business cycle
+  Source: ∅
+  LaTeX: chief economist's forecasting approach strengths econometric models can be quite robust and can examine impact of many potential variables new data may be collected and consistently used within models to quickly generate output
+  Context after: models are useful for simulating effects of changes
+
+[6] insert source line 121, LaTeX line 147 (0 → 3 tokens)
+  Context before: to reassess prior view based on model results
+  Source: ∅
+  LaTeX: cambo's forecasting approach
+  Context after: weaknesses data subject to frequent revisions resulting in
+
+[7] delete source line 121, LaTeX line 150 (8 → 0 tokens)
+  Context before: subject to frequent revisions resulting in look-ahead bias
+  Source: models are complex and time consuming to formulate
+  LaTeX: ∅
+  Context after: current data not reliable as input for historical
+
+[8] delete source line 122, LaTeX line 151 (15 → 0 tokens)
+  Context before: data not reliable as input for historical analysis
+  Source: requires future forecasts for the exogenous variables which increases the estimation error for the model
+  LaTeX: ∅
+  Context after: overfitted in sample likely overstates forecast accuracy model
+
+[9] delete source line 123, LaTeX line 152 (12 → 0 tokens)
+  Context before: model overfitted in sample likely overstates forecast accuracy
+  Source: model may be mis-specified and relationships among variables may change over time
+  LaTeX: ∅
+  Context after: can provide false signals on the economic outlook
+
+[10] delete source line 124, LaTeX line 153 (7 → 0 tokens)
+  Context before: can provide false signals on the economic outlook
+  Source: models may give false sense of precision
+  LaTeX: ∅
+  Context after: may provide little more than binary directional guidance
+
+[11] insert source line 125, LaTeX line 156 (0 → 47 tokens)
+  Context before: little more than binary directional guidance no yes
+  Source: ∅
+  LaTeX: chief economist's forecasting approach weaknesses models are complex and time consuming to formulate requires future forecasts for the exogenous variables which increases the estimation error for the model model may be mis-specified and relationships among variables may change over time models may give false sense of precision
+  Context after: models perform badly at forecasting turning points the
+
+[12] replace source line 298, LaTeX line 353 (1 → 2 tokens)
+  Context before: fairly clear because changes in the yield curve's
+  Source: slope-its
+  LaTeX: slope its
+  Context after: flattening or steepening-are largely determined by the expected
+
+[13] replace source line 298, LaTeX line 353 (1 → 2 tokens)
+  Context before: changes in the yield curve's slope-its flattening or
+  Source: steepening-are
+  LaTeX: steepening are
+  Context after: largely determined by the expected movement in short
+
+[14] replace source line 412, LaTeX line 491 (1 → 2 tokens)
+  Context before: estate portfolios exhibit 4 trunch foundation strategic asset
+  Source: allocation-select
+  LaTeX: allocation select
+  Context after: data asset class minimum weight maximum weight actual
+
+[15] replace source line 416, LaTeX line 497 (1 → 2 tokens)
+  Context before: class minimum weight maximum weight actual weight fixed
+  Source: income-domestic
+  LaTeX: income domestic
+  Context after: 40.00% 80.00% 43.22% fixed income-international 5.00% 10.00% 6.17%
+
+[16] replace source line 417, LaTeX line 498 (1 → 2 tokens)
+  Context before: actual weight fixed income-domestic 40.00% 80.00% 43.22% fixed
+  Source: income-international
+  LaTeX: income international
+  Context after: 5.00% 10.00% 6.17% fixed income-emerging markets 0.00% 2.00%
+
+[17] replace source line 418, LaTeX line 499 (1 → 2 tokens)
+  Context before: 80.00% 43.22% fixed income-international 5.00% 10.00% 6.17% fixed
+  Source: income-emerging
+  LaTeX: income emerging
+  Context after: markets 0.00% 2.00% 0.00% alternatives-real estate 2.00% 6.00%
+
+[18] replace source line 419, LaTeX line 500 (1 → 2 tokens)
+  Context before: 10.00% 6.17% fixed income-emerging markets 0.00% 2.00% 0.00%
+  Source: alternatives-real
+  LaTeX: alternatives real
+  Context after: estate 2.00% 6.00% 3.34% question 3 3 which
+
+[19] replace source line 448, LaTeX line 532 (1 → 1 tokens)
+  Context before: and the information provided in exhibit 1 e
+  Source: r_
+  LaTeX: r
+  Context after: re cap rate noi growth rate 4.70% 4.60%
+
+[20] replace source line 588, LaTeX line 688 (1 → 2 tokens)
+  Context before: calculate the expected annual equity return using the
+  Source: grinold-kroner
+  LaTeX: grinold kroner
+  Context after: model assume no change in the number of
+
+[21] replace source line 592, LaTeX line 692 (1 → 2 tokens)
+  Context before: number of shares outstanding solution 13 13 the
+  Source: grinold-kroner
+  LaTeX: grinold kroner
+  Context after: model states that the expected return on equity
+
+[22] replace source line 626, LaTeX line 732 (1 → 2 tokens)
+  Context before: above and using the international capital asset pricing
+  Source: model-in
+  LaTeX: model in
+  Context after: particular the singer-terhaar approach-estimate the expected risk premium
+
+[23] replace source line 626, LaTeX line 732 (2 → 4 tokens)
+  Context before: the international capital asset pricing model-in particular the
+  Source: singer-terhaar approach-estimate
+  LaTeX: singer terhaar approach estimate
+  Context after: the expected risk premium for the following i
+
+[24] replace source line 636, LaTeX line 744 (5 → 2 tokens)
+  Context before: swiss consumer products industry solution 15 15 using
+  Source: the formula r p i
+  LaTeX: rp _i
+  Context after: g ρ i gm σ i r p
+
+[25] replace source line 636, LaTeX line 744 (1 → 1 tokens)
+  Context before: 15 using the formula r p i g
+  Source: ρ
+  LaTeX: _
+  Context after: i gm σ i r p gm σ
+
+[26] replace source line 636, LaTeX line 744 (4 → 3 tokens)
+  Context before: formula r p i g ρ i gm
+  Source: σ i r p
+  LaTeX: _i rp _
+  Context after: gm σ gm we can solve for each
+
+[27] replace source line 636, LaTeX line 745 (1 → 1 tokens)
+  Context before: ρ i gm σ i r p gm
+  Source: σ
+  LaTeX: _
+  Context after: gm we can solve for each expected _
+
+[28] delete source line 636, LaTeX line 747 (1 → 0 tokens)
+  Context before: σ gm we can solve for each expected
+  Source: _
+  LaTeX: ∅
+  Context after: industry risk premium the term in brackets is
+
+[29] replace source line 642, LaTeX line 749 (1 → 1 tokens)
+  Context before: the gim computed as 3.5 8.5 0.412 i
+  Source: rp_
+  LaTeX: rp
+  Context after: healthcare 12 0.7 0.412 3.46% ii rp_ watch
+
+[30] replace source line 644, LaTeX line 751 (1 → 1 tokens)
+  Context before: i rp_ healthcare 12 0.7 0.412 3.46% ii
+  Source: rp_
+  LaTeX: rp
+  Context after: watch 6 0.8 0.412 1.98% iii rp_ consumer
+
+[31] replace source line 646, LaTeX line 753 (1 → 1 tokens)
+  Context before: ii rp_ watch 6 0.8 0.412 1.98% iii
+  Source: rp_
+  LaTeX: rp
+  Context after: consumer products 7.5 0.8 0.412 2.47% question 16
+
+[32] replace source line 674, LaTeX line 784 (1 → 2 tokens)
+  Context before: the factors are redundant bader then uses the
+  Source: singer-terhaar
+  LaTeX: singer terhaar
+  Context after: model and the final shrinkage-estimated vcv matrix to
+
+[33] replace source line 676, LaTeX line 786 (1 → 2 tokens)
+  Context before: become more fully integrated next bader applies the
+  Source: grinold-kroner
+  LaTeX: grinold kroner
+  Context after: model to estimate the expected equity returns for
+
+[34] replace source line 714, LaTeX line 829 (1 → 2 tokens)
+  Context before: the global market all else being equal the
+  Source: singer-terhaar
+  LaTeX: singer terhaar
+  Context after: model implies that bader should shift capital from
+
+[35] replace source line 730, LaTeX line 846 (1 → 2 tokens)
+  Context before: to emerging markets question 20 20 using the
+  Source: grinold-kroner
+  LaTeX: grinold kroner
+  Context after: model which of the following assumptions for forecasting
+
+[36] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: that are consistent with economically plausible relationships are
+  Source: δe
+  LaTeX: δ e
+  Context after: nominal gdp growth δs 0 and δp e
+
+[37] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: economically plausible relationships are δe nominal gdp growth
+  Source: δs
+  LaTeX: δ s
+  Context after: 0 and δp e 0 where δe is
+
+[38] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: growth δs 0 and δp e 0 where
+  Source: δe
+  LaTeX: δ e
+  Context after: is the expected nominal earnings growth rate δs
+
+[39] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: δe is the expected nominal earnings growth rate
+  Source: δs
+  LaTeX: δ s
+  Context after: is the expected percentage change in shares outstanding
+
+[40] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: that are consistent with economically plausible relationships are
+  Source: δe
+  LaTeX: δ e
+  Context after: nominal gdp growth δs 0 and δp e
+
+[41] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: economically plausible relationships are δe nominal gdp growth
+  Source: δs
+  LaTeX: δ s
+  Context after: 0 and δp e 0 where δe is
+
+[42] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: growth δs 0 and δp e 0 where
+  Source: δe
+  LaTeX: δ e
+  Context after: is the expected nominal earnings growth rate δs
+
+[43] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: that are consistent with economically plausible relationships are
+  Source: δe
+  LaTeX: δ e
+  Context after: nominal gdp growth δs 0 δp e 0
+
+[44] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: economically plausible relationships are δe nominal gdp growth
+  Source: δs
+  LaTeX: δ s
+  Context after: 0 δp e 0 where δe is the
+
+[45] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: gdp growth δs 0 δp e 0 where
+  Source: δe
+  LaTeX: δ e
+  Context after: is the expected nominal earnings growth rate δs
+
+[46] replace source line 740, LaTeX line 856 (1 → 2 tokens)
+  Context before: δe is the expected nominal earnings growth rate
+  Source: δs
+  LaTeX: δ s
+  Context after: is the expected percentage change in shares outstanding
+
+[47] replace source line 839, LaTeX line 965 (1 → 1 tokens)
+  Context before: 5.7% 5.7% 3.5% decrease using the expression e
+  Source: r_
+  LaTeX: r
+  Context after: re caprate noi growth rate δcaprate 5.7% 1%
+
+[48] replace source line 916, LaTeX line 1059 (1 → 2 tokens)
+  Context before: strategies consists of hedge funds raye uses a
+  Source: cost-benefit
+  LaTeX: cost benefit
+  Context after: approach to rebalancing and recommends that global equities
+
+[49] replace source line 994, LaTeX line 1145 (1 → 2 tokens)
+  Context before: using a a homogeneous and mutually exclusive asset
+  Source: class-based
+  LaTeX: class based
+  Context after: risk analysis b a multifactor risk model to
+
+[50] replace source line 998, LaTeX line 1149 (1 → 2 tokens)
+  Context before: risk factors in asset allocation c an asset
+  Source: class-based
+  LaTeX: class based
+  Context after: asset allocation approach to construct a diversified portfolio
+
+[51] replace source line 1046, LaTeX line 1200 (1 → 2 tokens)
+  Context before: solution 8 8 b is correct using the
+  Source: cost-benefit
+  LaTeX: cost benefit
+  Context after: approach higher transaction costs for an asset class
+
+[52] replace source line 1054, LaTeX line 1210 (1 → 2 tokens)
+  Context before: asset allocation in exhibit 1 derived from a
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization mvo model for an institutional client noting
+
+[53] insert source line 1072, LaTeX line 1232 (0 → 1 tokens)
+  Context before: liability-relative asset allocation based on the objective function
+  Source: ∅
+  LaTeX: u_m
+  Context after: lr e r s m 0.005 λ σ
+
+[54] insert source line 1072, LaTeX line 1232 (0 → 10 tokens)
+  Context before: asset allocation based on the objective function lr
+  Source: ∅
+  LaTeX: e r_ s m 0.005 2 r_ s m where
+  Context after: e r s m 0.005 λ σ ²
+
+[55] delete source line 1072, LaTeX line 1235 (15 → 0 tokens)
+  Context before: the objective function lr e r s m
+  Source: 0.005 λ σ ² r s m u _ m where e r_ s m
+  LaTeX: ∅
+  Context after: is the expected surplus return for portfolio m
+
+[56] replace source line 1076, LaTeX line 1235 (2 → 3 tokens)
+  Context before: m λ is the risk aversion coefficient and
+  Source: σ² r_
+  LaTeX: σ 2 r
+  Context after: s m is the variance of the surplus
+
+[57] replace source line 1106, LaTeX line 1274 (1 → 2 tokens)
+  Context before: risk parity asset allocation approach with a client's
+  Source: four-asset
+  LaTeX: four asset
+  Context after: class portfolio the expected return of the domestic
+
+[58] replace source line 1116, LaTeX line 1285 (1 → 2 tokens)
+  Context before: in exhibit 1 most likely resulted from a
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization using a historical data b reverse optimization
+
+[59] replace source line 1122, LaTeX line 1291 (1 → 2 tokens)
+  Context before: using a historical data b reverse optimization c
+  Source: black-litterman
+  LaTeX: black litterman
+  Context after: inputs solution 1 1 a is correct the
+
+[60] replace source line 1126, LaTeX line 1295 (1 → 2 tokens)
+  Context before: compared to the use of historical inputs the
+  Source: black-litterman
+  LaTeX: black litterman
+  Context after: and reverse-optimization models most likely would be less
+
+[61] delete source line 1170, LaTeX line 1342 (25 → 0 tokens)
+  Context before: is correct the objective function expected value is
+  Source: lr e r s m 0.005 λ σ ² r s m λ is equal to 1.5 and the expected value of u _ m
+  LaTeX: ∅
+  Context after: the objective function is shown in the rightmost
+
+[62] replace source line 1174, LaTeX line 1344 (20 → 1 tokens)
+  Context before: of u _ m the objective function is
+  Source: shown in the rightmost column below portfolio e r_ s _ m σ² r_ s _ m u _ m
+  LaTeX: u_m
+  Context after: lr e r_ s _ m 0.005 1.5
+
+[63] delete source line 1177, LaTeX line 1344 (1 → 0 tokens)
+  Context before: m u _ m lr e r_ s
+  Source: _
+  LaTeX: ∅
+  Context after: m 0.005 1.5 σ² r_ s _ m
+
+[64] replace source line 1177, LaTeX line 1344 (2 → 1 tokens)
+  Context before: m lr e r_ s _ m 0.005
+  Source: 1.5 σ²
+  LaTeX: 2
+  Context after: r_ s _ m 1 13.00 576 8.68
+
+[65] delete source line 1177, LaTeX line 1344 (1 → 0 tokens)
+  Context before: s _ m 0.005 1.5 σ² r_ s
+  Source: _
+  LaTeX: ∅
+  Context after: m 1 13.00 576 8.68 2 12.00 324
+
+[66] insert source line 1178, LaTeX line 1346 (0 → 17 tokens)
+  Context before: m 0.005 1.5 σ² r_ s _ m
+  Source: ∅
+  LaTeX: where 1.5 the values for each portfolio are shown below portfolio expected surplus return surplus variance utility
+  Context after: 1 13.00 576 8.68 2 12.00 324 9.57
+
+[67] delete source line 1183, LaTeX line 1358 (6 → 0 tokens)
+  Context before: 2 12.00 324 9.57 3 11.00 361 8.29
+  Source: original table layout pdf p 43
+  LaTeX: ∅
+  Context after: portfolio 2 generates the highest value or utility
+
+[68] replace source line 1195, LaTeX line 1367 (1 → 2 tokens)
+  Context before: a a surplus optimization approach b an integrated
+  Source: asset-liability
+  LaTeX: asset liability
+  Context after: approach c a hedging return-seeking portfolios approach solution
+
+[69] insert source line 1233, LaTeX line 1408 (0 → 9 tokens)
+  Context before: contribution of each asset class is calculated as
+  Source: ∅
+  LaTeX: w_i cov r_i r_p 1 n _p 2 where
+  Context after: w i cov r i r p 1
+
+[70] insert source line 1233, LaTeX line 1413 (0 → 4 tokens)
+  Context before: of each asset class is calculated as w
+  Source: ∅
+  LaTeX: i weight of asset
+  Context after: i cov r i r p 1 _
+
+[71] delete source line 1233, LaTeX line 1415 (19 → 0 tokens)
+  Context before: as w i cov r i r p
+  Source: 1 _ n σ _ p ² where w_ i weight of asset i cov r_ i r_ p
+  LaTeX: ∅
+  Context after: covariance of asset i with the portfolio n
+
+[72] replace source line 1245, LaTeX line 1419 (4 → 2 tokens)
+  Context before: i with the portfolio n number of assets
+  Source: σ _ p ²
+  LaTeX: _p 2
+  Context after: variance of the portfolio in this example there
+
+[73] replace source line 1267, LaTeX line 1441 (1 → 2 tokens)
+  Context before: client asset allocations using quantitative techniques such as
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization mvo and risk budgets monteo is reviewing
+
+[74] replace source line 1281, LaTeX line 1459 (3 → 1 tokens)
+  Context before: to determine a preferred asset allocation for perkins
+  Source: u _ m
+  LaTeX: u_m
+  Context after: e r _ m 0.005 λ σ _
+
+[75] replace source line 1281, LaTeX line 1459 (3 → 1 tokens)
+  Context before: asset allocation for perkins u _ m e
+  Source: r _ m
+  LaTeX: r_m
+  Context after: 0.005 λ σ _ m 2 another client
+
+[76] replace source line 1281, LaTeX line 1459 (4 → 1 tokens)
+  Context before: u _ m e r _ m 0.005
+  Source: λ σ _ m
+  LaTeX: _m
+  Context after: 2 another client lars velky represents velky partners
+
+[77] replace source line 1293, LaTeX line 1470 (1 → 2 tokens)
+  Context before: chaterji an individual investor monteo and chaterji discuss
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization chaterji expresses concern about using the output
+
+[78] replace source line 1321, LaTeX line 1499 (1 → 1 tokens)
+  Context before: allocation is calculated as follows asset allocation a
+  Source: u_
+  LaTeX: u
+  Context after: a 10.0% 0.005 8 12% ² 4.24% asset
+
+[79] replace source line 1321, LaTeX line 1499 (1 → 1 tokens)
+  Context before: allocation a u_ a 10.0% 0.005 8 12%
+  Source: ²
+  LaTeX: 2
+  Context after: 4.24% asset allocation b u_ b 8.0% 0.005
+
+[80] replace source line 1327, LaTeX line 1505 (1 → 1 tokens)
+  Context before: 0.005 8 12% ² 4.24% asset allocation b
+  Source: u_
+  LaTeX: u
+  Context after: b 8.0% 0.005 8 8% ² 5.44% asset
+
+[81] replace source line 1327, LaTeX line 1505 (1 → 1 tokens)
+  Context before: allocation b u_ b 8.0% 0.005 8 8%
+  Source: ²
+  LaTeX: 2
+  Context after: 5.44% asset allocation c u_ c 6.0% 0.005
+
+[82] replace source line 1333, LaTeX line 1511 (1 → 1 tokens)
+  Context before: 0.005 8 8% ² 5.44% asset allocation c
+  Source: u_
+  LaTeX: u
+  Context after: c 6.0% 0.005 8 2% ² 5.84% therefore
+
+[83] replace source line 1333, LaTeX line 1511 (1 → 1 tokens)
+  Context before: allocation c u_ c 6.0% 0.005 8 2%
+  Source: ²
+  LaTeX: 2
+  Context after: 5.84% therefore the preferred strategic allocation is asset
+
+[84] replace source line 1351, LaTeX line 1530 (1 → 2 tokens)
+  Context before: 10 10 c is correct less liquid asset
+  Source: classes-such
+  LaTeX: classes such
+  Context after: as direct real estate infrastructure and private equity-represent
+
+[85] replace source line 1351, LaTeX line 1530 (1 → 2 tokens)
+  Context before: classes-such as direct real estate infrastructure and private
+  Source: equity-represent
+  LaTeX: equity represent
+  Context after: unique challenges when applying many of the common
+
+[86] replace source line 1353, LaTeX line 1532 (1 → 2 tokens)
+  Context before: risk and return characteristics associated with actual investment
+  Source: vehicles-such
+  LaTeX: vehicles such
+  Context after: as direct real estate funds infrastructure funds and
+
+[87] replace source line 1353, LaTeX line 1532 (1 → 2 tokens)
+  Context before: real estate funds infrastructure funds and private equity
+  Source: funds-are
+  LaTeX: funds are
+  Context after: typically significantly different from the characteristics of the
+
+[88] replace source line 1399, LaTeX line 1582 (1 → 2 tokens)
+  Context before: risk aversion coefficient λ of 7 tomb runs
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization mvo to maximize the following utility function
+
+[89] replace source line 1401, LaTeX line 1585 (3 → 1 tokens)
+  Context before: function to determine the preferred allocation for youngmall
+  Source: u _ m
+  LaTeX: u_m
+  Context after: e r _ m 0.005 λ σ _
+
+[90] replace source line 1401, LaTeX line 1585 (3 → 1 tokens)
+  Context before: preferred allocation for youngmall u _ m e
+  Source: r _ m
+  LaTeX: r_m
+  Context after: 0.005 λ σ _ m 2 the resulting
+
+[91] replace source line 1401, LaTeX line 1585 (4 → 1 tokens)
+  Context before: u _ m e r _ m 0.005
+  Source: λ σ _ m
+  LaTeX: _m
+  Context after: 2 the resulting mvo statistics for the two
+
+[92] replace source line 1434, LaTeX line 1624 (3 → 1 tokens)
+  Context before: optimal asset mix the given objective function is
+  Source: u _ m
+  LaTeX: u_m
+  Context after: e r _ m 0.005 λ σ _
+
+[93] replace source line 1434, LaTeX line 1624 (3 → 1 tokens)
+  Context before: given objective function is u _ m e
+  Source: r _ m
+  LaTeX: r_m
+  Context after: 0.005 λ σ _ m 2 using the
+
+[94] replace source line 1434, LaTeX line 1624 (4 → 1 tokens)
+  Context before: u _ m e r _ m 0.005
+  Source: λ σ _ m
+  LaTeX: _m
+  Context after: 2 using the given objective function and the
+
+[95] replace source line 1440, LaTeX line 1629 (1 → 1 tokens)
+  Context before: calculated as allocation a 6.7% 0.005 7 11.9%
+  Source: ²
+  LaTeX: 2
+  Context after: 1.74% allocation b 5.9% 0.005 7 10.7% ²
+
+[96] replace source line 1442, LaTeX line 1631 (1 → 1 tokens)
+  Context before: ² 1.74% allocation b 5.9% 0.005 7 10.7%
+  Source: ²
+  LaTeX: 2
+  Context after: 1.89% therefore tomb should recommend allocation b because
+
+[97] replace source line 1448, LaTeX line 1638 (1 → 2 tokens)
+  Context before: at an investment management firm after successfully implementing
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization mvo he wants to apply reverse optimization
+
+[98] delete source line 1638, LaTeX line 1868 (6 → 0 tokens)
+  Context before: module a module b module c module d
+  Source: original table layout pdf p 42
+  LaTeX: ∅
+  Context after: show your calculations solution 18 18 guideline answer
+
+[99] delete source line 1671, LaTeX line 1904 (1 → 0 tokens)
+  Context before: 2 is calculated as follows pv 100 000
+  Source: _
+  LaTeX: ∅
+  Context after: 1.022 ₁ 100 000 1.03 ¹ ____________ 100
+
+[100] replace source line 1671, LaTeX line 1904 (1 → 1 tokens)
+  Context before: calculated as follows pv 100 000 _ 1.022
+  Source: ₁
+  LaTeX: 1
+  Context after: 100 000 1.03 ¹ ____________ 100 000 1.03
+
+[101] replace source line 1671, LaTeX line 1905 (2 → 3 tokens)
+  Context before: 100 000 _ 1.022 ₁ 100 000 1.03
+  Source: ¹ ____________
+  LaTeX: 1 1.022 2
+  Context after: 100 000 1.03 ² ____________ 100 000 1.03
+
+[102] replace source line 1671, LaTeX line 1906 (2 → 3 tokens)
+  Context before: 100 000 1.03 ¹ ____________ 100 000 1.03
+  Source: ² ____________
+  LaTeX: 2 1.022 3
+  Context after: 100 000 1.03 ⁹ ____________ 1.022 ² 1.022
+
+[103] replace source line 1671, LaTeX line 1907 (2 → 1 tokens)
+  Context before: 100 000 1.03 ² ____________ 100 000 1.03
+  Source: ⁹ ____________
+  LaTeX: 9
+  Context after: 1.022 ² 1.022 ³ 1.022 ¹⁰ pv 1,013,670
+
+[104] replace source line 1671, LaTeX line 1907 (5 → 1 tokens)
+  Context before: ² ____________ 100 000 1.03 ⁹ ____________ 1.022
+  Source: ² 1.022 ³ 1.022 ¹⁰
+  LaTeX: 10
+  Context after: pv 1,013,670 or 1.01 million so approximately 12.7%
+
+[105] replace source line 1805, LaTeX line 2050 (1 → 2 tokens)
+  Context before: the next fiscal year exhibit 1 kinkardeen university
+  Source: endowment-strategic
+  LaTeX: endowment strategic
+  Context after: asset allocation policy asset class current weight target
+
+[106] replace source line 1837, LaTeX line 2088 (1 → 2 tokens)
+  Context before: recent economic crisis mayer also suggests using two
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: portfolio optimization scenarios for the taxable account to
+
+[107] delete source line 1946, LaTeX line 2207 (3 → 0 tokens)
+  Context before: is most likely exhibiting three as explained below
+  Source: justify each response
+  LaTeX: ∅
+  Context after: identify the behavioral biases young is most likely
+
+[108] replace source line 1947, LaTeX line 2207 (8 → 3 tokens)
+  Context before: is most likely exhibiting circle the correct answers
+  Source: bias justification original table layout pdf p 60
+  LaTeX: justify each response
+  Context after: loss aversion under loss-aversion bias people strongly prefer
+
+[109] replace source line 2011, LaTeX line 2281 (16 → 1 tokens)
+  Context before: portfolio 3 justify your response solution 15 15
+  Source: circle one determine which proposed portfolio most closely meets young's desired objectives portfolio 1 portfolio 2
+  LaTeX: answer
+  Context after: portfolio 3 justify your response portfolio 3 comes
+
+[110] delete source line 2014, LaTeX line 2281 (3 → 0 tokens)
+  Context before: desired objectives portfolio 1 portfolio 2 portfolio 3
+  Source: justify your response
+  LaTeX: ∅
+  Context after: portfolio 3 comes closest to meeting young's desire
+
+[111] delete source line 2018, LaTeX line 2288 (6 → 0 tokens)
+  Context before: 3 because it has no private equity component
+  Source: original table layout pdf p 61
+  LaTeX: ∅
+  Context after: asset class portfolio 3 pre-tax return post-tax return
+
+[112] delete source line 2053, LaTeX line 2322 (25 → 0 tokens)
+  Context before: account alternative 1 alternative 2 solution 16 16
+  Source: determine which alternative circle one best fits each account account alternative justify each selection alternative 1 the 5.5 million account is after tax because after-tax
+  LaTeX: ∅
+  Context after: 5.5 million account alternative 2 volatility is lower
+
+[113] insert source line 2056, LaTeX line 2322 (0 → 9 tokens)
+  Context before: tax because after-tax 5.5 million account alternative 2
+  Source: ∅
+  LaTeX: the 5.5 million account is after tax because after-tax
+  Context after: volatility is lower than pre-tax volatility the rebalancing
+
+[114] delete source line 2057, LaTeX line 2326 (10 → 0 tokens)
+  Context before: range 1 tax rate 8.0% 1 0.25 10.67%
+  Source: alternative 1 the 3.0 million is a tax-deferred retirement account
+  LaTeX: ∅
+  Context after: 3.0 million account alternative 2 because pre-tax volatility
+
+[115] replace source line 2058, LaTeX line 2326 (1 → 9 tokens)
+  Context before: a tax-deferred retirement account 3.0 million account alternative
+  Source: 2
+  LaTeX: 1 the 3.0 million is a tax-deferred retirement account
+  Context after: because pre-tax volatility is higher than after-tax volatility
+
+[116] delete source line 2061, LaTeX line 2329 (6 → 0 tokens)
+  Context before: effect of taxes on the 5.5 million account
+  Source: original table layout pdf p 62
+  LaTeX: ∅
+  Context after: question 17 17 ten years later young is
+
+[117] replace source line 2085, LaTeX line 2355 (16 → 4 tokens)
+  Context before: in goals change in constraints change in beliefs
+  Source: original table layout pdf p 62 justify your response sooner than she originally anticipated not changed
+  LaTeX: answer change in constraints
+  Context after: a change in constraints relates to material changes
+
+[118] insert source line 2091, LaTeX line 2357 (0 → 5 tokens)
+  Context before: considering accepting the offer and retiring five years
+  Source: ∅
+  LaTeX: sooner than she originally anticipated
+  Context after: a change in an investor's personal circumstances that
+
+[119] replace source line 2094, LaTeX line 2361 (6 → 2 tokens)
+  Context before: beliefs in this circumstance young's guiding principles have
+  Source: original table layout pdf p 63
+  LaTeX: not changed
+  Context after: young decides to accept the retirement offer having
+
+[120] replace source line 2119, LaTeX line 2387 (19 → 1 tokens)
+  Context before: money market retirement unexpected needs solution 18 18
+  Source: mendation circle one determine which of young's accounts is best suited for implementing the broker's recom account justification education
+  LaTeX: answer
+  Context after: reallocated money market as a general rule the
+
+[121] delete source line 2123, LaTeX line 2392 (9 → 0 tokens)
+  Context before: in highly liquid assets to cover these costs
+  Source: retirement unexpected needs original table layout pdf p 63
+  LaTeX: ∅
+  Context after: the following information relates to questions 19 20

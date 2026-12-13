@@ -1,0 +1,206 @@
+{
+  "img-000.png": {
+    "text": "Econometric models approach\n\nStrengths\n\nWeaknesses\n\nCan be quite robust, with\n\nComplex and time-\n\nmany factors included.\n\nconsuming.\n\nNew data may be collected\n\nData inputs not easy to\n\nto quickly generate output.\n\nforecast.\n\ne\n\nQuantitative estimates of\n\nRelationships not static\n\nimpact of exogenous\n\ne\n\nMay give false sense of\n\nvariables.\n\nprecision.\n\nImposes\n\nRarely forecasts turning\n\ndiscipline/consistency.\n\npoints well.",
+    "error": ""
+  },
+  "img-001.png": {
+    "text": "Strengths\n\nWeaknesses\n\n* Intuitive and simple.\n\nHistory subject to frequent\n\ne\n\nrevision.\n\nFocus primarily on\n\nidentifying turning\n\n¢ Current data not reliable.\n\npoints.\n\n* Overfitted in-sample. Likely\n\nMay be available from\n\noverstates forecast\n\nthird parties and easy\n\naccuracy\n\nto track.\n\nCan provide false signals.\n\nMay provide little more than\n\nbinary (no/yes) guidance.",
+    "error": ""
+  },
+  "img-002.png": {
+    "text": "Strengths\n\nWeaknesses\n\n¢ Limited complexity.\n\nSubjective, arbitrary,\n\ne\n\nFlexible.\n\njudgmental.\n\ne\n\ne\n\nStructural changes easily\n\nTime consuming\n\nincorporated.\n\nManual process limits depth\n\nItems easily\n\nof analysis.\n\nadded/dropped.\n\nImposes no consistency of\n\nDraw on any information\n\nanalysis across items or at\n\nfrom any source.\n\ndifferent points in time.\n\ne\n\nBreadth",
+    "error": ""
+  },
+  "img-003.png": {
+    "text": "Growth in potential labor\n\nforce size\n\nLabor inputs\n\nGrowth in actual labor\n\nforce participation\n\nGrowth in increasing\n\ncapital inputs\n\nLabor\n\nproductivity\n\nGrowth in total factor\n\nproductivity",
+    "error": ""
+  },
+  "img-004.png": {
+    "text": "%AGDP\n\nCapital\n\nIn the long\n\nappreciation\n\nrun=0\n\ni",
+    "error": ""
+  },
+  "img-005.png": {
+    "text": "Early\n\nLate\n\nSlowdown\n\nContraction\n\nInitial Recovery\n\nExpansion\n\nExpansion\n\nCharacteristics\n\nCapital market effects",
+    "error": ""
+  },
+  "img-006.png": {
+    "text": "Phase 1: Initial Recovery\n\nCharacteristics\n\nCapital market effects\n\nA few months begin at\n\nShort-term rates and\n\ntrough.\n\ngovernment bond yields are\n\nBusiness confidence rises\n\nlow.\n\nStimulative policies still in\n\nBond yields may continue to\n\nplace.\n\ndecline but likely be bottoming\n\nNegative output gap is\n\nStock markets may rise briskly;\n\nlarge.\n\nCyclical assets (small stocks,\n\nInflation is decelerating.\n\nhigher-yield corporate bonds,\n\nUpturn in spending on\n\nemerging market equities and\n\nhousing and consumer\n\nbonds) perform well.\n\ndurables.",
+    "error": ""
+  },
+  "img-007.png": {
+    "text": "Phase 2: Early Expansion\n\nCharacteristics\n\nCapital market effects\n\nUnemployment starts to fall.| «\n\nCentral banks withdraw\n\nOutput gap remains\n\nstimulus, short rates move\n\nnegative.\n\nup.\n\nProfits rise rapidly.\n\nLonger-maturity bond\n\nDemand for housing and\n\nyields are stable or rise\n\nconsumer durables is strong.\n\nslightly.\n\ne\n\nYield curve is flattening.\n\ne\n\nStocks trend upward.",
+    "error": ""
+  },
+  "img-008.png": {
+    "text": "Phase 3: Late Expansion\n\nCharacteristics\n\nCapital market effects\n\nOutput gap has closed.\n\nInterest rates are rising as\n\nEconomy is increasingly in\n\nmonetary policy becomes\n\ndanger of overheating.\n\nrestrictive.\n\nUnemployment is low,\n\nYield curve continues to\n\nflatten.\n\nprofits are strong, wages and\n\ninflations are rising.\n\ne\n\nPressure on credit market.\n\ne\n\nStock markets rise but\n\nDebt coverage ratios may\n\ndeteriorate.\n\nvolatile.\n\nCyclical assets underperform\n\nand commodities\n\noutperform.",
+    "error": ""
+  },
+  "img-009.png": {
+    "text": "Phase 4: Slowdown\n\nCharacteristics\n\nCapital market effects\n\nEconomy is slowing and\n\nShort-term rates are high.\n\napproaching the eventual\n\nGovernment bond yields top\n\npeak.\n\nout and may then decline\n\nRising interest rate, fewer\n\nsharply.\n\nviable investment projects,\n\nYield curve may invert.\n\nand accumulated debt.\n\nCredit spreads widen.\n\nBusiness confidence wavers\n\ne\n\nStock market may fall, with\n\nInflation continues to rise.\n\ninterest-sensitive stocks and\n\nquality” stocks perform\n\nbest.",
+    "error": ""
+  },
+  "img-010.png": {
+    "text": "Phase 5: Contraction\n\nCharacteristics\n\nCapital market effects\n\nTypically last 12 to 18\n\nShort-term rates and\n\nmonths.\n\nbond yields drop.\n\nProfits and production\n\nYield curve steepens\n\ndecline sharply.\n\nsubstantially.\n\nCentral bank eases\n\nStock market declines and\n\nthen rises.\n\nmonetary policy.\n\nTightening credits and\n\nCredit spreads widen.\n\nbankruptcies.\n\nUnemployment can rise\n\nquickly.",
+    "error": ""
+  },
+  "img-011.png": {
+    "text": "Initial\n\nLate\n\nEarly\n\nSlowdown\n\nContraction\n\nRecovery | Expansion\n\nExpansion\n\nInflation ’\n\natt LV\n\nLow\n\n*\n\nAccelerate\n\nPeak\n\nEconomic\n\nwae\n\nLess\n\nLess\n\nStimulative\n\nRestrictive\n\nEasing\n\nPolicy\n\nstimulative\n\nrestrictive\n\nST rate\n\nLow or |\n\nYield curve\n\nSteepen\n\nDecline but\n\nStable or\n\nTop out and\n\nBond yield\n\nt\n\nthen\n\nbottomin,\n\nrise slightly\n\nFara 1S AAI {LAA A,\n\ndecline\n\nRal\n\na\n\nLIEK,\n\nNy\n\n=% Ferree ex\n\nf later in\n\nStock price\n\nPeaking and\n\nvolatile\n\nrecession\n\nWAIT",
+    "error": ""
+  },
+  "img-012.png": {
+    "text": "Cash\n\nBonds\n\ne\n\ne\n\nMeaning short-term\n\nRising inflation induces\n\ninterest-bearing\n\ncapital losses as the\n\ninstruments.\n\nexpected inflation\n\nRelatively attractive in a\n\ncomponent of yields rises.\n\ne\n\nrising rate environment.\n\nPersistent deflation\n\nDeflation may make cash\n\nbenefits the highest-\n\nparticularly attractive if a\n\nquality bonds but is likely\n\nzero-lower-bound is\n\nto impair the\n\nbinding on the nominal\n\ncreditworthiness of lower-\n\ninterest rate.\n\nquality debt.",
+    "error": ""
+  },
+  "img-013.png": {
+    "text": "Stocks\n\nReal estate\n\ne\n\nLittle effect if inflation\n\ne\n\nHigher-than-expected\n\nstays within the expected\n\ninflation: rental income\n\ncyclical range.\n\nwill rise and rising\n\nHigher inflation benefits\n\nproperty values.\n\nfirms that are able to pass\n\ne\n\nUnexpectedly low\n\nalong rising costs.\n\ninflation (or deflation) will\n\nDeflation is detrimental for\n\nput downward pressure\n\nasset-intensive,\n\non expected rental income\n\ncommodity-producing or\n\nand property values.\n\nhighly-leveraged firms.",
+    "error": ""
+  },
+  "img-014.png": {
+    "text": "Cash\n\nBond\n\nEquity\n\nReal estate\n\nInflation within\n\nLess price\n\nStable asset\n\nNeutral\n\nLittle effect\n\nexpectation\n\nimpact\n\nvalue\n\nPotential\n\nInflation above | Positive for ST\n\nPrice J,\n\nthreat if\n\nFaster rising\n\nasset value and\n\nexpectation\n\ninvestment\n\ncapital loss\n\ncannot pass\n\ncost\n\nlease\n\nPositive for\n\nAttractive for\n\nhigh quality\n\nPotential\n\nDownward\n\nDeflation\n\nkeeping\n\nbond.\n\npurchasing\n\nthreat\n\npressure\n\nNegative for\n\npower\n\nlow quality\n\nRising rate\n\nAttractive\n\nCapital loss\n\nDeclining rate\n\nUnattractive\n\nCapital gain",
+    "error": ""
+  },
+  "img-015.png": {
+    "text": "> The monetary and fiscal policy mix\n\nFiscal Policy\n\nLoose\n\nTight\n\nHigh real rates +\n\nLow real rates +\n\nLoose\n\nHigh expected inflation\n\nHigh expected inflation\n\n= High nominal rates\n\n= Mid nominal rates\n\nHigh real rates +\n\nLow real rates +\n\nTight\n\nLow expected inflation\n\nLow expected inflation\n\n= Mid nominal rates\n\n= Low nominal rates",
+    "error": ""
+  },
+  "img-016.png": {
+    "text": "> The monetary and fiscal policy mix on shape of yield curve\n\nPolicies\n\nMoney Market\n\nYield curve\n\nCycle Phase\n\nRates\n\nInitial recovery\n\nStimulative\n\nLow/bottoming\n\nSteep\n\nEarly\n\nWithdraw stimulus\n\nMove up\n\nFlatten\n\nexpansion\n\nLate expansion\n\nBecome restrictive\n\nRise\n\nFlatten\n\nSlowdown\n\nTight\n\nPeak\n\nInverted\n\nContraction\n\nStimulative\n\nDecline\n\nSteepen",
+    "error": ""
+  },
+  "img-017.png": {
+    "text": "#\n\nU\n\n“=Tneutral + Te + 0. 5(¥. _ Vtrend) + 0.5(1, — Target)\n\nWhere\n\ni* = target nominal policy rate\n\nT neutral = eal policy rate that would be targeted if growth is\n\nexpected to be at trend and inflation on target\n\nTe, Trarget = respectively, the expected and target inflation rates\n\nYe, Verena = respectively, the expected and trend real GDP growth\n\nrates",
+    "error": ""
+  },
+  "img-018.png": {
+    "text": "Economic Risk\n\nWarning Signs\n\nFiscal deficit / GDP\n\n>4%\n\nDebt / GDP\n\n> 70%-80%\n\n> 50%\n\nForeign debt / GDP\n\nCurrent account deficit / GDP\n\n>4%\n\n< 100.00% of short-term debt\n\nForeign exchange reserves",
+    "error": ""
+  },
+  "img-019.png": {
+    "text": "E(R.)*—+g",
+    "error": ""
+  },
+  "img-020.png": {
+    "text": "E(R.) © —+ (WAE — %AS) + %AP/E\n\nP",
+    "error": ""
+  },
+  "img-021.png": {
+    "text": "RP¢m\n\nRP§ = BiguRPom = Picueil\n\nGm\n\n)",
+    "error": ""
+  },
+  "img-022.png": {
+    "text": "_\n\nRP}\n\nRPS = 1x RP$\n\n1x 0;(—)\n\n%",
+    "error": ""
+  },
+  "img-023.png": {
+    "text": "RP; = pRP* + (1 — @) RPS",
+    "error": ""
+  },
+  "img-024.png": {
+    "text": "E(R,-e) = Cap rate + NOI growth rate",
+    "error": ""
+  },
+  "img-025.png": {
+    "text": "E(Rye) = Cap rate + NOI growth rate — %ACap rate",
+    "error": ""
+  },
+  "img-026.png": {
+    "text": "E(%ASa/¢) = (r¢ — r/) + (Term? — Term’) + (Credit? —\n\nCredit’) + (Equity* — Equity’) + (Liquid? — Liquid’)",
+    "error": ""
+  },
+  "img-027.png": {
+    "text": "rt rf\n\nTerm?\n\nCredit*\n\nEquity\n\nLiquid*\n\nE(%ASa/f)\n\n—Term!\n\n—Credith\n\n— Equity’\n\n— Liquid!\n\nMoney market\n\nGovernment\n\nVv\n\nbonds\n\nCorporate\n\nVv\n\nbonds\n\nPublicly traded\n\nequities\n\nPrivate assets",
+    "error": ""
+  },
+  "img-028.png": {
+    "text": "Computed from historical return data: For a portfolio with\n\nthree assets A, Band C: o,2 = Wy?o42 + Wg’o52 + We20¢2\n\n+2W,W,Cov(A, B) + 2W,W-Cov(A, C) + 2WgW-Cov(B, C)\n\nVCV matrix\n\nA\n\na4?\n\nCov(A,B)\n\nCov(A,C)\n\nCov(A, B)\n\nOp?\n\nCov(B,C)\n\nc\n\nCov(A, C)\n\nCov(B, C)\n\nOc?",
+    "error": ""
+  },
+  "img-029.png": {
+    "text": "In a model with K common factors, the return on the i, asset\n\nis given by:\n\nT= + Diy Bik Fe + &:",
+    "error": ""
+  },
+  "img-030.png": {
+    "text": "> For a portfolio with two assets A and B and a three-factor\n\nmodel F1, F2 and F3.\n\nE(R4) = 4 + Br aF1 + Bo,aF2 + Bs,aF3 + €a\n\nE(Rg) = @p + BipF1 + BopF2 + B3pF3 + €p\n\nO42\n\n= Bia’ Ors? + Bra\" Op22 ++ B3,a°O p32\n\n+ 2B 1,aB2,aCov(F1, F2) + 2B1,4B3,aCov(F1, F3)\n\n+ 2B2,aB3,aCov(F2, F3)",
+    "error": ""
+  },
+  "img-031.png": {
+    "text": "> For a portfolio with two assets A and B and a three-factor\n\nmodel F1, F2 and F3.\n\nE(R4) = 4 + Br aF1 + Bo,aF2 + Bs,aF3 + €a\n\nE(Rg) = @p + BipF1 + BopF2 + B3pF3 + €p\n\nOp?\n\n= Bip Ors? + Bop\" Or2? ++ B3p° Ors?\n\n+ 281,22 2,,Cov(F 1, F2) + 22 1223,nCov(F1, F3)\n\n+ 2B2,2B3,,Cov(F2, F3)",
+    "error": ""
+  },
+  "img-032.png": {
+    "text": "> For a portfolio with two assets A and B and a three-factor\n\nmodel F1, F2 and F3.\n\nE(R4) = 4 + Br aF1 + Bo,aF2 + Bs,aF3 + €a\n\nE(Rg) = @p + BipF1 + BopF2 + B3pF3 + €p\n\nCov(A, B) = Bi,4B1,20Fr12 + B2aBopOr2” ++ B3,483,30F3\"\n\n+ (Bi, aB22 + B2,4B1,)Cov(F1, F2)\n\n+ (B1,483,8 + B3,4B 1,8) Cov(F1, F3)\n\n+ (B2,83,8 + B3,4B2,8) Cov(F2, F3)",
+    "error": ""
+  },
+  "img-033.png": {
+    "text": "> For a portfolio with two assets A and B and a three-factor\n\nmodel F1, F2 and F3.\n\nFactor VCV\n\nFl\n\nF2\n\nF3\n\nmatrix\n\nF1\n\nOri?\n\nCov(F1,F2)\n\nCov(F1,F2)\n\nF2\n\nCov(F1, F2)\n\nOp?”\n\nCov(F2,F3)\n\nF3\n\nCov(F1, F3)\n\nCov(F2, F3)\n\nOF3*",
+    "error": ""
+  },
+  "img-034.png": {
+    "text": "Re = (1 —A)r_e +ARy-1 (OSA <1)\n\nvar(r) = (- x =) var(R) > var(R)",
+    "error": ""
+  },
+  "img-035.png": {
+    "text": "of =y + ao7_1 + By?\n\n=y+ (a+ Boz. + BM? — O71)",
+    "error": ""
+  },
+  "img-036.png": {
+    "text": "Asset Class Level\n\nFew common risk factors\n\nEquity\n\nresult in model\n\ncorrelations.\n\nSub-Asset Class Level\n\nMany common risk factors\n\n[= = Ls Le\n\nresult in substantially\n\npositive correlations.\n\nSTEEL LEY\n\nUS Equity\n\nUS Comorate Bonds\n\n= ~@",
+    "error": ""
+  },
+  "img-037.png": {
+    "text": "",
+    "error": ""
+  },
+  "img-038.png": {
+    "text": "R, = Weight, x MCTR,",
+    "error": ""
+  },
+  "img-039.png": {
+    "text": "ratio\n\nexcess return to MCTR= [E(r,)-r,] / MCTR;\n\ni",
+    "error": ""
+  },
+  "img-040.png": {
+    "text": "° Strategic considerations",
+    "error": ""
+  },
+  "img-041.png": {
+    "text": "CASE STUDY :\n\nThe table shows a simple 0) 550! 6) o'e0'— «along with rebalancing\n\nranges created under different approaches. The width of the rebalancing\n\nrange under ()< »/op0/t ong) range approach is 0.20 of the strategic target.\n\nFixed\n\nProportional\n\nStrategic\n\nWidth\n\nRanges (1,000\n\nCost-Benefit\n\nbps)\n\nAsset Class\n\nTarget\n\nRanges\n\nRanges\n\n40%\n\n35% 45%\n\n36% 44%\n\nDomestic equity\n\n35% 45%\n\nInternational\n\n25%\n\n20% = 30%\n\n224%-274%\n\n19%-31%\n\nequity\n\nEmerging\n\n15%\n\n10% -20%\n\n134%.\n\n164%\n\n12%-18%\n\nma\n\nkets\n\nFixed income\n\n20%\n\n1\n\n18%\n\n19%\n\n1%\n\nState a reason that could explain why the international equity range is wide,\n\n‘han the domestic equity range using (he cost-benefit approach",
+    "error": ""
+  },
+  "img-042.png": {
+    "text": "Solution:\n\n| 906) on socuon costs for international equity compared with domestic equity\n\ncould explain the wider range under the cost-benefit approach.\n\n» international equity has ©) 9)-) ©0/-</o on with the balance of the portfolio\n\nthan does domestic equity. If that is the case then, all else being equal, a wider\n\nband would be justified for international equity.",
+    "error": ""
+  },
+  "img-043.png": {
+    "text": "The objective function:\n\nUm = E (Rm) — 0.0054 6 ,,2\n\nUn = E (Rm) — 0.50 2",
+    "error": ""
+  },
+  "img-044.png": {
+    "text": "Expected Return (%)\n\nSlope, Sharpe Ratio, Utility\n\n10\n\nSlope («10)\n\nEfficient Frontier\n\n_\n\nally =2)\n\n~\n\n~\n\n~\\\n\n.\n\nUtility\n\n--4+\n\noo\n\n—\n\non\n\nSharpe Ratio (x10)\n\ncrs eas\n\nN\n\nGlobal Minimum\n\nVariance Portfolio\n\n\\\n\nUtility \\,\n\n(= 6)\n\nn\n\n1\n\n0\n\n=\n\n10\n\n15\n\n20\n\n25\n\nStandard Deviation (%)",
+    "error": ""
+  },
+  "img-045.png": {
+    "text": "Comparing the Approaches\n\nHedging/return\n\nIntegrated asset-\n\nSurplus optimization\n\nseeking portfolios\n\nliability approach\n\nSimplicity\n\nSimplicity\n\nIncreased complexity\n\nLinear or non-linear\n\nLinear or non-linear\n\nLinear correlation\n\ncorrelation\n\ncorrelation\n\nConservative level of\n\nAll levels of risk\n\nAll levels of risk\n\nrisk\n\nPositive funded ratio\n\nAny funded ratio\n\nAny funded ratio\n\nfor basic approach\n\nSingle period\n\nSingle period\n\nMultiple periods",
+    "error": ""
+  },
+  "img-046.png": {
+    "text": "w, x Cov(r, rp) =1/n x o ,2",
+    "error": ""
+  },
+  "img-047.png": {
+    "text": "u=zar list\n\nutility function\n\nweal\n\n1\n\nunry\n\na\n\n(\n\no\n\n)\n\nthe simplest case ©\n\nx",
+    "error": ""
+  },
+  "img-048.png": {
+    "text": "The expected after-tax return\n\nrat = Mpr(1 — t)",
+    "error": ""
+  },
+  "img-049.png": {
+    "text": "",
+    "error": ""
+  },
+  "img-050.png": {
+    "text": "Rar= Ry/(h —t)",
+    "error": ""
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "img-000.png": {
+    "text": "Portfolio return R = Yj, wi Ri\n\nBenchmark return B = Yj-\" Wi Bi",
+    "error": ""
+  },
+  "img-001.png": {
+    "text": "@ Example\n\nwi\n\nWi\n\nRi\n\nBi\n\nSector\n\nPortfolio |Benchmark\n\nPortfolio\n\nBenchmark\n\nReturn\n\nReturn\n\nWeight\n\nWeight\n\nEnergy\n\n20%\n\n50%\n\n6%\n\n4%\n\nTechnology |80%\n\n50%\n\n-10%\n\n2%\n\nTotal\n\n100%\n\n100%\n\n-6.8%\n\n3%\n\n.\n\nR = (20% x 6%) + (80% x -10%) = -6.8%\n\n.\n\nB = (50% x 4%) + (50% x 2%) = 3%\n\n.\n\nExcess return = -6.8% - 3% = -9.8%",
+    "error": ""
+  },
+  "img-002.png": {
+    "text": "@ Example\n\nSector\n\nPortfolio |Benchmark\n\nrtfoli\n\nBenchmark\n\nWeight\n\nWeight\n\nReturn\n\nEnergy\n\n20%\n\n50%\n\n6%\n\n4%\n\nTechnology |80%\n\n50%\n\n%o\n\n2%\n\nTotal\n\n100%\n\n100%\n\n%\n\n3%\n\n.\n\nR = (20% x 6%) + (80% x -10%) = -6.8%\n\nR=0.2*0.04+0.8*0.02=2.4%\n\n.\n\nAy Mit Si allocation effect 4\n\nB = (50% x 4%) + (50% x 2%) = 3%\n\n2.4%-3%=-0.6%\n\n.\n\nExcess return = -6.8% - 3% = -9.8%",
+    "error": ""
+  },
+  "img-003.png": {
+    "text": "@ Example\n\nSector\n\nrtfoli\n\nBenchmark\n\nPortfolio |Benchmark\n\nWeight\n\nReturn\n\nReturn\n\n209\n\n50%\n\n6%\n\n4%\n\nEnergy\n\nTechnology |8\n\n50%\n\n-10%\n\n2%\n\nTotal\n\n00%\n\n100%\n\n-6.8%\n\n3%\n\n.\n\nR = (20% x 6%) + (80% x -10%) = -6.8%\n\nR=0.5*0.06-0.5*0.1=-2%\n\n.\n\nB = (50% x 4%) + (50% x 2%) = 3%\n\nBy Mit SH security selection effect\n\n-2%-3%=-5%\n\n.\n\nExcess return = -6.8% - 3% = -9.8%",
+    "error": ""
+  },
+  "img-004.png": {
+    "text": "@ Example\n\nSector\n\nPortfolio |Benchmark\n\nPortfolio |Benchmark\n\nWeight\n\nWeight\n\nReturn\n\nReturn\n\n20%\n\n50%\n\n6%\n\n4%\n\nEnergy\n\nTechnology |80%\n\n50%\n\n-10%\n\n2%\n\nTotal\n\n100%\n\n100%\n\n-6.8%\n\n3%\n\n.\n\nR= (20% x 6%) + (80% x -10%) =-6.8% = P24) Mit-9.8%\n\nAREER SAB YT DAB\n\n.\n\nB = (50% x 4%) + (50% x 2%) = 3%\n\ninteraction effet\n\n-9.8%-(-0.6%)-(-5%)=-4.2%\n\n.\n\nExcess return = -6.8% - 3% = -9.8%",
+    "error": ""
+  },
+  "img-005.png": {
+    "text": "@ Example\n\nSector\n\nPortfolio |Benchmark\n\nortfolig\n\nBenchmark\n\nWeight\n\nWeight\n\nR@\n\nReturn\n\nEnergy\n\n20%\n\n50%\n\n6%\n\n4%\n\n50%\n\nio\n\n2%\n\nTechnology |80%\n\nTotal\n\n100%\n\n100%\n\n0.8%\n\n3%\n\nAllocation effect (BHB model) : A; = (w; — W.\n\ni) xB\n\nEnergy: (20% - 50%) x 4% = -1.2%\n\n#84RF benchmark ACRE MAR\n\nTechnology: (80% - 50%) x 2% = 0.6% #9 benchmark SACAIRN AR\n\nTotal allocation effect = -1.2% + 0.6% = -0.6% JAA BNA AY allocation effect",
+    "error": ""
+  },
+  "img-006.png": {
+    "text": "@ Example\n\nSector\n\nPortfolio |Benchmark\n\nrtfoli\n\nBenchmark\n\nWeight\n\nWeight\n\nReturn\n\nEnergy\n\n20%\n\n50%\n\n6%\n\n4%\n\nkeira BHB Sz!\n\nTechnology |80%\n\n50%\n\n%o\n\n2%\n\npat tt\n\nTotal\n\n100%\n\n100%\n\n8%\n\n3%\n\nAllocation effect (BF model) : Aj = (Wj\n\ni) = (Bi — B)\n\n.\n\nEnergy: (20% - 50%)\n\n(4%\n\n%) = -0.3%\n\n.\n\nTechnology: (80% - 50%)\n\n(2% - 3%)\n\n-0.3%\n\n.\n\nTotal allocation effect = -0.3%\n\n0.3%\n\n-0.6%",
+    "error": ""
+  },
+  "img-007.png": {
+    "text": "@ Example\n\nSector\n\nrtfoli\n\nBenchmark\n\nPortfolio\n\nBenchmark\n\nWeight\n\nReturn\n\nReturn\n\nEnergy\n\n209\n\n50%\n\n6%\n\n4%\n\nTechnology |8\n\n50%\n\n-10%\n\n2%\n\nTotal\n\n0%\n\n100%\n\n-6.8%\n\n3%\n\nSecurity selection effect: S$; = (Rj — Bj) x Wj\n\nEnergy: (6% - 4%) x 50% = 1%\n\nTechnology: (-10% - 2%) x 50% = -6%\n\nTotal selection effect = -6% +1% = -5%",
+    "error": ""
+  },
+  "img-008.png": {
+    "text": "@ Example\n\nSector\n\nPortfolio\n\nBenchmark\n\nPortfolio\n\nBenchmark\n\nWeight\n\nWeight\n\nReturn\n\nReturn\n\nEnergy\n\n20%\n\n0%\n\n6%\n\n4%\n\nTechnology |80%\n\n50%\n\n-10%\n\n2%\n\nTotal\n\n100%\n\n100%\n\n-6.8%\n\n3%\n\nInteraction effect\n\n(Wi\n\nid\n\n(R\n\nBi)\n\nEnergy: (20% - 50%) x (6% - 4%) = -0.6%\n\nTechnology: (80% - 50%) x (-10% - 2%) = -3.6%\n\nTotal interaction effect = -0.6% - 3.6% = -4.2%",
+    "error": ""
+  },
+  "img-009.png": {
+    "text": "Return\n\nz Lntevaction effect SS\n\nay\n\nSelection ante\n\nWoe AD\n\n(Wh -W;) xc y -|3, )\n\n7\n\nUh\n\nY\n\n> Allocation effect\n\n®\n\n(Wwi-Wid XB; BHR\n\nKp i\n\ncw, - Wi )x By -BI— BE\n\ny\n\nRe, 7\n\ny\n\nWt\n\nWs)\n\nweigh",
+    "error": ""
+  },
+  "img-010.png": {
+    "text": "R, — Rr = Op + BpsxRMRF + B,2SMB + B,3HML + B,gWML + €,",
+    "error": ""
+  },
+  "img-011.png": {
+    "text": "@ Example\n\nFactor Sensitivity & Return\n\nContribution to Active Return\n\nFactor\n\nPortfolio\n\nBench\n\nDifference\n\nFactor return\n\nAbsolute\n\nProportion of total\n\nRMRF\n\n0.95\n\n1.00\n\n-0.05\n\n5.52%\n\n—0.28%\n\n-13.30%\n\nSMB\n\n-1.05\n\n-1.00\n\n-0.05\n\n-3.35%\n\n0.17%\n\n8.10%\n\nHML\n\n0.40\n\n0.00\n\n0.40\n\n5.10%\n\n2.04%\n\n98.40%\n\nWML\n\n0.05\n\n0.03\n\n0.02\n\n9.63%\n\n0.19%\n\n9.30%\n\nA. Factor tilts return\n\n2.12%\n\n102.40%\n\nB. Security selection\n\n-0.05%\n\n-2.40%\n\nC. Active return (A+B)\n\n2.07%\n\n100.00%",
+    "error": ""
+  },
+  "img-012.png": {
+    "text": "Exam\n\nle\n\n(RSME PR, HASLER LA, TAARRAEIR\n\nMBBC IRE,\n\nik\n\nACHR AGHA, FRABFURE FRE\n\nAa RTRAT HR, HRW EY A, MAb\n\nMBAS) ii, (RACE, WRAE RIA Z at)\n\nPortfolio contribution to\n\nPortfolio duration\n\nduration\n\nPortfolio contribution to return\n\n4) 4 || short\n\nmid\n\nlong\n\ntotal\n\nshort\n\nmid\n\nlong\n\ntotal\n\nshort\n\nmid\n\nlong\n\ntotal\n\nshort\n\nmid\n\nlong\n\ntotal\n\nshort\n\nmid\n\nlong\n\ntotal\n\nGov.\n\n10%\n\n10%\n\n20%\n\n40%\n\n4.42\n\n747\n\n10.21\n\n8.08\n\n0.44\n\n0.75\n\n2.04\n\n3.23\n\n-3.48% | -5.16% | -4.38% | -4.35%\n\n-0.35% | -0.52% | -0.88% | -1.74%\n\nCor.\n\n10%\n\n20%\n\n30%\n\n60%\n\n4.40\n\n7.40\n\n10.06\n\n8.23\n\n0.44\n\n1.48\n\n3.02\n\n4.94\n\n~4,33% | -6.14% | -5.42% | -5.48%\n\n-0.43% | -1.23% | -1.63% | -3.29%\n\nTotal\n\n20%\n\n30%\n\n50%\n\n100%\n\n4.41\n\n7.43\n\n10.12\n\n0.88\n\n2.23\n\n5.06\n\n8.17\n\n-3.91% | -5.81!\n\n-5.00%\n\n-0.78% | -1.74% | -2.50%\n\nBenchmark contribution to\n\nBenchmark contribution to\n\nBenchmark duration\n\nduration\n\nbofirmark return\n\nreturn\n\ntotal\n\nshort\n\nmid\n\ntotal\n\nshort\n\nmid\n\ntotal\n\nsho!\n\nmid\n\ntotal\n\nshort\n\nmid\n\ntotal\n\n4) 461 || short\n\nmid\n\nlong\n\nlong\n\nlong\n\nlong\n\nlong\n\nGov.\n\n20%\n\n20%\n\n15%\n\n55%\n\n4.42\n\n7.47\n\n10.21\n\n711\n\n0.88\n\n1.49\n\n1.53\n\n3.91\n\n8% | -5.16% | -4.38% | -4.34%\n\n-0.70% | -1.03% | -0.66% | -2.39%\n\nCor.\n\n15%\n\n15%\n\n15%\n\n45%\n\n4.40\n\n7.40\n\n10.06\n\n7.29\n\n0.66\n\n1.11\n\n1.51\n\n3.28,\n\n~4,33% | -6.14%\n\n86% | -5.44%\n\n-0.65% | -0.92% | -0.88% | -2.45%\n\nTotal\n\n35%\n\n30%\n\n100%\n\n4.41\n\n7.43\n\n10.12\n\n154\n\n2.60\n\n3.04\n\n-3.84%\n\n58% | -5.12%\n\n35%\n\n-1.35% | -1.95% | -1.54%\n\nRA=-5.03%-(-4.83%)=-0.2%\n\nBAKRA-0.2%, AAMT MASS\n\nAPL FEAR BED",
+    "error": ""
+  },
+  "img-013.png": {
+    "text": "Duration\n\nSector\n\nDuration\n\nCurve\n\nSector\n\nBond\n\nTotal\n\nBucket\n\nEffect\n\nEffect\n\nAllocation\n\nSelection\n\nShort\n\nGovernment\n\nCorporate\n\nTotal\n\n0.40%\n\n0.12%\n\n0.04%\n\n0.00%\n\n0.56%\n\nMid\n\nGovernment\n\nCorporate\n\nTotal\n\n0.23%\n\n0.03%\n\n0.05%\n\n0.00%\n\n0.21%\n\nLong\n\nGovernment\n\nCorporate\n\nTotal\n\n-1.25%\n\n0.37%\n\n0.22%\n\n0.13%\n\n0.97%\n\nTotal\n\n0.62%\n\n0.52%\n\n0.23%\n\n0.13%\n\n0.20%",
+    "error": ""
+  },
+  "img-014.png": {
+    "text": "@ Example\n\nBond | Yield\n\nRoll\n\nShift\n\nSlope\n\nCurvature\n\nSpread\n\nSpecific\n\nResidual\n\nTotal\n\n0.19%\n\n0.04%\n\n0.43%\n\n0.01%\n\n0.15%\n\n0.00%\n\n0.00%\n\n0.01%\n\n0.35%\n\n0.22%\n\n0.03%\n\n0.71%\n\n0.04%\n\n0.04%\n\n0.00%\n\n0.00%\n\n0.03%\n\n0.52%\n\n0.12%\n\n0.01%\n\n0.48%\n\n0.05%\n\n0.09%\n\n0.00%\n\n0.00%\n\n0.01%\n\n0.22%\n\n0.11%\n\n0.02%\n\n0.21%\n\n0.05%\n\n0.05%\n\n0.04%\n\n0.02%\n\n0.02%\n\n0.22%\n\n0.12%\n\n0.01%\n\n0.35%\n\n0.02%\n\n0.02%\n\n0.07%\n\n0.00%\n\n0.02%\n\n0.31%\n\n0.39%\n\n0.03%\n\n1.41%\n\n0.26%\n\n—-0.11%\n\n0.30%\n\n0.00%\n\n0.04%\n\n0.88%\n\n0.78%\n\n0.06%\n\n2.82%\n\n0.52%\n\n0.33%\n\n0.60%\n\n0.15%\n\n0.05%\n\n-1.63%\n\nTotal\n\n0.11%\n\n0.04%\n\n0.89%\n\n0.39%\n\n0.53%\n\n0.33%\n\n0.17%\n\n0.14%\n\n0.20%",
+    "error": ""
+  },
+  "img-015.png": {
+    "text": "Investment Decision\n\nRelative (vs. Benchmark)\n\nAbsolute\n\nMaking Process\n\nBottom up\n\nPosition’s marginal\n\nPosition’s marginal\n\ncontribution to tracking risk\n\ncontribution to total risk\n\nTop down\n\nAttribute tracking risk to\n\nFactor’s marginal\n\nrelative allocation and\n\ncontribution to total risk\n\nselection decisions\n\nand specific risk\n\nFactor based\n\nFactor’s marginal contribution\n\nto tracking risk and active\n\nspecific risk",
+    "error": ""
+  },
+  "img-016.png": {
+    "text": "Example\n\n.\n\nAssume benchmark has 50% large-cap value equities. 25% small-cap\n\nvalue equities, 25% large-cap growth equities\n\nThe fund sponsor hires two managers to manage the fund. Value\n\nPortfolio Manager and Growth Portfolio Manager.\n\nFund\n\nFund\n\nBenchmark\n\nBenchmark\n\nWeight\n\nReturn\n\nWeight\n\nReturn\n\nValue Portfolio Manager\n\n78%\n\n0.99\n\n75%\n\n0.32\n\nSmall-cap value equities\n\n20%\n\n2.39\n\n25%\n\n1.52\n\nLarge-cap value equities\n\n58%\n\n0.51\n\n50%\n\n0.28\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\nGrowth Portfolio Manager\n\nLarge-cap growth equities\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\nTotal\n\n100%\n\n0.95\n\n100%\n\n—0.03",
+    "error": ""
+  },
+  "img-017.png": {
+    "text": "@ Example\n\n.\n\nFor the decision to hire the Value Portfolio Manager (Macro):\n\n.\n\nAllocation effect = (78% - 75%) x [0.32 - (- 0.03)] = 0.01\n\n.\n\nSelection effect = 75% x (0.99 — 0.32) = 0.50\n\n.\n\nInteraction effect = (78% - 75%) x (0.99-0.32) = 0.02\n\nFund\n\nFund\n\nBenchmark\n\nBenchmark\n\nWeight\n\nReturn\n\nWeight\n\nReturn\n\nValue Portfolio Manager\n\n78%\n\n0.99\n\n75%\n\n0.32\n\nSmall-cap value equities\n\n20%\n\n2.39\n\n25%\n\n1.52\n\nLarge-cap value equities\n\n58%\n\n0.51\n\n50%\n\n0.28\n\nGrowth Portfolio Manager\n\n22%\n\n0.82\n\n25%\n\n—1.08\n\nLarge-cap growth equities\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\nTotal\n\n100%\n\n0.95\n\n100%\n\n—0.03",
+    "error": ""
+  },
+  "img-018.png": {
+    "text": "Example\n\n.\n\nFor the decision to hire the Growth Portfolio Manager (Macro):\n\nAllocation effect = (22% - 25%) x [-1.08 — (- 0.03)] = 0.03\n\nSelection effect = 25% x [0.82 — (-1.08)] = 0.475\n\nInteraction effect = (22% - 25%) x [0.82 — (-1.08)] = -0.057\n\nFund\n\nFund\n\nBenchmark\n\nBenchmark\n\nReturn\n\nReturn\n\nWeight\n\nWeight\n\nValue Portfolio Manager\n\n78%\n\n0.99\n\n75%\n\n0.32\n\nSmall-cap value equities\n\n20%\n\n2.39\n\n25%\n\n1.52\n\nLarge-cap value equities\n\n58%\n\n0.51\n\n50%\n\n0.28\n\nGrowth Portfolio Manager\n\n22%\n\n0.82\n\n25%\n\n—1.08\n\nLarge-cap growth equities\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\nTotal\n\n100%\n\n0.95\n\n100%\n\n—0.03",
+    "error": ""
+  },
+  "img-019.png": {
+    "text": "Example\n\n.\n\nThe attribution effects for the Small-Cap Value Equities (Micro):\n\nAllocation effect = (20% - 25%) x [1.52 — (-0.03)] = -0.08\n\nSelection effect = 25% x (2.39 - 1.52) = 0.21\n\nInteraction effect = (20% - 25%) x (2.39 — 1.52) = -0.04\n\nFund\n\nFund\n\nBenchmark\n\nBenchmark\n\nWeight\n\nReturn\n\nWeight\n\nReturn\n\n78%\n\n0.99\n\n75%\n\n0.32\n\nValue Portfolio Manager\n\nSmall-cap value equities\n\n20%\n\n2.39\n\n25%\n\n1.52\n\nLarge-cap value equities\n\n58%\n\n0.51\n\n50%\n\n-0.28\n\nGrowth Portfolio Manager\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\n22%\n\n0.82\n\n25%\n\n-1.08\n\nLarge-cap growth equities\n\nTotal\n\n100%\n\n0.95\n\n100%\n\n—0.03",
+    "error": ""
+  },
+  "img-020.png": {
+    "text": "@ Extension\n\n.\n\nThe manager may have an investment process that specifically targets\n\ncountry allocations. At this level of analysis, the same allocation\n\nformula will calculate the impact of country allocation decisions within\n\nthe manager's portfolio and the selection formula will calculate the\n\nimpact of selection decisions within each country.",
+    "error": ""
+  },
+  "img-021.png": {
+    "text": "Summary\n\n.\n\nThe choice of attribution approach depends on the availability and\n\nquality of the underlying data, the reporting requirements for the client,\n\nand the complexity of the investment decision-making process.\n\ntransaction-\n\nReturn-based\n\nholding-based\n\nbased\n\nEasiest\n\nMost accurate\n\nIgnore timing or\n\nLeast accurate\n\nTime-consuming\n\ntrading effect\n\n»\n\niG\n\nNo holding data;\n\nPassive\n\nActive\n\n4a,\n\nFA\n\ninvestment\n\ninvestment\n\nMarketing",
+    "error": ""
+  },
+  "img-022.png": {
+    "text": "",
+    "error": ""
+  },
+  "img-023.png": {
+    "text": "Example\n\ne\n\nAssume that the Courtland account has a return of —5.3% in a given\n\nmonth, during which the portfolio benchmark has a return of —5.5%\n\nand the market index has a return of -2.8%.\n\ne\n\n1. Calculate the Courtland account's return due to the manager’s style.\n\nY S$=B-M=-5.5%— (-2.8%) = -2.7%.\n\ne\n\n2. Calculate the Courtland account's return due to active management.\n\n¥ A=P-B=-5.3%—(-5.5%) = 0.2%.",
+    "error": ""
+  },
+  "img-024.png": {
+    "text": "Ra-Rky\n\noA",
+    "error": ""
+  },
+  "img-025.png": {
+    "text": "Ra-Ry\n\nTa\n\nBa",
+    "error": ""
+  },
+  "img-026.png": {
+    "text": "IR — ce) —F ere)\n\norp -rp)",
+    "error": ""
+  },
+  "img-027.png": {
+    "text": "Appaisal ratio\n\n=\n\n=\n\n—\n\nCe",
+    "error": ""
+  },
+  "img-028.png": {
+    "text": "Erp) -TT\n\nAverage portfolio return — MAR\n\nSRp =\n\noD\n\nTarget semideviation\n\nY Target semideviation = PE only for ry < rp",
+    "error": ""
+  },
+  "img-029.png": {
+    "text": "UC(p, B, t) =\n\nROL)\n\n, if R(B,t) >0\n\nR(B,t)\n\nRpt)\n\nDC(p,B,t) =\n\nRB,t)’\n\nif R(B,t) <0",
+    "error": ""
+  },
+  "img-030.png": {
+    "text": "@ Example\n\nSCARIER Rb AYIE MDA U BD\n\nUpside\n\nDownside\n\nR(m)\n\nR(B)\n\nR(m)\n\nR(B)\n\nR(m\n\nR(B)\n\n0.6%\n\n1.0%\n\n0.6%\n\n1.0%\n\n-0.3%\n\n-0.5%\n\n-0.3\n\n-0.5%\n\n1.0%\n\n1.5%\n\n1.0%\n\n1.5%\n\n0.1%\n\n0.2%\n\n0.1%\n\n0.2%\n\n-1.0%\n\n-2.0%\n\n-1.0\n\n-2.0%\n\n0.5%\n\n0.6%\n\n0.5%\n\n0.6%\n\n0.2%\n\n0.1%\n\n0.2%\n\n0.1%\n\n-0.8%\n\n-1.0%\n\n-0.8'\n\n-1.0%\n\n0.8%\n\n1.0%\n\n0.8%\n\n1.0%\n\n10\n\n0.4%\n\n0.5%\n\n0.4%\n\n0.5%\n\nuC AIDC\n\nGeometric average\n\n0.51%\n\n0.70%\n\n-0.70%\n\n-1.17%\n\nBo, RIV",
+    "error": ""
+  },
+  "img-031.png": {
+    "text": "UC(mB,t)\n\nCapture ratio =\n\nDC(m,B,t)",
+    "error": ""
+  },
+  "img-032.png": {
+    "text": "@ Example\n\nMonth\n\nR(m)\n\nCumulative\n\nDrawdown\n\nCumulative\n\nR(m)\n\nDrawdown\n\nJanuary 2011\n\n2.37%\n\n2.37%\n\n0.00%\n\nFebruary 2011\n\n3.43%\n\n5.88%\n\n0.00%\n\nMarch 2011\n\n0.04%\n\n5.92%\n\n0.00%\n\nApril 2011\n\n2.96%\n\n9.06%\n\n0.00%\n\nMay 2011\n\n-1.13%\n\n7.83%\n\n1.13%\n\n1.13%\n\nDrawdown begins\n\nJune 2011\n\n-1.67%\n\n6.03%\n\n-1.67%\n\n-2.78%\n\n-2.03%\n\n3.87%\n\n2.03%\n\n-4.75%\n\nJuly 2011\n\n-5.43%\n\n-1.77%\n\n-5.43%\n\n-9.93%\n\nAugust 2011\n\nSeptember 2011\n\n-7.03%\n\n8.67%\n\n-7.03%\n\n16.26%\n\nMaximum drawdown\n\nOctober 2011\n\n10.93%\n\n1.31%\n\n-7.11%\n\nRecovery begins\n\nNovember 2011\n\n-0.22%\n\n1.09%\n\n0.22%\n\n-7.31%\n\nDecember 2011\n\n1.02%\n\n2.12%\n\n6.36%\n\nJanuary 2012\n\n4.48%\n\n6.69%\n\n-2.17%\n\nFebruary 2012\n\n4.32%\n\n11.30%\n\n0.00%\n\nDrawdown recovered",
+    "error": ""
+  },
+  "img-033.png": {
+    "text": "Semple Fee Stuctre 58H, abo to mnsonna\n\n0.50%\n\nRea, SHRUK\n\n0.25%\n\nAe\n\n0%\n\n+ FE\n\n=i\n\nma 3\n\nKUT\n\n1.50%\n\n0.75%\n\n[HF EWDRp_ ROW sarin\n\nnd b\n\nse Tee\n\nWK\n\noy = sharing\n\nNumerical Same for Annual Pe\n\nerlo'\n\nActive Return\n\n< 0.25%\n\n1.00%\n\n1.50%\n\n2.00%\n\n22.75%\n\nBilled fee\n\n0.25%\n\n0.40%\n\n0.50%\n\n0.60%\n\n0.75%\n\nNet active\n\n< 0.00%\n\n0.60%\n\n1.00%\n\n1.40%\n\n2 2.00%\n\nreturn\n\nSharing fee\n\n0\n\n0.75%*0.2=0.15%\n\n1.75%*0.2=0.35%",
+    "error": ""
+  },
+  "img-034.png": {
+    "text": "Tiwr = (4 + Tr) x (4 + Tt) Xo X (4 + Tn) -1\n\nWhere r; through r;,, are the sub-period returns.",
+    "error": ""
+  },
+  "img-035.png": {
+    "text": "Vi—Vo\n\nTre =\n\nVo\n\nWhere V, is the ending value of the portfolio, Vo is the\n\nportfolio’s beginning value.",
+    "error": ""
+  },
+  "img-036.png": {
+    "text": "Example\n\nConsider a portfolio with a beginning value of $100,000 as of 31\n\nMay, a value of $109,000 on 5 June (including a cash\n\ncontribution of $10,000 received that day), and an ending value\n\nof $110,550 on 30 June. Calculate the total return for the period\n\nwith:\n\nR1\n\nR2\n\na. True time-weighted method.\n\n4\n\n+\n\nb. Modified Dietz method.\n\n6-1\n\n6-30\n\n6-5\n\nc. Modified IRR method.\n\n100000\n\n99000+10000\n\n110550",
+    "error": ""
+  },
+  "img-037.png": {
+    "text": "Answer:\n\na. True time weighted rate of return:\n\nTra =\n\n(109,000 — 10,000) — 100,000 |\n\n=\n\n—_\n\n‘0\n\n100,000\n\n(110,550 — 109,000)\n\n= 1.42%\n\nTe2 =\n\n109,000\n\nTtwr = (1 + T1) x (1 + Tt2) -1\n\n= (1- 0.01) x (14+ 0.0142) -1 = 0.41%",
+    "error": ""
+  },
+  "img-038.png": {
+    "text": "Ama AD RERResS: RAL, MURR\n\nVi—Vo—-CF\n\nTmodDietz =\n\nWwi= (CD — D,)/CD\n\nVotd\n\ni=\n\n1 (CF; X wi)\n\nAD\n\nMARME RZ A\n\nBRCDAARAR, 2130\n\nME5REAMSR, DFA 30-5=25\n\nWhere CD is the total number of calendar days in the period,\n\nDj; is the number of calendar days from the beginning of the\n\nperiod to the time cash flow CF; occurs.",
+    "error": ""
+  },
+  "img-039.png": {
+    "text": "Answer\n\nb. Modified Dietz method\n\n110,550 — 100,000 — 10,000\n\nTModDietz\n\n25\n\n= 0.51%\n\n100,000 + 10,000 x\n\n30\n\nc. Modified IRR method\n\n25\n\n110,550 = 10,000 x (1 + r)30 + 100,000 x (1 +r)\n\nr=0.51%",
+    "error": ""
+  },
+  "img-040.png": {
+    "text": "n\n\nEnding Value = V, = » (CF; x (1+r)”]+V)x +r)\n\ni=1",
+    "error": ""
+  },
+  "img-041.png": {
+    "text": "Answer\n\nb. Modified Dietz method\n\n110,550 — 100,000 — 10,000\n\nTModDietz\n\n25\n\n= 0.51%\n\n100,000 + 10,000 x\n\n30\n\nc. Modified IRR method\n\n25\n\n110,550 = 10,000 x (1 + r)30 + 100,000 x (1 +r)\n\nr=0.51%",
+    "error": ""
+  },
+  "img-042.png": {
+    "text": "Beginning assets weighting method\n\nCash Flow\n\nPortfolio ($ Thousands)\n\nWeighting\n\nA\n\nB\n\nCc\n\nD\n\nTotal\n\nBeginning assets (31 Aug)\n\n100\n\n98.3 | 116.83 | 137.69| 452.82\n\nExternal cas!\n\nOWS\n\n6-Sep\n\n0.80\n\n16\n\n5.5\n\n10.5\n\n110-Sep\n\n(30-10)/40\n\n12\n\n12\n\n0.40\n\n-18\n\n-18\n\n118-Sep\n\n26-Sep\n\n0.13\n\n-7\n\n73.5\n\n-10.5\n\n29-Sep\n\n0.03\n\n-2.5\n\n-2.5\n\nEnding assets (30 Sep\n\n121.36 _|107.90|119.65 | 107.35 | 456.26\n\nPercentage of total begi\n\nng assets\n\n22.08% |21.71%|2\n\n0% | 30.41%] 100.00%\n\n100/452.82\n\nQUSRLA ModDietz HA KIt FB RA=(121.36-100-12)/(100+12*(20/30))=8.67%\n\nRASHEAS BNR BBA LAS composite BAS AM TAR",
+    "error": ""
+  },
+  "img-043.png": {
+    "text": "Beginning assets weighting method (Cont.)\n\nComposite Returns\n\nReturn for Month of Sep\n\nPercentage of Beginning Assets\n\nModified Diet\n\nmethod)\n\nPortfolio A\n\n22.08%\n\n8.67%\n\nPortfolio B\n\n21.71%\n\n2.82%\n\nPortfolio C\n\n25.80%\n\n2.41%\n\nPortfolio D\n\n30.41%\n\n-2.66%\n\n100.00%\n\n(Composite Return\n\nBased on beginning assets\n\nRAMSE) 2.34%",
+    "error": ""
+  },
+  "img-044.png": {
+    "text": "Beginning assets plus weighted cash flows method\n\nCash Flow\n\nPortfolio ($ Thousands)\n\nWeighting\n\nFactor\n\nA\n\nB\n\nc\n\nD\n\nTotal\n\nBeginning assets (31 Aug)\n\n100\n\n98.3 | 116.83 | 137.69| 452.82\n\nExternal cash flows\n\n6-Sep\n\n0.80\n\n16\n\n-5.5\n\n10.5\n\n110-Sep\n\n0.67\n\n12\n\n12\n\n0.40\n\n-18\n\n-18\n\n118-Sep\n\n26-Sep\n\n0.13\n\n-7\n\n73.5\n\n-10.5\n\n29-Sep\n\n0.03\n\n-2.5\n\n-2.5\n\nEnding assets (30 Sep)\n\n121.36 107.90 119.65 | 107.35 456.26\n\n[Beginning assets + Weighted cash flows | 108.00_|110.08|116.83|125.62| 460.54 |\n\nPercentage of total beginning assets +\n\n23.45% |23.90%|25.37%|27.28%| 100.00%\n\n\\Weighted cash flows\n\n108/460.54\n\n100+0.67*12=108",
+    "error": ""
+  },
+  "img-045.png": {
+    "text": "Beginning assets plus weighted cash flows method (Cont.)\n\nComposite Returns\n\nPercentage of Beginning Assets\n\n+ Weighted Cash Flows\n\nReturn for Month of Sep\n\nPortfolio A\n\n23.45%\n\n8.67%\n\nPortfolio B\n\n23.90%\n\n2.82%\n\nPortfolio C\n\n25.37%\n\n2.41%\n\nPortfolio D\n\n27.28%\n\n-2.66%\n\n100.00%\n\nComposite Return\n\nBased on beginning assets plus weighted cash flows:\n\n2.59%",
+    "error": ""
+  },
+  "img-046.png": {
+    "text": "Vi —Vo —CF\n\nTModDietz\n\nVo + Yin (CF; X wi)\n\n10.5\n\n12\n\n_ 456.26 — 452.82\n\n(18)\n\n(—10.5)\n\n(-2.5)\n\n460.54\n\n= 2.59%",
+    "error": ""
+  },
+  "img-047.png": {
+    "text": "Dispersion measures\n\n> Golden equity composites for the full year 20XX:\n\nPortfolio\n\nBeginning Value\n\n20XX Return\n\nA\n\n$116,358\n\n2.95%\n\nB\n\n$80,836\n\n2.81%\n\nc\n\n$120,179\n\n2.76%\n\n$87,250\n\n2.70%\n\n$103,281\n\n2.62%\n\n$113,071\n\n2.58%\n\n$99,963\n\n2.52%\n\n$106,870\n\n2.39%\n\n2.33%\n\n$78,725\n\n$61,869\n\n2.16%",
+    "error": ""
+  },
+  "img-048.png": {
+    "text": "Sc\n\n(r;-7,)?\n\ni=1",
+    "error": ""
+  },
+  "img-049.png": {
+    "text": "=\n\n=\n\nScaw\n\nYea [Cri - proxy)” x wi]",
+    "error": ""
+  }
+}

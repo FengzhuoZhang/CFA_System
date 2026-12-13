@@ -1,0 +1,1921 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=0.8in]{geometry}
+\usepackage{longtable,booktabs,array}
+\setlength{\tabcolsep}{3pt}
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{learning-module-1-portfolio-performance-evaluation}{%
+\section{12 \textbar{} Learning Module 1 --- Portfolio Performance Evaluation}\label{learning-module-1-portfolio-performance-evaluation}}
+
+Source PDF pp. 128--136 • 14 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-5}{%
+\subsubsection{The following information relates to questions 1-5}\label{the-following-information-relates-to-questions-1-5}}
+
+Alexandra Jones, a senior adviser at Federalist Investors (FI), meets with Erin Bragg, a junior analyst. Bragg just completed a monthly performance evaluation for an FI fixed-income manager. Bragg's report addresses the three primary components of performance evaluation: measurement, attribution, and appraisal. Jones asks Bragg to describe an effective attribution process. Bragg responds as follows:
+
+Response 1: Performance attribution draws conclusions regarding the quality of a portfolio manager's investment decisions.
+
+Response 2: Performance attribution should help explain how performance was achieved by breaking apart the return or risk into different explanatory components.
+
+Bragg notes that the fixed-income portfolio manager has strong views about the effects of macroeconomic factors on credit markets and follows a top-down investment process. Jones reviews the monthly performance attribution and asks Bragg whether any risk-adjusted historical performance indicators are available. Bragg produces the following data:
+
+\textbf{Exhibit 1: 10-Year Trailing Risk-Adjusted Performance}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Average annual return & 8.20\%\tabularnewline
+Minimum acceptable return (MAR) & 5.00\%\tabularnewline
+Sharpe ratio & 0.95\tabularnewline
+Sortino ratio & 0.87\tabularnewline
+Upside capture & 0.66\tabularnewline
+Downside capture & 0.50\tabularnewline
+Maximum drawdown & −24.00\%\tabularnewline
+Drawdown duration & 4 months\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-1}{%
+\subsection{Question 1}\label{question-1}}
+
+\textbf{1.} Which of Bragg's responses regarding effective performance attribution is
+
+correct?
+
+\textbf{A.} Only Response 1
+
+\textbf{B.} Only Response 2
+
+\textbf{C.} Both Response 1 and Response 2
+
+\textbf{Solution 1}
+
+1. B is correct. Performance attribution helps explain how performance was
+
+achieved; it breaks apart the return or risk into different explanatory components. Effective performance attribution must account for all of the portfolio's return or risk exposure, reflect the investment decision-making process, quantify the active decisions of the portfolio manager, and provide a complete understanding of the excess return/risk of the portfolio.
+
+\hypertarget{question-2}{%
+\subsection{Question 2}\label{question-2}}
+
+\textbf{2.} The \emph{most appropriate} risk attribution approach for the fixed-income manager is
+
+to:
+
+\textbf{A.} decompose historical returns into a top-down factor framework.
+
+\textbf{B.} evaluate the marginal contribution to total risk for each position.
+
+\textbf{C.} attribute tracking risk to relative allocation and selection decisions.
+
+\textbf{Solution 2}
+
+2. C is correct. The portfolio is managed against a benchmark, which indicates a
+
+relative-risk type of risk attribution analysis. For a top-down investment approach, the analysis should attribute tracking risk to allocation and selection decisions relative to the benchmark.
+
+\hypertarget{question-3}{%
+\subsection{Question 3}\label{question-3}}
+
+\textbf{3.} Based on Exhibit 1, the target semideviation for the portfolio is \emph{closest to:}
+
+\textbf{A.} 2.78\%.
+
+\textbf{B.} 3.68\%.
+
+\textbf{C.} 4.35\%.
+
+\textbf{Solution 3}
+
+3. B is correct. The target semi-standard deviation or target semideviation is the denominator of the Sortino ratio. The numerator of the Sortino ratio is the average portfolio return minus the target rate of return (minimum acceptable return, or MAR).
+
+\[\text{Sortino ratio}=\frac{\text{average portfolio return}-\mathrm{MAR}}{\text{target semideviation}}\]
+
+Substituting the values provided in Exhibit 3, the target semideviation is as follows:
+
+\[\text{Target semideviation}=\frac{8.20\%-5.00\%}{0.87}=3.678\%\approx3.68\%\]
+
+\hypertarget{question-4}{%
+\subsection{Question 4}\label{question-4}}
+
+\textbf{4.} Based on Exhibit 1, the capture ratios of the portfolio indicate:
+
+\textbf{A.} a concave return profile.
+
+\textbf{B.} positive asymmetry of returns.
+
+\textbf{C.} that the portfolio generates higher returns than the benchmark during all market conditions.
+
+\textbf{Solution 4}
+
+4. B is correct. The upside/downside capture, or simply the capture ratio (CR), is the
+
+upside capture ratio divided by the downside capture ratio.
+
+(Upside capture)/(Downside capture) = 0.66/0.50 = 1.32.
+
+A capture ratio greater than 1 indicates positive asymmetry of returns, or a convex return profile.
+
+\hypertarget{question-5}{%
+\subsection{Question 5}\label{question-5}}
+
+\textbf{5.} The maximum drawdown and drawdown duration in Exhibit 1 indicate that:
+
+\textbf{A.} the portfolio recovered quickly from its maximum loss.
+
+\textbf{B.} over the 10-year period, the average maximum loss was −24.00\%.
+
+\textbf{C.} a significant loss once persisted for four months before the portfolio began to recover.
+
+\textbf{Solution 5}
+
+5. A is correct. Maximum drawdown is the cumulative peak-to-trough loss during
+
+a continuous period. Drawdown duration is the total time from the start of the drawdown until the cumulative drawdown recovers to zero, which can be segmented into the drawdown phase (start to trough) and the recovery phase (trough to zero cumulative return). The maximum drawdown was −24.00\%, with a drawdown period of four months. Given the 10-year time frame, the portfolio recovered quickly from its maximum loss.
+
+\hypertarget{the-following-information-relates-to-questions-6-14}{%
+\subsubsection{The following information relates to questions 6-14}\label{the-following-information-relates-to-questions-6-14}}
+
+Stephanie Tolmach is a consultant hired to create a performance attribution report on three funds held by a defined benefit pension plan (the Plan). Fund 1 is a domestic equity strategy, Fund 2 is a global equity strategy, and Fund 3 is a domestic fixed-income strategy. Tolmach uses three approaches to attribution analysis: the return-based, holdings-based, and transaction-based approaches. The Plan's investment committee asks Tolmach to (1) apply the attribution method that uses only each fund's total portfolio returns over the last 12 months to identify return-generating components of the investment process and (2) include the impact of specific active investment decisions and the attribution effects of allocation and security selection in the report. Tolmach first evaluates the performance of Fund 1 by constructing a Carhart factor model; the results are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Fund 1 Factor Model Attribution}
+
+\begin{longtable}[]{@{}*{7}{>{\raggedright\arraybackslash}p{0.12571\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{Factor Sensitivity} & & & \textbf{Contribution to Active Return} &\tabularnewline
+\textbf{Factor*} & \textbf{Portfolio} \textbf{(1)} & \textbf{Benchmark} \textbf{(2)} & \textbf{Difference} \textbf{(3)} & \textbf{Factor Return} \textbf{(4)} & \textbf{Absolute} \textbf{(3) × (4)} & \textbf{Proportion of} \textbf{Active Return}\tabularnewline
+RMRF & 1.22 & 0.91 & 0.31 & 16.32\% & 5.06\% & −126.80\%\tabularnewline
+SMB & 0.59 & 0.68 & −0.09 & −3.25\% & 0.29\% & −7.33\%\tabularnewline
+HML & −0.17 & 0.04 & −0.21 & −9.60\% & 2.02\% & −50.53\%\tabularnewline
+WML & −0.05 & 0.07 & −0.12 & 3.38\% & −0.41\% & 10.17\%\tabularnewline
+& & & & A. Factor Tilt Return: & 6.96\% & −174.49\%\tabularnewline
+& & & & B. Security Selection: & −10.95\% & 274.49\%\tabularnewline
+& & & & C. Active Return (A + B): & −3.99\% & 100.00\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{* RMRF is the return on a value-weighted equity index in excess of the one-month T-bill rate, SMB is the} \emph{small minus big market capitalization factor, HML is the high minus low factor, and WML is the winners} \emph{minus losers factor.}
+
+Tolmach turns her attention to Fund 2, constructing a region-based, Brinson-- Fachler micro attribution analysis to evaluate the active decisions of the portfolio manager. The results are presented in Exhibit 2.
+
+\textbf{Exhibit 2: Fund 2 Performance---Allocation by Region}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Return Attribution} \textbf{(Region Level)} & \textbf{Portfolio} \textbf{Weight} & \textbf{Benchmark} \textbf{Weight} & \textbf{Portfolio} \textbf{Return} & \textbf{Benchmark} \textbf{Return}\tabularnewline
+North America & 10.84\% & 7.67\% & 16.50\% & 16.47\%\tabularnewline
+Greater Europe & 38.92\% & 42.35\% & 23.16\% & 25.43\%\tabularnewline
+Developed Asia and Australasia & 29.86\% & 31.16\% & 11.33\% & 12.85\%\tabularnewline
+South America & 20.38\% & 18.82\% & 20.00\% & 35.26\%\tabularnewline
+\textbf{Total} & \textbf{100.00\%} & \textbf{100.00\%} & \textbf{18.26\%} & \textbf{22.67\%}\tabularnewline
+\bottomrule
+\end{longtable}
+
+Next, Tolmach evaluates Fund 3 and the appropriateness of its benchmark. The benchmark is a cap-weighted bond index with daily reported performance; the index is rebalanced frequently, making it difficult to replicate. The benchmark has a meaningful investment in foreign bonds, whereas Fund 3 invests only in domestic bonds. In the final section of the report, Tolmach reviews the entire Plan's characteristics, asset allocation, and benchmark. Tolmach observes that the Plan's benefits are no longer indexed to inflation and that the workforce is, on average, younger than it was when the current fund allocations were approved. Tolmach recommends a change in the Plan's asset allocation policy.
+
+\hypertarget{question-6}{%
+\subsection{Question 6}\label{question-6}}
+
+\textbf{6.} Of the three attribution approaches referenced by Tolmach, the method requested by the committee:
+
+\textbf{A.} is the least accurate.
+
+\textbf{B.} uses the underlying holdings of the actual portfolio.
+
+\textbf{C.} is the most difficult and time consuming to implement.
+
+\textbf{Solution 6}
+
+6. A is correct. The committee described a return-based attribution, which is
+
+the least accurate of the three approaches (the return-based, holdings-based, transaction-based approaches). Return-based attribution uses only the total portfolio returns over a period to identify the components of the investment process that have generated the returns.
+
+\hypertarget{question-7}{%
+\subsection{Question 7}\label{question-7}}
+
+\textbf{7.} Based on Exhibit 1 and relative to the benchmark, the manager of Fund 1 \emph{most}
+
+\emph{likely} used a:
+
+\textbf{A.} growth tilt.
+
+\textbf{B.} greater tilt toward small cap.
+
+\textbf{C.} momentum-based investing approach.
+
+\textbf{Solution 7}
+
+7. A is correct. Based on the factor sensitivities in column 1 (negative sensitivity of
+
+−0.17 to HML) and the differences relative to the benchmark shown in column 3, the manager likely had a growth tilt.
+
+\hypertarget{question-8}{%
+\subsection{Question 8}\label{question-8}}
+
+\textbf{8.} Based on Exhibit 1, which of the following factors contributed the \emph{least} to active
+
+return?
+
+\textbf{A.} HML
+
+\textbf{B.} SMB
+
+\textbf{C.} RMRF
+
+\textbf{Solution 8}
+
+8. B is correct. With an absolute return of 0.29\% and with 7.33\% of the contribution
+
+to return, SMB contributed far less than HML (2.02\% and 50.53\%, respectively) and RMRF (5.06\% and 126.80\%, respectively).
+
+\hypertarget{question-9}{%
+\subsection{Question 9}\label{question-9}}
+
+\textbf{9.} Based on Exhibit 1, the manager could have delivered more value to the portfolio
+
+during the investment period by weighting more toward:
+
+\textbf{A.} value stocks.
+
+\textbf{B.} small-cap stocks.
+
+\textbf{C.} momentum stocks.
+
+\textbf{Solution 9}
+
+9. C is correct. Had the manager weighted more toward momentum stocks during
+
+the period, the momentum factor (WML) return of 3.38\% would have contributed positively to the portfolio. A is incorrect because the HML factor return was −9.60\%; thus, weighting more toward value stocks would have detracted from portfolio returns. B is incorrect because the SMB factor return was −3.25\%; thus, weighting more toward small-cap stocks would have detracted from portfolio returns.
+
+\hypertarget{question-10}{%
+\subsection{Question 10}\label{question-10}}
+
+\textbf{10.} Based on Exhibit 2, the allocation effect for South America is \emph{closest} to:
+
+\textbf{A.} −0.04\%.
+
+\textbf{B.} 0.03\%.
+
+\textbf{C.} 0.20\%.
+
+\textbf{Solution 10}
+
+10. C is correct. The allocation effect for South America is 0.20\%.
+
+Allocation = (\emph{w\textsubscript{i}} − \emph{W\textsubscript{i}})(\emph{B\textsubscript{i}} − \emph{B})
+
+= (20.38\% − 18.82\%)(35.26 − 22.67\%)
+
+= 0.1964\% = 0.20\%
+
+\hypertarget{question-11}{%
+\subsection{Question 11}\label{question-11}}
+
+\textbf{11.} Based on Exhibit 2, the decision to overweight or underweight which of the following regions contributed positively to performance at the overall fund level?
+
+\textbf{A.} North America
+
+\textbf{B.} Greater Europe
+
+\textbf{C.} Developed Asia and Australasia
+
+\textbf{Solution 11}
+
+11. C is correct. The decision to underweight developed Asia and Australasia was
+
+a good one because the benchmark for this region underperformed the total benchmark (12.85\% versus 22.67\%). Alternatively, the question can be answered by calculating the allocation effects for the three regions, as follows:
+
+Allocation = (\emph{w\textsubscript{i}} − \emph{W\textsubscript{i}})(\emph{B\textsubscript{i}} − \emph{B})
+
+North America = (10.84\% − 7.67\%)(16.47\% − 22.67\%)
+
+= −0.20\%
+
+Greater Europe = (38.92\% − 42.35\%)(25.43\% − 22.67\%)
+
+= −0.09\%
+
+Developed Asia and Australasia = (29.86\% − 31.16\%)(12.85\% − 22.67\%)
+
+= 0.13\%
+
+Developed Asia and Australasia is the only region of the three that had a positive allocation effect.
+
+\hypertarget{question-12}{%
+\subsection{Question 12}\label{question-12}}
+
+\textbf{12.} Based on Exhibit 2, the underperformance at the overall fund level is predominantly the result of poor security selection decisions in:
+
+\textbf{A.} South America.
+
+\textbf{B.} greater Europe.
+
+\textbf{C.} developed Asia and Australasia.
+
+\textbf{Solution 12}
+
+12. A is correct. The total −441 bps of underperformance from security selection
+
+and interaction at the overall fund level is predominantly the result of poor South American security selection decisions (−311 bps = 3.11\%).
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Return Attribution (Segment} \textbf{Level)} & \textbf{Allocation} & \textbf{Selection +} \textbf{Interaction} & \textbf{Total}\tabularnewline
+North America & −0.1966\% & 0.0033\% & −0.1934\%\tabularnewline
+Greater Europe & −0.0946\% & −0.8835\% & −0.9781\%\tabularnewline
+Developed Asia and Australasia & 0.1277\% & −0.4539\% & −0.3262\%\tabularnewline
+\textbf{Return Attribution (Segment} \textbf{Level)} & \textbf{Allocation} & \textbf{Selection +} \textbf{Interaction} & \textbf{Total}\tabularnewline
+South America & 0.1964\% & −3.1100\% & −2.9136\%\tabularnewline
+Total & 0.0329\% & −4.4441\% & −4.4112\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Allocation = (\emph{w\textsubscript{i}} − \emph{W\textsubscript{i}})(\emph{B\textsubscript{i}} − \emph{B})
+
+North America = (10.84\% − 7.67\%)(16.47\% − 22.67\%)
+
+= −0.20\%
+
+Greater Europe = (38.92\% − 42.35\%)(25.43\% − 22.67\%)
+
+= −0.09\%
+
+Developed Asia and Australasia = (29.86\% − 31.16\%)(12.85\% − 22.67\%)
+
+= 0.13\%
+
+South America = (20.38\% − 18.82\%)(35.26\% − 22.67\%)
+
+= 0.20\%
+
+Selection + Interaction = \emph{W\textsubscript{i}}(\emph{R\textsubscript{i}} − \emph{B\textsubscript{i}}) + (\emph{w\textsubscript{i}} − \emph{W\textsubscript{i}})(\emph{R\textsubscript{i}} − \emph{B\textsubscript{i}})
+
+North America = 7.67\%(16.50\% − 16.47\%) + (10.84\% − 7.67\%)
+
+(16.50\% − 16.47\%)
+
+= 0.00\%
+
+Greater Europe = 42.35\%(23.16\% − 25.43\%) + (38.92\% −
+
+42.35\%)(23.16\% − 25.43\%)
+
+= −0.88\%
+
+Developed Asia and Australasia = 31.16\%(11.33\% − 12.85\%) + (29.86\% −
+
+31.16\%)(11.33\% − 12.85\%)
+
+= −0.45\%
+
+South America = 18.82\%(20.00\% − 35.26\%) + (20.38\% −
+
+18.82\%)(20.00\% − 35.26\%)
+
+= −3.11\%
+
+\hypertarget{question-13}{%
+\subsection{Question 13}\label{question-13}}
+
+\textbf{13.} The benchmark for Fund 3 has which of the following characteristics of a valid
+
+benchmark?
+
+\textbf{A.} Investable
+
+\textbf{B.} Measurable
+
+\textbf{C.} Appropriate
+
+\textbf{Solution 13}
+
+13. B is correct. Daily reported performance is available for the benchmark; thus, it is
+
+possible to measure the benchmark's return on a reasonably frequent and timely basis. A is incorrect because the benchmark is a cap-weighted bond index that is rebalanced frequently, making it difficult to replicate. For a benchmark to be investable, it must be possible to replicate and hold the benchmark to earn its return (at least gross of expenses). The sponsor should have the option of moving assets from active management to a passive benchmark. If the benchmark is not investable, it is not a viable investment alternative. Bond indexes are often not investable and are rebalanced frequently over time. C is incorrect because the index has a meaningful investment in foreign bonds, whereas Fund 3 invests only in domestic bonds, making the benchmark inappropriate. The benchmark must be consistent with the manager's investment style or
+
+area of expertise.
+
+\hypertarget{question-14}{%
+\subsection{Question 14}\label{question-14}}
+
+\textbf{14.} Based on the final section of Tolmach's report, the Plan should use:
+
+\textbf{A.} a liability-based benchmark.
+
+\textbf{B.} an absolute return benchmark.
+
+\textbf{C.} a manager universe benchmark.
+
+\textbf{Solution 14}
+
+14. A is correct. Based on the Plan's type (defined benefit) and its characteristics as
+
+detailed in the final section of Tolmach's report, a liability-based benchmark is most appropriate. Liability-based benchmarks are used most frequently when assets are required to pay a specific future liability, as in a defined benefit pension plan.
+
+\hypertarget{learning-module-2-investment-manager-selection}{%
+\section{13 \textbar{} Learning Module 2 --- Investment Manager Selection}\label{learning-module-2-investment-manager-selection}}
+
+Source PDF pp. 137--156 • 43 questions
+
+\hypertarget{question-1-1}{%
+\subsection{Question 1}\label{question-1-1}}
+
+\textbf{1.} Which of the following qualitative considerations is \emph{most} associated with determining whether investment manager selection will result in superior repeatable performance?
+
+\textbf{A.} Transparency
+
+\textbf{B.} Investment process
+
+\textbf{C.} Operational process
+
+\textbf{Solution 1}
+
+1. B is correct. A critical element of manager selection is to assess if the investment
+
+process is superior, repeatable, and can be consistently applied.
+
+\hypertarget{question-2-1}{%
+\subsection{Question 2}\label{question-2-1}}
+
+\textbf{2.} The manager selection process begins by defining the universe of feasible managers. When defining this manager universe, the selection process should avoid:
+
+\textbf{A.} excluding managers based on historical risk-adjusted returns.
+
+\textbf{B.} identifying the benchmark against which managers will be evaluated.
+
+\textbf{C.} using third-party categorizations of managers to find those that might fill the desired role in the portfolio.
+
+\textbf{Solution 2}
+
+2. A is correct. The focus of the initial screening process is on building a universe of
+
+managers that could potentially satisfy the identified portfolio need and should not focus on historical performance. Identifying a benchmark is a key component of defining the manager's role in the portfolio, and third-party categorizations are an efficient way to build an initial universe which can then be further refined.
+
+\hypertarget{the-following-information-relates-to-questions-3-5}{%
+\subsubsection{The following information relates to questions 3-5}\label{the-following-information-relates-to-questions-3-5}}
+
+John Connell inherited \$700,000 at the beginning of the year and has been developing related investment goals and policies with a financial adviser. The adviser has identified three potential investment funds for consideration. All three have earned similar returns over the last five years and are expected to earn similar returns going forward. Publishing their investment results on a timely and routine basis, they include the following asset classes:
+
+■ US equities
+
+■ Global equities
+
+■ Venture capital
+
+■ Corporate bonds
+
+■ Government bonds
+
+■ Cash reserves
+
+\textbf{Exhibit 1 presents information about the funds.}
+
+\textbf{Exhibit 1: Fund Characteristics}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Characteristic} & \textbf{Zeta} & \textbf{Eta} & \textbf{Theta}\tabularnewline
+Organization & Independent investment fund & Part of a medium-sized investment firm with multiple funds & Part of a large investment firm that rotates investment professionals among funds\tabularnewline
+Team Size & Small & Small & Small\tabularnewline
+Staff Turnover & High & Medium & Low\tabularnewline
+\textbf{Characteristic} & \textbf{Zeta} & \textbf{Eta} & \textbf{Theta}\tabularnewline
+Incentive Compensation & Salary adjustment when returns exceed benchmark & Annual salary adjustment & Annual salary adjustment and performance-based bonus\tabularnewline
+Key People & Founder directs all trades and investment decisions & Fund manager and assistant fund manager make investment decisions & Fund manager and assistant fund manager lead team in selecting investments\tabularnewline
+Longevity/Experience & Founder in the investment business for \textgreater{} 25 years & Fund manager in the investment business for \textgreater{} 15 years; assistant fund manager for \textgreater{} 12 years & Fund manager in the investment business for \textgreater{} 20 years; assistant fund manager for \textgreater{} 10 years. Fund family is more than 50 years old.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-3-1}{%
+\subsection{Question 3}\label{question-3-1}}
+
+\textbf{3.} Based on the Exhibit 1 data, which fund is \emph{most appropriate} for Connell's needs.
+
+Justify your selection with \emph{two} reasons.
+
+\textbf{Solution 3}
+
+3. The Theta fund, which is managed by an investment team rather than a single
+
+manager (as at Zeta) or by two managers (as at Eta), has lower key person risk. If the single manager at Zeta leaves or either manager at Eta leaves, the fund's performance could suffer. The Theta fund has the lowest level of staff turnover among the three funds. This higher level of personnel continuity limits the risk of the loss of institutional knowledge and experience within the investment team. The Theta fund offers a more attractive compensation package than Eta or Zeta. This incentivizes its investment professionals to stay at Theta, leading to greater longevity and experience over time. Additionally, Theta's package, unlike those of the other funds, will directly increase the rewards to its managers when performance exceeds benchmarks. This better aligns their interests with those of Connell.
+
+\hypertarget{question-4-1}{%
+\subsection{Question 4}\label{question-4-1}}
+
+\textbf{4.} Connell elects to defer fund selection and places his inheritance in a short-term
+
+money market account. A year later, Connell reviews the one-year performance results of the three funds compared to the benchmark, as shown in Exhibit 2.
+
+\textbf{Exhibit 2: Fund Performance Compared to Benchmark*}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund} & \textbf{Underperforms} & \textbf{In Line} & \textbf{Outperforms}\tabularnewline
+Zeta & & X &\tabularnewline
+Eta & X & &\tabularnewline
+Theta & & & X\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{*Assume performance is mean reverting within this period.}
+
+Connell believes he now has two main alternatives for fund investment:
+
+Alternative 1 Keep his inheritance in the money market account to avoid the
+
+Eta fund.
+
+Alternative 2 Place his inheritance in the Theta fund.
+
+Identify the type of error Connell is at risk of committing and its associated cost for \emph{each} alternative. Justify your selection.
+
+\textbf{Solution 4}
+
+\emph{4. Alternative 1}
+
+If Connell avoids the Eta fund because of its recent underperformance, with performance reverting to the mean, he is at risk of making a Type II error (by not retaining managers with skill). A Type II error is an error of failing to detect a true relationship, or in this case, the opportunity cost associated with not hiring Eta and seeing its performance improve. \emph{Alternative 2} If Connell selects the Theta fund because of its recent superior performance, with performance reverting to the mean, he is at risk of making a Type I error. A Type I error occurs when hiring or retaining a manager who subsequently underperforms expectations. The cost of a Type I error is explicit and relatively straightforward to measure. In deciding which fund to hire, the goal is to avoid making decisions based on short-term performance (trend following) and to identify evidence of behavioral biases in the evaluation of managers during the selection process.
+
+\hypertarget{question-5-1}{%
+\subsection{Question 5}\label{question-5-1}}
+
+\textbf{5.} Connell asks the adviser about the conditions under which any form of style analysis would be useful for understanding the funds he is considering. Identify the conditions under which the adviser would find style analysis \emph{most} useful.
+
+\textbf{Solution 5}
+
+5. The adviser would find style analysis most useful, whether it be returns-based
+
+(RBSA) or holdings-based (HBSA), when applied to strategies that hold publicly-traded securities where pricing is frequent. It can be applied to other strategies (hedge funds and private equity, for example), but the insights drawn from a style analysis of such strategies are more likely to be used for designing additional lines of inquiry in the course of due diligence rather than for confirmation of the investment process. In addition, style analysis, whether returns-based or holdings-based, must be meaningful, accurate, consistent, and timely in order to be useful. Accordingly, style analysis would be most useful to Connell in understanding most of the asset classes in the funds he is considering, including the equities and bonds. However, it would be less meaningful for evaluating the venture capital assets since they are
+
+not traded and are thus illiquid.
+
+\hypertarget{the-following-information-relates-to-questions-6-7}{%
+\subsubsection{The following information relates to questions 6-7}\label{the-following-information-relates-to-questions-6-7}}
+
+Donna Grimmett is working with a financial adviser to establish her investment goals for €850,000, which she recently earned as a bonus. She asks the adviser about how to best select a manager for her funds. The adviser responds that both qualitative and quantitative components are
+
+involved in outlining a framework for identifying, evaluating, and ultimately selecting a manager.
+
+\hypertarget{question-6-1}{%
+\subsection{Question 6}\label{question-6-1}}
+
+\textbf{6.} Describe \emph{two} considerations for \emph{each} type of component recommended to Grimmett for her manager selection process.
+
+\textbf{Solution 6}
+
+\emph{6. Qualitative}
+
+Process and people: Evaluating the manager's investment process, including the manager's philosophy, process, people, and portfolio. This consideration is broadly described as part of ``investment due diligence.'' Operational due diligence: Evaluating the manager's infrastructure and firm, including the accuracy of the manager's track record and whether the record fully reflects risks; the back office processes and procedures; the terms and if they are acceptable and appropriate for the strategy and vehicle; and the firm's profitability, its culture, and if it's likely to remain in business. This and the following bulleted considerations as a whole are broadly described as part of ``operational due diligence'':
+
+• Investment vehicle: Is the investment vehicle suitable for the portfolio need?
+
+• Terms: Are the terms acceptable and appropriate for the strategy and vehicle?
+
+• Monitoring: Does the manager continue to be the ``best'' fit for the portfolio need? \emph{Quantitative:} Attribution and appraisal: To assess if the manager has displayed skill in investing. The capture ratio: How has the manager performed in ``up'' versus ``down'' markets? Drawdown: Does the return distribution exhibit large drawdowns?
+
+\hypertarget{question-7-1}{%
+\subsection{Question 7}\label{question-7-1}}
+
+\textbf{7.} Grimmett asks the adviser if any other preparatory steps should be taken before
+
+choosing the best investment manager(s). The adviser produces a checklist related to manager selection in response to Grimmett's question.
+
+\textbf{Solution 7}
+
+7. Grimmett, with her adviser, would ensure the following tasks were performed
+
+prior to manager selection:
+
+• Decide that outside support is necessary.
+
+• Complete an investment policy statement (IPS).
+
+• Determine the appropriate asset allocation. Short of these key actions, Grimmett will be unable to identify the managers who fit her needs, confirm that the managers are suitable for her IPS, and be confident that they will act upon the appropriate asset allocation.
+
+\hypertarget{question-8-1}{%
+\subsection{Question 8}\label{question-8-1}}
+
+\textbf{8.} A decision-making investor is \emph{most likely} to worry more about making a Type I
+
+error than a Type II error because:
+
+\textbf{A.} Type II errors are errors of mistaken rejection.
+
+\textbf{B.} Type I errors are more easily measured.
+
+\textbf{C.} Type II errors are more likely to have to be explained as to why a skilled manager was fired.
+
+\textbf{Solution 8}
+
+8. B is correct. Type I errors are more easily measured than Type II errors. In
+
+addition, Type I errors may be linked to the compensation of the decision maker. Type I errors are errors of mistaken rejection, whereas Type II are errors failing to detect a true relationship. Firing a skilled manager is less transparent to the investor.
+
+\hypertarget{question-9-1}{%
+\subsection{Question 9}\label{question-9-1}}
+
+\textbf{9.} An investor is considering hiring three managers who have the following skill
+
+levels:
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Manager} & \textbf{Large-cap skill level} & \textbf{Small-cap skill level}\tabularnewline
+1 & Skilled & Unskilled\tabularnewline
+2 & Skilled & Skilled\tabularnewline
+3 & Unskilled & Unskilled\tabularnewline
+\bottomrule
+\end{longtable}
+
+Type I and Type II errors both occur when the investor is:
+
+\textbf{A.} hiring Manager 1 for large-cap stocks and not hiring Manager 3 for small-cap stocks.
+
+\textbf{B.} hiring Manager 3 for large-cap stocks and not hiring Manager 2 for small-cap stocks.
+
+\textbf{C.} hiring Manager 3 for large-cap stocks and not hiring Manager 1 for small-cap stocks.
+
+\textbf{Solution 9}
+
+9. B is correct. Hiring unskilled Manager 3 for large-cap stocks is an error of
+
+mistaken rejection or Type I error, whereas not hiring skilled Manager 2 for small-cap stocks is an error of failing to detect a true relationship or Type II error.
+
+\hypertarget{question-10-1}{%
+\subsection{Question 10}\label{question-10-1}}
+
+\textbf{10.} A return distribution of skilled managers that is highly distinct from the return
+
+distribution of unskilled managers, \emph{most likely} implies a:
+
+\textbf{A.} highly efficient market.
+
+\textbf{B.} low opportunity cost of not hiring a skilled manager.
+
+\textbf{C.} high opportunity cost of not hiring a skilled manager.
+
+\textbf{Solution 10}
+
+10. C is correct. When the two distributions are highly distinct, the unskilled managers are expected to significantly underperform the skilled managers, implying a high opportunity cost of not hiring the skilled managers. Efficient markets are likely to exhibit smaller differences of returns between skilled and unskilled managers.
+
+\hypertarget{question-11-1}{%
+\subsection{Question 11}\label{question-11-1}}
+
+\textbf{11.} Boinic Corporation introduced an employee pension plan and set aside \$20 million to fund the plan. Assessing five investment management firms, A through E, and expecting all to perform in line with their benchmarks, Boinic selected three firms (A, D, and E) to manage part of the pension plan assets. Exhibit 1 shows the managers' performance compared to their benchmark in the one year after being
+
+selected.
+
+\textbf{Exhibit 1: Year 1 Investment Firm Performance versus Benchmark}
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Firm A} & \textbf{Firm B} & \textbf{Firm C} & \textbf{Firm D} & \textbf{Firm E}\tabularnewline
+Year 1 performance versus benchmark & Above & Above & Below & Below & Above\tabularnewline
+\bottomrule
+\end{longtable}
+
+On analyzing these results, Boinic determines that it has made both a Type I and Type II error. Identify the firm associated with Boinic's Type I and Type II error. Justify your selection for \emph{each} error type, discussing the psychological effects of its Year 1 performance on Boinic.
+
+\textbf{Solution 11}
+
+\emph{11. Type I:}
+
+Hiring Firm D, which later underperformed expectations, resulted in a Type I error. A Type I error occurs when a manager is hired or retained who subsequently underperforms expectations. This situation involves rejecting the null hypothesis of no skill when it is correct.
+
+It is most likely Boinic will find its hiring of Firm D to be psychologically troubling. Decision makers appear predisposed to worry more about Type I errors than Type II errors. Potential reasons for this focus are as follows:
+
+■ Psychologically, people seek to avoid feelings of regret. Type I errors are errors of mistaken rejection, active decisions that turn out to be incorrect, whereas Type II errors are errors of failing to detect a true relationship. Type I errors create explicit costs, whereas Type II errors create opportunity costs. Because individuals appear to put less weight on opportunity costs, Type I errors are psychologically more painful than Type II errors.
+
+■ Type I errors are more transparent to investors, so they entail not only the regret of an incorrect decision but the pain of having to explain this decision to the investor. Type II errors, such as firing (or not hiring) a manager with skill, are less transparent to investors---unless the investor tracks fired managers or evaluates the universe themselves.
+
+\emph{Type II:} Not hiring Firm B, which later outperformed expectations, resulted in a Type II error. A Type II error occurs when a manager who subsequently outperforms, or performs in line with, expectations is not hired. This situation involves not rejecting an incorrect null hypothesis. As noted previously, a Type II error is typically less psychologically troubling than a Type I error. The other three decisions did not result in either a Type I or Type II error.
+
+\hypertarget{question-12-1}{%
+\subsection{Question 12}\label{question-12-1}}
+
+\textbf{12.} Suppose that the results of a style analysis for an investment manager are not
+
+consistent with the stated philosophy of the manager and the manager's stated investment process. These facts suggest the:
+
+\textbf{A.} absence of style drift.
+
+\textbf{B.} investment process may not be repeatable.
+
+\textbf{C.} manager should be included in the universe of potential managers.
+
+\textbf{Solution 12}
+
+12. B is correct. The results of the returns-based style analysis and the
+
+holdings-based style analysis should be consistent with the philosophy of the manager and the investment process. If this is not the case, it may suggest that the process is not repeatable or not consistently implemented. For these results, the manager should not be included in the universe of potential managers, whereas if the results track over time, they may suggest style drift.
+
+\hypertarget{question-13-1}{%
+\subsection{Question 13}\label{question-13-1}}
+
+\textbf{13.} Compared with holdings-based style analysis (HBSA), a returns-based style analysis (RBSA):
+
+\textbf{A.} is subject to window dressing.
+
+\textbf{B.} requires less effort to acquire data.
+
+\textbf{C.} is more accurate when illiquid securities are present.
+
+\textbf{Solution 13}
+
+13. B is correct. RBSA typically does not require a large amount of additional, or
+
+difficult to acquire, data. HBSA requires data on each security in the investment portfolio. HBSA is a snapshot of the portfolio at a single point of time and thus is subject to window dressing. Both HBSA and RBSA are subject to difficulties in interpreting returns when illiquid securities are present.
+
+\hypertarget{question-14-1}{%
+\subsection{Question 14}\label{question-14-1}}
+
+\textbf{14.} A manager has a mandate to be fully invested with a benchmark that is a blend
+
+of large-cap stocks and investment-grade bonds. Which of the following is \emph{not} an indication that style drift has occurred? The manager:
+
+\textbf{A.} initiates an allocation to small-cap stocks.
+
+\textbf{B.} decreases investments in investment-grade corporate bonds.
+
+\textbf{C.} increases allocation to cash in anticipation of a market decline.
+
+\textbf{Solution 14}
+
+14. B is correct. In the normal course of business, the manager conforms to its
+
+style by reducing exposure to some class of investment grade bonds. Increasing allocation to cash and small-cap stocks is in violation of the mandate to be fully invested with equity exposure to large-cap stocks.
+
+\hypertarget{question-15}{%
+\subsection{Question 15}\label{question-15}}
+
+\textbf{15.} An advantage of a returns-based style analysis is that such analysis:
+
+\textbf{A.} is comparable across managers.
+
+\textbf{B.} is suitable for portfolios that contain illiquid securities.
+
+\textbf{C.} can effectively profile a manager's risk exposures using a short return series.
+
+\textbf{Solution 15}
+
+15. A is correct. Returns-based style analysis on portfolios of liquid assets is generally
+
+able to identify the important drivers of return and the relevant risk factors for the period analyzed, even for complicated strategies. In addition, the process is comparable across managers and through time. If the portfolio contains illiquid securities, the lack of current prices on those positions may lead to an underestimation of the portfolio's volatility in a returns-based style analysis. Longer return series generally provide a more accurate estimate of the manager's underlying standard deviation of return.
+
+\hypertarget{question-16}{%
+\subsection{Question 16}\label{question-16}}
+
+\textbf{16.} Which of the following types of style analysis use(s) a bottom-up approach to
+
+estimate the risk exposures in a portfolio?
+
+\textbf{A.} Returns-based style analysis only
+
+\textbf{B.} Holdings-based style analysis only
+
+\textbf{C.} Both return-based and holdings-based style analysis
+
+\textbf{Solution 16}
+
+16. B is correct. Holdings-based style analysis estimates the portfolio's risk exposures using the securities held in the portfolio (a bottom-up approach), whereas returns-based style analysis uses portfolio returns to estimate a portfolio's sensitivities to security market indexes (a top-down approach).
+
+\hypertarget{question-17}{%
+\subsection{Question 17}\label{question-17}}
+
+\textbf{17.} A manager whose relative performance is worse during market downturns \emph{most}
+
+\emph{likely} has a capture ratio that is:
+
+\textbf{A.} less than one.
+
+\textbf{B.} equal to one.
+
+\textbf{C.} greater than one.
+
+\textbf{Solution 17}
+
+17. A is correct. A capture ratio less than one indicates the downside capture is
+
+greater than upside capture and reflects greater participation in falling markets than in rising markets.
+
+\hypertarget{question-18}{%
+\subsection{Question 18}\label{question-18}}
+
+\textbf{18.} In a quarter, an investment manager's upside capture is 75\% and downside capture is 125\%. We can conclude that the manager underperforms the benchmark:
+
+\textbf{A.} only when the benchmark return is positive.
+
+\textbf{B.} only when the benchmark return is negative.
+
+\textbf{C.} when the benchmark return is either positive or negative.
+
+\textbf{Solution 18}
+
+18. C is correct. Upside capture of 75\% suggests that the manager only gained 75\% of
+
+benchmark increase when the benchmark return was positive. Downside capture of 125\% suggests that the manager lost 125\% as much as the benchmark when the benchmark return was negative. Therefore, the manager underperformed the benchmark in both scenarios.
+
+\hypertarget{the-following-information-relates-to-questions-19-20}{%
+\subsubsection{The following information relates to questions 19-20}\label{the-following-information-relates-to-questions-19-20}}
+
+Cassandra Yang, age 59, is a manager at a large US manufacturing firm. Yang is single, owns a home, is debt free, and saves 20\% of her pre-tax income in a company retirement plan and 15\% of her after-tax income in a short-term money market account. Her accounts are self-directed; Yang makes all related decisions independently. While Yang hates to suffer investment losses, she now seeks higher returns on 80\% of the funds in her money market account. To help achieve her goal of retiring within three years, she is considering the actively managed investment funds listed in Exhibit 1.
+
+\textbf{Exhibit 1: Return Profile Summary}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund} & \textbf{Upside} \textbf{Capture} & \textbf{Downside} \textbf{Capture} & \textbf{Most Recent Drawdown Loss} & \textbf{Most Recent Drawdown} \textbf{Duration}\tabularnewline
+Alpha & 80 & 20 & 57\% & 21 months\tabularnewline
+Beta & 55 & 45 & 38\% & 15 months\tabularnewline
+Gamma & 50 & 50 & 28\% & 12 months\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-19}{%
+\subsection{Question 19}\label{question-19}}
+
+\textbf{19.} Select the \emph{best} fund for Yang, using only the information provided. Justify your
+
+selection.
+
+\textbf{Solution 19}
+
+19. With Yang hoping to retire in three years and not wanting to suffer investment
+
+losses, she has less time to recover from losses than someone with a longer time horizon. Yang should seek a fund with a shallower and shorter expected drawdown. The Gamma fund has the smallest drawdown and the shortest drawdown duration.
+
+\hypertarget{question-20}{%
+\subsection{Question 20}\label{question-20}}
+
+\textbf{20.} Yang is also considering Aspen Investments (Aspen) for a portion of her money market funds. Aspen's investment philosophy states: ``We pursue a passive investment strategy, which seeks to identify and exploit structural inefficiencies through identifying mispricings created by loss aversion. Our strategy and philosophy have evolved over time in response to fund and market performance.'' Determine whether Yang is likely to judge that Aspen follows a consistent investment philosophy, using only the information provided. Justify your response with
+
+\emph{two} reasons.
+
+\textbf{Solution 20}
+
+20. Passive strategies seek to earn risk premiums, which are defined as the return in
+
+excess of a minimal risk (``risk-free'') rate of return that accrues to bearing a risk that is not easily diversified away---so-called systematic risk. Active strategies, in contrast, assume markets are sufficiently inefficient that security mispricings can be identified and exploited. So, in assessing Aspen, Yang first would find its investment philosophy to be inconsistent because it states an active strategy but labels its strategy as a passive one. Aspen is unable to clearly and consistently articulate its investment philosophy. Yang would also note that Aspen has altered its investment philosophy over time in response to market performance. This suggests Aspen is reacting to markets, not pursuing a consistent philosophy. With this approach, Aspen's performance results may not be repeatable.
+
+\hypertarget{question-21}{%
+\subsection{Question 21}\label{question-21}}
+
+\textbf{21.} Which of the following is consistent with the expectation that exploiting a structural inefficiency is repeatable?
+
+\textbf{A.} The inefficiency is a unique event that occurs infrequently.
+
+\textbf{B.} The level of gross return is equal to the amount of transaction costs and expenses.
+
+\textbf{C.} The aggregate value of all assets affected by the inefficiency is larger than the AUM of the manager and its competitors.
+
+\textbf{Solution 21}
+
+21. C is correct. Given the amount of inefficient assets compared with the AUM of
+
+managers likely to exploit them provides some assurance that the inefficiency is repeatable. It would likely take some time for the inefficiency to converge to efficient valuation. The infrequent nature of the inefficiency and the zero marginal return suggest that the inefficiency is probably not worthwhile to pursue.
+
+\hypertarget{question-22}{%
+\subsection{Question 22}\label{question-22}}
+
+\textbf{22.} Susan Patnode, age 66, was recently widowed and received £2,000,000 from a
+
+spousal life insurance policy. Patnode would like to invest the proceeds to generate predictable income to cover her ongoing living expenses. Patnode is considering three investment managers, Laurbær Partners, Alcanfor Limited, and Mylesten Management, to manage the insurance policy proceeds. All three take an active investment approach. Further information regarding each of the investment manager's investment philosophy and approach is provided in Exhibit 1.
+
+\textbf{Exhibit 1: Information on Investment Manager Philosophy/Approach}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Investment Manager} & \textbf{Investment Philosophy/Approach}\tabularnewline
+Laurbær Partners & Seeks to produce returns through investing in new investment themes and emphasizes measuring the contribution of each to performance.\tabularnewline
+Alcanfor Limited & Seeks to produce returns through investing in securities that appear to be mispriced in their industry sectors and tracks their ultimate performance against market benchmarks.\tabularnewline
+Mylesten Management & Seeks to produce returns through investing with maximum flexibility to the most popular investor sentiments worldwide\tabularnewline
+\bottomrule
+\end{longtable}
+
+Identify which investment manager is \emph{most} suitable for Patnode. Justify your response based solely on \emph{each} manager's investment philosophy and approach.
+
+\textbf{Solution 22}
+
+22. Given Patnode's goal of predictably covering expenses and given the choice
+
+among these three active managers to invest her insurance policy proceeds, Laurbær is most suitable. Laurbær recognizes its strategy is exposed to potentially being arbitraged away and is more likely to evolve over time to deliver the ongoing returns desired by Patnode. Alcanfor and Mylesten, in contrast, are making more generic claims that have a weaker foundation for long-term results. Alcanfor is making its judgments based on performance in industry sectors but is judging effectiveness based on overall market benchmarks. This is not providing evidence related to success within its selection domain but instead gauging itself against a broader market standard. Mylesten is offering a more ad hoc reaction to changing market conditions and investment flows, suggesting a lack of repeatability and robustness. So, both of them would have greater uncertainty as to the production of the income Patnode needs.
+
+\hypertarget{question-23}{%
+\subsection{Question 23}\label{question-23}}
+
+\textbf{23.} Which of the following statements is consistent with the manager adhering to a
+
+stated investment philosophy and investment decision-making process?
+
+\textbf{A.} Senior investment team members have left to form their own firm.
+
+\textbf{B.} A senior employee has been cited by the SEC for violating insider trading regulations.
+
+\textbf{C.} A large drawdown occurs because of an unforeseen political event in a foreign country.
+
+\textbf{Solution 23}
+
+23. C is correct. A large drawdown that results from an unforeseen event is explainable as a single isolated event that does not prohibit the manager from adhering to its investment philosophy and process. The events of senior team members leaving to form their own investment firm and an insider trading investigation by the SEC call into question the ability of the firm to adhere to its philosophy and
+
+decision-making process.
+
+\hypertarget{the-following-information-relates-to-questions-24-25}{%
+\subsubsection{The following information relates to questions 24-25}\label{the-following-information-relates-to-questions-24-25}}
+
+Frances Lute is an investment manager for a large institutional investment management firm in London. His client, Parade University (Parade), has an endowment worth approximately GBP1.6 billion. Lute is considering three active investment managers in order to add one new style. Parade's investment policy statement (IPS) highlights the endowment's preference for low turnover and trading costs. Lute is particularly concerned about portfolio construction and the prospective implementation of investments within the portfolio. All else equal, Lute has identified these distinguishing characteristics for the processes affecting portfolio construction by the three managers.
+
+■ Manager A uses hard-stop losses to manage risk.
+
+■ Manager B's portfolio can be liquidated within five business days or less.
+
+■ Manager C's portfolio turnover is greater than the frequency of signals generated.
+
+\hypertarget{question-24}{%
+\subsection{Question 24}\label{question-24}}
+
+\textbf{24.} Identify which manager is \emph{most} appropriate for Parade. Justify your response.
+
+\textbf{Solution 24}
+
+24. All else equal, Manager B is most appropriate for Parade because the portfolio is
+
+liquid. That will reduce trading costs in comparison to a portfolio consisting of illiquid securities. Investment strategies not intending to capture a liquidity risk premium must be aware of portfolio liquidity. An existing portfolio consisting of illiquid securities will be more costly to change, not only to take advantage of new opportunities but also to trade because of higher transaction costs. Manager A is not the most appropriate choice because its use of hard-stop losses can risk closing positions too frequently. That, in turn, will increase turnover as well as trading costs. Manager C is problematic because in the case of an actively managed portfolio, the portfolio turnover should agree with (not be greater than) the frequency of signals generated and the securities' liquidity.
+
+\hypertarget{question-25}{%
+\subsection{Question 25}\label{question-25}}
+
+\textbf{25.} Upon choosing a manager, Lute must allocate the funds either to a separately
+
+managed account (SMA) customized for Parade or a pooled vehicle called Diversified. In addition to low turnover and trading costs, Parade's IPS also prioritizes the following characteristics for its investment: transparency, investor behavior, cost, liquidity, and tracking risk. While each type of investment vehicle offers distinct advantages, Parade is unclear as to which advantage is applicable by type. Identify which investment vehicle \emph{best} addresses \emph{each} characteristic highlighted in Parade's IPS. Justify your response.
+
+\textbf{Solution 25}
+
+25. Transparency: SMA. Offering real-time, position-level detail to the investor,
+
+SMAs provide complete transparency and accurate attribution. Even if Diversified offers position-level detail, it is likely available with a delay. Investor Behavior: Diversified. Diversified is not as susceptible to investor micromanagement. Decisions are set by the manager, and portfolio value is determined by the related strategy without investor modification. Cost: Diversified. An SMA investor owns individual securities directly, which provides additional safety should a liquidity event occur. Although the manager continues to make investment decisions, those will not be influenced by the redemption or liquidity demands of other investors in the strategy. Liquidity: SMA. An SMA investor owns individual securities directly, which provides additional safety should a liquidity event occur. Although the manager continues to make investment decisions, those will not be influenced by the redemption or liquidity demands of other investors in the strategy. Tracking Risk: Diversified. Diversified would have lower tracking risk compared to SMAs, whose customization increases the chances of tracking risk relative to the benchmark. This can confuse attribution because performance will reflect investor constraints rather than manager decisions.
+
+\hypertarget{question-26}{%
+\subsection{Question 26}\label{question-26}}
+
+\textbf{26.} Brickridge Investment Consultants meets weekly to review the positives and negatives of investment managers being considered for client portfolios. In the latest meeting, analyst Brad Moore discusses investment manager Lyon Management (Lyon). His in-depth analysis of one of Lyon's investment strategies includes the following summary details:
+
+detail 1 Long and short positions are paired.
+
+detail 2 Investment strategy relies on unique information.
+
+detail 3 AUM connected with the strategy have grown substantially, while
+
+the number and characteristics of positions have stayed the same.
+
+Asked about Lyon's regulatory context, Moore states, ``The regulatory environment is strong and seeks to decrease information symmetries.'' Identify whether each detail from Moore's summary is \emph{most likely} a benefit or a drawback of the strategy. Justify your selection.
+
+\textbf{Solution 26}
+
+26. Detail 1. Benefit: This is a benefit if Lyon's positions are paired with the idea
+
+of capturing alpha as prices converge while offsetting market risk and are well-matched and sized correctly. Detail 2. Drawback: The reliance of Lyon's strategy on unique information is a drawback as it is difficult for Lyon to have an informational edge in a regulatory environment that seeks to reduce informational symmetries. Detail 3. Drawback: This is a drawback because in a context of significant asset growth, Lyon should adjust the number and/or characteristics of the positions held to accommodate the increase in AUM.
+
+\hypertarget{question-27}{%
+\subsection{Question 27}\label{question-27}}
+
+\textbf{27.} Which of the following is \emph{most likely} a key consideration in investment due
+
+diligence?
+
+\textbf{A.} Suitability of the investment vehicle
+
+\textbf{B.} Back office processes and procedures
+
+\textbf{C.} Depth of expertise and experience of investment personnel
+
+\textbf{Solution 27}
+
+27. C is correct. Experienced investment personnel is a key aspect of investment due
+
+diligence. A strong back office and suitable investment vehicles are key aspects of operational due diligence.
+
+\hypertarget{question-28}{%
+\subsection{Question 28}\label{question-28}}
+
+\textbf{28.} Which of the following is \emph{not} a reason that an investor might favor a separately
+
+managed account rather than a pooled vehicle? The investor:
+
+\textbf{A.} is tax exempt.
+
+\textbf{B.} requires real-time details on investment positions.
+
+\textbf{C.} has expressed certain constraints and preferences for the portfolio.
+
+\textbf{Solution 28}
+
+28. A is correct. The tax advantages to separately managed accounts do not accrue
+
+to a tax exempt investor. Choices B and C are considerations that reflect the investor's preferences and could be better satisfied using a separately managed account.
+
+\hypertarget{question-29}{%
+\subsection{Question 29}\label{question-29}}
+
+\textbf{29.} Which of the following investment vehicles provide investors with the highest
+
+degree of liquidity?
+
+\textbf{A.} Open-end funds
+
+\textbf{B.} Private equity funds
+
+\textbf{C.} Limited partnerships
+
+\textbf{Solution 29}
+
+29. A is correct. Open-end funds provide daily liquidity; shares are bought and sold
+
+at the end-of-day NAV. Limited partnerships and private equity funds typically require investors to invest their money for longer periods.
+
+\hypertarget{question-30}{%
+\subsection{Question 30}\label{question-30}}
+
+\textbf{30.} An investor should prefer a pooled investment vehicle to a separately managed
+
+account when she:
+
+\textbf{A.} is cost sensitive.
+
+\textbf{B.} focuses on tax efficiency.
+
+\textbf{C.} requires clear legal ownership of assets.
+
+\textbf{Solution 30}
+
+30. A is correct. Pooled investment vehicles are typically operated at a lower cost
+
+than separately managed accounts because operational costs can be spread among multiple investors. An investor who is focused on tax efficiency would prefer a separately managed account because a separate account allows the implementation of tax-efficient investing and trading strategies, and the investor pays taxes only on capital gains realized. If the investor requires clear legal ownership, they would prefer a separately managed account in which the investor owns the individual security directly.
+
+\hypertarget{question-31}{%
+\subsection{Question 31}\label{question-31}}
+
+\textbf{31.} Which of the following investment types is the most liquid?
+
+\textbf{A.} ETFs
+
+\textbf{B.} Hedge funds
+
+\textbf{C.} Private equity funds
+
+\textbf{Solution 31}
+
+31. A is correct. ETFs, as listed securities that can be bought and sold intra-day, are
+
+the most liquid vehicles. Hedge fund liquidity features---such as redemption frequency, notification period, lockup, and gates---limit the liquidity of hedge funds. Private equity funds return capital and make profit distributions to investors only as investments are sold during the life of the fund, which is often 10 years and may be extended.
+
+\hypertarget{the-following-information-relates-to-questions-32-34}{%
+\subsubsection{The following information relates to questions 32-34}\label{the-following-information-relates-to-questions-32-34}}
+
+Jack Porter and Melissa Smith are co-managers for the Circue Library Foundation (Circue) in Canada. Within the next six months, Porter and Smith will be replacing one of Circue's underperforming active managers. This choice will rely on the terms of investment management contracts---specifically, liquidity and management fee structure. Circue's IPS indicates some tolerance for lower liquidity, a moderate sensitivity to management fees, and a heightened sensitivity to closet indexing. Circue is considering the following three investment vehicles with distinct fee structures:
+
+■ Hedge funds with a soft lock
+
+■ Open-end funds with an incentive fee
+
+■ Closed-end funds with no incentive fee
+
+\hypertarget{question-32}{%
+\subsection{Question 32}\label{question-32}}
+
+\textbf{32.} Determine which of the three investment vehicles is \emph{most} appropriate for Circue's
+
+IPS. Justify your response.
+
+\textbf{Solution 32}
+
+32. Open-end funds with an incentive fee. Open-end funds with an incentive fee are
+
+the most appropriate among the three investment vehicles being considered by Circue. Although slightly less liquid than closed-end funds, open-end funds still offer daily liquidity---with Circue indicating some tolerance for lower liquidity. An incentive fee is applicable in this case as mutual fund assets are often ``sticky''; investors are reluctant to switch allocations once made and may accept lower returns. This outcome decreases manager motivation and leads to closet indexing, to which Circue has a heightened sensitivity among its active managers. Thus, the incentive fee can help motivate managers to work harder to improve performance. Closed-end funds are the most liquid of the three choices. Without an accompanying incentive fee, however, the closed-end fund manager may not have the same motivation to work harder than the open-end fund manager, who does have an incentive fee. Hedge funds are inappropriate here because they are the least liquid of the three options. A soft lock charges a redemption fee, paid into the fund, which is inconsistent with Circue's moderate sensitivity to fees.
+
+\hypertarget{question-33}{%
+\subsection{Question 33}\label{question-33}}
+
+\textbf{33.} Porter and Smith next consider how the performance-based fee structures of the
+
+prospective managers may affect portfolio risk. Porter states: ``I've noticed more managers are applying a bonus structure in which the manager is not fully exposed to the downside but is fully exposed to the upside.'' Smith states: ``Circue's current market view is that there are increasing risks to the downside.'' Discuss how Smith's stated expectation would be reflected in estimated portfolio risk under the fee structure identified by Porter.
+
+\textbf{Solution 33}
+
+33. Under the fee structure identified by Porter, Smith's stated expectation would
+
+be reflected in a misestimation of portfolio risk because performance-based fee structures may lead to such misestimates. Performance-based fee structures convert symmetrical gross active return distributions into asymmetrical net active return distributions, reducing variability on the upside but not the downside. As a result, a single standard deviation calculated on a return series that incorporates active returns, above and below the base fee, can lead to the underestimation of downside risk. In contrast, fully symmetric fees (fully exposing the manager to both upside and downside results) tend to yield closer alignment in risk and effort than bonus-style fees.
+
+\hypertarget{question-34}{%
+\subsection{Question 34}\label{question-34}}
+
+\textbf{34.} After narrowing their choice to three managers with different fee structures, Porter and Smith analyze the effect of the performance-based fee structure for each manager. Exhibit 1 provides applicable data for one of the managers.
+
+\textbf{Exhibit 1: Selected Performance-Based Fee Data for a Prospective Manager}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fee Structure} & \textbf{Fee (\%)}\tabularnewline
+Standard Fee & 0.35\tabularnewline
+Base Fee & 0.20\tabularnewline
+Sharing* & 0.25\tabularnewline
+Breakeven Active Return & 1.25\tabularnewline
+Maximum Annual Fee & 0.90\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{*On active return, beyond base fee.}
+
+To understand the effect each fee structure has on its respective portfolio, Porter and Smith must estimate the net active return for several possible gross active returns, including less than or equal to 0.20\%, 0.75\%, 1.25\%, and 1.75\%. Calculate the net active return based on each possible gross active return provided using the selected data in Exhibit 1. Show your calculations.
+
+\textbf{Solution 34}
+
+34. Gross Active Return ≤ 0.20\%: Gross Active Return at or below the Base Fee −
+
+Base Fee = Net Active Return: 0.20 − 0.20 = 0.00, therefore Base Fee = Billed Fee (No Sharing Fee)0.20
+
+Gross Active Return = 0.75\%: Active Return − Base Fee = Return Subject to Sharing Fee: 0.75 − 0.20
+
+= 0.55
+
+Return Subject to Sharing Fee × Sharing Fee = Additional Fee Due to Sharing Fee: 0.55 × 0.25
+
+= 0.1375
+
+Base Fee + Additional Fee Due to Sharing Fee = Billed Fee: 0.20 + 0.1375
+
+= 0.3375
+
+Active Return − Billed Fee = Net Active Return: 0.75 − 0.3375
+
+= 0.4125, rounded to 0.41\%
+
+Gross Active Return = 1.25\% is the breakeven active return (No Sharing Fee): Gross Active Return − Standard Fee = Net Active Return: 1.25 -- 0.35
+
+= 0.90 or 0.90\%
+
+Standard Fee = Billed Fee (No Sharing Fee)0.35
+
+Gross Active Return = 1.75\%: Gross Active Return − Base Fee = Return Subject to Sharing Fee: 1.75 − 0.20
+
+= 1.55
+
+Return Subject to Sharing Fee × Sharing Fee = Additional Fee Due to Sharing Fee: 1.55 × 0.25
+
+= 0.3875
+
+Base Fee + Additional Fee Due to Sharing Fee = Billed Fee: 0.2 + 0.3875
+
+= 0.5875
+
+Gross Active Return − Billed Fee = Net Active Return: 1.75 − 0.5875
+
+= 1.1625, rounded to 1.16\%
+
+\hypertarget{question-35}{%
+\subsection{Question 35}\label{question-35}}
+
+\textbf{35.} Institutional investment consultant Wilsot Consultants (Wilsot) is reviewing
+
+multiple investment managers within a prospective client's portfolio. Two of the managers, Vaudreuil Capital Management (Vaudreuil) and Pourtir Investments (Pourtir), have similar strategies that show comparable performance on a net-of-fees basis. Assessing the portfolio effects of management fees, a Wilsot analyst reviews both manager contracts to determine their advantages and disadvantages to the client. Checking client fee structures, the analyst notes Vaudreuil's fees are AUM-based while Pourtir's are performance-based. Discuss \emph{one} advantage and \emph{one} disadvantage to the client of \emph{each} manager's contracted fee structure.
+
+\textbf{Solution 35}
+
+35. Vaudreuil. The impact of Vaudreuil's fees on the client is lower as assets grow
+
+in a rising market. This is a benefit to the client. The client might not achieve the same level of returns as would be available under a different fee structure. Vaudreuil might not want to risk losing assets once they are large and may not work to generate the same level of returns to retain assets because they tend to be ``sticky.'' Pourtir. Performance-based fees work to align the interests of Pourtir and the client because both parties share in the investment results. The client benefits by paying lower fees when active returns are low. Pourtir may work harder. Tension can be created between the client and Pourtir, as the client must pay base fees even if Pourtir underperforms. Pourtir's fee structure may lead to misestimates of portfolio risk and may incentivize Pourtir to assume higher portfolio risk. The client and Pourtir may have different incentives when performance-based fees are used, specifically in the case of bonus-style fees. Performance-based fees may incentivize Pourtir to hold on to assets until a profit can be realized even if the client would benefit from selling the assets at a loss and investing the proceeds elsewhere.
+
+\hypertarget{question-36}{%
+\subsection{Question 36}\label{question-36}}
+
+\textbf{36.} Which of the following fee structures \emph{most likely} decreases the volatility of a
+
+portfolio's net returns?
+
+\textbf{A.} Incentive fees only
+
+\textbf{B.} Management fees only
+
+\textbf{C.} Neither incentive fees nor management fees
+
+\textbf{Solution 36}
+
+36. A is correct. Because incentive fees are fees charged as a percentage of returns
+
+(reducing net gains in positive months and reducing net losses in negative months), its use lowers the standard deviation of realized returns. Charging a management fee (a fixed percentage based on assets) lowers the level of realized return without affecting the standard deviation of the return series.
+
+\hypertarget{the-following-information-relates-to-questions-37-42}{%
+\subsubsection{The following information relates to questions 37-42}\label{the-following-information-relates-to-questions-37-42}}
+
+The Tree Fallers Endowment plans to allocate part of its portfolio to alternative investment funds. The endowment has hired Kurt Summer, a consultant at Summer Brothers Consultants, to identify suitable alternative investment funds for its portfolio. Summer has identified three funds for potential investment and will present the performance of these investments to the endowment's board of directors at their next quarterly meeting. Summer is reviewing each of the fund's fee schedules and is concerned about the manager's incentive to take on excess risk in an attempt to generate a higher fee. Exhibit 1 presents the fee schedules of the three funds.
+
+\textbf{Exhibit 1: Fee Schedules}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund} & \textbf{Computed Fee} & \textbf{Base Fee} & \textbf{Sharing} & \textbf{Maximum} \textbf{Annual Fee}\tabularnewline
+Red Grass Fund & Higher of either (1) base or (2) base plus sharing of positive performance; sharing is based on return net of the base fee. & 1.00\% & 20\% & na\tabularnewline
+Blue Water Fund & Higher of either (1) base or (2) base plus sharing of positive performance, up to a maximum annual fee of 2.50\%; sharing is based on active return. & 0.50\% & 20\% & 2.50\%\tabularnewline
+Yellow Wood Fund & Base plus sharing of both positive and negative performance; sharing is based on return net of the base fee. & 1.50\% & 20\% & na\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Exhibit 2 presents the annual gross returns for each fund and its respective benchmark for the period of 2016--2018. All funds have an inception date of 1 January 2016. Summer intends to include in his report an explanation of the impact of the fee structures of the three funds on returns.}
+
+\textbf{Exhibit 2: Fund and Benchmark Returns}
+
+\begin{longtable}[]{@{}*{9}{>{\raggedright\arraybackslash}p{0.09778\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{2016} & & & \textbf{2017} & & & \textbf{2018}\tabularnewline
+\textbf{Fund} & \textbf{Gross} \textbf{Return (\%)} & \textbf{Benchmark} \textbf{Return (\%)} & & \textbf{Gross} \textbf{Return (\%)} & \textbf{Benchmark} \textbf{Return (\%)} & & \textbf{Gross} \textbf{Return (\%)} & \textbf{Benchmark} \textbf{Return (\%)}\tabularnewline
+Red Grass Fund & 8.00 & 8.00 & & −2.00 & −10.00 & & 5.00 & 4.50\tabularnewline
+Blue Water Fund & 10.00 & 9.00 & & −4.00 & −1.50 & & 14.00 & 2.00\tabularnewline
+Yellow Wood Fund & 15.00 & 14.00 & & −5.00 & −6.50 & & 7.00 & 9.50\tabularnewline
+\bottomrule
+\end{longtable}
+
+The board of directors of the Tree Fallers Endowment asks Summer to recalculate the fees of the Red Grass Fund assuming a high-water mark feature whereby a sharing percentage could only be charged to the extent any losses had been recouped.
+
+\hypertarget{question-37}{%
+\subsection{Question 37}\label{question-37}}
+
+\textbf{37.} Based on Exhibit 1, which fund has a symmetrical fee structure?
+
+\textbf{A.} Red Grass
+
+\textbf{B.} Blue Water
+
+\textbf{C.} Yellow Wood
+
+\textbf{Solution 37}
+
+37. C is correct. A symmetrical fee structure is one in which the fees are affected by
+
+both positive and negative performance. Of the three funds in Exhibit 1, only Yellow Wood has a symmetrical structure. Yellow Wood's profit sharing component will be negative if its return is negative and positive if it is positive.
+
+\hypertarget{question-38}{%
+\subsection{Question 38}\label{question-38}}
+
+\textbf{38.} Based on the fee schedules in Exhibit 1, the portfolio manager of which fund
+
+has the greatest incentive to assume additional risk to earn a higher investment management fee?
+
+\textbf{A.} Red Grass
+
+\textbf{B.} Blue Water
+
+\textbf{C.} Yellow Wood
+
+\textbf{Solution 38}
+
+38. A is correct. Red Grass's fee arrangement allows for unlimited
+
+performance-based fees on the upside and no negative consequences on the
+
+downside.
+
+\hypertarget{question-39}{%
+\subsection{Question 39}\label{question-39}}
+
+\textbf{39.} Based on Exhibit 1 and Exhibit 2, the Yellow Wood Fund's 2016 investment management fee is:
+
+\textbf{A.} 3.00\%.
+
+\textbf{B.} 4.20\%.
+
+\textbf{C.} 4.50\%.
+
+\textbf{Solution 39}
+
+39. B is correct. The fund's fee schedule includes a base fee of 1.50\% and a 20\%
+
+performance-based fee. The performance-based fee is applied after the base fee is deducted. The total fee is calculated as follows:
+
+1.5\% + {[}20\% × (15\% − 1.5\%){]} = 4.20\%
+
+\hypertarget{question-40}{%
+\subsection{Question 40}\label{question-40}}
+
+\textbf{40.} Based on Exhibit 1 and Exhibit 2, the Red Grass Fund's 2017 investment management fee is:
+
+\textbf{A.} 0.40\%.
+
+\textbf{B.} 1.00\%.
+
+\textbf{C.} 2.60\%.
+
+\textbf{Solution 40}
+
+40. B is correct. Red Grass Fund's fee schedule states that the fee will be the higher of
+
+either (1) the base fee or (2) the base fee plus the sharing of the positive performance. The 2017 return was negative and only the base fee should be applied.
+
+\hypertarget{question-41}{%
+\subsection{Question 41}\label{question-41}}
+
+\textbf{41.} Based on Exhibit 1 and Exhibit 2, the Blue Water Fund's 2018 investment management fee is:
+
+\textbf{A.} 2.40\%
+
+\textbf{B.} 2.50\%.
+
+\textbf{C.} 2.90\%
+
+\textbf{Solution 41}
+
+41. B is correct. The fee schedule states that the fee will be the higher of either (1)
+
+the base fee or (2) the base fee plus sharing of the positive performance, with a maximum fee of 2.50\%. Furthermore, it states that the performance-based fee is assessed on the active return. Without an upper limit, the fee would be 0.5\% + {[}20\% × (14\% − 2\%){]} = 2.90\%, which is greater than 2.50\%; so, the 2.50\% fee is assessed.
+
+\hypertarget{question-42}{%
+\subsection{Question 42}\label{question-42}}
+
+\textbf{42.} In which year would the Red Grass Fund's investment management fee be affected by Summer's recalculation using the high-water mark?
+
+\textbf{A.} 2016
+
+\textbf{B.} 2017
+
+\textbf{C.} 2018
+
+\textbf{Solution 42}
+
+42. C is correct. The 2016 fee calculation would not be affected by the high-water
+
+mark provision because it is the first year of operation of the fund and the return is positive (no prior losses to be offset). The investment management fee in 2016 is calculated as follows:
+
+Investment management fee = 1.00\% + {[}20\% × (8.0\% − 1.00\%){]} = 2.4\%.
+
+The 2017 fee calculation would also not be affected by the high-water mark provision because the profit-sharing component of the fee is zero as a result of a negative return in that year. The investment management fee is calculated as follows:
+
+Investment management fee = 1.00\% + 0.00\% = 1.00\%.
+
+The 2018 fee would be affected by the high-water mark provision because the sharing fee percentage would now be part of the 2018 gain and will need to offset the prior year losses, and only the remaining gains will generate a fee. The performance-based fee would be based on only the gains in excess of the high-water mark. The actual investment management fee charged (percentage and dollar value) will depend on the specific feature of the calculation, which is beyond the scope of this learning module. Note that the correct answer can be identified by observing that 2018 is the only year in which a positive return follows a negative return in the prior year.
+
+\hypertarget{question-43}{%
+\subsection{Question 43}\label{question-43}}
+
+\textbf{43.} At a meeting for the local municipal pension fund, a group of beneficiaries
+
+expressed concern about current investment management fees. The beneficiaries asked the Investment Committee for a fee summary of each manager in the portfolio. The next day, a pension fund staff member briefed the Committee on the managers' full contracted fee schedules. The Committee was surprised to hear that the managers work under numerous different fee structures and rates. A sample of these fee schedules for two managers is provided in Exhibit 1:
+
+\textbf{Exhibit 1: Fee Schedules for Selected Managers: Hidden Lake and Carpenter Management}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fee Type} & \textbf{Hidden Lake} & \textbf{Carpenter Management}\tabularnewline
+Base Fee & 0.30\% & 0.18\%*\tabularnewline
+Sharing** & 15\% & 20\%\tabularnewline
+Maximum Annual Fee & N/A & 0.80\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{*Minimum fee.} \emph{**On active return, beyond base fee.}
+
+In explaining the differences, the staff member said that fee structures may lead to misestimates of portfolio risk. She also noted that performance-based fees sometimes are a close equivalent to a manager's call option on active return. Identify which manager's fee structure is \emph{most} similar to a call option on a share of active return. Justify your selection.
+
+\textbf{Solution 43}
+
+43. Carpenter Management. Carpenter Management has a bonus-style fee with a
+
+maximum fee feature. Bonus-style fees are the close equivalent of a manager's call option on a share of active return, for which the base fee is the strike price---for example, the 18 bps base fee, plus a long call option on active return with a strike price equal to the minimum (base) fee, minus another (less valuable call option) with a strike price equal to the maximum fee. Hidden Lake has a symmetrical fee structure in which the manager is fully exposed to both the downside and upside. So, of the two firms, Carpenter Management's fee structure is most similar to a call option.
+
+\hypertarget{learning-module-3-overview-of-the-global-investment-performance-standards}{%
+\section{14 \textbar{} Learning Module 3 --- Overview of the Global Investment Performance Standards}\label{learning-module-3-overview-of-the-global-investment-performance-standards}}
+
+Source PDF pp. 157--165 • 25 questions
+
+\hypertarget{question-1-2}{%
+\subsection{Question 1}\label{question-1-2}}
+
+\textbf{1.} Company C manages money for both retail and institutional clients. There are
+
+two autonomous groups within the company: ``Company C Institutional Investment Management,'' which manages institutional assets, and ``Company C Retail Investors,'' which manages retail assets. How should Company C define itself as a firm to comply with the GIPS standards?
+
+\textbf{Solution 1}
+
+1. The GIPS standards encourage firms to adopt the broadest, most meaningful
+
+definition of a firm. Company C should consider defining itself to include the assets managed by both the institutional entity and the retail entity for the purposes of claiming compliance with the GIPS standards. Company C could define the two autonomous entities as separate firms, however, if each subsidiary is held out to clients and prospective clients as a distinct business unit.
+
+\hypertarget{question-2-2}{%
+\subsection{Question 2}\label{question-2-2}}
+
+\textbf{2.} Firm A is a multinational investment firm with offices around the world, including Japan, Australia, the United Kingdom, and the United States. Although all of its offices are part of the global parent firm, each office is registered with the appropriate national regulatory authority and each is held out to clients and prospective clients as a distinct business entity. Firm A (United States) claims compliance with the GIPS standards. Can the US entity claim compliance with the GIPS standards?
+
+\textbf{Solution 2}
+
+2. Yes, the US entity is a distinct business entity and thus meets the definition of a
+
+firm under the GIPS standards.
+
+\hypertarget{question-3-2}{%
+\subsection{Question 3}\label{question-3-2}}
+
+\textbf{3.} Which statement \emph{most accurately} expresses a requirement of the GIPS standards?
+
+\textbf{A.} Non-fee-paying portfolios must not be included in composites.
+
+\textbf{B.} All actual fee-paying discretionary segregated accounts must be included in at least one composite.
+
+\textbf{C.} All actual fee-paying discretionary segregated accounts must be included in only one composite.
+
+\textbf{Solution 3}
+
+3. B is correct. The GIPS standards require that all actual, fee-paying, discretionary segregated accounts must be included in at least one composite. Although non-fee-paying discretionary accounts may be included in a composite (with appropriate disclosure), non-discretionary segregated accounts must not be included in a firm's composites.
+
+\hypertarget{question-4-2}{%
+\subsection{Question 4}\label{question-4-2}}
+
+\textbf{4.} Use the information in the following table to answer this question (amounts in €):
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Date} & \textbf{Fair Value} & \textbf{External} \textbf{Cash Flow} & \textbf{Fair Value} \textbf{Post Cash Flow}\tabularnewline
+31 December 2018 & 200,000 & &\tabularnewline
+31 January 2019 & 208,000 & &\tabularnewline
+16 February 2019 & 217,000 & +40,000 & 257,000\tabularnewline
+28 February 2019 & 263,000 & &\tabularnewline
+22 March 2019 & 270,000 & −30,000 & 240,000\tabularnewline
+31 March 2019 & 245,000 & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+Calculate the rate of return for this portfolio for January, February, March, and the first quarter of 2019 using revaluing for large cash flows methodology (assume ``large'' is defined as greater than 5\%).
+
+\textbf{Solution 4}
+
+4. January:
+
+\emph{R}\textsubscript{Jan} = (208,000 − 200,000)/200,000 = \textbf{4.00}\%
+
+February:
+
+\emph{R}\textsubscript{Feb1-15} = (217,000 − 208,000)/208,000 = 4.33\%
+
+\emph{R}\textsubscript{Feb16-28} = (263,000 − 257,000)/257,000 = 2.33\%
+
+\emph{R}\textsubscript{Feb1-28} = {[}(1 + 0.0433) × (1 + 0.0233){]} − 1 = \textbf{6.76}\%
+
+March:
+
+\emph{R}\textsubscript{Mar1-21} = (270,000 − 263,000)/263,000 = 2.66\%
+
+\emph{R}\textsubscript{Mar22-31} = (245,000 − 240,000)/240,000 = 2.08\%
+
+\emph{R}\textsubscript{Mar1-31} = {[}(1 + 0.0266) × (1 + 0.0208){]} − 1 = \textbf{4.80}\%
+
+Quarter 1:
+
+\emph{R}\textsubscript{QT1} = {[}(1 + 0.0400) × (1 + 0.0676) × (1 + 0.0480){]} − 1 = \textbf{16.36}\%
+
+\hypertarget{question-5-2}{%
+\subsection{Question 5}\label{question-5-2}}
+
+\textbf{5.} The GIPS standards do \textbf{not} require firms to value portfolios in accordance with:
+
+\textbf{A.} the definition of fair value.
+
+\textbf{B.} composite-specific valuation policies.
+
+\textbf{C.} generally accepted principles of financial accounting.
+
+\textbf{Solution 5}
+
+5. C is correct. The GIPS standards state that portfolios must be valued in accordance with the definition of fair value, and that firms must value portfolios in accordance with the composite-specific valuation policy. The GIPS standards do not require firms to adhere to the principles of financial accounting.
+
+\hypertarget{question-6-2}{%
+\subsection{Question 6}\label{question-6-2}}
+
+\textbf{6.} Convenable Capital Management manages an equity portfolio for the Flender
+
+Company. Cash held in the portfolio is invested by Flender's existing custodial bank. Must Convenable include cash and cash equivalents in the portfolio return calculations?
+
+\textbf{A.} Yes
+
+\textbf{B.} No, the cash is not invested by Convenable
+
+\textbf{C.} No, Convenable does not have discretion over the selection of the custodian
+
+\textbf{Solution 6}
+
+6. A is correct. The GIPS standards state, ``Returns from cash and cash equivalents
+
+must be included in all return calculations, even if the firm does not control the specific cash investment(s).''
+
+\hypertarget{question-7-2}{%
+\subsection{Question 7}\label{question-7-2}}
+
+\textbf{7.} Under the GIPS standards, the \emph{most} accurate statement is that transaction costs
+
+do \textbf{not} include:
+
+\textbf{A.} spreads from internal brokers.
+
+\textbf{B.} brokerage commissions.
+
+\textbf{C.} custody fees charged per transaction.
+
+\textbf{Solution 7}
+
+7. C is correct. The GIPS Glossary defines transaction costs as ``the costs of buying
+
+or selling investments'' and states, ``These costs typically take the form of brokerage commissions, exchange fees and/or taxes, and/or bid--offer spreads from either internal or external brokers. Custodial fees charged per transaction should be considered custody fees and not transaction costs.''
+
+\hypertarget{the-following-information-relates-to-questions-8-10}{%
+\subsubsection{The following information relates to questions 8-10}\label{the-following-information-relates-to-questions-8-10}}
+
+A European equity composite contains three portfolios whose cash flow weighting factors are as follows.
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Cash Flow} & & \textbf{Portfolio (€ millions)} &\tabularnewline
+& \textbf{Weighting Factor} & \textbf{A} & \textbf{B} & \textbf{C}\tabularnewline
+Fair value as of 31 July & & 74.9 & 127.6 & 110.4\tabularnewline
+External cash flows: & & & &\tabularnewline
+8 August & 0.742 & & −15 &\tabularnewline
+12 August & 0.613 & 7.5 & &\tabularnewline
+19 August & 0.387 & & −5 & 15\tabularnewline
+Fair value as of 31 August & & 85.3 & 109.8 & 128.4\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-8-2}{%
+\subsection{Question 8}\label{question-8-2}}
+
+\textbf{8.} Calculate the returns of Portfolio A, Portfolio B, and Portfolio C for the month of
+
+August using the Modified Dietz formula.
+
+\textbf{Solution 8}
+
+8. Portfolio returns:
+
+\[\begin{aligned}r_A&=\frac{85.3-74.9-7.5}{74.9+7.5(0.613)}=\frac{2.9}{79.5}=0.0365=3.65\%,\\r_B&=\frac{109.8-127.6-(-15)-(-5)}{127.6+(-15)(0.742)+(-5)(0.387)}=\frac{2.2}{114.535}=0.0192=1.92\%,\\r_C&=\frac{128.4-110.4-15}{110.4+15(0.387)}=\frac{3}{116.205}=0.0258=2.58\%.\end{aligned}\]
+
+\hypertarget{question-9-2}{%
+\subsection{Question 9}\label{question-9-2}}
+
+\textbf{9.} Calculate the August composite return by asset-weighting the individual portfolio returns using beginning-of-period values.
+
+\textbf{Solution 9}
+
+9. To calculate the composite return based on beginning assets, first determine the
+
+percentage of beginning composite assets represented by each portfolio; then determine the weighted-average return for the month:
+
+Beginning composite assets = 74.9 + 127.6 + 110.4 = 312.9
+
+Portfolio A = 74.9/312.9 = 0.239 = 23.9\%
+
+Portfolio B = 127.6/312.9 = 0.408 = 40.8\%
+
+Portfolio C = 110.4/312.9 = 0.353 = 35.3\%
+
+\emph{r}\textsubscript{Comp} = (0.0365 × 0.239) + (0.0192 × 0.408) + (0.0258 × 0.353)
+
+= 0.0257 = 2.57\%
+
+\hypertarget{question-10-2}{%
+\subsection{Question 10}\label{question-10-2}}
+
+\textbf{10.} Calculate the August composite return by asset-weighting the individual portfolio returns using a method that reflects both beginning-of-period values and external cash flows.
+
+\textbf{Solution 10}
+
+10. To calculate the composite return based on beginning assets plus cash flows, first
+
+use the denominator of the Modified Dietz formula to determine the percentage of total beginning assets plus weighted cash flows represented by each portfolio, and then calculate the weighted-average return:
+
+Beginning composite assets + Weighted cash flows = {[}74.9 + (7.5 × 0.613){]} + {[}127.6 + (−15 × 0.742) + (−5 × 0.387){]} + {[}110.4 + (15 × 0.387){]} = 79.5 + 114.535 + 116.205
+
+= 310.24
+
+Portfolio A = 79.5/310.24 = 0.256 = 25.6\%
+
+Portfolio B = 114.535/310.24 = 0.369 = 36.9\%
+
+Portfolio C = 116.205/310.24 = 0.375 = 37.5\%
+
+\emph{r}\textsubscript{Comp} = (0.0365 × 0.256) + (0.0192 × 0.369) + (0.0258 × 0.375)
+
+= 0.0261 = 2.61\%
+
+The Aggregate Return method is calculated by summing beginning assets and intra-period external cash flows, treating the entire composite as though it were a single portfolio and then computing the return directly with the Modified Dietz formula.
+
+\[r_{\mathrm{Comp}}=\frac{323.5-312.9-(-15+7.5+10)}{312.9+(-15)(0.742)+7.5(0.613)+10(0.387)}=0.0261=2.61\%\]
+
+\hypertarget{question-11-2}{%
+\subsection{Question 11}\label{question-11-2}}
+
+\textbf{11.} Can a firm include a single portfolio in more than one of the firm's composites?
+
+\textbf{Solution 11}
+
+11. Yes. The GIPS standards state that firms must include all actual, discretionary,
+
+fee-paying segregated accounts in at least one of the firm's composites. If the segregated account meets the defined criteria for inclusion in more than one composite, the firm must include the account in all the firm's appropriate composites. For example, a firm may have a large-cap composite and a large-cap growth composite. If the firm manages a segregated account that meets the criteria for inclusion in the large-cap composite as well as the large-cap growth composite,
+
+the firm must include the account in both composites.
+
+\hypertarget{question-12-2}{%
+\subsection{Question 12}\label{question-12-2}}
+
+\textbf{12.} In March 2016, Tan/Lim Asset Management, a GIPS-compliant firm, introduced
+
+a new technical analysis model that management believed would be a powerful tool in tactical asset allocation. After extensive backtesting, Tan/Lim began to use the model to manage actual ``live'' portfolios in June 2016, and managers constructed a composite composed of actual, fee-paying, discretionary portfolios managed in accordance with the model. In 2019, after three very successful years of managing client funds in this way, management decided that because the actual performance of live portfolios validated the model's performance, the firm should present the simulated performance of the model through the backtesting period to prospective clients. Tan/Lim proceeded to link the backtested returns to the actual performance of the composite and to present 3-, 5- and 10-year
+
+performance as a continuous record in GIPS Reports. Does this practice comply with the GIPS standards?
+
+\textbf{Solution 12}
+
+12. No, Tan/Lim may not claim compliance with the GIPS standards if model performance is linked to actual performance. The GIPS standards state that composites must include only actual assets under management within the defined firm, and they expressly prohibit linking the performance of simulated or model portfolios with actual performance.
+
+\hypertarget{question-13-2}{%
+\subsection{Question 13}\label{question-13-2}}
+
+\textbf{13.} Midwest National Bank manages a domestic equity portfolio for the Springfield
+
+Municipal Employees' Retirement Fund (SMERF), a mature defined benefit pension plan. The SMERF portfolio is included in Midwest's Institutional Equity composite. The composite description states, ``Portfolios included in the Institutional Equity composite are actively managed for long-term capital appreciation.'' SMERF's investment policy statement includes the following provisions: All security transactions must be approved in advance by the SMERF Investment Committee. SMERF anticipates making regular net withdrawals in substantial amounts from the portfolio to meet pension liabilities. SMERF staff will prepare a schedule of withdrawals at the beginning of each fiscal year. The portfolio manager must manage liquidity so as to disburse funds in accordance with the withdrawal schedule. In view of these restrictions, discuss whether Midwest National Bank can justify including the SMERF portfolio in the composite.
+
+\textbf{Solution 13}
+
+13. The GIPS standards prohibit including non-discretionary portfolios in composites. IPS restrictions do not necessarily render a portfolio non-discretionary. It is up to the investment management firm to define discretion and to determine whether it has the discretion to implement the investment strategy, given the restrictions of the IPS. In this case, however, it appears likely that SMERF's policy requiring transactions to be approved in advance by the Investment Committee and the pension plan's liquidity needs prevent Midwest National Bank from fully implementing the investment objective of achieving long-term capital appreciation through active management. If so, Midwest National Bank must classify the SMERF portfolio as non-discretionary and exclude it from all composites.
+
+\hypertarget{question-14-2}{%
+\subsection{Question 14}\label{question-14-2}}
+
+\textbf{14.} A fixed-income portfolio is \emph{most likely} to be considered non-discretionary if the
+
+client's investment policy states that:
+
+\textbf{A.} securities held at a gain must not be sold.
+
+\textbf{B.} the average credit quality must be investment grade.
+
+\textbf{C.} securities held in the portfolio must be issued in developed markets.
+
+\textbf{Solution 14}
+
+14. A is correct. Such a restriction would most likely lead to the composition of
+
+this portfolio differing materially from other fixed-income portfolios run by the firm and, as such, the manager could reasonably classify this portfolio as non-discretionary. The restrictions stated in answers B and C are constraints that are likely to be specified as part of a fixed-income strategy.
+
+\hypertarget{question-15-1}{%
+\subsection{Question 15}\label{question-15-1}}
+
+\textbf{15.} A charitable foundation transfers securities in kind to Taurus Asset Management
+
+Ltd. to fund a new bank loan portfolio. Taurus estimates that after liquidating the transferred securities, it will take five months to invest the foundation's assets in bank loans. Which statement \emph{best} describes a requirement of the GIPS standards? Taurus must include the foundation's portfolio in the appropriate composite:
+
+\textbf{A.} on a timely and consistent basis.
+
+\textbf{B.} when the assets are substantially invested.
+
+\textbf{C.} as of the beginning of the next full measurement period.
+
+\textbf{Solution 15}
+
+15. A is correct. The GIPS standards state, ``Composites must include new portfolios
+
+on a timely and consistent basis after each portfolio comes under management.'' In this case, it is expected to take an extended period to invest the new client's assets in accordance with the composite strategy. Assuming Taurus complies with the GIPS standards, its documented policy would provide for the inclusion of new bank loan portfolios in the composite on a timely basis. For example, Taurus's policy may require new portfolios to be included in the composite as of the first full measurement period that the assets are fully invested. Taurus must apply its policy consistently.
+
+\hypertarget{question-16-1}{%
+\subsection{Question 16}\label{question-16-1}}
+
+\textbf{16.} Ord Capital Management, an investment management firm that claims compliance with the GIPS standards, manages a global equity portfolio for a pension plan sponsored by Chimie Bio-Industrielle. On 15 April, the plan sponsor notifies Ord that the firm will be terminated as of the end of the month and instructs the manager to stop trading immediately. Assuming Ord calculates composites using monthly portfolio returns, Ord must include the Chimie portfolio in the historical returns of the composite to which it belongs up to:
+
+\textbf{A.} 31 March.
+
+\textbf{B.} 15 April.
+
+\textbf{C.} 30 April.
+
+\textbf{Solution 16}
+
+16. A is correct. Terminated portfolios must be included in the historical performance of the composite through the last full measurement during which the firm had discretion. The last full measurement period during which the Chimie Bio-Industrielle portfolio was under the management of Ord Capital Management was the month of March.
+
+\hypertarget{question-17-1}{%
+\subsection{Question 17}\label{question-17-1}}
+
+\textbf{17.} Southwest Capital Advisors LLC manages a fixed-income composite in accordance with an enhanced indexing strategy that makes strategic use of high-yield and emerging market bonds in addition to investment grade bonds issued in developed markets. The Merrimack Company, a family office, has a portfolio that is
+
+included in the firm's fixed-income enhanced indexing composite. Merrimack informs Southwest in writing that, because of changes in its investment policy, the portfolio can no longer hold high-yield or emerging market bonds. In accordance with the GIPS standards, Southwest decides to switch the Merrimack portfolio to another composite. The historical performance of the portfolio must be:
+
+\textbf{A.} reflected in both composites.
+
+\textbf{B.} switched to the new composite.
+
+\textbf{C.} retained in the enhanced indexing composite.
+
+\textbf{Solution 17}
+
+17. C is correct. The portfolio's historical performance must remain with the original composite. Portfolios must not be switched from one composite to another unless either documented changes to a portfolio's investment mandate, objective, or strategy or the redefinition of the composite make it appropriate.
+
+\hypertarget{the-following-information-relates-to-questions-18-20}{%
+\subsubsection{The following information relates to questions 18-20}\label{the-following-information-relates-to-questions-18-20}}
+
+Bamako Investment Management defines its core-plus fixed-income composite as containing all discretionary portfolios of more than \$10 million that are invested in accordance with a strategy that includes domestic high-yield debt in addition to US government and agency securities and investment-grade bonds issued by US corporations. The composite benchmark is 75\% Bloomberg Barclays Capital US Government/Credit Index and 25\% Bloomberg Barclays Capital US High Yield Index, rebalanced monthly.
+
+\hypertarget{question-18-1}{%
+\subsection{Question 18}\label{question-18-1}}
+
+\textbf{18.} The core-plus fixed-income composite includes a portfolio managed on behalf
+
+of the Bida Academy endowment fund. The trustees of Bida inform Bamako in writing that because of a change in investment policy, the endowment fund is no longer permitted to hold below-investment-grade securities. Bamako determines that henceforth, the Bida portfolio should be included in the core fixed-income composite rather than the core-plus fixed-income composite. The historical record of the portfolio must be:
+
+\textbf{A.} included in both composites.
+
+\textbf{B.} kept in the core-plus fixed-income composite.
+
+\textbf{C.} excluded from the core-plus fixed-income composite.
+
+\textbf{Solution 18}
+
+18. B is correct. The portfolio's historical performance must remain with the original composite. Portfolios must not be switched from one composite to another unless either documented changes to a portfolio's investment mandate, objective, or strategy or the redefinition of the composite make it appropriate.
+
+\hypertarget{question-19-1}{%
+\subsection{Question 19}\label{question-19-1}}
+
+\textbf{19.} After an extended period of rising interest rates, the value of Bouwa Special Equipment Company's core-plus fixed-income portfolio falls below the composite minimum of \$10 million. The Bouwa portfolio remains below the composite-specific minimum asset level for nine months, at which point the client makes an additional contribution that brings it back above \$10 million in assets. During the nine months the portfolio is below the composite minimum asset level, Bamako must:
+
+\textbf{A.} temporarily switch the Bouwa portfolio to the firm's miscellaneous composite.
+
+\textbf{B.} include the Bouwa portfolio in the core-plus fixed-income composite in all measurement periods.
+
+\textbf{C.} exclude the Bouwa portfolio from the core-plus fixed-income composite for the period it was below the minimum asset level.
+
+\textbf{Solution 19}
+
+19. C is correct. The GIPS standards state, ``If the firm sets a minimum asset level
+
+for portfolios to be included in a composite, the firm must not include portfolios below the minimum asset level in that composite.'' However, a firm may set one minimum asset level at which to \emph{add} a portfolio to a composite and another level at which a portfolio must be \emph{removed} from a composite. Unless Bamako's policies specify different minimum asset levels for adding and removing portfolios
+
+from composites, Bamako must remove the Bouwa portfolio from the core-plus fixed-income composite when the portfolio's assets fall below the minimum and return it to the composite when it once again qualifies for inclusion. A is incorrect because composites must be defined according to similar investment mandates, objectives, and/or strategies; there should be no ``miscellaneous'' composite.
+
+\hypertarget{question-20-1}{%
+\subsection{Question 20}\label{question-20-1}}
+
+\textbf{20.} Mahe Manufacturing Company, a core-plus fixed-income client, informs Bamako in writing that, in the future, all security transactions must be approved in
+
+advance by Mahe's controller. The \emph{most likely} consequence is that Bamako must prospectively exclude the Mahe portfolio from:
+
+\textbf{A.} all composites.
+
+\textbf{B.} total firm assets.
+
+\textbf{C.} the core-plus fixed-income composite only.
+
+\textbf{Solution 20}
+
+20. A is correct. The client's prior approval authority for security transactions
+
+most likely renders the portfolio non-discretionary. The GIPS standards state ``non-discretionary portfolios must not be included in composites.'' B is incorrect because total firm assets must include all discretionary and non-discretionary assets managed by the firm.
+
+\hypertarget{question-21-1}{%
+\subsection{Question 21}\label{question-21-1}}
+
+\textbf{21.} What is the minimum number of portfolios that a composite must contain to
+
+comply with the GIPS standards? Must a firm disclose the number of portfolios in a composite?
+
+\textbf{Solution 21}
+
+21. Under the GIPS standards, there is no minimum or maximum number of portfolios that a composite may include. The GIPS standards require that firms disclose the number of portfolios in each composite as of the end of each annual period presented, unless there are five or fewer portfolios.
+
+\hypertarget{question-22-1}{%
+\subsection{Question 22}\label{question-22-1}}
+
+\textbf{22.} Macondo Institutional Asset Management has been managing equity, fixed-income, and balanced accounts since 2007. The firm became GIPS-compliant on 1 January 2012 and has prepared GIPS Composite Reports using time-weighted returns for the 2007--2019 period. Fixed-income performance was poor prior to 2015, when a new team of managers was brought on board. When Jorge Garcia joins Macondo as marketing director in June 2020, he suggests showing performance starting with calendar 2015, the first year that performance started to improve. He proposes to show composites with returns for the five calendar years 2015 through 2019. Does this course of action comply with the GIPS standards?
+
+\textbf{Solution 22}
+
+22. The GIPS standards require that when a firm initially claims compliance with
+
+the GIPS standards, it must present at least five years of GIPS-compliant performance (or for the period since the composite inception date if the composite has been in existence less than five years). After presenting a minimum of five years of GIPS-compliant performance (or for the period since the composite inception date if the composite has been in existence less than five years), the firm must present an additional year of performance each year, building up to a minimum of 10 years of GIPS-compliant performance. In 2020, Macondo must present performance from 2010 through 2019. Macondo Institutional Asset Management thus cannot drop the years prior to 2015 at the time Garcia suggests it do so. In addition to violating a specific requirement, Garcia's suggestion was not in the spirit of fair representation and full disclosure of performance. The firm may eliminate returns from more than 10 years ago from its GIPS Report, as long as it continues to show at least the most recent 10 years. It is recommended, however, that Macondo show its entire GIPS-compliant performance record.
+
+\hypertarget{question-23-1}{%
+\subsection{Question 23}\label{question-23-1}}
+
+\textbf{23.} Dylan O'Connor is a portfolio manager at JEMStone Asset Management. He
+
+makes all the investment decisions for the portfolios in the firm's Emerging Market composite, supported by JEMStone's research department and trading desk. Acella Investment Advisors is seeking to establish an emerging market investment strategy and hires O'Connor to join Acella. Can Acella link O'Connor's historical performance while at JEMStone to the performance of its new strategy and comply with the GIPS standards?
+
+\textbf{Solution 23}
+
+23. Acella must determine if O'Connor's performance track record meets all of the
+
+portability requirements. Acella must have records supporting the performance of portfolios currently in the composite and those that were previously managed to the strategy but have since terminated. The firm must also be comfortable that Mr. O'Connor was the primary decision maker for the strategy while at JEM- Stone and that the strategy will remain substantially intact and independent once at Acella. If these requirements are met, Acella may port the track record, but the ported composite must pass one more test if the firm wishes to link performance: There must not be a break in the track record between the past firm and Acella. For example, if O'Connor left his prior firm at the end of February 2019 and did not start with Acella until 1 May 2019, there will be a break in the track record and Acella must not link to the prior performance.
+
+\hypertarget{question-24-1}{%
+\subsection{Question 24}\label{question-24-1}}
+
+\textbf{24.} It is \emph{most} accurate to say that verification:
+
+\textbf{A.} makes the claim of compliance more credible.
+
+\textbf{B.} certifies that the firm has adequate internal controls.
+
+\textbf{C.} ensures the accuracy of specific composite presentations.
+
+\textbf{Solution 24}
+
+24. A is correct. Verification brings additional credibility to the claim of compliance,
+
+but it ``does not provide assurance on the accuracy of any specific performance report.'' Verification also does not provide assurance on the adequacy of a firm's internal controls.
+
+\hypertarget{question-25-1}{%
+\subsection{Question 25}\label{question-25-1}}
+
+\textbf{25.} Renner, Williams \& Woods decides to have its equity and balanced composites
+
+verified. Because the firm has only a handful of fixed-income accounts and does not present fixed-income management results in marketing materials shown to prospects, management decides that it would be a waste of time and money to hire a verification firm to verify such a small composite. Is it possible for Renner, Williams \& Woods to obtain a firm-wide verification that covers only the equity and balanced composites?
+
+\textbf{Solution 25}
+
+25. No, a firm may not choose to have only a portion of the firm verified. A firm that
+
+has been verified may choose to have a detailed performance \emph{examination} conducted on one or more specific composites, but verification cannot be carried out on only select composites, pooled funds, or portfolios. Firms must not state that a particular composite has been ``verified.''
+
+\end{document}

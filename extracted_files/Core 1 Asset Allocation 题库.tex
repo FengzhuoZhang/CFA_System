@@ -1,0 +1,2545 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=0.8in]{geometry}
+\usepackage{longtable,booktabs,array}
+\setlength{\tabcolsep}{3pt}
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{learning-module-1-capital-market-expectations-part-1-framework-and-macro-considerations}{%
+\section{01 \textbar{} Learning Module 1 --- Capital Market Expectations, Part 1: Framework and Macro Considerations}\label{learning-module-1-capital-market-expectations-part-1-framework-and-macro-considerations}}
+
+Source PDF pp. 1--11 • 16 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-2}{%
+\subsubsection{The following information relates to questions 1-2}\label{the-following-information-relates-to-questions-1-2}}
+
+Jennifer Wuyan is an investment strategist responsible for developing long-term capital market expectations for an investment firm that invests in domestic equities. She presents a report to the firm's investment committee describing the statistical model used to formulate capital market expectations, which is based on a dividend discount method. In the report, she notes that in developing the model, she researched the historical data seeking to identify the relevant variables and determined the best source of data for the model. She also notes her interpretation of the current economic and market environment.
+
+\hypertarget{question-1}{%
+\subsection{Question 1}\label{question-1}}
+
+\textbf{1.} Explain what additional step(s) Wuyan should have taken in the process of setting capital market expectations. Wuyan reports that after repeatedly searching the most recent 10 years of data, she eventually identified variables that had a statistically significant relationship with equity returns. Wuyan used these variables to forecast equity returns. She documented, in a separate section of the report, a high correlation between nominal GDP and equity returns. Based on this noted high correlation, Wuyan concludes that nominal GDP predicts equity returns. Based on her statistical results, Wuyan expects equities to underperform over the next 12 months and recommends that the firm underweight equities. Commenting on the report, John Tommanson, an investment adviser for the firm, suggests extending the starting point of the historical data back another 20 years to obtain more robust statistical results. Doing so would enable the analysis to include different economic and central bank policy environments. Tommanson is reluctant to underweight equities for his clients, citing the strong performance of equities over the last quarter, and believes the most recent quarterly data should be weighted more heavily in setting capital market expectations.
+
+\textbf{Solution 1}
+
+1. The process of setting capital market expectations (CMEs) involves the following seven steps:
+
+\textbf{A.} Specify the set of expectations needed, including the time horizon(s) to which they apply.
+
+\textbf{B.} Research the historical record.
+
+\textbf{C.} Specify the method(s) and/or model(s) to be used and their information requirements.
+
+\textbf{D.} Determine the best sources for information needs.
+
+\textbf{E.} Interpret the current investment environment using the selected data and methods, applying experience and judgment.
+
+\textbf{F.} Provide the set of expectations needed, documenting conclusions.
+
+\textbf{G.} Monitor actual outcomes and compare them with expectations, providing feedback to improve the expectation-setting process.
+
+The first step, which specifies the set of expectations needed, is carried out by the firm. Wuyan, in developing a statistical model based on a dividend discount method, researched the historical data seeking to identify the relevant variables and determined the best source of data for the model. In her report, she also noted her interpretation of the current economic and market environment. To complete the process, Wuyan should complete Steps 6 and 7. Wuyan should provide the set of expectations needed, documenting the conclusions, and include the reasoning and assumptions underlying the projections. Then, she should monitor the actual outcomes and compare them with the expectations, providing feedback to assess and improve the accuracy of the process. The comparison of the capital market expectations estimated by the model against actual results provides a quantitative evaluation of forecast error. The feedback from this step can be used to improve the expectation-setting process.
+
+\hypertarget{question-2}{%
+\subsection{Question 2}\label{question-2}}
+
+\textbf{2.} Discuss how \emph{each} of the following forecasting challenges evident in Wuyan's report and in Tommanson's comments affects the setting of capital market expectations:
+
+i. Status quo bias
+
+ii. Data-mining bias
+
+iii. Risk of regime change
+
+iv. Misinterpretation of correlation
+
+\textbf{Solution 2}
+
+\textbf{2. Discuss} how \emph{each} of the following forecasting challenges evident in Wuyan's report and in Tommanson's comments affects the setting of capital market expectations:
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Status quo bias & Tommanson's statement that he is reluctant to underweight equities given the strong performance of equities over the last quarter is an example of status quo bias. His statement that the most recent quarterly data should be weighted more heavily in setting capital market expectations is also an example of this bias. Status quo bias reflects the tendency for forecasts to perpetuate recent observations and for managers to then avoid making changes. Status quo bias can be mitigated by a disciplined effort to avoid anchoring on the status quo.\tabularnewline
+Data-mining bias & In Wuyan's report, data-mining bias arises from repeatedly searching a data set until a statistically significant pattern emerges. Such a pattern will almost inevitably occur, but the statistical relationship cannot be expected to have predictive value. As a result, the modeling results are unreliable. Irrelevant variables are often included in the forecasting model. As a solution, the analyst should scrutinize the variables selected and provide an economic rationale for each variable selected in the forecasting model. A further test is to examine the forecasting relationship out of sample.\tabularnewline
+Risk of regime change & The suggestion by Tommanson to extend the data series back increases the risk of the data representing more than one regime. A change in regime is a shift in the technological, political, legal, economic, or regulatory environments. Regime change alters the risk-- return relationship since the asset's risk and return characteristics vary with economic and market environments. Analysts can apply statistical techniques that account for the regime change or simply use only part of the whole data series.\tabularnewline
+Misinterpretation of correlation & Wuyan states that the high correlation between nominal GDP and equity returns implies nominal GDP predicts equity returns. This statement is incorrect since high correlation does not imply causation. In this case, nominal GDP could predict equity returns, equity returns could predict nominal GDP, a third variable could predict both, or the relationship could merely be spurious. Correlation does not allow the analyst to distinguish between these cases. As a result, correlation relationships should not be used in a predictive model without understanding the underlying linkages between the variables.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{the-following-information-relates-to-questions-3-5}{%
+\subsubsection{The following information relates to questions 3-5}\label{the-following-information-relates-to-questions-3-5}}
+
+Jan Cambo is chief market strategist at a US asset management firm. While preparing a report for the upcoming investment committee meeting, Cambo updates her long-term forecast for US equity returns. As an input into her forecasting model, she uses the following long-term annualized forecasts from the firm's chief economist:
+
+■ Labor input will grow 0.5\%.
+
+■ Labor productivity will grow 1.3\%.
+
+■ Inflation will be 2.2\%.
+
+■ Dividend yield will be 2.8\%.
+
+Based on these forecasts, Cambo predicts a long-term 9.0\% annual equity return in the US market. Her forecast assumes no change in the share of profits in the economy, and she expects some contribution to equity returns from a change in the price-to-earnings ratio (P/E).
+
+\hypertarget{question-3}{%
+\subsection{Question 3}\label{question-3}}
+
+\textbf{3.} Calculate the implied contribution to Cambo's US equity return forecast from the expected change in the P/E. At the investment committee meeting, the firm's chief economist predicts that the economy will enter the late expansion phase of the business cycle in the next 12 months.
+
+\textbf{Solution 3}
+
+3. The growth rate in the aggregate market value of equity is expressed as a sum of the following four factors: (1) growth rate of nominal GDP, (2) the change in the share of profits in GDP, (3) the change in P/E, and (4) the dividend yield. The growth rate of nominal GDP is the sum of the growth of real GDP and inflation. The growth rate of real GDP is estimated as the sum of the growth rate in the labor input and the growth rate in labor productivity. Based on the chief economist's estimates, the macroeconomic forecast indicates that nominal GDP will increase by 4.0\% (= 0.5\% labor input + 1.3\% productivity + 2.2\% inflation). Assuming a 2.8\% dividend yield and no change in the share of profits in the economy, Cambo's forecast of a 9.0\% annual increase in equity returns implies a 2.2\% long-term contribution (i.e., 9.0\% equity return − 4.0\% nominal GDP − 2.8\% dividend yield) from an expansion in the P/E.
+
+\hypertarget{question-4}{%
+\subsection{Question 4}\label{question-4}}
+
+\textbf{4. Discuss}, based on the chief economist's prediction, the implications for the following:
+
+i. Bond yields
+
+ii. Equity returns
+
+iii. Short-term interest rates
+
+\textbf{Solution 4}
+
+4.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss}, based on the chief economist's prediction, the implications for the following:\tabularnewline
+Bond yields & In the late expansion phase of the business cycle, bond yields are usually rising but more slowly than short-term interest rates are, so the yield curve flattens. Private sector borrowing puts upward pressure on rates while fiscal balances typically improve.\tabularnewline
+Equity returns & In the late expansion phase of the business cycle, stocks typically rise but are subject to high volatility as investors become nervous about the restrictive monetary policy and signs of a looming economic slowdown. Cyclical assets may underperform while inflation hedges, such as commodities, outperform.\tabularnewline
+Short-term interest rates & In the late expansion phase of the business cycle, short-term interest rates are typically rising as monetary policy becomes restrictive because the economy is increasingly in danger of overheating. The central bank may aim for a soft landing.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-5}{%
+\subsection{Question 5}\label{question-5}}
+
+\textbf{5.} Cambo compares her business cycle forecasting approach to the approach used by the chief economist. Cambo bases her equity market forecast on a time-series model using a composite index of leading indicators as the key input, whereas the chief economist uses a detailed econometric model to generate his economic forecasts. Discuss strengths and weaknesses of the economic forecasting approaches used by Cambo and the chief economist.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& Cambo's Forecasting Approach & Chief Economist's Forecasting Approach\tabularnewline
+Strengths & &\tabularnewline
+Weaknesses & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 5}
+
+5. \textbf{Discuss} strengths and weaknesses of the economic forecasting approaches used by Cambo and the chief economist.
+
+\textbf{Cambo's forecasting approach — strengths}
+\begin{itemize}
+\item The leading indicator--based approach is simple since it requires following a limited number of economic/financial variables.
+\item Can focus on individual or composite variables that are readily available and easy to track.
+\item Focuses on identifying/forecasting turning points in the business cycle.
+\end{itemize}
+
+\textbf{Chief economist's forecasting approach — strengths}
+\begin{itemize}
+\item Econometric models can be quite robust and can examine impact of many potential variables.
+\item New data may be collected and consistently used within models to quickly generate output.
+\item Models are useful for simulating effects of changes in exogenous variables.
+\item Imposes discipline and consistency on the forecaster and challenges modeler to reassess prior view based on model results.
+\end{itemize}
+
+\textbf{Cambo's forecasting approach — weaknesses}
+\begin{itemize}
+\item Data subject to frequent revisions resulting in ``look-ahead'' bias.
+\item ``Current'' data not reliable as input for historical analysis.
+\item Overfitted in sample. Likely overstates forecast accuracy.
+\item Can provide false signals on the economic outlook.
+\item May provide little more than binary directional guidance (no/yes).
+\end{itemize}
+
+\textbf{Chief economist's forecasting approach — weaknesses}
+\begin{itemize}
+\item Models are complex and time consuming to formulate.
+\item Requires future forecasts for the exogenous variables, which increases the estimation error for the model.
+\item Model may be mis-specified, and relationships among variables may change over time.
+\item Models may give false sense of precision.
+\item Models perform badly at forecasting turning points.
+\end{itemize}
+
+\hypertarget{the-following-information-relates-to-questions-6-13}{%
+\subsubsection{The following information relates to questions 6-13}\label{the-following-information-relates-to-questions-6-13}}
+
+Neshie Wakuluk is an investment strategist who develops capital market expectations for an investment firm that invests across asset classes and global markets. Wakuluk started her career when the global markets were experiencing significant volatility and poor returns; as a result, she is now careful to base her conclusions on objective evidence and analytical procedures to mitigate any potential biases. Wakuluk's approach to economic forecasting utilizes a structural model in conjunction with a diffusion index to determine the current phase of a country's business cycle. This approach has produced successful predictions in the past,
+
+thus Wakuluk has high confidence in the predictions. Wakuluk also determines whether any adjustments need to be made to her initial estimates of the respective aggregate economic growth trends based on historical rates of growth for Countries X and Y (both developed markets) and Country Z (a developing market). Exhibit 1 summarizes Wakuluk's predictions:
+
+\textbf{Exhibit 1: Prediction for Current Phase of the Business Cycle}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Country X} & \textbf{Country Y} & \textbf{Country Z}\tabularnewline
+Initial Recovery & Contraction & Late Upswing\tabularnewline
+\bottomrule
+\end{longtable}
+
+Wakuluk assumes short-term interest rates adjust with expected inflation and are procyclical. Wakuluk reviews the historical short-term interest rate trends for each country, which further confirms her predictions shown in Exhibit 1. Wakuluk decides to focus on Country Y to determine the path of nominal interest rates, the potential economic response of Country Y's economy to this path, and the timing for when Country Y's economy may move into the next business cycle. Wakuluk makes the following observations:
+
+Observation 1 Monetary policy has been persistently loose for Country Y, while fiscal policies have been persistently tight.
+
+Observation 2 Country Y is expected to significantly increase transfer payments and introduce a more progressive tax regime.
+
+Observation 3 The current yield curve for Country Y suggests that the business cycle is in the slowdown phase, with bond yields starting to reflect contractionary conditions.
+
+\hypertarget{question-6}{%
+\subsection{Question 6}\label{question-6}}
+
+\textbf{6.} Wakuluk \emph{most likely} seeks to mitigate which of the following biases in developing capital market forecasts?
+
+\textbf{A.} Availability
+
+\textbf{B.} Time period
+
+\textbf{C.} Survivorship
+
+\textbf{Solution 6}
+
+6. A is correct. Wakuluk started her career when the global markets were experiencing significant volatility and poor returns. She is careful to base her conclusions on objective evidence and analytical procedures to mitigate potential biases, which suggests she is seeking to mitigate an availability bias. Availability bias is the tendency to be overly influenced by events that have left a strong impression and/or for which it is easy to recall an example.
+
+\hypertarget{question-7}{%
+\subsection{Question 7}\label{question-7}}
+
+\textbf{7.} Wakuluk's approach to economic forecasting:
+
+\textbf{A.} is flexible and limited in complexity.
+
+\textbf{B.} can give a false sense of precision and provide false signals.
+
+\textbf{C.} imposes no consistency of analysis across items or at different points in time.
+
+\textbf{Solution 7}
+
+7. B is correct. Wakuluk's approach to economic forecasting utilizes both a structural model (e.g., an econometric model approach) and a diffusion index (e.g., a leading indicator-based approach). However, the two approaches have weaknesses: An econometric model approach may give a false sense of precision, and a leading indicator-based approach can provide false signals. Two strengths of the checklist approach are its flexibility and limited complexity, although one weakness is that it imposes no consistency of analysis across items or at different points in time.
+
+\hypertarget{question-8}{%
+\subsection{Question 8}\label{question-8}}
+
+\textbf{8.} Wakuluk is \emph{most likely} to make significant adjustments to her estimate of the future growth trend for which of the following countries?
+
+\textbf{A.} Country Y only
+
+\textbf{B.} Country Z only
+
+\textbf{C.} Countries Y and Z
+
+\textbf{Solution 8}
+
+8. B is correct. Country Z is a developing market. Less-developed markets are likely to be undergoing more rapid structural changes, which may require the analyst to make more significant adjustments relative to past trends.
+
+\hypertarget{question-9}{%
+\subsection{Question 9}\label{question-9}}
+
+\textbf{9.} Based on Exhibit 1 and Wakuluk's assumptions about short-term rates and expected inflation, short-term rates in Country X are \emph{most likely} to be:
+
+\textbf{A.} low and bottoming.
+
+\textbf{B.} approaching a peak.
+
+\textbf{C.} above average and rising.
+
+\textbf{Solution 9}
+
+9. A is correct. Country X is predicted to be in the initial recovery phase of the business cycle, which suggests short-term (money market) rates are low or bottoming. Inflation is procyclical. It accelerates in the later stages of the business cycle when the output gap has closed, and it decelerates when a large output gap puts downward pressure on wages and prices, which often happens during a recession or the early years afterward. As long as short-term interest rates adjust with expected inflation, cash is essentially a zero-duration, inflation-protected asset that earns a floating real rate, which is typically procyclical. Wakuluk assumes short-term interest rates adjust with expected inflation and are procyclical. Thus, short-term rates are most likely to be low and bottoming if Country X is in the
+
+initial recovery phase of the business cycle.
+
+\hypertarget{question-10}{%
+\subsection{Question 10}\label{question-10}}
+
+\textbf{10.} Based on Exhibit 1, what capital market effect is Country Z \emph{most likely} to experience in the short-term?
+
+\textbf{A.} Cyclical assets attract investors.
+
+\textbf{B.} Monetary policy becomes restrictive.
+
+\textbf{C.} The yield curve steepens substantially.
+
+\textbf{Solution 10}
+
+10. B is correct. Wakuluk's model predicts that Country Z's business cycle is currently in the late upswing phase. In the late upswing phase, interest rates are typically rising as monetary policy becomes more restrictive. Cyclical assets may underperform, whereas the yield curve is expected to continue to flatten.
+
+\hypertarget{question-11}{%
+\subsection{Question 11}\label{question-11}}
+
+\textbf{11.} Based on Observation 1, fiscal and monetary policies in Country Y will \emph{most} \emph{likely} lead to:
+
+\textbf{A.} low nominal rates.
+
+\textbf{B.} high nominal rates.
+
+\textbf{C.} either high or low nominal rates.
+
+\textbf{Solution 11}
+
+11. C is correct. Monetary policy has been persistently loose for Country Y, while fiscal policies have been persistently tight. With this combination of persistently loose and tight policies, the impact could lead to higher or lower nominal rates (typically labeled as mid-nominal rates).
+
+\hypertarget{question-12}{%
+\subsection{Question 12}\label{question-12}}
+
+\textbf{12.} Based on Observation 2, what impact will the policy changes have on the trend rate of growth for Country Y?
+
+\textbf{A.} Negative
+
+\textbf{B.} Neutral
+
+\textbf{C.} Positive
+
+\textbf{Solution 12}
+
+12. C is correct. Country Y is expected to significantly increase transfer payments and introduce a more progressive tax regime. Both of these changes are pro-growth government policies and should have a positive impact on the trend rate of growth for a business cycle that is in slowdown or contraction. Transfer payments help mitigate fluctuations in disposable income for the most vulnerable households, while progressive tax regimes imply that the effective tax rate on the private sector is pro-cyclical (i.e., rising as the economy expands and falling as the economy contracts).
+
+\hypertarget{question-13}{%
+\subsection{Question 13}\label{question-13}}
+
+\textbf{13.} Based on Observation 3, Wakuluk \emph{most likely} expects Country Y's yield curve in the near term to:
+
+\textbf{A.} invert.
+
+\textbf{B.} flatten.
+
+\textbf{C.} steepen.
+
+\textbf{Solution 13}
+
+13. C is correct. The current yield curve for Country Y suggests that the business cycle is in the slowdown phase (curve is flat to inverted), with bond yields starting to reflect contractionary conditions (i.e., bond yields are declining). The curve will most likely steepen near term, consistent with the transition to the contractionary phase of the business cycle, and be the steepest on the cusp of the initial recovery phase.
+
+\hypertarget{the-following-information-relates-to-questions-14-16}{%
+\subsubsection{The following information relates to questions 14-16}\label{the-following-information-relates-to-questions-14-16}}
+
+Robert Hadpret is the chief economist at Agree Partners, an asset management firm located in the developed country of Eastland. He has prepared an economic report on Eastland for the firm's asset allocation committee. Hadpret notes that the composite index of leading economic indicators has declined for three consecutive months and that the yield curve has inverted. Private sector borrowing is also projected to decline. Based on these recent events, Hadpret predicts an economic contraction and forecasts lower inflation and possibly deflation over the next 12 months.
+
+Helen Smitherman, a portfolio manager at Agree, considers Hadpret's economic forecast when determining the tactical allocation for the firm's Balanced Fund (the fund). Smitherman notes that the fund has considerable exposure to real estate, shares of asset-intensive and commodity-producing firms, and high-quality debt. The fund's cash holdings are at cyclical lows.
+
+\hypertarget{question-14}{%
+\subsection{Question 14}\label{question-14}}
+
+\textbf{14. Discuss} the implications of Hadpret's inflation forecast on the expected returns of the fund's holdings of:
+
+i. cash.
+
+ii. bonds.
+
+iii. equities.
+
+iv. real estate.
+
+\textbf{Solution 14}
+
+\textbf{14. Discuss} the implications of Hadpret's inflation forecast on the expected returns of the fund's holdings of:
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Cash & The fund benefits from its cyclically low holdings of cash. With the economy contracting and inflation falling, short-term rates will likely be in a sharp decline. Cash, or short-term interest-bearing instruments, is unattractive in such an environment. However, deflation may make cash particularly attractive if a ``zero lower bound'' is binding on the nominal interest rate. Otherwise, deflation is simply a component of the required short-term real rate.\tabularnewline
+Bonds & The fund's holdings of high-quality bonds will benefit from falling inflation or deflation. Falling inflation results in capital gains as the expected inflation component of bond yields falls. Persistent deflation benefits the highest-quality bonds because it increases the purchasing power of their cash flows. It will, however, impair the creditworthiness of lower-quality debt.\tabularnewline
+Equities & The fund's holdings of asset-intensive and commodity-producing firms will be negatively affected by falling inflation or deflation. Within the equity market, higher inflation benefits firms with the ability to pass along rising costs. In contrast, falling inflation or deflation is especially detrimental for asset-intensive and commodity-producing firms unable to pass along the price increases.\tabularnewline
+Real Estate & The fund's real estate holdings will be negatively affected by falling inflation or deflation. Falling inflation or deflation will put downward pressure on expected rental income and property values. Especially negatively affected will be sub-prime properties that may have to cut rents sharply to avoid rising vacancies.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-15}{%
+\subsection{Question 15}\label{question-15}}
+
+\textbf{15.} In response to the projected cyclical decline in the Eastland economy and in private sector borrowing over the next year, Hadpret expects a change in the monetary and fiscal policy mix. He forecasts that the Eastland central bank will ease monetary policy. On the fiscal side, Hadpret expects the Eastland government to enact a substantial tax cut. As a result, Hadpret forecasts large government deficits that will be financed by the issuance of long-term government securities. Discussthe relationship between the shape of the yield curve and the monetary and fiscal policy mix projected by Hadpret.
+
+\textbf{Solution 15}
+
+15. Hadpret expects that, in response to a forecasted contraction in the Eastland economy, the central bank will ease monetary policy and the government will enact an expansionary fiscal policy. This policy mix has an impact on the shape of the yield curve. The impact of changes in monetary policy on the yield curve are fairly clear, because changes in the yield curve's slope---its flattening or steepening---are largely determined by the expected movement in short rates. This movement, in turn, is determined by the expected path of monetary policy and the state of the economy. With the central bank easing and the economy contracting, policy rates will be declining and will be expected to decline further as the central bank aims to counteract downward momentum in the economy. Bond yields also decline but by a lesser amount, so the yield curve steepens. The yield curve will typically continue to steepen during the contraction phase as the central bank continues to ease, reaching its steepest point just before the initial recovery phase. Fiscal policy may affect the shape of the yield curve through the relative supply of bonds at various maturities that the government issues to fund deficits. Unlike the impact of monetary policy, the impact of changes in the supply of securities on the yield curve is unclear. The evidence seems to suggest that sufficiently large purchases/sales at different maturities will have only a temporary impact on yields. As a result, the large government budget deficits forecasted by Hadpret are unlikely to have much of a lasting impact on the yield curve, especially given that private sector borrowing will be falling during the contraction, somewhat offsetting the increase in the supply of government securities.
+
+\hypertarget{question-16}{%
+\subsection{Question 16}\label{question-16}}
+
+\textbf{16.} Currently, Eastland's currency is fixed relative to the currency of the country of Northland, and Eastland maintains policies that allow unrestricted capital flows. Hadpret examines the relationship between interest rates and exchange rates. He considers three possible scenarios for the Eastland economy:
+
+Scenario 1 Shift in policy restricting capital flows
+
+Scenario 2 Shift in policy allowing the currency to float
+
+Scenario 3 Shift in investor belief toward a lack of full credibility that the exchange rate will be fixed forever
+
+\textbf{Discuss} how interest rate and exchange rate linkages between Eastland and Northland might change under \emph{each} scenario. Note: Consider \emph{each} scenario independently.
+
+\textbf{Solution 16}
+
+\textbf{16. Discuss} how interest rate and exchange rate linkages between Eastland and Northland might change under \emph{each} scenario. (Note: Consider \emph{each} scenario independently.)
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Scenario 1 & Eastland currently has a fixed exchange rate with unrestricted capital flows. It is unable to pursue an independent monetary policy, and interest rates will be equal to those in Northland. By restricting capital flows along with a fixed exchange rate, Eastland will be able to run an independent monetary policy with the central bank setting the policy rate. Thus, interest rates can be different in the two countries.\tabularnewline
+Scenario 2 & Eastland currently has a fixed exchange rate pegged to Northland with unrestricted capital flows. Eastland is unable to pursue an independent monetary policy with interest rates in Eastland equal to the interest rates prevailing in Northland (the country to which the currency is pegged). If Eastland allows the exchange rate to float, it will now be able to run an independent monetary policy with interest rates determined in its domestic market. The link between interest rates and exchange rates will now be largely expectational and will depend on the expected future path of the exchange rate. To equalize risk-adjusted returns across countries, interest rates must generally be higher (lower) in the country whose currency is expected to depreciate (appreciate). This dynamic often leads to a situation where the currency overshoots in one direction or the other.\tabularnewline
+Scenario 3 & Eastland and Northland (with currencies pegged to each other) will share the same yield curve if two conditions are met. First, unrestricted capital mobility must occur between them to ensure that risk-adjusted expected returns will be equalized. Second, the exchange rate between the currencies must be credibly fixed forever. Thus, as long as investors believe that there is no risk in the future of a possible currency appreciation or depreciation, Eastland and Northland will share the same yield curve. A shift in investors' belief in the credibility of the fixed exchange rate will likely cause risk and yield differentials to emerge. This situation will cause the (default-free) yield curve to differ between Eastland and Northland.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{learning-module-2-capital-market-expectations-part-2-forecasting-asset-class-returns}{%
+\section{02 \textbar{} Learning Module 2 --- Capital Market Expectations, Part 2: Forecasting Asset Class Returns}\label{learning-module-2-capital-market-expectations-part-2-forecasting-asset-class-returns}}
+
+Source PDF pp. 12--27 • 30 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-2-1}{%
+\subsubsection{The following information relates to questions 1-2}\label{the-following-information-relates-to-questions-1-2-1}}
+
+An investor is considering adding three new securities to her internationally focused fixed income portfolio. She considers the following non-callable securities:
+
+■ 1-year government bond
+
+■ 10-year government bond
+
+■ 10-year BBB rated corporate bond
+
+She plans to invest equally in all three securities being analyzed or will invest in none of them at this time. She will only make the added investment provided that the expected spread/premium of the equally weighted investment is at least 1.5 percent (150bp) over the 1-year government bond. She has gathered the following information:
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Risk free interest rate (1-year, incorporating 0.6\% inflation expectation) & 1.0\%\tabularnewline
+Term premium (10-year vs. 1-year government bond) & 1\%\tabularnewline
+10-year BBB credit premium (over 10-year government bond) & 75bp\tabularnewline
+Estimated liquidity premium on 10-year corporate bonds & 55bp\tabularnewline
+\bottomrule
+\end{longtable}
+
+Using only the information given, address the following problems using the risk premium approach:
+
+\hypertarget{question-1-1}{%
+\subsection{Question 1}\label{question-1-1}}
+
+\textbf{1.} Calculate the expected return that an equal-weighted investment in the three securities could provide.
+
+\textbf{Solution 1}
+
+1.
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Risk free} \textbf{interest} \textbf{rate (nominal)} \textbf{(\%)} & \textbf{+} & \textbf{Premiums} \textbf{(\%)} & \textbf{=} & \textbf{Expected} \textbf{annual} \textbf{fixed-income} \textbf{return} \textbf{(\%)}\tabularnewline
+1-year government bond & 1 & + & 0 & = & 1\tabularnewline
+10-year government bond & 1 & + & 1 & = & 2\tabularnewline
+10-year corporate bond & 1 & + & 1 + 0.75 + 0.55 & = & 3.3\tabularnewline
+\bottomrule
+\end{longtable}
+
+Estimate of the expected return of an equal-weighted investment in the three securities: (1\% + 2\% + 3.3\%)/3 = 2.1\%.
+
+\hypertarget{question-2-1}{%
+\subsection{Question 2}\label{question-2-1}}
+
+\textbf{2.} Calculate the expected total risk premium of the three securities and determine the investor's probable course of action.
+
+\textbf{Solution 2}
+
+2. The average spread (over 1-year government bond) at issue is {[}0 + 1 + (1 + 0.75 + 0.55){]} = 3.3\%/3 = 1.1\%. As the 1.1\% is less than 1.5\%, the investor will not make the investment.
+
+\hypertarget{the-following-information-relates-to-questions-3-10}{%
+\subsubsection{The following information relates to questions 3-10}\label{the-following-information-relates-to-questions-3-10}}
+
+Richard Martin is chief investment officer for the Trunch Foundation (the foundation), which has a large, globally diversified investment portfolio. Martin meets with the foundation's fixed-income and real estate portfolio managers to review expected return forecasts and potential investments, as well as to consider short-term modifications to asset weights within the total fund strategic asset allocation. Martin asks the real estate portfolio manager to discuss the performance characteristics of real estate. The real estate portfolio manager makes the following statements:
+
+Statement 1 Adding traded REIT securities to an equity portfolio should substantially improve the portfolio's diversification over the next year.
+
+Statement 2 Traded REIT securities are more highly correlated with direct real estate and less highly correlated with equities over multiyear horizons.
+
+Martin looks over the long-run valuation metrics the manager is using for commercial real estate, shown in Exhibit 1.
+
+\textbf{Exhibit 1: Commercial Real Estate Valuation Metrics}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Cap Rate} & \textbf{GDP Growth Rate}\tabularnewline
+4.70\% & 4.60\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+The real estate team uses an in-house model for private real estate to estimate the true volatility of returns over time. The model assumes that the current observed return equals the weighted average of the current true return and the previous observed return. Because the true return is not observable, the model assumes a relationship between true returns and observable REIT index returns; therefore, it uses REIT index returns as proxies for both the unobservable current true return and the previous observed return. Martin asks the fixed-income portfolio manager to review the foundation's bond portfolios. The existing aggregate bond portfolio is broadly diversified in domestic and international developed markets. The first segment of the portfolio to be reviewed is the domestic sovereign portfolio. The bond manager notes that there is a market consensus that the domestic yield curve will likely experience a single 20 bp increase in the near term as a result of monetary tightening and then remain relatively flat and stable for the next three years. Martin then reviews duration and yield measures for the short-term domestic sovereign bond portfolio in Exhibit 2.
+
+\textbf{Exhibit 2: Short-Term Domestic Sovereign Bond Portfolio}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Macaulay Duration} & \textbf{Modified Duration} & \textbf{Yield to Maturity}\tabularnewline
+3.00 & 2.94 & 2.00\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+The discussion turns to the international developed fixed-income market. The foundation invested in bonds issued by Country XYZ, a foreign developed country. XYZ's sovereign yield curve is currently upward sloping, and the yield spread between 2-year and 10-year XYZ bonds is 100 bps. The fixed-income portfolio manager tells Martin that he is interested in a domestic market corporate bond issued by Zeus Manufacturing Corporation (ZMC). ZMC has just been downgraded two steps by a major credit rating agency. In addition to expected monetary actions that will raise short-term rates, the yield spread between three-year sovereign bonds and the next highest-quality government agency bond widened by 10 bps. Although the foundation's fixed-income portfolios have focused primarily on developed markets, the portfolio manager presents data in Exhibit 3 on two emerging markets for Martin to consider. Both economies increased exports of their mineral resources over the last decade.
+
+\textbf{Exhibit 3: Emerging Market Data}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Factor} & \textbf{Emerging Republic A} & \textbf{Emerging Republic B}\tabularnewline
+Fiscal deficit/GDP & 6.50\% & 8.20\%\tabularnewline
+Debt/GDP & 90.10\% & 104.20\%\tabularnewline
+Current account deficit & 5.20\% of GDP & 7.10\% of GDP\tabularnewline
+Foreign exchange reserves & 90.30\% of short-term debt & 70.10\% of short-term debt\tabularnewline
+\bottomrule
+\end{longtable}
+
+The fixed-income portfolio manager also presents information on a new investment opportunity in an international developed market. The team is considering the bonds of Xdelp, a large energy exploration and production company. Both the domestic and international markets are experiencing synchronized growth in GDP midway between the trough and the peak of the business cycle. The foreign country's government has displayed a disciplined approach to maintaining stable monetary and fiscal policies and has experienced a rising current account surplus and an appreciating currency. It is expected that with the improvements in free cash flow and earnings, the credit rating of the Xdelp bonds will be upgraded. Martin refers to the foundation's asset allocation policy in Exhibit 4 before making any changes to either the fixed-income or real estate portfolios.
+
+\textbf{Exhibit 4: Trunch Foundation Strategic Asset Allocation---Select Data}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Minimum} \textbf{Weight} & \textbf{Maximum} \textbf{Weight} & \textbf{Actual Weight}\tabularnewline
+Fixed income---Domestic & 40.00\% & 80.00\% & 43.22\%\tabularnewline
+Fixed income---International & 5.00\% & 10.00\% & 6.17\%\tabularnewline
+Fixed income---Emerging markets & 0.00\% & 2.00\% & 0.00\%\tabularnewline
+Alternatives---Real estate & 2.00\% & 6.00\% & 3.34\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-3-1}{%
+\subsection{Question 3}\label{question-3-1}}
+
+\textbf{3.} Which of the real estate portfolio manager's statements is correct?
+
+\textbf{A.} Only Statement 1
+
+\textbf{B.} Only Statement 2
+
+\textbf{C.} Both Statement 1 and Statement 2
+
+\textbf{Solution 3}
+
+3. B is correct. Statement 2 is correct because traded REIT securities are more highly correlated with direct real estate and less highly correlated with equities over multi-year horizons. Thus, although REITs tend to act like stocks in the short run, they act like real estate in the longer run. A and C are incorrect because Statement 1 is not correct. Traded REIT securities have relatively high correlations with equity securities over short time horizons, such as one year. The higher correlations suggest that traded REIT securities will not act as a good diversifier for an equity portfolio over a one-year period.
+
+\hypertarget{question-4-1}{%
+\subsection{Question 4}\label{question-4-1}}
+
+\textbf{4.} Based only on Exhibit 1, the long-run expected return for commercial real estate:
+
+\textbf{A.} is approximately double the cap rate.
+
+\textbf{B.} incorporates a cap rate greater than the discount rate.
+
+\textbf{C.} needs to include the cap rate's anticipated rate of change.
+
+\textbf{Solution 4}
+
+4. A is correct. An estimate of the long-run expected or required return for commercial real estate equals the sum of the capitalization rate (cap rate) plus the growth rate (constant) of net operating income (NOI). An approximation of the steady-state NOI growth rate for commercial real estate is equal to the growth rate in GDP. Thus, from Equation 7 and the information provided in Exhibit 1, E(\emph{R\textsubscript{re}}) = Cap rate + NOI growth rate = 4.70\% + 4.60\% = 9.30\%, which is approximately double the cap rate. B is incorrect because the discount rate (expected or required return) equals the sum of the cap rate and the NOI growth rate. Based on the information in Exhibit 1, the 4.70\% cap rate is less than (not greater than) the 9.30\% discount rate. C is incorrect because the discount rate over finite horizons (not long-run horizons) needs to include the anticipated rate of change in the cap rate. For long-run expected return calculations, the anticipated rate of change in the cap rate is not included.
+
+\hypertarget{question-5-1}{%
+\subsection{Question 5}\label{question-5-1}}
+
+\textbf{5.} Based on the private real estate model developed to estimate return volatility, the true variance is \emph{most likely}:
+
+\textbf{A.} lower than the variance of the observed data.
+
+\textbf{B.} approximately equal to the variance of the observed data.
+
+\textbf{C.} greater than the variance of the observed data.
+
+\textbf{Solution 5}
+
+5. C is correct. The in-house model assumes that the current observed return equals the weighted average of the current true return and the previous observed return. The model uses REIT index returns as proxies for the returns in the model. The smoothed nature of most published (observed) real estate returns is a major contributor to the appearance of low correlation with financial assets. This smoothing dampens the volatility of the observed data and distorts correlations with other assets. Thus, the raw observable data tend to understate the risk and
+
+overstate the diversification benefits of these asset classes. It is generally accepted that the true variance of real estate returns is greater than the variance of the observed data.
+
+\hypertarget{question-6-1}{%
+\subsection{Question 6}\label{question-6-1}}
+
+\textbf{6.} Based on Exhibit 2 and the anticipated effects of the monetary policy change, the expected annual return over a three-year investment horizon will \emph{most likely} be:
+
+\textbf{A.} lower than 2.00\%.
+
+\textbf{B.} approximately equal to 2.00\%.
+
+\textbf{C.} greater than 2.00\%.
+
+\textbf{Solution 6}
+
+6. B is correct. If the investment horizon equals the (Macaulay) duration of the portfolio, the capital loss created by the increase in yields and the reinvestment effects (gains) will roughly offset, leaving the realized return approximately equal to the original yield to maturity. This relationship is exact if (a) the yield curve is flat and (b) the change in rates occurs immediately in a single step. In practice, the relationship is only an approximation. In the case of the domestic sovereign yield curve, the 20 bp increase in rates will likely be offset by the higher reinvestment rate, creating an annual return approximately equal to 2.00\%.
+
+\hypertarget{question-7-1}{%
+\subsection{Question 7}\label{question-7-1}}
+
+\textbf{7.} Based on the building block approach to fixed-income returns, the dominant source of the yield spread for Country XYZ is \emph{most likely} the:
+
+\textbf{A.} term premium.
+
+\textbf{B.} credit premium.
+
+\textbf{C.} liquidity premium.
+
+\textbf{Solution 7}
+
+7. A is correct. From the building block approach to fixed-income returns, the required return for fixed-income asset classes has four components: the one-period default-free rate, the term premium, the credit premium, and the liquidity premium. Since sovereign bonds are considered the highest-quality bonds, they likely do not have a significant credit premium nor are they likely to have a significant premium for illiquidity. The slope of the yield curve is useful information on which to base forecasts of the term premium. Therefore, the dominant source of the yield spread is most likely the term premium for XYZ's sovereign bond.
+
+\hypertarget{question-8-1}{%
+\subsection{Question 8}\label{question-8-1}}
+
+\textbf{8.} Using the building block approach, the required rate of return for the ZMC bond will \emph{most likely}:
+
+\textbf{A.} increase based on the change in the credit premium.
+
+\textbf{B.} decrease based on the change in the default-free rate.
+
+\textbf{C.} decrease based on the change in the liquidity premium.
+
+\textbf{Solution 8}
+
+8. A is correct. The credit premium is the additional expected return demanded for bearing the risk of default losses. A credit downgrade two steps lower will increase the credit premium and the required rate of return. The change in the default-free rate associated with the monetary tightening will increase (not decrease) the required rate of return. The widening of the spread between the sovereign bond and the next highest-quality government agency security indicates an increase in the liquidity premium, which will increase (not decrease) the required rate of return. B is incorrect because the required rate of return would increase (not decrease) based on the change in the default-free rate associated with the monetary tightening. C is incorrect because the rate of return would increase (not decrease) based on a change in the liquidity premium. The liquidity premium can be estimated from the yield spread between the highest-quality issuer (typically a sovereign bond) and the next highest-quality large issuer of similar bonds (often a government agency). A widening yield spread indicates an increase in the liquidity premium and required rate of return.
+
+\hypertarget{question-9-1}{%
+\subsection{Question 9}\label{question-9-1}}
+
+\textbf{9.} Based only on Exhibit 3, the foundation would \emph{most likely} consider buying bonds issued by:
+
+\textbf{A.} only Emerging Republic A.
+
+\textbf{B.} only Emerging Republic B.
+
+\textbf{C.} neither Emerging Republic A nor Emerging Republic B.
+
+\textbf{Solution 9}
+
+9. C is correct. Emerging market debt requires an analysis of economic and political/legal risks. Based on the macroeconomic factors, the risk of a bond investment in either Republic A or Republic B appears to be high. Thresholds such as the risk guidelines listed in the table below can be used to assess the attractiveness of the two emerging market (EM) opportunities in Republic A and Republic B. Most notably, both republics raise concern based solely on their fiscal deficit-to-GDP ratios greater than 4.00\% (Republic A's is 6.50\% and Republic B's is 8.20\%).
+
+\textbf{Emerging Market Analysis}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Country Political/Economic Risk} & \textbf{Emerging Market} \textbf{Risk Guidelines} & \textbf{Emerging Republic A} & \textbf{Emerging Republic B}\tabularnewline
+Fiscal deficit/GDP & 4.00\% & Negative & Negative\tabularnewline
+Debt/GDP & 70.00\% & Negative & Negative\tabularnewline
+Current account deficit & 4.00\% of GDP & Negative & Negative\tabularnewline
+Foreign exchange reserves & 100.00\% of short-term debt & Negative & Negative\tabularnewline
+\bottomrule
+\end{longtable}
+
+Analysis of the economic and political risks associated with the two EM opportunities is suggestive of the need for further scrutiny; therefore, the foundation should not invest in Emerging Republic A or Emerging Republic B based only on the information provided.
+
+\hypertarget{question-10-1}{%
+\subsection{Question 10}\label{question-10-1}}
+
+\textbf{10.} Based only on Exhibits 3 and 4 and the information provided by the portfolio managers, the action \emph{most likely} to enhance returns is to:
+
+\textbf{A.} decrease existing investments in real estate by 2.00\%.
+
+\textbf{B.} initiate a commitment to emerging market debt of 1.00\%.
+
+\textbf{C.} increase the investments in international market bonds by 1.00\%.
+
+\textbf{Solution 10}
+
+10. C is correct. An investment in the bonds of the international energy exploration and production company (Xdelp) looks attractive. The international market benefits from positive macroeconomic fundamentals: point in the business cycle, monetary and fiscal discipline, rising current account surplus, and an appreciating currency. The anticipated credit rating improvement will add to the potential for this to become a profitable investment and enhance returns. An increase in the investments within the international fixed-income segment by 1.00\% (existing weight is 6.17\%) would take advantage of this opportunity and remain in compliance with the foundation's 5.00\%--10.00\% strategic asset allocation limits. A is incorrect because a decrease in the existing weight of real estate by 2.00\% would put the portfolio weight below the minimum threshold of 2.00\% (i.e., 3.34\% ̶ 2.00\% = 1.34\%) of the foundation's strategic asset allocation. B is incorrect because the information presented in Exhibit 3 would lead the chief investment officer to avoid the two opportunities in emerging market debt (Emerging Republic A and Emerging Republic B) and not initiate a commitment to emerging market debt of 1.00\% (i.e., increase the existing weight above 0.00\%).
+
+\hypertarget{question-11-1}{%
+\subsection{Question 11}\label{question-11-1}}
+
+\textbf{11.} Jo Akumba's portfolio is invested in a range of developed markets fixed income securities. She asks her adviser about the possibility of diversifying her investments to include emerging and frontier markets government and corporate fixed income securities. Her adviser makes the following comment regarding risk: ``All emerging and frontier market fixed income securities pose economic, political and legal risk. Economic risks arise from the fact that emerging market countries have poor fiscal discipline, rely on foreign borrowing, have less diverse tax base and significant dependence on specific industries. They are susceptible to capital flight. Their ability to pay is limited. In addition, weak property rights, weak enforcement of contract laws and political instability pose hazard for emerging markets debt investors.'' Discuss the statement made.
+
+\textbf{Solution 11}
+
+11. The statement correctly identifies economic, political and legal risk. The adviser has correctly identified some of the characteristics typically associated with emerging and frontier markets that may affect their governments' and corporate borrowers' ability and willingness to pay bondholders. However, the assertion that all emerging and frontier market fixed income securities pose such risk is incorrect, as many countries classified as ``emerging'' are considered to be healthy and prosperous economies.
+
+\hypertarget{the-following-information-relates-to-questions-12-14}{%
+\subsubsection{The following information relates to questions 12-14}\label{the-following-information-relates-to-questions-12-14}}
+
+An Australian investor currently holds a A\$240 million equity portfolio. He is considering rebalancing the portfolio based on an assessment of the risk and return prospects facing the Australian economy. Information relating to the Australian investment markets and the economy has been collected in the following table:
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{10-Year Historical} & \textbf{Current} & \textbf{Capital Market Expectations}\tabularnewline
+Average government bond yield: 2.8\% & 10-year government bond yield: 2.3\% &\tabularnewline
+Average annual equity return: 4.6\% & Year-over-year equity return: −9.4\% &\tabularnewline
+Average annual inflation rate: 2.3\% & Year-over-year inflation rate: 2.1\% & Expected annual inflation: 2.3\%\tabularnewline
+Equity market P/E (beginning of period): 15× & Current equity market P/E: 14.5× & Expected equity market P/E: 14.0×\tabularnewline
+Average annual dividend income return: 2.6\% & & Expected annual income return: 2.4\%\tabularnewline
+Average annual real earnings growth: 6.0\% & & Expected annual real earnings growth: 5.0\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Using the information in the table, address the following problems:
+
+\hypertarget{question-12-1}{%
+\subsection{Question 12}\label{question-12-1}}
+
+\textbf{12.} Calculate the historical Australian equity risk premium using the ``equity-vs-bonds'' premium method.
+
+\textbf{Solution 12}
+
+12. The historical equity risk premium is 1.8\%, calculated as follows:
+
+Historical equity returns − Historical 10-year government bond yield
+
+= Historical equity risk premium
+
+4.6\% − 2.8\% = 1.8\%
+
+\hypertarget{question-13-1}{%
+\subsection{Question 13}\label{question-13-1}}
+
+\textbf{13.} Calculate the expected annual equity return using the Grinold--Kroner model (assume no change in the number of shares outstanding).
+
+\textbf{Solution 13}
+
+13. The Grinold--Kroner model states that the expected return on equity is the sum of the expected income return (2.4\%), the expected nominal earnings growth return (7.3\% = 2.3\% from inflation + 5.0\% from real earnings growth) and the expected repricing return (−3.45\%). The expected change in market valuation of −3.45\% is calculated as the percentage change in the P/E level from the current 14.5× to the expected level of 14.0×: (14 − 14.5)/14.5 = −3.45\%. Thus, the expected return is 2.4\% + 7.3\% − 3.45\% = 6.25\%.
+
+\hypertarget{question-14-1}{%
+\subsection{Question 14}\label{question-14-1}}
+
+\textbf{14.} Using your answer to Part B, calculate the expected annual equity risk premium.
+
+\textbf{Solution 14}
+
+14. Using the results from Part B, the expected equity return is 6.25 percent.
+
+Expected equity return − Current 10-year government bond yield
+
+= Expected equity risk premium
+
+6.25\% − 2.3\% = 3.95\%.
+
+\hypertarget{the-following-information-relates-to-questions-15-16}{%
+\subsubsection{The following information relates to questions 15-16}\label{the-following-information-relates-to-questions-15-16}}
+
+An analyst is reviewing various asset alternatives and is presented with the following information relating to the broad equity market of Switzerland and various industries within the Swiss market that are of particular investment interest.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Expected risk premium for overall global investable market (GIM) portfolio & 3.5\%\tabularnewline
+Expected standard deviation for the GIM portfolio & 8.5\%\tabularnewline
+Expected standard deviation for Swiss Healthcare Industry equity investments & 12.0\%\tabularnewline
+Expected standard deviation for Swiss Watch Industry equity investments & 6.0\%\tabularnewline
+Expected standard deviation for Swiss Consumer Products Industry equity investments & 7.5\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Assume that the Swiss market is perfectly integrated with the world markets. Swiss Healthcare has a correlation of 0.7 with the GIM portfolio.
+
+Swiss Watch has a correlation of 0.8 with the GIM portfolio. Swiss Consumer Products has a correlation of 0.8 with the GIM portfolio.
+
+\hypertarget{question-15-1}{%
+\subsection{Question 15}\label{question-15-1}}
+
+\textbf{15.} Basing your answers only upon the data presented in the table above and using the international capital asset pricing model---in particular, the Singer--Terhaar approach---estimate the expected risk premium for the following:
+
+i. Swiss Health Care Industry
+
+ii. Swiss Watch Industry
+
+iii. Swiss Consumer Products Industry
+
+\textbf{Solution 15}
+
+15. Using
+\[
+\mathrm{RP}_i^G=\rho_{i,\mathrm{GM}}\sigma_i
+\left(\frac{\mathrm{RP}_{\mathrm{GM}}}{\sigma_{\mathrm{GM}}}\right),
+\]
+we can solve for each expected industry risk premium. The term in brackets is the Sharpe ratio for the GIM, computed as 3.5/8.5 = 0.412.
+
+\emph{i.} \emph{RP}\textsubscript{Healthcare} = (12)(0.7)(0.412) = 3.46\%
+
+\emph{ii.} \emph{RP}\textsubscript{Watch} = (6)(0.8)(0.412) = 1.98\%
+
+\emph{iii.} \emph{RP}\textsubscript{Consumer Products} = (7.5)(0.8)(0.412) = 2.47\%
+
+\hypertarget{question-16-1}{%
+\subsection{Question 16}\label{question-16-1}}
+
+\textbf{16.} Judge which industry is most attractive from a valuation perspective.
+
+\textbf{Solution 16}
+
+16. Based on the above analysis, the Swiss Healthcare Industry would have the highest expected return. However, that expected return reflects compensation for systematic risk. Based on the data provided we cannot conclude which industry is most attractive from a valuation standpoint.
+
+\hypertarget{question-17}{%
+\subsection{Question 17}\label{question-17}}
+
+\textbf{17.} Identify risks faced by investors in emerging market equities over and above those that are faced by fixed income investors in such markets.
+
+\textbf{Solution 17}
+
+17. In addition to the economic, political and legal risks faced by fixed income investors, equity investors in emerging markets face corporate governance risks. Their ownership claims may be expropriated by corporate insiders, dominant shareholders or the government. Interested parties may misuse the companies' assets. Weak disclosure and accounting standards may result in limited transparency that favors insiders. Weak checks and balances on governmental actions may bring about regulatory uncertainty, seizure of property or nationalization.
+
+\hypertarget{the-following-information-relates-to-questions-18-25}{%
+\subsubsection{The following information relates to questions 18-25}\label{the-following-information-relates-to-questions-18-25}}
+
+Judith Bader is a senior analyst for a company that specializes in managing international developed and emerging markets equities. Next week, Bader must present proposed changes to client portfolios to the Investment Committee, and she is preparing a presentation to support the views underlying her recommendations. Bader begins by analyzing portfolio risk. She decides to forecast a variance-- covariance matrix (VCV) for 20 asset classes, using 10 years of monthly returns and incorporating both the sample statistics and the factor-model methods. To mitigate the impact of estimation error, Bader is considering combining the results of the two methods in an alternative target VCV matrix, using shrinkage estimation. Bader asks her research assistant to comment on the two approaches and the benefits of applying shrinkage estimation. The assistant makes the following statements:
+
+Statement 1 Shrinkage estimation of VCV matrices will decrease the efficiency of the estimates versus the sample VCV matrix.
+
+Statement 2 Your proposed approach for estimating the VCV matrix will not be reliable because a sample VCV matrix is biased and inconsistent.
+
+Statement 3 A factor-based VCV matrix approach may result in some portfolios that erroneously appear to be riskless if any asset returns can be completely determined by the common factors or some of the factors are redundant.
+
+Bader then uses the Singer--Terhaar model and the final shrinkage-estimated VCV matrix to determine the equilibrium expected equity returns for all international asset classes by country. Three of the markets under consideration are located in Country A (developed market), Country B (emerging market), and Country C (emerging market). Bader projects that in relation to the global market, the equity market in Country A will remain highly integrated, the equity market in Country B will become more segmented, and the equity market in
+
+Country C will become more fully integrated. Next, Bader applies the Grinold--Kroner model to estimate the expected equity returns for the various markets under consideration. For Country A, Bader assumes a very long-term corporate earnings growth rate of 4\% per year (equal to the expected nominal GDP growth rate), a 2\% rate of net share repurchases for Country A's equities, and an expansion rate for P/E multiples of 0.5\% per year. In reviewing Countries B and C, Bader's research assistant comments that emerging markets are especially risky owing to issues related to politics, competition, and accounting standards. As an example, Bader and her assistant discuss the risk implications of the following information related to Country B:
+
+■ Experiencing declining per capita income
+
+■ Expected to continue its persistent current account deficit below 2\% of GDP
+
+■ Transitioning to International Financial Reporting Standards, with full con- vergence scheduled to be completed within two years
+
+Bader shifts her focus to currency expectations relative to clients' base currency and summarizes her assumptions in Exhibit 1.
+
+\textbf{Exhibit 1: Baseline Assumptions for Currency Forecasts}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Country A} & \textbf{Country B} & \textbf{Country C}\tabularnewline
+Historical current account & Persistent current account deficit of 5\% of GDP & Persistent current account deficit of 2\% of GDP & Persistent current account surplus of 2\% of GDP\tabularnewline
+Expectation for secular trend in current account & Rising current account deficit & Narrowing current account deficit & Rising current account surplus\tabularnewline
+Long-term inflation expectation relative to global inflation & Expected to rise & Expected to keep pace & Expected to fall\tabularnewline
+Capital flows & Steady inflows & Hot money flowing out & Hot money flowing in\tabularnewline
+\bottomrule
+\end{longtable}
+
+During a conversation about Exhibit 1, Bader and her research assistant discuss the composition of each country's currency portfolio and the potential for triggering a crisis. Bader notes that some flows and holdings are more or less supportive of the currency, stating that investments in private equity make up the majority of Country A's currency portfolio, investments in public equity make up the majority of Country B's currency portfolio, and investments in public debt make up the majority of Country C's currency portfolio.
+
+\hypertarget{question-18}{%
+\subsection{Question 18}\label{question-18}}
+
+\textbf{18.} Which of the following statements made by Bader's research assistant is correct?
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 18}
+
+18. C is correct. Statement 3 is correct. As long as none of the factors used in a factor-based VCV model are redundant and none of the asset returns are completely determined by the common factors, there will not be any portfolios that erroneously appear to be riskless. Therefore, a factor-based VCV matrix approach may result in some portfolios that erroneously appear to be riskless if any asset returns can be completely determined by the common factors or some of the factors are redundant. A is incorrect because shrinkage estimation of VCV matrices will increase the efficiency of the estimates versus the sample VCV matrix, because its mean squared error (MSE) will in general be smaller than the MSE of the (unbiased) sample VCV matrix. Efficiency in this context means a smaller MSE. B is incorrect because, although the proposed approach is not reliable, the reason is not that the sample VCV matrix is biased and inconsistent; on the contrary, it is unbiased and consistent. Rather, the estimate of the VCV matrix is not reliable because the number of observations is not at least 10 times the number of assets (i.e., with 10 years of monthly return data, there are only 120 observations, but the rule of thumb suggests there should be at least 200 observations for 20 asset classes).
+
+\hypertarget{question-19}{%
+\subsection{Question 19}\label{question-19}}
+
+\textbf{19.} Based on expectations for changes in integration with the global market, all else being equal, the Singer--Terhaar model implies that Bader should shift capital from Country A to:
+
+\textbf{A.} only Country B.
+
+\textbf{B.} only Country C.
+
+\textbf{C.} both Countries B and C.
+
+\textbf{Solution 19}
+
+19. B is correct. Bader expects the equity market in Country C (an emerging market) to become more fully integrated with the global market while Country A (a developed market) remains highly integrated. All else being equal, the Singer-- Terhaar model implies that when a market becomes more globally integrated (segmented), its required return should decline (rise). As prices adjust to a lower (higher) required return, the market should deliver an even higher (lower) return than was previously expected or required by the market. Therefore, the allocation to markets that are moving toward integration should be increased. If a market
+
+is moving toward integration, its increased allocation will come at the expense of markets that are already highly integrated. This will typically entail a shift from developed markets to emerging markets.
+
+\hypertarget{question-20}{%
+\subsection{Question 20}\label{question-20}}
+
+\textbf{20.} Using the Grinold--Kroner model, which of the following assumptions for forecasting Country A's expected equity returns is plausible for the very long run?
+
+\textbf{A.} Rate of net share repurchases
+
+\textbf{B.} Corporate earnings growth rate
+
+\textbf{C.} Expansion rate for P/E multiples
+
+\textbf{Solution 20}
+
+20. B is correct. Country A's long-term corporate earnings growth rate of 4\% per year is equal to the expected nominal GDP growth rate of 4\%, which is an economically plausible long-run assumption. The only very long-run assumptions that are consistent with economically plausible relationships are \%Δ\emph{E} = Nominal GDP growth, \%Δ\emph{S} = 0, and \%ΔP/E = 0, where \%Δ\emph{E} is the expected nominal earnings growth rate, \%Δ\emph{S} is the expected percentage change in shares outstanding, and \%ΔP/E is the expected percentage change in the price-to-earnings ratio. A is incorrect because a 2\% rate of net share repurchases would eventually eliminate all shares, which is not an economically plausible very long-run assumption. The only very long-run assumptions that are consistent with economically plausible relationships are \%Δ\emph{E} = Nominal GDP growth, \%Δ\emph{S} = 0, and \%ΔP/E = 0, where \%Δ\emph{E} is the expected nominal earnings growth rate, \%ΔS is the expected percentage change in shares outstanding, and \%ΔP/E is the expected percentage change in the price-to-earnings ratio. C is incorrect because Country A's perpetually rising P/E would lead to an arbitrarily high price per currency unit of earnings per share. The only very long-run assumptions that are consistent with economically plausible relationships are \%Δ\emph{E} = Nominal GDP growth, \%Δ\emph{S} = 0, \%ΔP/E = 0, where \%Δ\emph{E} is the expected nominal earnings growth rate, \%Δ\emph{S} is the expected percentage change in shares outstanding, and \%ΔP/E is the expected percentage change in the price-to-earnings ratio.
+
+\hypertarget{question-21}{%
+\subsection{Question 21}\label{question-21}}
+
+\textbf{21.} Based only on the emerging markets discussion, developments in which of the following areas \emph{most likely} signal increasing risk for Country B's equity market?
+
+\textbf{A.} Politics
+
+\textbf{B.} Competitiveness
+
+\textbf{C.} Accounting standards
+
+\textbf{Solution 21}
+
+21. A is correct. Per capita income for Country B has been falling, which is a potential source of political stress. B is incorrect because the persistent current account deficit has been below 2\% of GDP. Persistent current account deficits greater than 4\% of GDP probably indicate a lack of competitiveness. C is incorrect because Country B has been transitioning to International Financial Reporting Standards, with full convergence expected within two years, which is a positive development for better accounting standards.
+
+\hypertarget{question-22}{%
+\subsection{Question 22}\label{question-22}}
+
+\textbf{22.} Based on Bader's expectations for current account secular trends as shown in Exhibit 1, Bader should reallocate capital, all else being equal, from:
+
+\textbf{A.} Country A to Country C.
+
+\textbf{B.} Country B to Country A.
+
+\textbf{C.} Country C to Country A.
+
+\textbf{Solution 22}
+
+22. A is correct. Bader should reallocate capital from Country A, which is expected to have a secularly rising current account deficit, to Country C, which is expected to have a secularly rising current account surplus. A rising current account deficit will tend to put upward pressure on real required returns and downward pressure on asset prices, whereas a rising current account surplus (or narrowing deficit) will put downward pressure on real required returns and upward pressure on asset prices. Analysts should consider reallocation of portfolio assets from countries with secularly rising current account deficits to those with secularly rising current account surpluses (or narrowing deficits).
+
+\hypertarget{question-23}{%
+\subsection{Question 23}\label{question-23}}
+
+\textbf{23.} Based on Bader's inflation expectations as shown in Exhibit 1, purchasing power parity implies that which of the following countries' currencies should depreciate, all else being equal?
+
+\textbf{A.} Country A
+
+\textbf{B.} Country B
+
+\textbf{C.} Country C
+
+\textbf{Solution 23}
+
+23. A is correct. Purchasing power parity implies that the value of Country A's currency will decline. Inflation for Country A is expected to rise relative to global inflation. Purchasing power parity implies that the expected percentage change in Country A's exchange rate should be equal to the difference in expected inflation rates. If Country A's inflation is rising relative to global inflation, then the currency will be expected to depreciate. B is incorrect because purchasing power parity implies that the value of Country B's currency will remain stable. Inflation for Country B is expected to keep pace with global inflation. Purchasing power parity implies that the expected percentage change in Country B's exchange rate should be equal to the difference in expected inflation rates. If Country B's inflation is keeping pace with global
+
+inflation, then the exchange rate will be expected to stay the same, corresponding to a stable value of Country B's currency. C is incorrect because purchasing power parity implies that the value of Country C's currency will rise. Inflation for Country C is expected to fall relative to global inflation. Purchasing power parity implies that the expected percentage change in Country C's exchange rate should be equal to the difference in expected inflation rates. If Country C's inflation is falling relative to global inflation, then the currency will be expected to appreciate.
+
+\hypertarget{question-24}{%
+\subsection{Question 24}\label{question-24}}
+
+\textbf{24.} Based on Exhibit 1, which country's central bank is \emph{most likely} to buy domestic bonds near term to sterilize the impact of money flows on domestic liquidity?
+
+\textbf{A.} Country A
+
+\textbf{B.} Country B
+
+\textbf{C.} Country C
+
+\textbf{Solution 24}
+
+24. B is correct. Hot money is flowing out of Country B; thus, Country B's central bank is the most likely to sell foreign currency (thereby draining domestic liquidity) to limit/avoid depreciation of the domestic currency and buy government securities (thereby providing liquidity) to sterilize the impact on bank reserves and interest rates. A is incorrect because Country A is not experiencing hot money flows and, therefore, would not need to sterilize the impact of money flows on domestic liquidity. C is incorrect because hot money is flowing into Country C; thus, Country C's central bank is most likely to sell government securities to limit the growth of bank reserves and/or maintain a target level of interest rates.
+
+\hypertarget{question-25}{%
+\subsection{Question 25}\label{question-25}}
+
+\textbf{25.} Based on the composition of each country's currency portfolio, which country is most vulnerable to a potential crisis?
+
+\textbf{A.} Country A
+
+\textbf{B.} Country B
+
+\textbf{C.} Country C
+
+\textbf{Solution 25}
+
+25. C is correct. Public debt makes up the majority of Country C's currency portfolio, which is the least supportive flow (or holding) to a currency. Public debt is less supportive because it has to be serviced and must be either repaid or refinanced, potentially triggering a crisis. Some types of flows and holdings are considered to be more or less supportive of the currency. Investments in private equity represent long-term capital committed to the market and are most supportive of the currency. Public equity would likely be considered the next most supportive of the currency. Debt investments are the least supportive of the currency.
+
+\hypertarget{question-26}{%
+\subsection{Question 26}\label{question-26}}
+
+\textbf{26.} Describe the main issues that arise when conducting historical analysis of real
+
+estate returns.
+
+\textbf{Solution 26}
+
+26. Properties trade infrequently so there is no data on simultaneous periodic transaction prices for a selection of properties. Analysis therefore relies on appraisals. Secondly, each property is different, it is said to be heterogenous. The returns calculated from appraisals represent weighted averages of unobservable returns. Published return series is too smooth and the sample volatility understates the true volatility of returns. It also distorts estimates of correlations.
+
+\hypertarget{question-27}{%
+\subsection{Question 27}\label{question-27}}
+
+\textbf{27.} An analyst at a real estate investment management firm seeks to establish expectations for rate of return for properties in the industrial sector over the next year. She has obtained the following information:
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Current industrial sector capitalization rate (``cap'' rate) & 5.7\%\tabularnewline
+Expected cap rate at the end of the period & 5.5\%\tabularnewline
+NOI growth rate (real) & 1\%\tabularnewline
+Inflation expectation & 1.5\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Estimate the expected return from the industrial sector properties based on the data provided.
+
+\textbf{Solution 27}
+
+27. The expected change in the cap rate from 5.7\% to 5.5\% represents a (5.5\% − 5.7\%)/5.7\% = 3.5\% decrease. Using the expression \emph{E}(\emph{R\textsubscript{re}}) = CapRate + NOI growth rate − \%ΔCapRate = 5.7\% + (1\% + 1.5\%) − (−3.5\%) = 11.7\%. Note: As the cap rate is expected to decrease, property values are expected to increase, hence the cap rate change contributes to the expected return.
+
+\hypertarget{question-28}{%
+\subsection{Question 28}\label{question-28}}
+
+\textbf{28.} A client has asked his adviser to explain the key considerations in forecasting exchange rates. The adviser's firm uses two broad complementary approaches when setting expectations for exchange rate movements, namely focus on trade in goods and services and, secondly, focus on capital flows. Identify the main considerations that the adviser should explain to the client under the two approaches.
+
+\textbf{Solution 28}
+
+28. Under the first approach analysts focus on flows of export and imports to establish what the net trade flows are and how large they are relative to the economy and other, potentially larger financing and investment flows. The approach also considers differences between domestic and foreign inflation rates that relate to the concept of purchasing power parity. Under PPP, the expected percentage change in the exchange rate should equal the difference between inflation rates. The approach also considers the sustainability of current account imbalances, reflecting the difference between national saving and investment. Under the second approach the analysis focuses on capital flows and the degree of capital mobility. It assumes that capital seeks the highest risk-adjusted return. The expected changes in the exchange rate will reflect the differences in the respective countries' assets' characteristics such as relative short-term interest
+
+rates, term, credit, equity and liquidity premiums. The approach also considers hot money flows and the fact that exchange rates provide an across the board mechanism for adjusting the relative sizes of each country's portfolio of assets.
+
+\hypertarget{question-29}{%
+\subsection{Question 29}\label{question-29}}
+
+\textbf{29.} Looking independently at each of the economic observations below, indicate the country where an analyst would expect to see a strengthening currency for each observation.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Country X} & \textbf{Country Y}\tabularnewline
+Expected inflation over next year & 2.0\% & 3.0\%\tabularnewline
+Short-term (1-month) government rate & Decrease & Increase\tabularnewline
+Expected (forward-looking) GDP growth over next year & 2.0\% & 3.3\%\tabularnewline
+New national laws have been passed that enable foreign direct investment in real estate/financial companies & Yes & No\tabularnewline
+Current account surplus (deficit) & 8\% & −1\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 29}
+
+29.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Country X} & \textbf{Country Y}\tabularnewline
+Expected inflation over next year & 2.0\% & 3.0\%\tabularnewline
+Short-term (1-month) government rate & Decrease & Increase\tabularnewline
+Expected (forward-looking) GDP growth over next year & 2.0\% & 3.3\%\tabularnewline
+New national laws have been passed that enable foreign direct investment in real estate/financial companies & Yes & No\tabularnewline
+Current account surplus (deficit) & 8\% & −1\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{Note:} The shaded cells represent the comparatively stronger measure, where an analyst could expect to see a strengthening currency based on the factor being independently reviewed.
+
+\hypertarget{question-30}{%
+\subsection{Question 30}\label{question-30}}
+
+\textbf{30.} Fap is a small country whose currency is the Fip. Three years ago, the exchange rate was considered to be reflecting purchasing power parity (PPP). Since then, the country's inflation has exceeded inflation in the other countries by about 5\% per annum. The Fip exchange rate, however, remained broadly unchanged. What would you have expected the Fip exchange rate to show if PPP prevailed? Are Fips over or undervalued, according to PPP?
+
+\textbf{Solution 30}
+
+30. According to PPP, to offset the effect of the higher inflation in Fap, the Fip should have depreciated against the other currencies by approximately the difference between Fap inflation and that in the other countries. According to PPP, Fip is overvalued.
+
+\hypertarget{learning-module-3-overview-of-asset-allocation}{%
+\section{03 \textbar{} Learning Module 3 --- Overview of Asset Allocation}\label{learning-module-3-overview-of-asset-allocation}}
+
+Source PDF pp. 28--32 • 8 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-8}{%
+\subsubsection{The following information relates to questions 1-8}\label{the-following-information-relates-to-questions-1-8}}
+
+Meg and Cramer Law, a married couple aged 42 and 44, respectively, are meeting with their new investment adviser, Daniel Raye. The Laws have worked their entire careers at Whorton Solutions (WS), a multinational technology company. The Laws have two teenage children who will soon begin college. Raye reviews the Laws' current financial position. The Laws have an investment portfolio consisting of \$800,000 in equities and \$450,000 in fixed-income instruments. Raye notes that 80\% of the equity portfolio consists of shares of WS. The Laws also own real estate valued at \$400,000, with \$225,000 in mortgage debt. Raye estimates the Laws' pre-retirement earnings from WS have a total present value of \$1,025,000. He estimates the Laws' future expected consumption expenditures have a total present value of \$750,000. The Laws express a very strong desire to fund their children's college education expenses, which have an estimated present value of \$275,000. The Laws also plan to fund an endowment at their alma mater in 20 years, which has an estimated present value of \$500,000. The Laws tell Raye they want a high probability of success funding the endowment. Raye uses this information to prepare an economic balance sheet for the Laws. In reviewing a financial plan written by the Laws' previous adviser, Raye notices the following asset class specifications.
+
+\textbf{Equity:} US equities
+
+\begin{longtable}[]{@{}*{1}{>{\raggedright\arraybackslash}p{0.88000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Debt:} Global investment-grade corporate bonds and real estate\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Derivatives:} Primarily large-capitalization foreign equities
+
+The previous adviser's report notes the asset class returns on equity and derivatives are highly correlated. The report also notes the asset class returns on debt have a low correlation with equity and derivative returns. Raye is concerned that the asset allocation approach followed by the Laws' previous financial adviser resulted in an overlap in risk factors among asset classes for the portfolio. Raye plans to address this by examining the portfolio's sensitivity to various risk factors, such as inflation, liquidity, and volatility, to determine the desired exposure to each factor. Raye concludes that a portfolio of 75\% global equities and 25\% bonds reflects an appropriate balance of expected return and risk for the Laws with respect to a 20-year time horizon for most moderately important goals. Raye recommends the Laws follow a goals-based approach to asset allocation and offers three possible portfolios for the Laws to consider. Selected data on the three portfolios are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Proposed Portfolio Allocations for the Law Family}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Cash} & \textbf{Fixed} \textbf{Income} & \textbf{Global Equities} & \textbf{Diversifying} \textbf{Strategies*}\tabularnewline
+Portfolio 1 & 35\% & 55\% & 10\% & 0\%\tabularnewline
+Portfolio 2 & 10\% & 15\% & 65\% & 10\%\tabularnewline
+Portfolio 3 & 10\% & 30\% & 40\% & 20\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{* Diversifying strategies consists of hedge funds}
+
+Raye uses a cost--benefit approach to rebalancing and recommends that global equities have a wider rebalancing range than the other asset classes.
+
+\hypertarget{question-1-2}{%
+\subsection{Question 1}\label{question-1-2}}
+
+\textbf{1.} Using the economic balance sheet approach, the Laws' economic net worth is \emph{closest} to:
+
+\textbf{A.} \$925,000.
+
+\textbf{B.} \$1,425,000.
+
+\textbf{C.} \$1,675,000.
+
+\textbf{Solution 1}
+
+1. A is correct. The Laws' economic net worth is closest to \$925,000. An economic balance sheet includes conventional financial assets and liabilities, as well as extended portfolio assets and liabilities that are relevant in making asset allocation decisions. The economic balance sheet for the Law family is shown in the following exhibit.
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Assets} & & & \textbf{Liabilities and Economic Net Worth} &\tabularnewline
+\emph{Financial Assets} & & & \emph{Financial Liabilities} &\tabularnewline
+Fixed income & 450,000 & & Mortgage debt & 225,000\tabularnewline
+Real estate & 400,000 & & &\tabularnewline
+Equity & 800,000 & & &\tabularnewline
+\emph{Extended Assets} & & & \emph{Extended Liabilities} &\tabularnewline
+Human capital & 1,025,000 & & Children's education & 275,000\tabularnewline
+& & & Endowment funding & 500,000\tabularnewline
+& & & Present value of consumption & 750,000\tabularnewline
+\emph{Total Economic Assets} & 2,675,000 & & \emph{Total Economic Liabilities} & 1,750,000\tabularnewline
+& & & \textbf{Economic Net Worth} & 925,000\tabularnewline
+\bottomrule
+\end{longtable}
+
+Economic net worth is equal to total economic assets minus total economic liabilities (\$2,675,000 -- \$1,750,000 = \$925,000).
+
+\hypertarget{question-2-2}{%
+\subsection{Question 2}\label{question-2-2}}
+
+\textbf{2.} Using an economic balance sheet, which of the Laws' current financial assets is \emph{most} concerning from an asset allocation perspective?
+
+\textbf{A.} Equities
+
+\textbf{B.} Real estate
+
+\textbf{C.} Fixed income
+
+\textbf{Solution 2}
+
+2. A is correct. The Laws' equity portfolio is heavily concentrated in WS stock (80\% of the equity portfolio), and both Laws work at WS. Should WS encounter difficult economic circumstances, the investment value of WS stock and the Laws' human capital are both likely to be adversely affected. Thus, their investment in WS should be reviewed and their equity portfolio diversified further.
+
+\hypertarget{question-3-2}{%
+\subsection{Question 3}\label{question-3-2}}
+
+\textbf{3.} Raye believes the previous adviser's specification for debt is incorrect given that, for purposes of asset allocation, asset classes should be:
+
+\textbf{A.} diversifying.
+
+\textbf{B.} mutually exclusive.
+
+\textbf{C.} relatively homogeneous.
+
+\textbf{Solution 3}
+
+3. C is correct. In order to effectively specify asset classes for the purpose of asset allocation, assets within an asset class should be relatively homogeneous and have similar attributes. The previous adviser's specification of the debt asset class includes global investment-grade corporate bonds and real estate. This definition results in a non-homogeneous asset class.
+
+\hypertarget{question-4-2}{%
+\subsection{Question 4}\label{question-4-2}}
+
+\textbf{4.} Raye believes the previous adviser's asset class specifications for equity and derivatives are inappropriate given that, for purposes of asset allocation, asset classes should be:
+
+\textbf{A.} diversifying.
+
+\textbf{B.} mutually exclusive.
+
+\textbf{C.} relatively homogeneous.
+
+\textbf{Solution 4}
+
+4. A is correct. For risk control purposes, an asset class should be diversifying and should not have extremely high expected correlations with other classes. Because the returns to the equity and the derivatives asset classes are noted as being highly correlated, inclusion of both asset classes will result in duplication of risk exposures. Including both asset classes is not diversifying to the asset allocation.
+
+\hypertarget{question-5-2}{%
+\subsection{Question 5}\label{question-5-2}}
+
+\textbf{5.} To address his concern regarding the previous adviser's asset allocation approach, Raye should assess the Laws' portfolio using:
+
+\textbf{A.} a homogeneous and mutually exclusive asset class--based risk analysis.
+
+\textbf{B.} a multifactor risk model to control systematic risk factors in asset allocation.
+
+\textbf{C.} an asset class--based asset allocation approach to construct a diversified portfolio.
+
+\textbf{Solution 5}
+
+5. B is correct. Raye believes the Laws' previous financial adviser followed an asset allocation approach that resulted in an overlap in risk factors among asset classes. A multifactor risk model approach can be used to address potential risk factor overlaps. Risk factor approaches to asset allocation focus on assigning investments to the investor's desired exposures to specified risk factors. These methods are premised on the observation that asset classes often exhibit some overlaps in
+
+sources of risk.
+
+\hypertarget{question-6-2}{%
+\subsection{Question 6}\label{question-6-2}}
+
+\textbf{6.} Based on Exhibit 1, which portfolio \emph{best} meets the Laws' education goal for their children?
+
+\textbf{A.} Portfolio 1
+
+\textbf{B.} Portfolio 2
+
+\textbf{C.} Portfolio 3
+
+\textbf{Solution 6}
+
+6. A is correct. Portfolio 1 best meets the Laws' education goal for their children. The estimated present value of the Laws' expected education expense is \$275,000. Given that the children will be starting college soon, and the Laws have a very strong desire to achieve this goal, Portfolio 1, which stresses liquidity and stability, is most appropriate to meet the Laws' short-term education goal.
+
+\hypertarget{question-7-2}{%
+\subsection{Question 7}\label{question-7-2}}
+
+\textbf{7.} Based on Exhibit 1, which portfolio \emph{best} meets the Laws' goal to fund an endowment for their alma mater?
+
+\textbf{A.} Portfolio 1
+
+\textbf{B.} Portfolio 2
+
+\textbf{C.} Portfolio 3
+
+\textbf{Solution 7}
+
+7. B is correct. Portfolio 2 best meets the Laws' goal to fund an endowment for their alma mater in 20 years. In present value terms, the gift is valued at \$500,000, with the Laws desiring a high probability of achieving this goal. Although slightly more conservative than the 75/25 global equity/bond mix, Portfolio 2 has a greater growth emphasis compared with Portfolios 1 and 3. Therefore, Portfolio 2 is best for funding the endowment at their alma mater given the goal's long-term horizon and the Laws' desire for a high probability of achieving it.
+
+\hypertarget{question-8-2}{%
+\subsection{Question 8}\label{question-8-2}}
+
+\textbf{8.} Raye's approach to rebalancing global equities is consistent with:
+
+\textbf{A.} the Laws' being risk averse.
+
+\textbf{B.} global equities' having higher transaction costs than other asset classes.
+
+\textbf{C.} global equities' having lower correlations with other asset classes.
+
+\textbf{Solution 8}
+
+8. B is correct. Using the cost--benefit approach, higher transaction costs for an asset class imply wider rebalancing ranges. Raye's recommendation for a wider rebalancing range for global equities is consistent with the presence of higher transaction costs for global equities.
+
+\hypertarget{learning-module-4-principles-of-asset-allocation}{%
+\section{04 \textbar{} Learning Module 4 --- Principles of Asset Allocation}\label{learning-module-4-principles-of-asset-allocation}}
+
+Source PDF pp. 33--49 • 18 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-8-1}{%
+\subsubsection{The following information relates to questions 1-8}\label{the-following-information-relates-to-questions-1-8-1}}
+
+Megan Beade and Hanna Müller are senior analysts for a large, multi-divisional money management firm. Beade supports the institutional portfolio managers, and Müller does the same for the private wealth portfolio managers. Beade reviews the asset allocation in Exhibit 1, derived from a mean--variance optimization (MVO) model for an institutional client, noting that details of the MVO are lacking.
+
+\textbf{Exhibit 1: Asset Allocation and Market Weights (in percent)}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Classes} & \textbf{Asset Allocation} & \textbf{Investable Global Market Weights}\tabularnewline
+Cash & 0 & ---\tabularnewline
+US bonds & 30 & 17\tabularnewline
+US TIPS & 0 & 3\tabularnewline
+Non-US bonds & 0 & 22\tabularnewline
+Emerging market equity & 25 & 5\tabularnewline
+Non-US developed equity & 20 & 29\tabularnewline
+US small- and mid-cap equity & 25 & 4\tabularnewline
+US large-cap equity & 0 & 20\tabularnewline
+\bottomrule
+\end{longtable}
+
+The firm's policy is to rebalance a portfolio when the asset class weight falls outside of a corridor around the target allocation. The width of each corridor is customized for each client and proportional to the target allocation. Beade recommends wider corridor widths for high-risk asset classes, narrower corridor widths for less liquid asset classes, and narrower corridor widths for taxable clients with high capital gains tax rates. One client sponsors a defined benefit pension plan where the present value of the liabilities is \$241 million and the market value of plan assets is \$205 million. Beade expects interest rates to rise and both the present value of plan liabilities and the market value of plan assets to decrease by \$25 million, changing the pension plan's funding ratio. Beade uses a surplus optimization approach to liability-relative asset allocation based on the objective function
+
+\[
+U_m^{\mathrm{LR}}=E(R_{s,m})-0.005\lambda\sigma^2(R_{s,m}).
+\]
+
+where \emph{E}(\emph{R\textsubscript{s,m}}) is the expected surplus return for portfolio \emph{m}, λ is the risk aversion coefficient, and σ\textsuperscript{2}(\emph{R\textsubscript{s,m}}) is the variance of the surplus return. Beade establishes the expected surplus return and surplus variance for three different asset allocations, shown in Exhibit 2. Given λ = 1.50, she chooses the optimal asset mix.
+
+\textbf{Exhibit 2: Expected Surplus Return and Volatility for Three Portfolios}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Return} & \textbf{Standard Deviation}\tabularnewline
+Portfolio 1 & 13.00\% & 24\%\tabularnewline
+Portfolio 2 & 12.00\% & 18\%\tabularnewline
+Portfolio 3 & 11.00\% & 19\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Client Haunani Kealoha has a large fixed obligation due in 10 years. Beade assesses that Kealoha has substantially more funds than are required to meet the fixed obligation. The client wants to earn a competitive risk-adjusted rate of return while maintaining a high level of certainty that there will be sufficient assets to meet the fixed obligation. In the private wealth area, the firm has designed five subportfolios with differing asset allocations that are used to fund different client goals over a five-year horizon. Exhibit 3 shows the expected returns and volatilities of the subportfolios and the probabilities that the subportfolios will exceed an expected minimum return. Client Luis Rodríguez wants to satisfy two goals. Goal 1 requires a conservative portfolio providing the highest possible minimum return that will be met at least 95\% of the time. Goal 2 requires a riskier portfolio that provides the highest minimum return that will be exceeded at least 85\% of the time.
+
+\textbf{Exhibit 3: Characteristics of Subportfolios}
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Subportfolio} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{D} & \textbf{E}\tabularnewline
+Expected return, in percent & 4.60 & 5.80 & 7.00 & 8.20 & 9.40\tabularnewline
+Expected volatility, in percent & 3.46 & 5.51 & 8.08 & 10.80 & 13.59\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Required Success Rate} & \textbf{Minimum Expected Return for Success Rate} & & & &\tabularnewline
+99\% & 1.00 & 0.07 & --1.40 & --3.04 & --4.74\tabularnewline
+95\% & 2.05 & 1.75 & 1.06 & 0.25 & --0.60\tabularnewline
+90\% & 2.62 & 2.64 & 2.37 & 2.01 & 1.61\tabularnewline
+85\% & 3.00 & 3.25 & 3.26 & 3.19 & 3.10\tabularnewline
+75\% & 3.56 & 4.14 & 4.56 & 4.94 & 5.30\tabularnewline
+\bottomrule
+\end{longtable}
+
+Müller uses a risk parity asset allocation approach with a client's four--asset class portfolio. The expected return of the domestic bond asset class is the lowest of the asset classes, and the returns of the domestic bond asset class have the lowest covariance with other asset class returns. Müller estimates the weight that should be placed on domestic bonds. Müller and a client discuss other approaches to asset allocation that are not based on optimization models or goals-based models. Müller makes the following comments to the client:
+
+Comment 1 An advantage of the ``120 minus your age'' heuristic over the 60/40 stock/bond heuristic is that it incorporates an age-based stock/bond allocation.
+
+Comment 2 The Yale model emphasizes traditional investments and a commitment to active management.
+
+Comment 3 A client's asset allocation using the 1/\emph{N} rule depends on the investment characteristics of each asset class.
+
+\hypertarget{question-1-3}{%
+\subsection{Question 1}\label{question-1-3}}
+
+\textbf{1.} The asset allocation in Exhibit 1 \emph{most likely} resulted from a mean--variance optimization using:
+
+\textbf{A.} historical data.
+
+\textbf{B.} reverse optimization.
+
+\textbf{C.} Black--Litterman inputs.
+
+\textbf{Solution 1}
+
+1. A is correct. The allocations in Exhibit 1 are most likely from an MVO model using historical data inputs. MVO tends to result in asset allocations that are concentrated in a subset of the available asset classes. The allocations in Exhibit 1 have heavy concentrations in four of the asset classes and no investment in the other four asset classes, and the weights differ greatly from global market weights. Compared to the use of historical inputs, the Black--Litterman and reverse-optimization models most likely would be less concentrated in a few asset classes and less distant from the global weights.
+
+\hypertarget{question-2-3}{%
+\subsection{Question 2}\label{question-2-3}}
+
+\textbf{2.} For clients concerned about rebalancing-related transactions costs, which of Beade's suggested changes in the corridor width of the rebalancing policy is correct? The change with respect to:
+
+\textbf{A.} high-risk asset classes.
+
+\textbf{B.} less liquid asset classes.
+
+\textbf{C.} taxable clients with high capital gains tax rates.
+
+\textbf{Solution 2}
+
+2. A is correct. Theoretically, higher-risk assets would warrant a narrow corridor because high-risk assets are more likely to stray from the desired strategic asset allocation. However, narrow corridors will likely result in more frequent rebalancing and increased transaction costs, so in practice corridor width is often specified to be proportionally greater the higher the asset class's volatility. Thus, higher-risk assets should have a wider corridor to avoid frequent, costly rebalancing costs. Her other suggestions are not correct. Less-liquid asset classes should have a wider, not narrower, corridor width. Less-liquid assets should have a wider corridor to avoid frequent rebalancing costs. For taxable investors, transactions trigger capital gains in jurisdictions that tax them. For such investors, higher tax rates on capital gains should be associated with wider (not narrower) corridor widths.
+
+\hypertarget{question-3-3}{%
+\subsection{Question 3}\label{question-3-3}}
+
+\textbf{3.} Based on Beade's interest rate expectations, the pension plan's funding ratio will:
+
+\textbf{A.} decrease.
+
+\textbf{B.} remain unchanged.
+
+\textbf{C.} increase.
+
+\textbf{Solution 3}
+
+3. A is correct. The original funding ratio is the market value of assets divided by the present value of liabilities. This plan's ratio is \$205 million/\$241 million = 0.8506. When the assets and liabilities both decrease by \$25 million, the funding ratio will decrease to \$180 million/\$216 million = 0.8333.
+
+\hypertarget{question-4-3}{%
+\subsection{Question 4}\label{question-4-3}}
+
+\textbf{4.} Based on Exhibit 2, which portfolio provides the greatest objective function expected value?
+
+\textbf{A.} Portfolio 1
+
+\textbf{B.} Portfolio 2
+
+\textbf{C.} Portfolio 3
+
+\textbf{Solution 4}
+
+4. B is correct. The objective function expected value is
+
+The objective function is
+\[
+U_m^{\mathrm{LR}}=E(R_{s,m})-0.005\lambda\sigma^2(R_{s,m}),
+\]
+where \(\lambda=1.5\). The values for each portfolio are shown below.
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Portfolio} & \textbf{Expected surplus return} & \textbf{Surplus variance} & \textbf{Utility}\tabularnewline
+1 & 13.00 & 576 & 8.68\tabularnewline
+2 & 12.00 & 324 & 9.57\tabularnewline
+3 & 11.00 & 361 & 8.29\tabularnewline
+\bottomrule
+\end{longtable}
+
+Portfolio 2 generates the highest value, or utility, in the objective function.
+
+\hypertarget{question-5-3}{%
+\subsection{Question 5}\label{question-5-3}}
+
+\textbf{5.} The asset allocation approach most appropriate for client Kealoha is \emph{best} described as:
+
+\textbf{A.} a surplus optimization approach.
+
+\textbf{B.} an integrated asset--liability approach.
+
+\textbf{C.} a hedging/return-seeking portfolios approach.
+
+\textbf{Solution 5}
+
+5. C is correct. The hedging/return-seeking portfolios approach is best for this client. Beade should construct two portfolios, one that includes riskless bonds that will pay off the fixed obligation in 10 years and the other a risky portfolio that earns a competitive risk-adjusted return. This approach is a simple two-step process of hedging the fixed obligation and then investing the balance of the assets in a return-seeking portfolio.
+
+\hypertarget{question-6-3}{%
+\subsection{Question 6}\label{question-6-3}}
+
+\textbf{6.} Based on Exhibit 3, which subportfolios \emph{best} meet the two goals expressed by client Rodríguez?
+
+\textbf{A.} Subportfolio A for Goal 1 and Subportfolio C for Goal 2
+
+\textbf{B.} Subportfolio B for Goal 1 and Subportfolio C for Goal 2
+
+\textbf{C.} Subportfolio E for Goal 1 and Subportfolio A for Goal 2
+
+\textbf{Solution 6}
+
+6. A is correct. Goal 1 requires a success rate of at least 95\%, and Subportfolio A has the highest minimum expected return (2.05\%) meeting this requirement. Goal 2 requires the highest minimum expected return that will be achieved 85\% of the time. Subportfolio C meets this requirement (and has a minimum expected return of 3.26\%).
+
+\hypertarget{question-7-3}{%
+\subsection{Question 7}\label{question-7-3}}
+
+\textbf{7.} In the risk parity asset allocation approach that Müller uses, the weight that
+
+Müller places on domestic bonds should be:
+
+\textbf{A.} less than 25\%.
+
+\textbf{B.} equal to 25\%.
+
+\textbf{C.} greater than 25\%.
+
+\textbf{Solution 7}
+
+7. C is correct. A risk parity asset allocation is based on the notion that each asset class should contribute equally to the total risk of the portfolio. Bonds have the lowest risk level and must contribute 25\% of the portfolio's total risk, so bonds must be overweighted (greater than 25\%). The equal contribution of each asset class is calculated as:
+
+\[
+w_i\operatorname{Cov}(r_i,r_p)=\frac{1}{n}\sigma_p^2.
+\]
+
+where
+
+\emph{w\textsubscript{i}} = weight of asset \emph{i}
+
+Cov(\emph{r\textsubscript{i}},\emph{r\textsubscript{p}}) = covariance of asset \emph{i} with the portfolio
+
+\emph{n} = number of assets
+
+\(\sigma_p^2\) = variance of the portfolio.
+
+In this example, there are four asset classes, and the variance of the total portfolio is assumed to be 25\%; therefore, using a risk parity approach, the allocation to each asset class is expected to contribute (1/4 × 25\%) = 6.25\% of the total variance. Because bonds have the lowest covariance, they must have a higher relative weight to achieve the same contribution to risk as the other asset classes.
+
+\hypertarget{question-8-3}{%
+\subsection{Question 8}\label{question-8-3}}
+
+\textbf{8.} Which of Müller's comments about the other approaches to asset allocation is correct?
+
+\textbf{A.} Comment 1
+
+\textbf{B.} Comment 2
+
+\textbf{C.} Comment 3
+
+\textbf{Solution 8}
+
+8. A is correct. Comment 1 is correct because the ``120 minus your age'' rule reduces the equity allocation as the client ages, while the 60/40 rule makes no such adjustment. Comments 2 and 3 are not correct. The Yale model emphasizes investing in alternative assets (such as hedge funds, private equity, and real estate) as opposed to investing in traditional asset classes (such as stock and bonds). The 1/\emph{N} rule allocates an equal weight to each asset without regard to its investment characteristics, treating all assets as indistinguishable in terms of mean returns, volatility, and correlations.
+
+\hypertarget{the-following-information-relates-to-questions-9-13}{%
+\subsubsection{The following information relates to questions 9-13}\label{the-following-information-relates-to-questions-9-13}}
+
+Investment adviser Carl Monteo determines client asset allocations using quantitative techniques such as mean--variance optimization (MVO) and risk budgets. Monteo is reviewing the allocations of three clients. Exhibit 1 shows the expected return and standard deviation of returns for three strategic asset allocations that apply to several of Monteo's clients.
+
+\textbf{Exhibit 1: Strategic Asset Allocation Alternatives}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{Adviser's Forecasts}\tabularnewline
+\textbf{Asset Allocation} & \textbf{Expected Return (\%)} & \textbf{Standard Deviation of Returns (\%)}\tabularnewline
+A & 10 & 12.0\tabularnewline
+B & 8 & 8.0\tabularnewline
+C & 6 & 2.0\tabularnewline
+\bottomrule
+\end{longtable}
+
+Monteo interviews client Mary Perkins and develops a detailed assessment of her risk preference and capacity for risk, which is needed to apply MVO to asset allocation. Monteo estimates the risk aversion coefficient (λ) for Perkins to be 8 and uses the following utility function to determine a preferred asset allocation for Perkins:
+
+\[
+U_m=E(R_m)-0.005\lambda\sigma_m^2.
+\]
+
+Another client, Lars Velky, represents Velky Partners (VP), a large institutional investor with \$500 million in investable assets. Velky is interested in adding less liquid asset classes, such as direct real estate, infrastructure, and private equity, to VP's portfolio. Velky and Monteo discuss the considerations involved in applying many of the common asset allocation techniques, such as MVO, to these asset classes. Before making any changes to the portfolio, Monteo asks Velky about his knowledge of risk budgeting. Velky makes the following statements:
+
+Statement 1 An optimum risk budget minimizes total risk.
+
+Statement 2 Risk budgeting decomposes total portfolio risk into its constituent parts.
+
+Statement 3 An asset allocation is optimal from a risk-budgeting perspective when the ratio of excess return to marginal contribution to risk is different for all assets in the portfolio.
+
+Monteo meets with a third client, Jayanta Chaterji, an individual investor. Monteo and Chaterji discuss mean--variance optimization. Chaterji expresses concern about using the output of MVOs for two reasons:
+
+Criticism 1: The asset allocations are highly sensitive to changes in the model inputs.
+
+Criticism 2: The asset allocations tend to be highly dispersed across all available asset classes.
+
+Monteo and Chaterji also discuss other approaches to asset allocation. Chaterji tells Monteo that he understands the factor-based approach to asset allocation to have two key characteristics:
+
+Characteristic 1 The factors commonly used in the factor-based approach generally have low correlations with the market and with each other.
+
+Characteristic 2 The factors commonly used in the factor-based approach are typically different from the fundamental or structural factors used in multifactor models.
+
+Monteo concludes the meeting with Chaterji after sharing his views on the factor-based approach.
+
+\hypertarget{question-9-2}{%
+\subsection{Question 9}\label{question-9-2}}
+
+\textbf{9.} Based on Exhibit 1 and the risk aversion coefficient, the preferred asset allocation for Perkins is:
+
+\textbf{A.} Asset Allocation A.
+
+\textbf{B.} Asset Allocation B.
+
+\textbf{C.} Asset Allocation C.
+
+\textbf{Solution 9}
+
+9. C is correct. The risk aversion coefficient (λ) for Mary Perkins is 8. The utility of each asset allocation is calculated as follows: Asset Allocation A:
+
+\emph{U\textsubscript{A}} = 10.0\% -- 0.005(8)(12\%)\textsuperscript{2}
+
+= 4.24\%
+
+Asset Allocation B:
+
+\emph{U\textsubscript{B}} = 8.0\% -- 0.005(8)(8\%)\textsuperscript{2}
+
+= 5.44\%
+
+Asset Allocation C:
+
+\emph{U\textsubscript{C}} = 6.0\% -- 0.005(8)(2\%)\textsuperscript{2}
+
+= 5.84\%
+
+Therefore, the preferred strategic allocation is Asset Allocation C, which generates the highest utility given Perkins's level of risk aversion.
+
+\hypertarget{question-10-2}{%
+\subsection{Question 10}\label{question-10-2}}
+
+\textbf{10.} In their discussion of the asset classes that Velky is interested in adding to the VP portfolio, Monteo should tell Velky that:
+
+\textbf{A.} these asset classes can be readily diversified to eliminate idiosyncratic risk.
+
+\textbf{B.} indexes are available for these asset classes that do an outstanding job of representing the performance characteristics of the asset classes.
+
+\textbf{C.} the risk and return characteristics associated with actual investment vehicles for these asset classes are typically significantly different from the characteristics of the asset classes themselves.
+
+\textbf{Solution 10}
+
+10. C is correct. Less liquid asset classes---such as direct real estate, infrastructure, and private equity---represent unique challenges when applying many of the common asset allocation techniques. Common illiquid asset classes cannot be readily diversified to eliminate idiosyncratic risk, so representing overall asset class performance is problematic. Furthermore, there are far fewer indexes that
+
+attempt to represent aggregate performance for these less liquid asset classes than indexes of traditional highly liquid asset classes. Finally, the risk and return characteristics associated with actual investment vehicles---such as direct real estate funds, infrastructure funds, and private equity funds---are typically significantly different from the characteristics of the asset classes themselves.
+
+\hypertarget{question-11-2}{%
+\subsection{Question 11}\label{question-11-2}}
+
+\textbf{11.} Which of Velky's statements about risk budgeting is correct?
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 11}
+
+11. B is correct. The goal of risk budgeting is to maximize return per unit of risk. A risk budget identifies the total amount of risk and attributes risk to its constituent parts. An optimum risk budget allocates risk efficiently.
+
+\hypertarget{question-12-2}{%
+\subsection{Question 12}\label{question-12-2}}
+
+\textbf{12.} Which of Chaterji's criticisms of MVO is/are valid?
+
+\textbf{A.} Only Criticism 1
+
+\textbf{B.} Only Criticism 2
+
+\textbf{C.} Both Criticism 1 and Criticism 2
+
+\textbf{Solution 12}
+
+12. A is correct. One common criticism of MVO is that the model outputs, the asset allocations, tend to be highly sensitive to changes in the model. Another common criticism of MVO is that the resulting asset allocations tend to be highly concentrated in a subset of the available asset classes.
+
+\hypertarget{question-13-2}{%
+\subsection{Question 13}\label{question-13-2}}
+
+\textbf{13.} Which of the characteristics put forth by Chaterji to describe the factor-based approach is/are correct?
+
+\textbf{A.} Only Characteristic 1
+
+\textbf{B.} Only Characteristic 2
+
+\textbf{C.} Both Characteristic 1 and Characteristic 2
+
+\textbf{Solution 13}
+
+13. A is correct. The factors commonly used in the factor-based approach generally have low correlations with the market and with each other. This results from the fact that the factors typically represent what is referred to as a zero (dollar) investment or self-financing investment, in which the underperforming attribute is sold short to finance an offsetting long position in the better-performing attribute. Constructing factors in this manner removes most market exposure from the factors (because of the offsetting short and long positions); as a result, the factors generally have low correlations with the market and with one another. Also, the factors commonly used in the factor-based approach are typically similar to the fundamental or structural factors used in multifactor models.
+
+\hypertarget{question-14-2}{%
+\subsection{Question 14}\label{question-14-2}}
+
+\textbf{14.} John Tomb is an investment advisor at an asset management firm. He is developing an asset allocation for James Youngmall, a client of the firm. Tomb considers two possible allocations for Youngmall. Allocation A consists of four asset classes: cash, US bonds, US equities, and global equities. Allocation B includes these same four asset classes, as well as global bonds. Youngmall has a relatively low risk tolerance with a risk aversion coefficient (λ) of 7. Tomb runs mean--variance optimization (MVO) to maximize the following utility function to determine the preferred allocation for Youngmall:
+
+\[
+U_m=E(R_m)-0.005\lambda\sigma_m^2.
+\]
+
+The resulting MVO statistics for the two asset allocations are presented in Exhibit 1.
+
+\textbf{Exhibit 1: MVO Portfolio Statistics}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Allocation A} & \textbf{Allocation B}\tabularnewline
+Expected return & 6.7\% & 5.9\%\tabularnewline
+Expected standard deviation & 11.9\% & 10.7\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Determine} which allocation in Exhibit 1 Tomb should recommend to Youngmall. \textbf{Justify} your response.
+
+\textbf{Determine which allocation in Exhibit 1 Tomb should recommend to Youngmall.} \textbf{(circle one)}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Allocation A & Allocation B\tabularnewline
+\textbf{Justify} your response. &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 14}
+
+14.
+
+■ Tomb should recommend Allocation B.
+
+■ The expected utility of Allocation B is 1.89\%, which is higher than Allocation A's expected utility of 1.74\%.
+
+MVO provides a framework to determine how much to allocate to each asset class or to create the optimal asset mix. The given objective function is:
+
+\[
+U_m=E(R_m)-0.005\lambda\sigma_m^2.
+\]
+
+Using the given objective function and the expected returns and expected standard deviations for Allocations A and B, the expected utilities (certainty-equivalent returns) for the two allocations are calculated as:
+
+Allocation A: 6.7\% -- 0.005 (7) (11.9\%)\textsuperscript{2} = 1.74\%
+
+Allocation B: 5.9\% -- 0.005 (7) (10.7\%)\textsuperscript{2} = 1.89\%
+
+Therefore, Tomb should recommend Allocation B because it results in higher expected utility than Allocation A.
+
+\hypertarget{question-15-2}{%
+\subsection{Question 15}\label{question-15-2}}
+
+\textbf{15.} Walker Patel is a portfolio manager at an investment management firm. After successfully implementing mean--variance optimization (MVO), he wants to apply reverse optimization to his portfolio. For each asset class in the portfolio, Patel obtains market capitalization data, betas computed relative to a global market portfolio, and expected returns. This information, along with the MVO asset
+
+allocation results, are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Asset Class Data and MVO Asset Allocation Results}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Market Cap} \textbf{(trillions)} & \textbf{Beta} & \textbf{Expected} \textbf{Returns} & \textbf{MVO Asset} \textbf{Allocation}\tabularnewline
+Cash & \$4.2 & 0.0 & 2.0\% & 10\%\tabularnewline
+US bonds & \$26.8 & 0.5 & 4.5\% & 20\%\tabularnewline
+US equities & \$22.2 & 1.4 & 8.6\% & 35\%\tabularnewline
+Global equities & \$27.5 & 1.7 & 10.5\% & 20\%\tabularnewline
+Global bonds & \$27.1 & 0.6 & 4.7\% & 15\%\tabularnewline
+Total & \$107.8 & & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+The risk-free rate is 2.0\%, and the global market risk premium is 5.5\%. \textbf{Contrast,} using the information provided above, the results of a reverse optimization approach with that of the MVO approach for each of the following:
+
+i. The asset allocation mix
+
+ii. The values of the expected returns for US equities and global bonds
+
+\textbf{Justify} your response.
+
+\textbf{Solution 15}
+
+\textbf{15. Contrast,} using the information provided above, the results of a reverse optimization approach with that of the MVO approach for each of the following:
+
+i. The asset allocation mix
+
+● The asset allocation weights for the reverse optimization method are inputs into the optimization and are determined by the market capitalization weights of the global market portfolio.
+
+● The asset allocation weights for the MVO method are outputs of the optimization with the expected returns, covariances, and a risk aversion coefficient used as inputs.
+
+● The two methods result in significantly different asset allocation mixes.
+
+● In contrast to MVO, the reverse optimization method results in a higher percentage point allocation to global bonds, US bonds, and global equities as well as a lower percentage point allocation to cash and US equities.
+
+The reverse optimization method takes the asset allocation weights as its inputs that are assumed to be optimal. These weights are calculated as the market capitalization weights of a global market portfolio. In contrast, the outputs of an MVO are the asset allocation weights, which are based on (1) expected returns and covariances that are forecasted using historical data and (2) a risk aversion coefficient. The two methods result in significantly different asset allocation mixes. In contrast to MVO, the reverse optimization method results in a 4.9, 5.5, and 10.1 higher percentage point allocation to US bonds, global equities, and global bonds, respectively, and a 6.1 and 14.4 lower percentage point allocation to cash and US equities, respectively.
+
+The asset allocation under the two methods is as follows:
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Market Cap} \textbf{(trillions)} & \textbf{Asset Allocation Weights} & &\tabularnewline
+& & \textbf{Reverse} \textbf{Optimization} & \textbf{MVO} \textbf{Approach} & \textbf{Difference}\tabularnewline
+Cash & \$4.2 & 3.9\% & 10\% & --6.1\%\tabularnewline
+US bonds & \$26.8 & 24.9\% & 20\% & 4.9\%\tabularnewline
+US equities & \$22.2 & 20.6\% & 35\% & --14.4\%\tabularnewline
+Global equities & \$27.5 & 25.5\% & 20\% & 5.5\%\tabularnewline
+Global bonds & \$27.1 & 25.1\% & 15\% & 10.1\%\tabularnewline
+Total & \$107.8 & 100.0\% & 100.0\% &\tabularnewline
+\bottomrule
+\end{longtable}
+
+ii. The values of the expected returns for US equities and global bonds
+
+● For the reverse optimization approach, the expected returns of asset classes are the outputs of optimization with the market capitalization weights, covariances, and the risk aversion coefficient used as inputs.
+
+● In contrast, for the MVO approach, the expected returns of asset classes are inputs to the optimization, with the expected returns generally estimated using historical data.
+
+● The computed values for the expected returns for global bonds and US equities using the reverse optimization method are 5.3\% and 9.7\%, respectively.
+
+● In contrast, the expected return estimates used in the MVO approach from Exhibit 1 for global bonds and US equities are 4.7\% and 8.6\%, respectively.
+
+The output of the reverse optimization method are optimized returns which are viewed as unobserved equilibrium or imputed returns. The equilibrium returns are essentially long-run capital market returns provided by each asset class and are strongly linked to CAPM. In contrast, the expected returns in the MVO approach are generally forecasted based on historical data and are used as inputs along with covariances and the risk aversion coefficient in the optimization. The reverse-optimized returns are calculated using a CAPM approach. The return on an asset class using the CAPM approach is calculated as follows:
+
+Return on Asset Class = Risk-Free Rate + (Beta) (Market Risk Premium)
+
+Therefore, the implied returns for global bonds and US equities are calculated as follows:
+
+Return on Global Bonds = 2.0\% + (0.6) (5.5\%) = 5.3\%
+
+Return on US Equities = 2.0\% + (1.4) (5.5\%) = 9.7\%
+
+The implied equilibrium returns for global bonds and US equities are 5.3\% and 9.7\%, respectively. These implied returns are above the forecasted returns based on historical data (from Exhibit 1) used as inputs in the MVO approach for global bonds and US equities of 4.7\% and 8.6\%, respectively.
+
+\hypertarget{question-16-2}{%
+\subsection{Question 16}\label{question-16-2}}
+
+\textbf{16.} Viktoria Johansson is newly appointed as manager of ABC Corporation's pension fund. The current market value of the fund's assets is \$10 billion, and the present value of the fund's liabilities is \$8.5 billion. The fund has historically been managed using an asset-only approach, but Johansson recommends to ABC's board of directors that they adopt a liability-relative approach, specifically the hedging/ return-seeking portfolios approach. Johansson assumes that the returns of the fund's liabilities are driven by changes in the returns of index-linked government bonds. Exhibit 1 presents three potential asset allocation choices for the fund.
+
+\textbf{Exhibit 1: Potential Asset Allocations Choices for ABC Corp's Pension Fund}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Allocation 1} & \textbf{Allocation 2} & \textbf{Allocation 3}\tabularnewline
+Cash & 15\% & 5\% & 0\%\tabularnewline
+Index-linked government bonds & 70\% & 15\% & 85\%\tabularnewline
+Corporate bonds & 0\% & 30\% & 5\%\tabularnewline
+Equities & 15\% & 50\% & 10\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Portfolio Statistics} & & &\tabularnewline
+Expected return & 3.4\% & 6.2\% & 3.6\%\tabularnewline
+Expected standard deviation & 7.0\% & 12.0\% & 8.5\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Determine} which asset allocation in Exhibit 1 would be \emph{most appropriate} for Johansson given her recommendation.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+Allocation 1 & Allocation 2 & Allocation 3\tabularnewline
+\textbf{Justify} your response. & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 16}
+
+16.
+
+■ Allocation 3 is most appropriate.
+
+■ To fully hedge the fund's liabilities, 85\% (\$8.5 billion/\$10.0 billion) of the fund's assets would be linked to index-linked government bonds.
+
+■ Residual \$1.5 billion surplus would be invested into a return-seeking portfolio.
+
+The pension fund currently has a surplus of \$1.5 billion (\$10.0 billion -- \$8.5 billion). To adopt a hedging/return-seeking portfolios approach, Johansson would first hedge the liabilities by allocating an amount equal to the present value of the fund's liabilities, \$8.5 billion, to a hedging portfolio. The hedging portfolio must include assets whose returns are driven by the same factors that drive the returns of the liabilities, which in this case are the index-linked government bonds. So, Johansson should allocate 85\% (\$8.5 billion/\$10.0 billion) of the fund's assets to index-linked government bonds. The residual \$1.5 billion surplus would then be invested into a return-seeking portfolio. Therefore, Allocation 3 would be the most appropriate asset allocation for the fund because it allocates 85\% of the fund's assets to index-linked government bonds and the remainder to a return-seeking portfolio consisting of corporate bonds and equities.
+
+\hypertarget{the-following-information-relates-to-questions-17-18}{%
+\subsubsection{The following information relates to questions 17-18}\label{the-following-information-relates-to-questions-17-18}}
+
+Mike and Kerry Armstrong are a married couple who recently retired with total assets of \$8 million. The Armstrongs meet with their financial advisor, Brent Abbott, to discuss three of their financial goals during their retirement.
+
+\textbf{Goal 1:} An 85\% chance of purchasing a vacation home for \$5 million in five years.
+
+\textbf{Goal 2:} A 99\% chance of being able to maintain their current annual expenditures of \$100,000 for the next 10 years, assuming annual inflation of 3\% from Year 2 onward.
+
+\textbf{Goal 3:} A 75\% chance of being able to donate \$10 million to charitable foundations in 25 years.
+
+Abbott suggests using a goals-based approach to construct a portfolio. He develops a set of sub-portfolio modules, presented in Exhibit 1. Abbott suggests investing any excess capital in Module A.
+
+\textbf{Exhibit 1: ``Highest Probability- and Horizon-Adjusted Return'' Sub-Portfolio Modules under Different Horizon and Probability Scenarios}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{A} & \textbf{B} & \textbf{C} & \textbf{D}\tabularnewline
+\textbf{Portfolio Characteristics} & & & &\tabularnewline
+Expected return & 6.5\% & 7.9\% & 8.5\% & 8.8\%\tabularnewline
+Expected volatility & 6.0\% & 7.7\% & 8.8\% & 9.7\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Annualized Minimum Expectation Returns} & & &\tabularnewline
+\textbf{Time Horizon} & \textbf{5 Years} & & &\tabularnewline
+\textbf{Required Success} & & & &\tabularnewline
+99\% & 0.3\% & --0.1\% & --0.7\% & --1.3\%\tabularnewline
+85\% & 3.7\% & 4.3\% & 4.4\% & 4.3\%\tabularnewline
+75\% & 4.7\% & 5.6\% & 5.8\% & 5.9\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Time Horizon} & \textbf{10 Years} & & &\tabularnewline
+\textbf{Required Success} & & & &\tabularnewline
+99\% & 2.1\% & 2.2\% & 2.0\% & 1.7\%\tabularnewline
+85\% & 4.5\% & 5.4\% & 5.6\% & 5.6\%\tabularnewline
+75\% & 5.2\% & 6.3\% & 6.6\% & 6.7\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Time Horizon} & \textbf{25 Years} & & &\tabularnewline
+\textbf{Required Success} & & & &\tabularnewline
+99\% & 3.7\% & 4.3\% & 4.4\% & 4.3\%\tabularnewline
+85\% & 5.3\% & 6.3\% & 6.7\% & 6.8\%\tabularnewline
+75\% & 5.7\% & 6.9\% & 7.3\% & 7.5\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-17-1}{%
+\subsection{Question 17}\label{question-17-1}}
+
+\textbf{17. Select}, for each of Armstrong's three goals, which sub-portfolio module from Exhibit 1 Abbott should choose in constructing a portfolio. \textbf{Justify} each selection.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{1 Abbott should choose in constructing a portfolio.} \textbf{(circle one module for each goal)} & \textbf{Select, for each of Armstrong's three goals, which sub-portfolio module from Exhibit} &\tabularnewline
+\textbf{Goal 1} & \textbf{Goal 2} & \textbf{Goal 3}\tabularnewline
+Module A & Module A & Module A\tabularnewline
+Module B & Module B & Module B\tabularnewline
+Module C & Module C & Module C\tabularnewline
+Module D & Module D & Module D\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 17}
+
+■ Module C should be chosen for Goal 1, Module B should be chosen for Goal 2, and Module D should be chosen for Goal 3.
+
+■ The module that should be selected for each goal is the one that offers the highest return given the time horizon and required probability of success.
+
+The module that should be selected for each goal is the one that offers the highest return given the time horizon and required probability of success. For Goal 1, which has a time horizon of five years and a required probability of success of 85\%, Module C should be chosen because its 4.4\% expected return is higher than the expected returns of all the other modules. Similarly, for Goal 2, which has a time horizon of 10 years and a required probability of success of 99\%, Module B should be chosen because its 2.2\% expected return is higher than the expected returns of all the other modules. Finally, for Goal 3, which has a time horizon of 25 years and a required probability of success of 75\%, Module D should be chosen because its 7.5\% expected return is higher than the expected returns of all the other modules.
+
+\hypertarget{question-18-1}{%
+\subsection{Question 18}\label{question-18-1}}
+
+\textbf{18. Construct} the overall goals-based asset allocation for the Armstrongs given their three goals and Abbott's suggestion for investing any excess capital. \textbf{Show} your calculations.\textbf{(insert the percentage of the total assets to be invested in each module)}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Module A} & \textbf{Module B} & \textbf{Module C} & \textbf{Module D}\tabularnewline
+& & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{1}{>{\raggedright\arraybackslash}p{0.88000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Show your calculations.}\tabularnewline
+\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 18}
+
+18. Guideline Answer:
+
+■ The module that should be selected for each goal is the one that offers the highest return given the time horizon and required probability of success.
+
+■ Approximately 16.4\%, 12.7\%, 50.4\%, and 20.5\% should be invested in Modules A, B, C, and D, respectively.
+
+The appropriate goals-based allocation for the Armstrongs is as follows:
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{Goals} & &\tabularnewline
+& \textbf{1} & \textbf{2} & \textbf{3} & \textbf{Surplus}\tabularnewline
+Horizon (years) & 5 & 10 & 25 &\tabularnewline
+Probability of success & 85\% & 99\% & 75\% &\tabularnewline
+\textbf{Selected module} & \textbf{C} & \textbf{B} & \textbf{D} & \textbf{A}\tabularnewline
+Discount rate & 4.4\% & 2.2\% & 7.5\% &\tabularnewline
+Dollars invested (millions) & \$4.03 & \$1.01 & \$1.64 & \$1.32\tabularnewline
+\textbf{As a \% of total} & \textbf{50.4\%} & \textbf{12.7\%} & \textbf{20.5\%} & \textbf{16.4\%}\tabularnewline
+\bottomrule
+\end{longtable}
+
+Supporting calculations: For Goal 1, which has a time horizon of five years and a required probability of success of 85\%, Module C should be chosen because its 4.4\% expected return is higher than the expected returns of all the other modules. The present value of Goal 1 is calculated as follows:
+
+N = 5, FV = --5,000,000, I/Y = 4.4\%; CPT PV = \$4,031,508 (or \$4.03 million)
+
+So, approximately 50.4\% of the total assets of \$8 million (= \$4.03 million/\$8.00 million) should be allocated to Module C. For Goal 2, which has a time horizon of 10 years and a required probability of success of 99\%, Module B should be chosen because its 2.2\% expected return is higher than the expected returns of all the other modules. The present value of Goal 2 is calculated as follows:
+
+\[
+\mathrm{PV}=\frac{\$100{,}000}{(1.022)^1}
++\frac{\$100{,}000(1.03)^1}{(1.022)^2}
++\frac{\$100{,}000(1.03)^2}{(1.022)^3}
++\cdots+\frac{\$100{,}000(1.03)^9}{(1.022)^{10}}.
+\]
+
+PV = \$1,013,670 (or \$1.01 million)
+
+So, approximately 12.7\% of the total assets of \$8 million (= \$1.01 million/\$8.00 million) should be allocated to Module B. For Goal 3, which has a time horizon of 25 years and a required probability of success of 75\%, Module D should be chosen because its 7.5\% expected return is higher than the expected returns of all the other modules. The present value of Goal 3 is calculated as follows:
+
+N = 25, FV = --10,000,000, I/Y = 7.5\%; CPT PV = \$1,639,791 (or \$1.64 million)
+
+So, approximately 20.5\% of the total assets of \$8 million (= \$1.64 million/\$8.00 million) should be allocated to Module D. Finally, the surplus of \$1,315,032 (= \$8,000,000 -- \$4,031,508 -- \$1,013,670 -- \$1,639,791), representing 16.4\% (= \$1.32 million/\$8.00 million), should be invested in Module A following Abbott's suggestion.
+
+\hypertarget{learning-module-5-asset-allocation-with-real-world-constraints}{%
+\section{05 \textbar{} Learning Module 5 --- Asset Allocation with Real-World Constraints}\label{learning-module-5-asset-allocation-with-real-world-constraints}}
+
+Source PDF pp. 50--64 • 20 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-7}{%
+\subsubsection{The following information relates to questions 1-7}\label{the-following-information-relates-to-questions-1-7}}
+
+Elsbeth Quinn and Dean McCall are partners at Camel Asset Management (CAM). Quinn advises high-net-worth individuals, and McCall specializes in retirement plans for institutions. Quinn meets with Neal and Karina Martin, both age 44. The Martins plan to retire at age 62. Twenty percent of the Martins' \$600,000 in financial assets is held in cash and earmarked for funding their daughter Lara's university studies, which begin in one year. Lara's education and their own retirement are the Martins' highest-priority goals. Last week, the Martins learned that Lara was awarded a four-year full scholarship for university. Quinn reviews how the scholarship might affect the Martins' asset allocation strategy. The Martins have assets in both taxable and tax-deferred accounts. For baseline retirement needs, Quinn recommends that the Martins maintain their current overall 60\% equity/40\% bonds (± 8\% rebalancing range) strategic asset allocation. Quinn calculates that given current financial assets and expected future earnings, the Martins could reduce future retirement savings by 15\% and still comfortably retire at 62. The Martins wish to allocate that 15\% to a sub-portfolio with the goal of making a charitable gift to their alma mater from their estate. Although the gift is a low-priority goal, the Martins want the sub-portfolio to earn the highest return possible. Quinn promises to recommend an asset allocation strategy for the Martins' aspirational goal. Next, Quinn discusses taxation of investments with the Martins. Their interest income is taxed at 35\%, and capital gains and dividends are taxed at 20\%. The Martins want to minimize taxes. Based on personal research, Neal makes the following two statements:
+
+Statement 1 The after-tax return volatility of assets held in taxable accounts will be less than the pre-tax return volatility.
+
+Statement 2 Assets that receive more favorable tax treatment should be held in tax-deferred accounts.
+
+The equity portion of the Martins' portfolios produced an annualized return of 20\% for the past three years. As a result, the Martins' equity allocation in both their taxable and tax-deferred portfolios has increased to 71\%, with bonds falling to 29\%. The Martins want to keep the strategic asset allocation risk levels the same in both types of retirement portfolios. Quinn discusses rebalancing; however, Neal is somewhat reluctant to take money out of stocks, expressing confidence that strong investment returns will continue. Quinn's CAM associate, McCall, meets with Bruno Snead, the director of the Katt Company Pension Fund (KCPF). The strategic asset allocation for the fund is 65\% stocks/35\% bonds. Because of favorable returns during the past eight recession-free years, the KCPF is now overfunded. However, there are early signs of the economy weakening. Since Katt Company is in a cyclical industry, the Pension Committee is concerned about future market and economic risk and fears that the high-priority goal of maintaining a fully funded status may be adversely affected. McCall suggests to Snead that the KCPF might benefit from an updated IPS. Following a thorough review, McCall recommends a new IPS and strategic
+
+asset allocation. The proposed IPS revisions include a plan for short-term deviations from strategic asset allocation targets. The goal is to benefit from equity market trends by automatically increasing (decreasing) the allocation to equities by 5\% whenever the S\&P 500 Index 50-day moving average crosses above (below) the 200-day moving average.
+
+\hypertarget{question-1-4}{%
+\subsection{Question 1}\label{question-1-4}}
+
+\textbf{1.} Given the change in funding of Lara's education, the Martins' strategic asset allocation would \emph{most likely} decrease exposure to:
+
+\textbf{A.} cash.
+
+\textbf{B.} bonds.
+
+\textbf{C.} equities.
+
+\textbf{Solution 1}
+
+1. A is correct. The changing character of liabilities through time affects the asset allocation to fund those liabilities. The Martins' investment horizon for some of their assets has changed. The amount of liquidity needed for Lara's near-term education has been greatly reduced owing to the receipt of the scholarship. The Martins will likely still have to pay for some university-related expenses; however, a large part of the \$120,000 in cash that is earmarked for Lara's expenses can now be allocated to the Martins' long-term goal of early retirement. Retirement is 18 years away, much longer than the one- to five-year horizon for university expenses. Therefore, the Martins' allocation to cash would likely decrease.
+
+\hypertarget{question-2-4}{%
+\subsection{Question 2}\label{question-2-4}}
+
+\textbf{2.} The \emph{most} appropriate asset allocation for the Martins' new charitable gift sub-portfolio is:
+
+\textbf{A.} 40\% equities/60\% bonds.
+
+\textbf{B.} 70\% equities/30\% bonds.
+
+\textbf{C.} 100\% equities/0\% bonds.
+
+\textbf{Solution 2}
+
+2. C is correct. The Martins' sub-portfolio is aspirational and a low priority. Investors are usually willing to take more risk on lower-priority, aspirational portfolios. The charitable gift will be made from their estate, which indicates a long time horizon. In addition, the Martins want the highest return possible. Therefore, the highest allocation to equities is most appropriate.
+
+\hypertarget{question-3-4}{%
+\subsection{Question 3}\label{question-3-4}}
+
+\textbf{3.} Which of Neal's statements regarding the taxation of investments is correct?
+
+\textbf{A.} Statement 1 only
+
+\textbf{B.} Statement 2 only
+
+\textbf{C.} Both Statement 1 and Statement 2
+
+\textbf{Solution 3}
+
+3. A is correct. Taxes alter the distribution of returns by both reducing the expected mean return and muting the dispersion of returns. The portion of an owner's taxable assets that are eligible for lower tax rates and deferred capital gains tax treatment should first be allocated to the investor's taxable accounts.
+
+\hypertarget{question-4-4}{%
+\subsection{Question 4}\label{question-4-4}}
+
+\textbf{4.} Given the Martins' risk and tax preferences, the taxable portfolio should be rebalanced:
+
+\textbf{A.} less often than the tax-deferred portfolio.
+
+\textbf{B.} as often as the tax-deferred portfolio.
+
+\textbf{C.} more often than the tax-deferred portfolio.
+
+\textbf{Solution 4}
+
+4. A is correct. The Martins wish to maintain the same risk level for both retirement accounts based on their strategic asset allocation. However, more frequent rebalancing exposes the taxable asset owner to realized taxes that could have otherwise been deferred or even avoided. Rebalancing is discretionary, and the Martins' also wish to minimize taxes. Because after-tax return volatility is lower than pre-tax return volatility, it takes larger asset-class movements to materially alter the risk profile of a taxable portfolio. This suggests that rebalancing ranges for a taxable portfolio can be wider than those of a tax-exempt/tax-deferred portfolio with a similar risk profile; thus, rebalancing occurs less frequently.
+
+\hypertarget{question-5-4}{%
+\subsection{Question 5}\label{question-5-4}}
+
+\textbf{5.} During the rebalancing discussion, which behavioral bias does Neal exhibit?
+
+\textbf{A.} Framing bias
+
+\textbf{B.} Loss aversion
+
+\textbf{C.} Representativeness bias
+
+\textbf{Solution 5}
+
+5. C is correct. Representativeness, or recency, bias is the tendency to overweight the importance of the most recent observations and information relative to a longer-dated or more comprehensive set of long-term observations and information. Return chasing is a common result of this bias, and it results in overweighting asset classes with strong recent performance.
+
+\hypertarget{question-6-4}{%
+\subsection{Question 6}\label{question-6-4}}
+
+\textbf{6.} Given McCall's IPS recommendation, the \emph{most} appropriate new strategic asset allocation for the KCPF is:
+
+\textbf{A.} 40\% stocks/60\% bonds.
+
+\textbf{B.} 65\% stocks/35\% bonds.
+
+\textbf{C.} 75\% stocks/25\% bonds.
+
+\textbf{Solution 6}
+
+6. A is correct. McCall recommends a new IPS. Changes in the economic environment and capital market expectations or changes in the beliefs of committee members are factors that may lead to an altering of the principles that guide investment activities. Because the plan is now overfunded, there is less need to take a higher level of equity risk. The Pension Committee is concerned about the impact of future market and economic risks on the funding status of the plan. Katt Company operates in a cyclical industry and could have difficulty making pension contributions during a recession. Therefore, a substantial reduction in the allocation to stocks and an increase in bonds reduce risk. The 40\% stocks/60\% bonds alternative increases the allocation to bonds from 35\% to 60\%. Increasing the fixed-income allocation should moderate plan risk, provide a better hedge for liabilities, and reduce contribution uncertainty.
+
+\hypertarget{question-7-4}{%
+\subsection{Question 7}\label{question-7-4}}
+
+\textbf{7.} The proposal for short-term adjustments to the KCPF asset allocation strategy is
+
+known as:
+
+\textbf{A.} de-risking.
+
+\textbf{B.} systematic tactical asset allocation.
+
+\textbf{C.} discretionary tactical asset allocation.
+
+\textbf{Solution 7}
+
+7. B is correct. Using rules-based, quantitative signals, systematic tactical asset allocation (TAA) attempts to capture asset-class-level return anomalies that have been shown to have some predictability and persistence. Trend signals are widely
+
+used in systematic TAA. A moving-average crossover is a trend signal that indicates an upward (downward) trend when the moving average of the shorter time frame, 50 days, is above (below) the moving average of the longer time frame, 200 days.
+
+\hypertarget{the-following-information-relates-to-questions-8-13}{%
+\subsubsection{The following information relates to questions 8-13}\label{the-following-information-relates-to-questions-8-13}}
+
+Rebecca Mayer is an asset management consultant for institutions and high-net-worth individuals. Mayer meets with Sebastian Capara, the newly appointed Investment Committee chairman for the Kinkardeen University Endowment (KUE), a very large tax-exempt fund. Capara and Mayer review KUE's current and strategic asset allocations, which are presented in Exhibit 1. Capara informs Mayer that over the last few years, Kinkardeen University has financed its operations primarily from tuition, with minimal need of financial support from KUE. Enrollment at the University has been rising in recent years, and the Board of Trustees expects enrollment growth to continue for the next five years. Consequently, the board expects very modest endowment support to be needed during that time. These expectations led the Investment Committee to approve a decrease in the endowment's annual spending rate starting in the next fiscal year.
+
+\textbf{Exhibit 1: Kinkardeen University Endowment---Strategic Asset Allocation Policy}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Current} \textbf{Weight} & \textbf{Target} \textbf{Allocation} & \textbf{Lower Policy Limit} & \textbf{Upper Policy} \textbf{Limit}\tabularnewline
+Developed markets equity & 30\% & 30\% & 25\% & 35\%\tabularnewline
+Emerging markets equity & 28\% & 30\% & 25\% & 35\%\tabularnewline
+Investment-grade bonds & 15\% & 20\% & 15\% & 25\%\tabularnewline
+Private real estate equity & 15\% & 10\% & 5\% & 15\%\tabularnewline
+Infrastructure & 12\% & 10\% & 5\% & 15\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+As an additional source of alpha, Mayer proposes tactically adjusting KUE's asset-class weights to profit from short-term return opportunities. To confirm his understanding of tactical asset allocation (TAA), Capara tells Mayer the following:
+
+Statement 1 The Sharpe ratio is suitable for measuring the success of TAA relative to SAA.
+
+Statement 2 Discretionary TAA attempts to capture asset-class-level return anomalies that have been shown to have some predictability and persistence.
+
+Statement 3 TAA allows a manager to deviate from the IPS asset-class upper and lower limits if the shift is expected to produce higher expected risk-adjusted returns.
+
+Capara asks Mayer to recommend a TAA strategy based on excess return forecasts for the asset classes in KUE's portfolio, as shown in Exhibit 2.
+
+\textbf{Exhibit 2: Short-Term Excess Return Forecast}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Expected Excess} \textbf{Return}\tabularnewline
+Developed markets equity & 2\%\tabularnewline
+Emerging markets equity & 5\%\tabularnewline
+Investment-grade bonds & --3\%\tabularnewline
+Private real estate equity & 3\%\tabularnewline
+Infrastructure & --1\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Following her consultation with Capara, Mayer meets with Roger Koval, a member of a wealthy family. Although Koval's baseline needs are secured by a family trust, Koval has a personal portfolio to fund his lifestyle goals. In Koval's country, interest income is taxed at progressively higher income tax rates. Dividend income and long-term capital gains are taxed at lower tax rates relative to interest and earned income. In taxable accounts, realized capital losses can be used to offset current or future realized capital gains. Koval is in a high tax bracket, and his taxable account currently holds, in equal weights, high-yield bonds, investment-grade bonds, and domestic equities focused on long-term capital gains. Koval asks Mayer about adding new asset classes to the taxable portfolio. Mayer suggests emerging markets equity given its positive short-term excess return forecast. However, Koval tells Mayer he is not interested in adding emerging markets equity to the account because he is convinced it is too risky. Koval justifies this belief by referring to significant losses the family trust suffered during the recent economic crisis. Mayer also suggests using two mean--variance portfolio optimization scenarios for the taxable account to evaluate potential asset allocations. Mayer recommends running two optimizations: one on a pre-tax basis and another on an after-tax basis.
+
+\hypertarget{question-8-4}{%
+\subsection{Question 8}\label{question-8-4}}
+
+\textbf{8.} The change in the annual spending rate, in conjunction with the board's expectations regarding future enrollment and the need for endowment support, could justify that KUE's target weight for:
+
+\textbf{A.} infrastructure be increased.
+
+\textbf{B.} investment-grade bonds be increased.
+
+\textbf{C.} private real estate equity be decreased.
+
+\textbf{Solution 8}
+
+8. A is correct. A lower annual spending rate, in addition to the board's expectations of rising enrollment and minimal need for endowment support over the next five years, indicates a decreased need for liquidity. Therefore, KUE could justify an increase in the strategic allocation to less liquid asset classes (such as private real estate equity and infrastructure) and a decrease in the strategic allocation to liquid assets (such as investment-grade bonds).
+
+\hypertarget{question-9-3}{%
+\subsection{Question 9}\label{question-9-3}}
+
+\textbf{9.} Which of Capara's statements regarding tactical asset allocation is correct?
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 9}
+
+9. A is correct. The Sharpe ratio is suitable for measuring the success of TAA relative to SAA. Specifically, the success of TAA decisions can be evaluated by comparing the Sharpe ratio realized under the TAA with the Sharpe ratio that would have been realized under the SAA.
+
+\hypertarget{question-10-3}{%
+\subsection{Question 10}\label{question-10-3}}
+
+\textbf{10.} Based on Exhibits 1 and 2, to attempt to profit from the short-term excess return forecast, Capara should increase KUE's portfolio allocation to:
+
+\textbf{A.} developed markets equity and decrease its allocation to infrastructure.
+
+\textbf{B.} emerging markets equity and decrease its allocation to investment-grade bonds.
+
+\textbf{C.} developed markets equity and increase its allocation to private real estate equity.
+
+\textbf{Solution 10}
+
+10. A is correct. The forecast for expected excess returns is positive for developed markets equity and negative for infrastructure. Therefore, to attempt to profit from the short-term excess return forecast, KUE can overweight developed markets equity and underweight infrastructure. These adjustments to the asset-class weights are within KUE's lower and upper policy limits.
+
+\hypertarget{question-11-3}{%
+\subsection{Question 11}\label{question-11-3}}
+
+\textbf{11.} Given Koval's current portfolio and the tax laws of the country in which he lives, Koval's portfolio would be more tax efficient if he reallocated his taxable account to hold more:
+
+\textbf{A.} high-yield bonds.
+
+\textbf{B.} investment-grade bonds.
+
+\textbf{C.} domestic equities focused on long-term capital gain opportunities.
+
+\textbf{Solution 11}
+
+11. C is correct. As a general rule, the portion of a taxable asset owner's assets that are eligible for lower tax rates and deferred capital gains tax treatment should first be allocated to the investor's taxable accounts. Assets that generate returns mainly from interest income tend to be less tax efficient and in Koval's country are taxed at progressively higher rates. Also, the standard deviation (volatility) of after-tax returns is lower when equities are held in a taxable account. Therefore, Koval's taxable account would become more tax efficient if it held more domestic equities focused on long-term capital gain opportunities.
+
+\hypertarget{question-12-3}{%
+\subsection{Question 12}\label{question-12-3}}
+
+\textbf{12.} Koval's attitude toward emerging markets equity reflects which of the following behavioral biases?
+
+\textbf{A.} Hindsight bias
+
+\textbf{B.} Availability bias
+
+\textbf{C.} Illusion of control
+
+\textbf{Solution 12}
+
+12. B is correct. Availability bias is an information-processing bias in which people take a mental shortcut when estimating the probability of an outcome based on how easily the outcome comes to mind. On the basis of the losses incurred by his family trust during the recent economic crisis, Koval expresses a strong preference for avoiding the emerging markets equity asset class. Such behavior is consistent with availability bias, where investors who personally experience an adverse event are likely to assign a higher probability to such an event occurring again.
+
+\hypertarget{question-13-3}{%
+\subsection{Question 13}\label{question-13-3}}
+
+\textbf{13.} In both of Mayer's optimization scenarios, which of the following model inputs could be used without adjustment?
+
+\textbf{A.} Expected returns
+
+\textbf{B.} Correlation of returns
+
+\textbf{C.} Standard deviations of returns
+
+\textbf{Solution 13}
+
+13. B is correct. After-tax portfolio optimization requires adjusting each asset class's expected return and risk for expected taxes. The correlation of returns is not affected by taxes and does not require an adjustment when performing after-tax portfolio optimization.
+
+\hypertarget{the-following-information-relates-to-questions-14-18}{%
+\subsubsection{The following information relates to questions 14-18}\label{the-following-information-relates-to-questions-14-18}}
+
+Emma Young, a 47-year-old single mother of two daughters, ages 7 and 10, recently sold a business for \$5.5 million net of taxes and put the proceeds into a money market account. Her other assets include a tax-deferred retirement account worth \$3.0 million, a \$500,000 after-tax account designated for her daughters' education, a \$400,000 after-tax account for unexpected needs, and her home, which she owns outright. Her living expenses are fully covered by her job. Young wants to retire in 15 years and to fund her retirement from existing assets. An orphan at eight who experienced childhood financial hardships, she places a high priority on retirement security and wants to avoid losing money in any of her three accounts.
+
+\hypertarget{question-14-3}{%
+\subsection{Question 14}\label{question-14-3}}
+
+\textbf{14. Identify} the behavioral biases Young is \emph{most likely} exhibiting. \textbf{Justify} each response.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Bias} & \textbf{Justification}\tabularnewline
+Loss Aversion &\tabularnewline
+Illusion of Control &\tabularnewline
+Mental Accounting &\tabularnewline
+Representative Bias &\tabularnewline
+Framing Bias &\tabularnewline
+Availability Bias &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 14}
+
+14. Of the six potential behavioral biases, Young is most likely exhibiting three as explained below.
+
+\textbf{Identify the behavioral biases Young is most likely exhibiting.} (Circle the correct answers.) \textbf{Justify each response.}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Loss Aversion & Under loss-aversion bias, people strongly prefer avoiding losses as opposed to achieving gains and they assign a greater weight to potential negative outcomes than positive ones. Young's strong emphasis on retirement security and her desire to avoid losing money indicates that she has a loss-aversion bias. This bias could interfere with her willingness to maintain ideal asset allocations during times of negative returns.\tabularnewline
+Illusion of Control &\tabularnewline
+Mental Accounting & Under mental accounting bias, people treat one sum of money differently from another sum based solely on the mental account to which the money is assigned. Young is considering her \$3 million tax-deferred retirement account, her \$500,000 account for the girls' education, and the \$400,000 emergency account separately, rather than seeing them all as a combined investable total. In doing this, she sets herself up for the possibility of sub-optimal allocation.\tabularnewline
+Representative Bias &\tabularnewline
+Framing Bias &\tabularnewline
+Availability Bias & Under availability bias, people take a mental shortcut when estimating the probability of an outcome based on how easily the outcome comes to mind. Easily recalled outcomes are often perceived as being more likely than those that are harder to recall or understand. Young's strong emphasis on retirement security and her desire to avoid losing money both could be driven by her strong memories of her childhood financial hardships.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-15-3}{%
+\subsection{Question 15}\label{question-15-3}}
+
+\textbf{15.} A broker proposes to Young three portfolios, shown in Exhibit 1. The broker also provides Young with asset class estimated returns and portfolio standard deviations in Exhibit 2 and Exhibit 3, respectively. The broker notes that there is a \$500,000 minimum investment requirement for alternative assets. Finally, because the funds in the money market account are readily investible, the broker suggests using that account only for this initial investment round.
+
+\textbf{Exhibit 1: Proposed Portfolios}
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Portfolio 1} & & \textbf{Portfolio 2} & & \textbf{Portfolio 3}\tabularnewline
+Municipal Bonds & 5\% & & 35\% & & 30\%\tabularnewline
+Small-Cap Equities & 50\% & & 10\% & & 35\%\tabularnewline
+Large-Cap Equities & 35\% & & 50\% & & 35\%\tabularnewline
+Private Equity & 10\% & & 5\% & & 0\%\tabularnewline
+Total & 100\% & & 100\% & & 100\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Exhibit 2: Asset Class Pre-Tax Returns}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Pre-Tax Return}\tabularnewline
+Municipal Bonds & 3\%\tabularnewline
+Small-Cap Equities & 12\%\tabularnewline
+Large-Cap Equities & 10\%\tabularnewline
+Private Equity & 25\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Exhibit 3: Portfolio Standard Deviations}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Proposed Portfolio} & \textbf{Post-Tax Standard Deviation}\tabularnewline
+Portfolio 1 & 28.2\%\tabularnewline
+Portfolio 2 & 16.3\%\tabularnewline
+Portfolio 3 & 15.5\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Young wants to earn at least 6.0\% after tax per year, without taking on additional incremental risk. Young's capital gains and overall tax rate is 25\%. \textbf{Determine} which proposed portfolio \emph{most closely} meets Young's desired objectives. \textbf{Justify} your response.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Portfolio 1} & \textbf{Portfolio 2} & \textbf{Portfolio 3}\tabularnewline
+& &\tabularnewline
+& \textbf{Justify} your response. &\tabularnewline
+& &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 15}
+
+15.
+
+\textbf{Answer: Portfolio 3.} Portfolio 3 comes closest to meeting Young's desire to earn at least 6\% after tax per year without taking on additional incremental risk. Portfolio 3 offers a lower standard deviation than Portfolio 2, as summarized in Exhibit 3, while producing approximately the same return. Portfolio 1 achieves the highest returns but at a much greater level of volatility than Portfolio 3, not satisfying Young's risk criterion.
+
+Given the \$500,000 minimum investment requirement for alternative assets, at Young's total portfolio size of \$5.5 million, the suggested 5\% allocation to private equity in Portfolio 2 results in only a \$275,000 exposure, insufficient to invest in private equity. Thus, Portfolio 2, as presented, is not viable, whereas Portfolio 1, with a private equity investment of \$550,000, meets the minimum requirement for alternative investments. This minimum investment requirement is not an issue for Portfolio 3 because it has no private equity component.
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Portfolio 3} & \textbf{Pre-Tax} \textbf{Return} & \textbf{Post-Tax} \textbf{Return} & \textbf{Resulting} \textbf{Return}\tabularnewline
+Municipal Bonds & 30\% & 3\% & 3.00\% & 0.90\%\tabularnewline
+Small-Cap Equities & 35\% & 12\% & 9.00\% & 3.15\%\tabularnewline
+Large-Cap Equities & 35\% & 10\% & 7.50\% & 2.63\%\tabularnewline
+\textbf{Asset Class} & \textbf{Portfolio 3} & \textbf{Pre-Tax} \textbf{Return} & \textbf{Post-Tax} \textbf{Return} & \textbf{Resulting} \textbf{Return}\tabularnewline
+Private Equity & 0\% & 25\% & 18.75\% & 0.00\%\tabularnewline
+Total & 100\% & & & 6.68\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-16-3}{%
+\subsection{Question 16}\label{question-16-3}}
+
+\textbf{16.} The broker suggests that Young rebalance her \$5.5 million money market account and the \$3.0 million tax-deferred retirement account periodically in order to maintain their targeted allocations. The broker proposes the same risk profile for the equity positions with two potential target equity allocations and rebalancing ranges for the two accounts as follows:
+
+■ Alternative 1: 80\% equities +/-- 8.0\% rebalancing range
+
+■ Alternative 2: 75\% equities +/-- 10.7\% rebalancing range
+
+\textbf{Determine} which alternative \emph{best} fits each account. \textbf{Justify} each selection.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Account} & \textbf{Alternative} & \textbf{Justify each selection.}\tabularnewline
+\$5.5 Million Account & Alternative 1 Alternative 2 &\tabularnewline
+\$3.0 Million Account & Alternative 1 Alternative 2 &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 16}
+
+16.
+
+\textbf{\$5.5 million account: Alternative 2.} The \$5.5 million account is after tax. Because after-tax volatility is lower than pre-tax volatility, the rebalancing range for an after-tax account is wider. The range reflected for Alternative 2 is 10.7\%, whereas the range for Alternative 1 is 8.0\% (to achieve the same risk constraint), reflecting the impact of taxes on the \$5.5 million account.
+
+In addition, asset sales in the after-tax account result in taxes due. A wider target range allows more price movement before the rebalancing range is exceeded (and a decision must be made to initiate an asset sale, incur associated tax payments, and rebalance back to the target equity allocation). The after-tax account range is calculated by adjusting the pre-tax range for taxes. After-tax rebalancing range = Pre-tax rebalancing range / (1 -- Tax rate). \(8.0\%/(1-0.25)=10.67\%\).
+
+\textbf{\$3.0 million account: Alternative 1.} The \$3.0 million is a tax-deferred retirement account. Because pre-tax volatility is higher than after-tax volatility, the rebalancing range for a pre-tax account is narrower. The range reflected for Alternative 1 is 8.0\%, whereas the range for Alternative 2 is 10.7\% (to achieve the same risk constraint), reflecting the impact of tax deferral on the \$3.0 million account versus the effect of taxes on the \$5.5 million account.
+
+\hypertarget{question-17-2}{%
+\subsection{Question 17}\label{question-17-2}}
+
+\textbf{17.} Ten years later, Young is considering an early-retirement package offer. The package would provide continuing salary and benefits for three years. The broker recommends a special review of Young's financial plan to assess potential changes to the existing allocation strategy. \textbf{Identify} the \emph{primary} reason for the broker's reassessment of Young's circumstances. \textbf{Justify} your response.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Change in goals} & \textbf{Change in constraints} & \textbf{Change in beliefs}\tabularnewline
+& &\tabularnewline
+& \textbf{Justify} your response. &\tabularnewline
+& &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 17}
+
+17.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Identify} the \emph{primary} reason for the broker's reassessment of Young's circumstances. (Circle one.) & &\tabularnewline
+\textbf{Change in goals} & \textbf{Change in constraints} & \textbf{Change in beliefs}\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Answer: Change in constraints.}
+
+A change in constraints relates to material changes in constraints, such as time horizon, liquidity needs, asset size, and regulatory or other external constraints. In this case, Young's circumstances have changed; she is considering accepting the offer and retiring five years sooner than she originally anticipated.
+
+A change in an investor's personal circumstances that may alter her risk appetite or risk capacity is considered to be a change in \emph{goals}. In this circumstance, Young's risk appetite or risk capacity have not changed, whereas the time horizon associated with her goals has.
+
+A change in the investment beliefs or principles guiding an investor's investment activities is considered to be a change in \emph{beliefs}. In this circumstance, Young's guiding principles have not changed.
+
+Young decides to accept the retirement offer. Having very low liquidity needs, she wants to save part of the retirement payout for unforeseen costs that might occur more than a decade in the future. The broker's view on long-term stock market prospects is positive and recommends additional equity investment.
+
+\hypertarget{question-18-2}{%
+\subsection{Question 18}\label{question-18-2}}
+
+\textbf{18.} Young decides to accept the retirement offer. Having very low liquidity needs, she wants to save part of the retirement payout for unforeseen costs that might occur
+
+more than a decade in the future. The broker's view on long term stock market prospects is positive and recommends additional equity investment. \textbf{Determine} which of Young's accounts (education, retirement, reallocated money market, or unexpected needs) is \emph{best} suited for implementing the broker's recommendation.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Account} & \textbf{Justification}\tabularnewline
+Education &\tabularnewline
+Reallocated Money Market &\tabularnewline
+Retirement &\tabularnewline
+Unexpected Needs &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 18}
+
+18.
+
+\textbf{Answer: Reallocated Money Market.} As a general rule, the portion of a taxable asset owner's assets that is eligible for lower tax rates and deferred capital gains tax treatment should first be allocated to the investor's taxable accounts. Equities should generally be held in taxable accounts, whereas taxable bonds and high turnover trading strategies should generally be located in tax-exempt and tax-deferred accounts.
+
+The reallocated money market account is a taxable account, whereas the retirement account is tax-deferred. The unexpected needs account requires liquidity (in case of unexpected needs), so it is better suited for shorter-term positions. Given the ages of Young's two daughters, now 17 and 20, the education account is most likely currently funding college expenses and will be for the next several years. Accordingly, it needs to be invested in highly liquid assets to cover these costs.
+
+\hypertarget{the-following-information-relates-to-questions-19-20}{%
+\subsubsection{The following information relates to questions 19-20}\label{the-following-information-relates-to-questions-19-20}}
+
+Mark DuBord, a financial adviser, works with two university foundations, the Titan State Foundation (Titan) and the Fordhart University Foundation (Fordhart). He meets with each university foundation investment committee annually to review fund objectives and constraints. Titan's portfolio has a market value of \$10 million. After his annual meeting with its investment committee, DuBord notes the following points:
+
+■ Titan must spend 3\% of its beginning-of-the-year asset value annually to meet legal obligations.
+
+■ The investment committee seeks exposure to private equity investments and requests DuBord's review of the Sun-Fin Private Equity Fund as a potential new investment.
+
+■ A recent declining trend in enrollment is expected to continue. This is a concern because it has led to a loss of operating revenue from tuition.
+
+■ Regulatory sanctions and penalties are likely to result in lower donations over the next five years.
+
+DuBord supervises two junior analysts and instructs one to formulate new allocations for Titan. This analyst proposes the allocation presented in Exhibit 1.
+
+\textbf{Exhibit 1: Fund Information for Titan}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund Name} & \textbf{Existing} \textbf{Allocation} & \textbf{Proposed} \textbf{Allocation} & \textbf{Fund Size} \textbf{in Billions} \textbf{(AUM)} & \textbf{Fund Minimum} \textbf{Investment}\tabularnewline
+Global Equity Fund & 70\% & 70\% & \$25 & \$500,000\tabularnewline
+Investment-Grade Bond Fund & 27\% & 17\% & \$50 & \$250,000\tabularnewline
+Sun-Fin Private Equity Fund & 0\% & 10\% & \$0.40 & \$1,000,000\tabularnewline
+Cash Equivalent Fund & 3\% & 3\% & \$50 & \$100,000\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-19-1}{%
+\subsection{Question 19}\label{question-19-1}}
+
+\textbf{19. Discuss} \emph{two} reasons why the proposed asset allocation is inappropriate for Titan.
+
+\textbf{Solution 19}
+
+19. The proposed asset allocation for Titan is not appropriate because:
+
+\textbf{1.} Given the shift in enrollment trends and declining donations resulting from the sanctions, Titan will likely need greater liquidity in the future because of the increased probability of higher outflows to support university operations. The proposed asset allocation shifts Titan's allocation into risky assets (increases the relative equity holdings and decreases the relative bond holdings), which would introduce greater uncertainty as to their future value.
+
+\textbf{2.} Titan is relatively small for the proposed addition of private equity. Access to such an asset class as private equity may be constrained for smaller asset owners, such as Titan, who may lack the related internal investment expertise. Additionally, the Sun-Fin Private Equity Fund minimum investment level is \$1 million. This level of investment in private equity would be 10\% of
+
+Titan's total portfolio value. Given Titan's declining financial position due to declining enrollments and its resulting potential need for liquidity, private equity at this minimum level of investment is not appropriate for Titan.
+
+\hypertarget{question-20-1}{%
+\subsection{Question 20}\label{question-20-1}}
+
+\textbf{20.} The Fordhart portfolio has a market value of \$2 billion. After his annual meeting with its investment committee, DuBord notes the following points:
+
+■ Fordhart must spend 3\% of its beginning-of-the-year asset value annually to meet legal obligations.
+
+■ The investment committee seeks exposure to private equity investments and requests that DuBord review the CFQ Private Equity Fund as a potential new investment.
+
+■ Enrollment is strong and growing, leading to increased operating revenues from tuition.
+
+■ A recent legal settlement eliminated an annual obligation of \$50 million from the portfolio to support a biodigester used in the university's Center for Renewable Energy.
+
+DuBord instructs his second junior analyst to formulate new allocations for Fordhart. This analyst proposes the allocation presented in Exhibit 2.
+
+\textbf{Exhibit 2: Fund Information for Fordhart}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund Name} & \textbf{Existing} \textbf{Allocation} & \textbf{Proposed} \textbf{Allocation} & \textbf{Fund Size} \textbf{in Billions} \textbf{(AUM)} & \textbf{Fund Minimum} \textbf{Investment}\tabularnewline
+Large-Cap Equity Fund & 49\% & 29\% & \$50 & \$250,000\tabularnewline
+Investment-Grade Bond Fund & 49\% & 59\% & \$80 & \$500,000\tabularnewline
+CFQ Private Equity Fund & 0\% & 10\% & \$0.5 & \$5,000,000\tabularnewline
+Cash Equivalent Fund & 2\% & 2\% & \$50 & \$250,000\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Discuss} \emph{two} reasons why the proposed asset allocation is inappropriate for Fordhart.
+
+\textbf{Solution 20}
+
+20. The proposed asset allocation for Fordhart is inappropriate because:
+
+\textbf{1.} Given the increasing enrollment trends and recent favorable legal settlement, Fordhart will likely require lower liquidity in the future. The proposed allocation shifts Fordhart's portfolio away from risky assets (decreases the relative equity holdings and increases the relative bond holdings).
+
+\textbf{2.} The proposed 10\% allocation to private equity creates an overly concentrated position in the underlying investment. A 10\% allocation to the CFQ Private Equity Fund is \$200 million (10\% of Fordhart's \$2 billion). The CFQ Private Equity Fund has assets under management (AUM) of \$500 million. Hence, Fordhart would own 40\% of the entire CFQ Private Equity Fund. This position exposes both Fordhart and the CFQ fund to an undesirable level of operational risk.
+
+\end{document}

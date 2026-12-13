@@ -1,0 +1,1335 @@
+Pathway-Portfolio Management 题库
+Source tokens: 35012; LaTeX tokens: 34649; exact aligned tokens: 34194
+Difference blocks: 222
+
+[1] replace source line 159, LaTeX line 178 (1 → 2 tokens)
+  Context before: a price-weighted index containing 150 stocks the benchmark's
+  Source: herfindahl-hirschman
+  LaTeX: herfindahl hirschman
+  Context after: index hhi is 0.0286 mcmahon performs a sector
+
+[2] delete source line 238, LaTeX line 267 (1 → 0 tokens)
+  Context before: as the sum of the constituent weightings squared
+  Source: n
+  LaTeX: ∅
+  Context after: hhi w _ i ² i 1 using
+
+[3] delete source line 244, LaTeX line 267 (1 → 0 tokens)
+  Context before: sum of the constituent weightings squared n hhi
+  Source: w
+  LaTeX: ∅
+  Context after: _ i ² i 1 using the hhi
+
+[4] delete source line 244, LaTeX line 267 (2 → 0 tokens)
+  Context before: constituent weightings squared n hhi w _ i
+  Source: ² i
+  LaTeX: ∅
+  Context after: 1 using the hhi one can estimate the
+
+[5] insert source line 250, LaTeX line 267 (0 → 3 tokens)
+  Context before: n hhi w _ i ² i 1
+  Source: ∅
+  LaTeX: n w_i 2
+  Context after: using the hhi one can estimate the effective
+
+[6] insert source line 269, LaTeX line 291 (0 → 2 tokens)
+  Context before: for selected sectors of the us large-cap portfolio
+  Source: ∅
+  LaTeX: 2 c
+  Context after: us large-cap core portfolio large-cap benchmark attribution analysis
+
+[7] insert source line 269, LaTeX line 291 (0 → 2 tokens)
+  Context before: the us large-cap portfolio us large-cap core portfolio
+  Source: ∅
+  LaTeX: 2 c
+  Context after: large-cap benchmark attribution analysis sector sector return a
+
+[8] replace source line 270, LaTeX line 292 (1 → 1 tokens)
+  Context before: large-cap benchmark attribution analysis sector sector return a
+  Source: sector
+  LaTeX: portfolio
+  Context after: weight b contribution to return c a b
+
+[9] insert source line 270, LaTeX line 292 (0 → 1 tokens)
+  Context before: analysis sector sector return a sector weight b
+  Source: ∅
+  LaTeX: portfolio
+  Context after: contribution to return c a b sector weight
+
+[10] delete source line 270, LaTeX line 292 (2 → 0 tokens)
+  Context before: sector sector return a sector weight b contribution
+  Source: to return
+  LaTeX: ∅
+  Context after: c a b sector weight d contribution to
+
+[11] replace source line 270, LaTeX line 292 (3 → 1 tokens)
+  Context before: a sector weight b contribution to return c
+  Source: a b sector
+  LaTeX: benchmark
+  Context after: weight d contribution to return e a d
+
+[12] insert source line 270, LaTeX line 292 (0 → 1 tokens)
+  Context before: to return c a b sector weight d
+  Source: ∅
+  LaTeX: benchmark
+  Context after: contribution to return e a d difference f
+
+[13] delete source line 270, LaTeX line 292 (2 → 0 tokens)
+  Context before: return c a b sector weight d contribution
+  Source: to return
+  LaTeX: ∅
+  Context after: e a d difference f c e information
+
+[14] delete source line 270, LaTeX line 292 (2 → 0 tokens)
+  Context before: b sector weight d contribution to return e
+  Source: a d
+  LaTeX: ∅
+  Context after: difference f c e information technology 10.75% 18.71%
+
+[15] delete source line 270, LaTeX line 293 (2 → 0 tokens)
+  Context before: contribution to return e a d difference f
+  Source: c e
+  LaTeX: ∅
+  Context after: information technology 10.75% 18.71% 2.01% 19.06% 2.05% 0.04%
+
+[16] delete source line 278, LaTeX line 301 (6 → 0 tokens)
+  Context before: 0.02% financials 7.05% 6.89% 0.49% 6.62% 0.47% 0.02%
+  Source: original table layout pdf p 281
+  LaTeX: ∅
+  Context after: based on this analysis the us large-cap portfolio's
+
+[17] replace source line 282, LaTeX line 301 (1 → 2 tokens)
+  Context before: provided the largest negative differential relative to the
+  Source: benchmark-a
+  LaTeX: benchmark a
+  Context after: differential of 0.04% although the information technology sector
+
+[18] replace source line 457, LaTeX line 496 (1 → 2 tokens)
+  Context before: investment strategy growth at a reasonable price garp
+  Source: however-a
+  LaTeX: however a
+  Context after: growth-based approach-is a bottom-up asset selection strategy that
+
+[19] replace source line 457, LaTeX line 496 (1 → 2 tokens)
+  Context before: growth at a reasonable price garp however-a growth-based
+  Source: approach-is
+  LaTeX: approach is
+  Context after: a bottom-up asset selection strategy that begins with
+
+[20] replace source line 591, LaTeX line 640 (1 → 2 tokens)
+  Context before: 1 define the investment universe and the market
+  Source: opportunity-the
+  LaTeX: opportunity the
+  Context after: perceived opportunity to earn a positive risk-adjusted return
+
+[21] replace source line 591, LaTeX line 640 (1 → 2 tokens)
+  Context before: positive risk-adjusted return to active investing net of
+  Source: costs-in
+  LaTeX: costs in
+  Context after: accordance with the investment mandate the market opportunity
+
+[22] delete source line 677, LaTeX line 737 (6 → 0 tokens)
+  Context before: 0.00025 portfolio's monthly standard deviation of returns 3.74%
+  Source: original table layout pdf p 294
+  LaTeX: ∅
+  Context after: ap learns that chiyodasenko has initiated a new
+
+[23] replace source line 683, LaTeX line 739 (1 → 2 tokens)
+  Context before: fund 3 held active positions in two automobile
+  Source: stocks-one
+  LaTeX: stocks one
+  Context after: was overweight by 1 percentage point pp and
+
+[24] replace source line 743, LaTeX line 803 (2 → 3 tokens)
+  Context before: factor to total portfolio variance as follows n
+  Source: n cvmarket
+  LaTeX: cv _ market
+  Context after: factor x _ marketfactor x _ j c
+
+[25] delete source line 749, LaTeX line 803 (4 → 0 tokens)
+  Context before: portfolio variance as follows n n cvmarket factor
+  Source: x _ marketfactor x
+  LaTeX: ∅
+  Context after: _ j c _ mf j x _
+
+[26] replace source line 749, LaTeX line 803 (2 → 6 tokens)
+  Context before: cvmarket factor x _ marketfactor x _ j
+  Source: c _
+  LaTeX: 1 n x_ market factor x_jc_
+  Context after: mf j x _ marketfactor x _ j
+
+[27] replace source line 749, LaTeX line 803 (4 → 3 tokens)
+  Context before: marketfactor x _ j c _ mf j
+  Source: x _ marketfactor x
+  LaTeX: x_ market factor
+  Context after: _ j c _ mf j j 1
+
+[28] replace source line 753, LaTeX line 803 (2 → 3 tokens)
+  Context before: mf j x _ marketfactor x _ j
+  Source: c _
+  LaTeX: 1 n x_jc_
+  Context after: mf j j 1 j 1 where cv_
+
+[29] delete source line 759, LaTeX line 807 (2 → 0 tokens)
+  Context before: _ j c _ mf j j 1
+  Source: j 1
+  LaTeX: ∅
+  Context after: where cv_ market factor contribution of the market
+
+[30] replace source line 763, LaTeX line 809 (1 → 1 tokens)
+  Context before: _ mf j j 1 j 1 where
+  Source: cv_
+  LaTeX: cv
+  Context after: market factor contribution of the market factor to
+
+[31] replace source line 765, LaTeX line 811 (1 → 1 tokens)
+  Context before: of the market factor to total portfolio variance
+  Source: x_
+  LaTeX: x
+  Context after: market factor weight of the market factor in
+
+[32] replace source line 767, LaTeX line 813 (1 → 1 tokens)
+  Context before: weight of the market factor in the portfolio
+  Source: x_
+  LaTeX: x
+  Context after: j weight of factor j in the portfolio
+
+[33] replace source line 769, LaTeX line 815 (1 → 1 tokens)
+  Context before: j weight of factor j in the portfolio
+  Source: c_
+  LaTeX: c
+  Context after: mf j covariance between the market factor and
+
+[34] replace source line 773, LaTeX line 819 (1 → 1 tokens)
+  Context before: attributed to the market factor is as follows
+  Source: cv_
+  LaTeX: cv
+  Context after: market factor 1.080 0.00109 1.080 1.080 0.00053 0.098
+
+[35] replace source line 777, LaTeX line 823 (1 → 1 tokens)
+  Context before: 0.00053 0.098 1.080 0.00022 0.401 1.080 0.00025 0.034
+  Source: cv_
+  LaTeX: cv
+  Context after: market factor 0.001223 the second step is to
+
+[36] replace source line 781, LaTeX line 827 (1 → 1 tokens)
+  Context before: risk explained by the market factor 0.001223 0.0374
+  Source: ²
+  LaTeX: 2
+  Context after: portion of total portfolio risk explained by the
+
+[37] replace source line 877, LaTeX line 927 (1 → 2 tokens)
+  Context before: mean of the distribution is greater than its
+  Source: median-more
+  LaTeX: median more
+  Context after: than half of the deviations from the mean
+
+[38] replace source line 877, LaTeX line 927 (1 → 2 tokens)
+  Context before: mean are negative and less than half are
+  Source: positive-and
+  LaTeX: positive and
+  Context after: the average magnitude of positive deviations is larger
+
+[39] insert source line 906, LaTeX line 962 (0 → 2 tokens)
+  Context before: 2 portfolio factor exposures and factor risk contribution
+  Source: ∅
+  LaTeX: 3 c
+  Context after: factor exposure factor risk contribution portfolio x portfolio
+
+[40] insert source line 906, LaTeX line 962 (0 → 2 tokens)
+  Context before: factor exposures and factor risk contribution factor exposure
+  Source: ∅
+  LaTeX: 3 c
+  Context after: factor risk contribution portfolio x portfolio y portfolio
+
+[41] replace source line 907, LaTeX line 963 (1 → 2 tokens)
+  Context before: factor risk contribution factor exposure factor risk contribution
+  Source: portfolio
+  LaTeX: factor exposure
+  Context after: x portfolio y portfolio z portfolio x portfolio
+
+[42] replace source line 907, LaTeX line 963 (1 → 1 tokens)
+  Context before: contribution factor exposure factor risk contribution portfolio x
+  Source: portfolio
+  LaTeX: exposure
+  Context after: y portfolio z portfolio x portfolio y portfolio
+
+[43] replace source line 907, LaTeX line 963 (1 → 1 tokens)
+  Context before: exposure factor risk contribution portfolio x portfolio y
+  Source: portfolio
+  LaTeX: exposure
+  Context after: z portfolio x portfolio y portfolio z market
+
+[44] replace source line 907, LaTeX line 963 (1 → 2 tokens)
+  Context before: risk contribution portfolio x portfolio y portfolio z
+  Source: portfolio
+  LaTeX: risk contribution
+  Context after: x portfolio y portfolio z market 1.07 0.84
+
+[45] replace source line 907, LaTeX line 963 (1 → 2 tokens)
+  Context before: portfolio x portfolio y portfolio z portfolio x
+  Source: portfolio
+  LaTeX: risk contribution
+  Context after: y portfolio z market 1.07 0.84 1.08 103%
+
+[46] replace source line 907, LaTeX line 963 (1 → 2 tokens)
+  Context before: portfolio y portfolio z portfolio x portfolio y
+  Source: portfolio
+  LaTeX: risk contribution
+  Context after: z market 1.07 0.84 1.08 103% 82% 104%
+
+[47] delete source line 917, LaTeX line 974 (6 → 0 tokens)
+  Context before: a n a n a 100% 100% 100%
+  Source: original table layout pdf p 297
+  LaTeX: ∅
+  Context after: exhibit 3 portfolio risk characteristics portfolio x portfolio
+
+[48] replace source line 930, LaTeX line 986 (1 → 2 tokens)
+  Context before: 0.63 chen and garcia next discuss characteristics of
+  Source: long-short
+  LaTeX: long short
+  Context after: and long-only investing garcia makes the following statements
+
+[49] replace source line 930, LaTeX line 986 (1 → 2 tokens)
+  Context before: garcia makes the following statements about investing with
+  Source: long-short
+  LaTeX: long short
+  Context after: and long-only managers statement 1 a long-short portfolio
+
+[50] replace source line 932, LaTeX line 988 (1 → 2 tokens)
+  Context before: with long-short and long-only managers statement 1 a
+  Source: long-short
+  LaTeX: long short
+  Context after: portfolio allows for a gross exposure of 100%
+
+[51] insert source line 954, LaTeX line 1011 (0 → 1 tokens)
+  Context before: year is approximately 69 decisions calculated as follows
+  Source: ∅
+  LaTeX: aligned
+  Context after: e r _ a ic _ br σ
+
+[52] replace source line 954, LaTeX line 1011 (1 → 3 tokens)
+  Context before: is approximately 69 decisions calculated as follows e
+  Source: r
+  LaTeX: r_a ic br
+  Context after: _ a ic _ br σ _ r
+
+[53] replace source line 954, LaTeX line 1011 (3 → 4 tokens)
+  Context before: 69 decisions calculated as follows e r _
+  Source: a ic _
+  LaTeX: r_a tc 2.5% 0.15
+  Context after: br σ _ r a tc e r
+
+[54] replace source line 954, LaTeX line 1011 (13 → 1 tokens)
+  Context before: follows e r _ a ic _ br
+  Source: σ _ r a tc e r _ a 0.15 _ br 5
+  LaTeX: 5%
+  Context after: 0.40 2.5% 2.5 0.15 _ br 5 0.40
+
+[55] delete source line 958, LaTeX line 1011 (8 → 0 tokens)
+  Context before: r _ a 0.15 _ br 5 0.40
+  Source: 2.5% 2.5 0.15 _ br 5 0.40 _
+  LaTeX: ∅
+  Context after: br 2.5% _ 0.3% 8.33 br 69.44 question
+
+[56] delete source line 966, LaTeX line 1011 (1 → 0 tokens)
+  Context before: 0.15 _ br 5 0.40 _ br 2.5%
+  Source: _
+  LaTeX: ∅
+  Context after: 0.3% 8.33 br 69.44 question 10 10 which
+
+[57] insert source line 972, LaTeX line 1011 (0 → 1 tokens)
+  Context before: _ br 2.5% _ 0.3% 8.33 br 69.44
+  Source: ∅
+  LaTeX: aligned
+  Context after: question 10 10 which of the following position
+
+[58] replace source line 1022, LaTeX line 1065 (1 → 2 tokens)
+  Context before: active share and a relatively low target active
+  Source: risk-consistent
+  LaTeX: risk consistent
+  Context after: with the characteristics of a multi-factor manager question
+
+[59] replace source line 1036, LaTeX line 1080 (1 → 1 tokens)
+  Context before: is being measured the weight of each asset
+  Source: x_
+  LaTeX: x
+  Context after: j and the covariance between the asset being
+
+[60] replace source line 1036, LaTeX line 1080 (1 → 1 tokens)
+  Context before: between the asset being measured and each asset
+  Source: c_
+  LaTeX: c
+  Context after: ij as follows n contribution of each asset
+
+[61] delete source line 1038, LaTeX line 1082 (1 → 0 tokens)
+  Context before: measured and each asset c_ ij as follows
+  Source: n
+  LaTeX: ∅
+  Context after: contribution of each asset to portfolio variance cv_
+
+[62] delete source line 1040, LaTeX line 1082 (1 → 0 tokens)
+  Context before: asset c_ ij as follows n contribution of
+  Source: each
+  LaTeX: ∅
+  Context after: asset to portfolio variance cv_ i x _
+
+[63] insert source line 1040, LaTeX line 1082 (0 → 1 tokens)
+  Context before: ij as follows n contribution of each asset
+  Source: ∅
+  LaTeX: i
+  Context after: to portfolio variance cv_ i x _ i
+
+[64] replace source line 1040, LaTeX line 1082 (6 → 2 tokens)
+  Context before: n contribution of each asset to portfolio variance
+  Source: cv_ i x _ i x
+  LaTeX: cv _i
+  Context after: _ j c _ ij j 1 the
+
+[65] replace source line 1044, LaTeX line 1082 (2 → 3 tokens)
+  Context before: cv_ i x _ i x _ j
+  Source: c _
+  LaTeX: 1 n x_ix_jc_
+  Context after: ij j 1 the contribution of asset 2
+
+[66] delete source line 1048, LaTeX line 1084 (2 → 0 tokens)
+  Context before: _ i x _ j c _ ij
+  Source: j 1
+  LaTeX: ∅
+  Context after: the contribution of asset 2 to portfolio variance
+
+[67] replace source line 1075, LaTeX line 1114 (1 → 2 tokens)
+  Context before: 14 which of garcia's statements regarding investing with
+  Source: long-short
+  LaTeX: long short
+  Context after: and long-only managers is correct a only statement
+
+[68] replace source line 1085, LaTeX line 1124 (1 → 2 tokens)
+  Context before: correct because similar to a long-only portfolio a
+  Source: long-short
+  LaTeX: long short
+  Context after: portfolio can be structured to have a gross
+
+[69] replace source line 1093, LaTeX line 1132 (1 → 2 tokens)
+  Context before: long positions 0% short positions 100% gross exposure
+  Source: long-short
+  LaTeX: long short
+  Context after: portfolio 50% long positions 50% short positions 100%
+
+[70] replace source line 1298, LaTeX line 1358 (1 → 2 tokens)
+  Context before: the yield curve molly provides the four us
+  Source: dollar-denominated
+  LaTeX: dollar denominated
+  Context after: bond portfolios in exhibit 1 for consideration molly
+
+[71] replace source line 1308, LaTeX line 1370 (1 → 2 tokens)
+  Context before: 4 macaulay duration 9.8 8.9 8.0 9.1 market
+  Source: value-weighted
+  LaTeX: value weighted
+  Context after: duration 9.1 8.5 7.8 8.6 convexity 154.11 131.75
+
+[72] replace source line 1340, LaTeX line 1407 (1 → 2 tokens)
+  Context before: as a asset-driven liabilities b liability-driven investing c
+  Source: asset-liability
+  LaTeX: asset liability
+  Context after: management solution 9 9 c is correct asset-liability
+
+[73] replace source line 1344, LaTeX line 1411 (1 → 2 tokens)
+  Context before: asset-liability management solution 9 9 c is correct
+  Source: asset-liability
+  LaTeX: asset liability
+  Context after: management strategies consider both assets and liabilities in
+
+[74] replace source line 1344, LaTeX line 1411 (1 → 2 tokens)
+  Context before: balance sheet the previous manager thus followed an
+  Source: asset-liability
+  LaTeX: asset liability
+  Context after: management strategy question 10 10 relative to approach
+
+[75] replace source line 1691, LaTeX line 1792 (1 → 1 tokens)
+  Context before: 3 pv full moddur δyield ½ convexity δyield
+  Source: ²
+  LaTeX: 2
+  Context after: where moddur and convexity reflect portfolio duration and
+
+[76] replace source line 1693, LaTeX line 1794 (1 → 1 tokens)
+  Context before: 2.093% or 2.093% 4.241 0.005 0.5 22.1 0.005
+  Source: ²
+  LaTeX: 2
+  Context after: followed by a drop of 2.343% for the
+
+[77] replace source line 1693, LaTeX line 1794 (1 → 1 tokens)
+  Context before: portfolio or 2.343% 4.779 0.005 0.5 37.4 0.005
+  Source: ²
+  LaTeX: 2
+  Context after: and a drop of 2.468% for the barbell
+
+[78] replace source line 1693, LaTeX line 1794 (1 → 1 tokens)
+  Context before: portfolio or 2.468% 5.049 0.005 0.5 45.05 0.005
+  Source: ²
+  LaTeX: 2
+  Context after: question 3 3 assume the manager is able
+
+[79] replace source line 1737, LaTeX line 1841 (1 → 1 tokens)
+  Context before: 3 pv full moddur δyield ½ convexity δyield
+  Source: ²
+  LaTeX: 2
+  Context after: where moddur and convexity reflect portfolio duration and
+
+[80] replace source line 1739, LaTeX line 1843 (1 → 1 tokens)
+  Context before: by 1.276% or 5.049 0.0025 0.5 45.05 0.0025
+  Source: ²
+  LaTeX: 2
+  Context after: followed by the equally weighted portfolio at 1.207%
+
+[81] replace source line 1739, LaTeX line 1843 (1 → 1 tokens)
+  Context before: at 1.207% or 4.779 0.0025 0.5 37.4 0.0025
+  Source: ²
+  LaTeX: 2
+  Context after: and the bullet portfolio at 1.067% or 4.241
+
+[82] replace source line 1739, LaTeX line 1843 (1 → 1 tokens)
+  Context before: at 1.067% or 4.241 0.0025 0.5 22.1 0.0025
+  Source: ²
+  LaTeX: 2
+  Context after: question 6 6 the portfolio alternative with the
+
+[83] replace source line 1963, LaTeX line 2088 (1 → 1 tokens)
+  Context before: investment horizon using equation 12 we solved for
+  Source: r_
+  LaTeX: r
+  Context after: fc for both portfolios in question 18 and
+
+[84] replace source line 1963, LaTeX line 2088 (1 → 1 tokens)
+  Context before: fc for both portfolios in question 18 and
+  Source: r_
+  LaTeX: r
+  Context after: fx is 1.5% expected returns are buy and
+
+[85] replace source line 2011, LaTeX line 2139 (1 → 2 tokens)
+  Context before: a loss if the slope of the yield
+  Source: curve-that
+  LaTeX: curve that
+  Context after: is the difference between short-term and long-term yields
+
+[86] replace source line 2172, LaTeX line 2316 (1 → 2 tokens)
+  Context before: 10 10 a is correct recall that excessspread
+  Source: spread₀
+  LaTeX: spread 0
+  Context after: periods per year effspread dur spread so we
+
+[87] replace source line 2255, LaTeX line 2408 (1 → 2 tokens)
+  Context before: excess spread is defined as follows e excessspread
+  Source: spread₀
+  LaTeX: spread 0
+  Context after: effspreaddur δspread pod lgd because spread 0 the
+
+[88] replace source line 2285, LaTeX line 2440 (1 → 2 tokens)
+  Context before: all ratings categories we can use e excessspread
+  Source: spread₀
+  LaTeX: spread 0
+  Context after: effspreaddur δspread pod lgd to solve for expected
+
+[89] replace source line 2386, LaTeX line 2552 (1 → 1 tokens)
+  Context before: protection buyer must pay the protection seller 6.5625%
+  Source: effspreaddur_
+  LaTeX: effspreaddur
+  Context after: cds spread or 8.75 0.75% of the fixed
+
+[90] replace source line 2400, LaTeX line 2567 (1 → 1 tokens)
+  Context before: price of 94.75 per 100 face value 1
+  Source: effspreaddur_
+  LaTeX: effspreaddur
+  Context after: cds spread or 8.75 0.60% the protection buyer
+
+[91] replace source line 2463, LaTeX line 2637 (1 → 1 tokens)
+  Context before: market information cdx contract tenor years cds spread
+  Source: effspreaddur_
+  LaTeX: effspreaddur
+  Context after: cds cdx ig index 5 85 bps 4.9
+
+[92] replace source line 2514, LaTeX line 2693 (1 → 2 tokens)
+  Context before: relates to questions 32 33 an active united
+  Source: states-based
+  LaTeX: states based
+  Context after: credit manager faces the following us and european
+
+[93] replace source line 2528, LaTeX line 2711 (1 → 2 tokens)
+  Context before: the expected unhedged excess return to the united
+  Source: states-based
+  LaTeX: states based
+  Context after: credit manager for an international credit portfolio index
+
+[94] replace source line 2548, LaTeX line 2734 (1 → 2 tokens)
+  Context before: 3.25% 6 2.50% 0.75% recall that the united
+  Source: states-based
+  LaTeX: states based
+  Context after: investor must convert the euro return to us
+
+[95] replace source line 2548, LaTeX line 2734 (1 → 1 tokens)
+  Context before: convert the euro return to us dollars using
+  Source: r_
+  LaTeX: r
+  Context after: dc 1 r_ fc 1 r_ fx 1
+
+[96] replace source line 2548, LaTeX line 2734 (1 → 1 tokens)
+  Context before: return to us dollars using r_ dc 1
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 r_ fx 1 so the usd
+
+[97] replace source line 2548, LaTeX line 2734 (1 → 1 tokens)
+  Context before: dollars using r_ dc 1 r_ fc 1
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 so the usd ig and usd
+
+[98] replace source line 2713, LaTeX line 2913 (12 → 4 tokens)
+  Context before: the execution cost is calculated as execution cost
+  Source: s _ j p _ j s _ j p _ d
+  LaTeX: _j s_jp_j _j s_jp_d
+  Context after: 10,000 shares 40.75 30,000 shares 41.25 20,000 shares
+
+[99] replace source line 2737, LaTeX line 2936 (6 → 3 tokens)
+  Context before: opportunity cost is calculated as opportunity cost s
+  Source: s j p n p d
+  LaTeX: _j s_j p_n-p_d
+  Context after: 120,000 90,000 42.50 40.00 75,000 question 8 8
+
+[100] delete source line 2759, LaTeX line 2957 (10 → 0 tokens)
+  Context before: is correct the arrival cost is calculated as
+  Source: _ p p ⁰ _ p ₀ 10 ⁴ bp
+  LaTeX: ∅
+  Context after: arrival cost bp side 1 41.42 40.50 _____________
+
+[101] insert source line 2773, LaTeX line 2957 (0 → 4 tokens)
+  Context before: ₀ 10 ⁴ bp arrival cost bp side
+  Source: ∅
+  LaTeX: p-p_0 p_0 10 4
+  Context after: 1 41.42 40.50 _____________ 10 ⁴ bp 40.50
+
+[102] replace source line 2773, LaTeX line 2957 (1 → 1 tokens)
+  Context before: bp arrival cost bp side 1 41.42 40.50
+  Source: _____________
+  LaTeX: 40.50
+  Context after: 10 ⁴ bp 40.50 227.2 bp question 9
+
+[103] replace source line 2773, LaTeX line 2957 (3 → 1 tokens)
+  Context before: cost bp side 1 41.42 40.50 _____________ 10
+  Source: ⁴ bp 40.50
+  LaTeX: 4
+  Context after: 227.2 bp question 9 9 as it relates
+
+[104] replace source line 2832, LaTeX line 3019 (1 → 2 tokens)
+  Context before: venue listed securities only listed and non-listed securities
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spreads experienced in downturn moderate-to-wide very wide question
+
+[105] replace source line 2866, LaTeX line 3064 (1 → 2 tokens)
+  Context before: size last trade avg daily volume price volatility
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread abc 45,000 310.10 195,000 low 309.75 310.35
+
+[106] replace source line 2875, LaTeX line 3073 (9 → 20 tokens)
+  Context before: execution risk and market impact justify each selection
+  Source: determine which trades are most likely to exhibit the
+  LaTeX: choices for execution risk and market impact select one trade from abc def or xyz for each solution 13 13
+  Context after: greatest execution risk and market impact circle one
+
+[107] delete source line 2875, LaTeX line 3079 (16 → 0 tokens)
+  Context before: most likely to exhibit the greatest execution risk
+  Source: and market impact circle one in each column execution risk market impact abc abc def def
+  LaTeX: ∅
+  Context after: xyz xyz justify each selection original table layout
+
+[108] delete source line 2879, LaTeX line 3079 (46 → 0 tokens)
+  Context before: risk market impact abc abc def def xyz
+  Source: xyz justify each selection original table layout pdf p 344 solution 13 13 determine which trades are most likely to exhibit the greatest execution risk and market impact circle one in each column execution risk market impact abc abc def def xyz xyz justify each selection
+  LaTeX: ∅
+  Context after: the xyz trade exhibits the greatest execution risk
+
+[109] insert source line 2899, LaTeX line 3081 (0 → 4 tokens)
+  Context before: execution risk than securities with lower price volatility
+  Source: ∅
+  LaTeX: greatest market impact abc
+  Context after: the abc trade exhibits the greatest market impact
+
+[110] replace source line 2899, LaTeX line 3081 (2 → 4 tokens)
+  Context before: as it represents the highest percentage of adv
+  Source: 45,000 195,000
+  LaTeX: 45 000 195 000
+  Context after: 23.07% the permanent component of price change associated
+
+[111] insert source line 2899, LaTeX line 3081 (0 → 1 tokens)
+  Context before: adv 45,000 195,000 23.07% the permanent component of
+  Source: ∅
+  LaTeX: the
+  Context after: price change associated with trading an order is
+
+[112] delete source line 2902, LaTeX line 3084 (6 → 0 tokens)
+  Context before: adv the larger the expected market impact cost
+  Source: original table layout pdf p 352
+  LaTeX: ∅
+  Context after: the following information relates to questions 14 20
+
+[113] replace source line 2995, LaTeX line 3180 (1 → 3 tokens)
+  Context before: shortfall in basis points is calculated as follows
+  Source: ____________________
+  LaTeX: implementation shortfall bps
+  Context after: implementation shortfall total order shares p _ d
+
+[114] replace source line 2995, LaTeX line 3180 (3 → 1 tokens)
+  Context before: as follows ____________________ implementation shortfall total order shares
+  Source: p _ d
+  LaTeX: p_d
+  Context after: 10 000 bps implementation shortfall bps s s
+
+[115] delete source line 2995, LaTeX line 3182 (1 → 0 tokens)
+  Context before: total order shares p _ d 10 000
+  Source: bps
+  LaTeX: ∅
+  Context after: implementation shortfall bps s s j p n
+
+[116] replace source line 2999, LaTeX line 3182 (1 → 7 tokens)
+  Context before: p _ d 10 000 bps implementation shortfall
+  Source: bps
+  LaTeX: _j s_jp_j _j s_jp_d _ execution cost
+  Context after: s s j p n p d opportunity
+
+[117] replace source line 3003, LaTeX line 3182 (6 → 4 tokens)
+  Context before: d 10 000 bps implementation shortfall bps s
+  Source: s j p n p d
+  LaTeX: _j s_j p_n-p_d _
+  Context after: opportunity cost implementaion shortfall s _ j p
+
+[118] replace source line 3007, LaTeX line 3182 (16 → 1 tokens)
+  Context before: s j p n p d opportunity cost
+  Source: implementaion shortfall s _ j p _ j s _ j p _ d execution cost
+  LaTeX: f
+  Context after: fees fees absolute value of s _ j
+
+[119] replace source line 3013, LaTeX line 3184 (7 → 2 tokens)
+  Context before: _ j p _ d execution cost fees
+  Source: fees absolute value of s _ j
+  LaTeX: _j s_j
+  Context after: fee per share where s 0 indicates a
+
+[120] replace source line 3021, LaTeX line 3190 (1 → 1 tokens)
+  Context before: order and s 0 indicates a sell order
+  Source: p_
+  LaTeX: p
+  Context after: d represents the price at the time of
+
+[121] replace source line 3023, LaTeX line 3192 (1 → 1 tokens)
+  Context before: price at the time of the investment decision
+  Source: p_
+  LaTeX: p
+  Context after: n represents the current price s_ j and
+
+[122] replace source line 3025, LaTeX line 3194 (1 → 1 tokens)
+  Context before: investment decision p_ n represents the current price
+  Source: s_
+  LaTeX: s
+  Context after: j and p_ j represent the number of
+
+[123] replace source line 3025, LaTeX line 3194 (1 → 1 tokens)
+  Context before: n represents the current price s_ j and
+  Source: p_
+  LaTeX: p
+  Context after: j represent the number of shares executed and
+
+[124] replace source line 3025, LaTeX line 3194 (1 → 2 tokens)
+  Context before: shares executed and the transaction price of the
+  Source: jth
+  LaTeX: j th
+  Context after: trade execution cost 6,000 26.80 3,000 26.30 9,000
+
+[125] delete source line 3041, LaTeX line 3210 (3 → 0 tokens)
+  Context before: finally the implementation shortfall bps is calculated as
+  Source: ___________ 5 570
+  LaTeX: ∅
+  Context after: implementation shortfall bps 10 000 27.10 10 000
+
+[126] insert source line 3041, LaTeX line 3210 (0 → 2 tokens)
+  Context before: calculated as ___________ 5 570 implementation shortfall bps
+  Source: ∅
+  LaTeX: 5 570
+  Context after: 10 000 27.10 10 000 bps 206 bps
+
+[127] delete source line 3041, LaTeX line 3210 (1 → 0 tokens)
+  Context before: implementation shortfall bps 10 000 27.10 10 000
+  Source: bps
+  LaTeX: ∅
+  Context after: 206 bps question 18 18 the delay cost
+
+[128] replace source line 3059, LaTeX line 3227 (8 → 6 tokens)
+  Context before: cost in dollars is calculated as delay cost
+  Source: s j p 0 s j p d
+  LaTeX: _j s_j p_0 _j s_j p_d
+  Context after: where s 0 indicates a buy order and
+
+[129] replace source line 3067, LaTeX line 3233 (1 → 2 tokens)
+  Context before: order and s 0 indicates a sell order
+  Source: p₀
+  LaTeX: p 0
+  Context after: represents the arrival price defined as the asset
+
+[130] replace source line 3069, LaTeX line 3235 (1 → 1 tokens)
+  Context before: order was released to the market for execution
+  Source: p_
+  LaTeX: p
+  Context after: d represents the price at the time of
+
+[131] replace source line 3071, LaTeX line 3237 (1 → 1 tokens)
+  Context before: price at the time of the investment decision
+  Source: s_
+  LaTeX: s
+  Context after: j represents the number of shares executed therefore
+
+[132] delete source line 3093, LaTeX line 3258 (1 → 0 tokens)
+  Context before: calculated as market-adjusted cost bps arrival cost bps
+  Source: β
+  LaTeX: ∅
+  Context after: index cost bps _ p p ⁰ _
+
+[133] replace source line 3097, LaTeX line 3260 (7 → 6 tokens)
+  Context before: bps arrival cost bps β index cost bps
+  Source: _ p p ⁰ _ p ₀
+  LaTeX: arrival cost bps side p-p_0 p_0
+  Context after: 10 ⁴ bps arrival cost bps side index
+
+[134] replace source line 3103, LaTeX line 3260 (3 → 2 tokens)
+  Context before: _ p p ⁰ _ p ₀ 10
+  Source: ⁴ bps arrival
+  LaTeX: 4 index
+  Context after: cost bps side index vwap index arrival price
+
+[135] delete source line 3111, LaTeX line 3262 (3 → 0 tokens)
+  Context before: cost bps side index vwap index arrival price
+  Source: ___________________________ 10 ⁴
+  LaTeX: ∅
+  Context after: index arrival price index cost bps side where
+
+[136] replace source line 3115, LaTeX line 3262 (4 → 2 tokens)
+  Context before: arrival price ___________________________ 10 ⁴ index arrival price
+  Source: index cost bps side
+  LaTeX: 10 4
+  Context after: where side 1 buy order 1 sell order
+
+[137] insert source line 3121, LaTeX line 3266 (0 → 1 tokens)
+  Context before: arrival price index cost bps side where side
+  Source: ∅
+  LaTeX: cases
+  Context after: 1 buy order 1 sell order _ p
+
+[138] replace source line 3125, LaTeX line 3266 (1 → 1 tokens)
+  Context before: where side 1 buy order 1 sell order
+  Source: _
+  LaTeX: cases
+  Context after: p average execution price of order p ₀
+
+[139] replace source line 3131, LaTeX line 3266 (2 → 1 tokens)
+  Context before: order _ p average execution price of order
+  Source: p ₀
+  LaTeX: p_0
+  Context after: arrival price therefore average execution price 6 000
+
+[140] replace source line 3137, LaTeX line 3270 (1 → 2 tokens)
+  Context before: price therefore average execution price 6 000 26.80
+  Source: 3,000
+  LaTeX: 3 000
+  Context after: 26.30 _________________________ 9 000 26.63 arrival cost bps
+
+[141] delete source line 3137, LaTeX line 3270 (1 → 0 tokens)
+  Context before: average execution price 6 000 26.80 3,000 26.30
+  Source: _________________________
+  LaTeX: ∅
+  Context after: 9 000 26.63 arrival cost bps 1 26.63
+
+[142] insert source line 3141, LaTeX line 3272 (0 → 1 tokens)
+  Context before: 000 26.80 3,000 26.30 _________________________ 9 000 26.63
+  Source: ∅
+  LaTeX: aligned
+  Context after: arrival cost bps 1 26.63 26.90 ___________ 26.90
+
+[143] delete source line 3141, LaTeX line 3272 (1 → 0 tokens)
+  Context before: 000 26.63 arrival cost bps 1 26.63 26.90
+  Source: ___________
+  LaTeX: ∅
+  Context after: 26.90 10 ⁴ bps 100.37 bps index cost
+
+[144] replace source line 3141, LaTeX line 3272 (2 → 1 tokens)
+  Context before: cost bps 1 26.63 26.90 ___________ 26.90 10
+  Source: ⁴ bps
+  LaTeX: 4
+  Context after: 100.37 bps index cost bps 1 590 600
+
+[145] delete source line 3145, LaTeX line 3272 (1 → 0 tokens)
+  Context before: 100.37 bps index cost bps 1 590 600
+  Source: _
+  LaTeX: ∅
+  Context after: 600 10 ⁴ 166.67 bps market-adjusted cost bps
+
+[146] replace source line 3145, LaTeX line 3272 (1 → 1 tokens)
+  Context before: cost bps 1 590 600 _ 600 10
+  Source: ⁴
+  LaTeX: 4
+  Context after: 166.67 bps market-adjusted cost bps 100.37 bps 0.9
+
+[147] delete source line 3149, LaTeX line 3272 (1 → 0 tokens)
+  Context before: 10 ⁴ 166.67 bps market-adjusted cost bps 100.37
+  Source: bps
+  LaTeX: ∅
+  Context after: 0.9 166.67 bps 50 bps since the result
+
+[148] delete source line 3149, LaTeX line 3272 (1 → 0 tokens)
+  Context before: bps market-adjusted cost bps 100.37 bps 0.9 166.67
+  Source: bps
+  LaTeX: ∅
+  Context after: 50 bps since the result is negative the
+
+[149] insert source line 3153, LaTeX line 3272 (0 → 1 tokens)
+  Context before: bps 100.37 bps 0.9 166.67 bps 50 bps
+  Source: ∅
+  LaTeX: aligned
+  Context after: since the result is negative the market-adjusted cost
+
+[150] replace source line 3194, LaTeX line 3317 (12 → 1 tokens)
+  Context before: benchmark for the lim trade justify your response
+  Source: identify the likely appropriate price benchmark for the lim trade circle one
+  LaTeX: choices
+  Context after: pre-trade intraday post-trade price target justify your response
+
+[151] delete source line 3196, LaTeX line 3319 (9 → 0 tokens)
+  Context before: trade circle one pre-trade intraday post-trade price target
+  Source: justify your response original table layout pdf p 347
+  LaTeX: ∅
+  Context after: solution 21 21 identify the likely appropriate price
+
+[152] replace source line 3209, LaTeX line 3323 (12 → 1 tokens)
+  Context before: table layout pdf p 347 solution 21 21
+  Source: identify the likely appropriate price benchmark for the lim trade circle one
+  LaTeX: answer
+  Context after: pre-trade intraday post-trade price target justify your response
+
+[153] delete source line 3210, LaTeX line 3323 (18 → 0 tokens)
+  Context before: benchmark for the lim trade circle one pre-trade
+  Source: intraday post-trade price target justify your response an arrival price benchmark opportunity expiring before it could be exploited
+  LaTeX: ∅
+  Context after: a pre-trade benchmark is a reference price that
+
+[154] insert source line 3212, LaTeX line 3323 (0 → 7 tokens)
+  Context before: benchmarks as inputs would result in the perceived
+  Source: ∅
+  LaTeX: opportunity expiring before it could be exploited
+  Context after: for bradley and his trader two of these
+
+[155] replace source line 3215, LaTeX line 3325 (6 → 4 tokens)
+  Context before: or a current market mispricing will often specify
+  Source: original table layout pdf p 355
+  LaTeX: an arrival price benchmark
+  Context after: question 22 22 bradley also performs a cost
+
+[156] replace source line 3227, LaTeX line 3336 (11 → 6 tokens)
+  Context before: order and is calculated as follows delay cost
+  Source: s _ j p ₀ s _ j p _ d
+  LaTeX: _j s_j p_0 _j s_j p_d
+  Context after: 25 000 23.09 25 000 23.01 2 000
+
+[157] delete source line 3251, LaTeX line 3355 (10 → 0 tokens)
+  Context before: show that the market-adjusted cost calculates as follows
+  Source: _ p p ⁰ _ p ₀ 10 ⁴ bps
+  LaTeX: ∅
+  Context after: arrival cost bps side 1 23.45 23.09 ______________
+
+[158] insert source line 3265, LaTeX line 3355 (0 → 4 tokens)
+  Context before: ₀ 10 ⁴ bps arrival cost bps side
+  Source: ∅
+  LaTeX: p-p_0 p_0 10 4
+  Context after: 1 23.45 23.09 ______________ 10 ⁴ bps 23.09
+
+[159] replace source line 3265, LaTeX line 3355 (1 → 1 tokens)
+  Context before: bps arrival cost bps side 1 23.45 23.09
+  Source: ______________
+  LaTeX: 23.09
+  Context after: 10 ⁴ bps 23.09 155.91 bps index vwap
+
+[160] replace source line 3265, LaTeX line 3355 (3 → 1 tokens)
+  Context before: cost bps side 1 23.45 23.09 ______________ 10
+  Source: ⁴ bps 23.09
+  LaTeX: 4
+  Context after: 155.91 bps index vwap index arrival price __________________________
+
+[161] insert source line 3271, LaTeX line 3357 (0 → 4 tokens)
+  Context before: 23.09 ______________ 10 ⁴ bps 23.09 155.91 bps
+  Source: ∅
+  LaTeX: index cost bps side
+  Context after: index vwap index arrival price __________________________ index arrival
+
+[162] delete source line 3271, LaTeX line 3357 (1 → 0 tokens)
+  Context before: 23.09 155.91 bps index vwap index arrival price
+  Source: __________________________
+  LaTeX: ∅
+  Context after: index arrival price 10 ⁴ bps index cost
+
+[163] replace source line 3271, LaTeX line 3357 (7 → 1 tokens)
+  Context before: index arrival price __________________________ index arrival price 10
+  Source: ⁴ bps index cost bps side 1
+  LaTeX: 4
+  Context after: 2 184 2,150 ______________ 10 ⁴ bps 2
+
+[164] delete source line 3277, LaTeX line 3357 (5 → 0 tokens)
+  Context before: bps index cost bps side 1 2 184
+  Source: 2,150 ______________ 10 ⁴ bps
+  LaTeX: ∅
+  Context after: 2 150 158.14 bps market-adjusted cost bps arrival
+
+[165] insert source line 3281, LaTeX line 3357 (0 → 4 tokens)
+  Context before: 184 2,150 ______________ 10 ⁴ bps 2 150
+  Source: ∅
+  LaTeX: 2 150 10 4
+  Context after: 158.14 bps market-adjusted cost bps arrival cost bps
+
+[166] delete source line 3283, LaTeX line 3359 (7 → 0 tokens)
+  Context before: 10 ⁴ bps 2 150 158.14 bps market-adjusted
+  Source: cost bps arrival cost bps β index
+  LaTeX: ∅
+  Context after: cost bps 155.91 0.95 158.14 155.91 150.23 5.68
+
+[167] replace source line 3306, LaTeX line 3379 (15 → 1 tokens)
+  Context before: for the dynopax sell order justify your response
+  Source: one determine which algorithm minchow is likely to use for the dynopax sell order circle
+  LaTeX: choices
+  Context after: pov vwap twap justify your response original table
+
+[168] delete source line 3308, LaTeX line 3381 (9 → 0 tokens)
+  Context before: the dynopax sell order circle pov vwap twap
+  Source: justify your response original table layout pdf p 348
+  LaTeX: ∅
+  Context after: solution 24 24 one determine which algorithm minchow
+
+[169] replace source line 3321, LaTeX line 3385 (17 → 1 tokens)
+  Context before: table layout pdf p 348 solution 24 24
+  Source: one determine which algorithm minchow is likely to use for the dynopax sell order circle pov vwap
+  LaTeX: answer
+  Context after: twap justify your response within the time period
+
+[170] delete source line 3323, LaTeX line 3385 (8 → 0 tokens)
+  Context before: the dynopax sell order circle pov vwap twap
+  Source: justify your response within the time period specified
+  LaTeX: ∅
+  Context after: regarding bean's alternatives vwap and twap algorithms release
+
+[171] insert source line 3324, LaTeX line 3385 (0 → 5 tokens)
+  Context before: chasing volumes they may not complete the order
+  Source: ∅
+  LaTeX: within the time period specified
+  Context after: twap algorithms which send the same number of
+
+[172] delete source line 3327, LaTeX line 3390 (6 → 0 tokens)
+  Context before: a twap algorithm for the dynopax sell order
+  Source: original table layout pdf p 356
+  LaTeX: ∅
+  Context after: question 25 25 minchow is also tasked to
+
+[173] replace source line 3342, LaTeX line 3400 (4 → 1 tokens)
+  Context before: the veracity of each comment justify each response
+  Source: determine the veracity of
+  LaTeX: for
+  Context after: each comment justify each response comment veracity circle
+
+[174] insert source line 3342, LaTeX line 3400 (0 → 5 tokens)
+  Context before: each response determine the veracity of each comment
+  Source: ∅
+  LaTeX: mark correct or incorrect and
+  Context after: justify each response comment veracity circle one for
+
+[175] replace source line 3342, LaTeX line 3400 (22 → 2 tokens)
+  Context before: response determine the veracity of each comment justify
+  Source: each response comment veracity circle one for each row justification correct 1 incorrect correct 2 incorrect original table layout pdf p 348
+  LaTeX: the choice
+  Context after: solution 25 25 determine the veracity of each
+
+[176] delete source line 3359, LaTeX line 3406 (5 → 0 tokens)
+  Context before: table layout pdf p 348 solution 25 25
+  Source: determine the veracity of each
+  LaTeX: ∅
+  Context after: comment justify each response comment veracity circle one
+
+[177] replace source line 3359, LaTeX line 3406 (18 → 2 tokens)
+  Context before: 25 25 determine the veracity of each comment
+  Source: justify each response comment veracity circle one for each row justification original table layout pdf p 356 correct
+  LaTeX: 1 incorrect
+  Context after: regardless of the trading venue transactions and quantities
+
+[178] delete source line 3369, LaTeX line 3406 (2 → 0 tokens)
+  Context before: of the trading venue transactions and quantities are
+  Source: 1 incorrect
+  LaTeX: ∅
+  Context after: always reported correct dark pools provide anonymity because
+
+[179] insert source line 3370, LaTeX line 3408 (0 → 2 tokens)
+  Context before: transactions and quantities are 1 incorrect always reported
+  Source: ∅
+  LaTeX: comment 2
+  Context after: correct dark pools provide anonymity because no pre-trade
+
+[180] replace source line 3370, LaTeX line 3408 (4 → 1 tokens)
+  Context before: correct dark pools provide anonymity because no pre-trade
+  Source: transpar 2 incorrect ency
+  LaTeX: transparency
+  Context after: exists exchanges are known as lit markets as
+
+[181] replace source line 3420, LaTeX line 3463 (26 → 1 tokens)
+  Context before: rebalancing band policy adjustment justify your selection s
+  Source: identify which asset class es bookman is most likely to note as in need of rebalancing band policy adjustment circle choice s justify your selection s
+  LaTeX: choices
+  Context after: cash fixed income public equity private equity real
+
+[182] replace source line 3433, LaTeX line 3469 (4 → 3 tokens)
+  Context before: of rebalancing band policy adjustment circle choice s
+  Source: justify your selection s
+  LaTeX: selected asset classes
+  Context after: cash as part of effective portfolio management rebal
+
+[183] insert source line 3434, LaTeX line 3469 (0 → 3 tokens)
+  Context before: circle choice s justify your selection s cash
+  Source: ∅
+  LaTeX: and private equity
+  Context after: as part of effective portfolio management rebal fixed
+
+[184] replace source line 3434, LaTeX line 3469 (16 → 1 tokens)
+  Context before: s cash as part of effective portfolio management
+  Source: rebal fixed income public equity private equity control risk relative to the strategic asset allo ancing
+  LaTeX: rebalancing
+  Context after: disciplines such as calendar rebalancing and percent-range rebalancing
+
+[185] replace source line 3435, LaTeX line 3469 (1 → 8 tokens)
+  Context before: calendar rebalancing and percent-range rebalancing are intended to
+  Source: cation
+  LaTeX: control risk relative to the strategic asset allocation
+  Context after: in these cases pre-specified tolerance bands cash rebalancing
+
+[186] replace source line 3436, LaTeX line 3469 (6 → 2 tokens)
+  Context before: to cation in these cases pre-specified tolerance bands
+  Source: cash rebalancing bands for asset class
+  LaTeX: for asset-class
+  Context after: weights are used the size or width of
+
+[187] replace source line 3437, LaTeX line 3469 (8 → 3 tokens)
+  Context before: means more-volatile investment categories usually have wider rebalancing
+  Source: real assets should be evaluated and suitably reduced
+  LaTeX: bands cash rebalancing
+  Context after: in reply to the university investment committee as
+
+[188] replace source line 3437, LaTeX line 3471 (2 → 1 tokens)
+  Context before: lowest standard deviation with one of the widest
+  Source: rebalancing band
+  LaTeX: rebalancing-band
+  Context after: policies the cash rebalancing band private equity rebalancing
+
+[189] insert source line 3437, LaTeX line 3471 (0 → 6 tokens)
+  Context before: widest rebalancing band policies the cash rebalancing band
+  Source: ∅
+  LaTeX: should be evaluated and suitably reduced
+  Context after: private equity rebalancing the private equity evaluated and
+
+[190] delete source line 3438, LaTeX line 3473 (4 → 0 tokens)
+  Context before: rebalancing band private equity rebalancing the private equity
+  Source: evaluated and suitably expanded
+  LaTeX: ∅
+  Context after: asset class also has the highest standard deviation
+
+[191] replace source line 3438, LaTeX line 3473 (2 → 1 tokens)
+  Context before: highest standard deviation with one of the tightest
+  Source: rebalancing band
+  LaTeX: rebalancing-band
+  Context after: policies the private equity rebalancing band should be
+
+[192] replace source line 3441, LaTeX line 3473 (6 → 4 tokens)
+  Context before: policies the private equity rebalancing band should be
+  Source: original table layout pdf p 363
+  LaTeX: evaluated and suitably expanded
+  Context after: question 2 2 the investment committee also asks
+
+[193] replace source line 3480, LaTeX line 3511 (5 → 4 tokens)
+  Context before: whether heard's statements are correct justify your response
+  Source: determine whether heard's statements are
+  LaTeX: for each statement mark
+  Context after: correct statement 1 circle one statement 2 circle
+
+[194] replace source line 3481, LaTeX line 3511 (9 → 1 tokens)
+  Context before: your response determine whether heard's statements are correct
+  Source: statement 1 circle one statement 2 circle one correct
+  LaTeX: or
+  Context after: incorrect correct incorrect justify your response justify your
+
+[195] replace source line 3482, LaTeX line 3511 (2 → 1 tokens)
+  Context before: circle one statement 2 circle one correct incorrect
+  Source: correct incorrect
+  LaTeX: and
+  Context after: justify your response justify your response original table
+
+[196] replace source line 3483, LaTeX line 3511 (11 → 2 tokens)
+  Context before: 2 circle one correct incorrect correct incorrect justify
+  Source: your response justify your response original table layout pdf p 359
+  LaTeX: the choice
+  Context after: solution 3 3 determine whether heard's statements are
+
+[197] delete source line 3496, LaTeX line 3517 (7 → 0 tokens)
+  Context before: determine whether heard's statements are correct statement 1
+  Source: circle one statement 2 circle one correct
+  LaTeX: ∅
+  Context after: incorrect correct incorrect justify your response justify your
+
+[198] delete source line 3497, LaTeX line 3517 (8 → 0 tokens)
+  Context before: circle one statement 2 circle one correct incorrect
+  Source: correct incorrect justify your response justify your response
+  LaTeX: ∅
+  Context after: statement 1 is incorrect because of a misunderstanding
+
+[199] insert source line 3499, LaTeX line 3519 (0 → 3 tokens)
+  Context before: the length of the illiquidity horizon statement 2
+  Source: ∅
+  LaTeX: incorrect statement 2
+  Context after: is incorrect because of a misinterpretation of the
+
+[200] delete source line 3502, LaTeX line 3522 (6 → 0 tokens)
+  Context before: of the illiquidity premium while controlling for risk
+  Source: original table layout pdf p 364
+  LaTeX: ∅
+  Context after: question 4 4 mason dixon cfa a portfolio
+
+[201] replace source line 3514, LaTeX line 3530 (1 → 2 tokens)
+  Context before: a minimum dixon has presented an inaccurate performance
+  Source: comparison-standard
+  LaTeX: comparison standard
+  Context after: iii d performance presentation and might have engaged
+
+[202] replace source line 3514, LaTeX line 3530 (1 → 2 tokens)
+  Context before: to the point of misconduct standard i d
+  Source: misconduct-casting
+  LaTeX: misconduct casting
+  Context after: a more favorable light on the langhorne composite
+
+[203] replace source line 3514, LaTeX line 3530 (1 → 2 tokens)
+  Context before: deceitful section 0 a 7 under fundamentals of
+  Source: compliance-requirements
+  LaTeX: compliance requirements
+  Context after: of the gips standards dixon's cover letter invitation
+
+[204] replace source line 3514, LaTeX line 3530 (1 → 2 tokens)
+  Context before: independence and objectivity of the foundation's cio and
+  Source: president-standard
+  LaTeX: president standard
+  Context after: i b independence and objectivity while dixon's invitation
+
+[205] replace source line 3588, LaTeX line 3611 (1 → 2 tokens)
+  Context before: representing the illiquidity premium in question 7 7
+  Source: discusstwo
+  LaTeX: discuss two
+  Context after: reasons the increased risk profile is appropriate justify
+
+[206] replace source line 3598, LaTeX line 3621 (1 → 2 tokens)
+  Context before: access a broader set of investment strategies in
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization models the inclusion of illiquid assets in
+
+[207] replace source line 3645, LaTeX line 3674 (1 → 2 tokens)
+  Context before: budgeting framework in place from an ongoing management
+  Source: perspective-and
+  LaTeX: perspective and
+  Context after: particularly at times when the liquidity profile of
+
+[208] replace source line 3657, LaTeX line 3687 (1 → 2 tokens)
+  Context before: a minimum dixon has presented an inaccurate performance
+  Source: comparison-standard
+  LaTeX: comparison standard
+  Context after: iii d performance presentation and might have engaged
+
+[209] replace source line 3657, LaTeX line 3687 (1 → 2 tokens)
+  Context before: to the point of misconduct standard i d
+  Source: misconduct-casting
+  LaTeX: misconduct casting
+  Context after: a more favorable light on the langhorne composite
+
+[210] replace source line 3657, LaTeX line 3687 (1 → 2 tokens)
+  Context before: deceitful section 0 a 7 under fundamentals of
+  Source: compliance-requirements
+  LaTeX: compliance requirements
+  Context after: of the gips standards dixon's cover letter invitation
+
+[211] replace source line 3657, LaTeX line 3687 (1 → 2 tokens)
+  Context before: independence and objectivity of the foundation's cio and
+  Source: president-standard
+  LaTeX: president standard
+  Context after: i b independence and objectivity while dixon's invitation
+
+[212] replace source line 3677, LaTeX line 3713 (1 → 2 tokens)
+  Context before: standardized products etfs enjoy liquid trading and narrow
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spreads in contrast total return swaps are over-the-counter
+
+[213] insert source line 3686, LaTeX line 3723 (0 → 8 tokens)
+  Context before: for the foundation's investment team justify your response
+  Source: ∅
+  LaTeX: choices cash market derivatives market solution 12 12
+  Context after: determine the most appropriate rebalancing choice for the
+
+[214] replace source line 3687, LaTeX line 3729 (2 → 1 tokens)
+  Context before: choice for the foundation's investment team circle one
+  Source: cash market
+  LaTeX: answer
+  Context after: derivatives market justify your response original table layout
+
+[215] delete source line 3688, LaTeX line 3729 (19 → 0 tokens)
+  Context before: investment team circle one cash market derivatives market
+  Source: justify your response original table layout pdf p 362 solution 12 12 determine the most appropriate rebalancing choice for
+  LaTeX: ∅
+  Context after: the foundation's investment team circle one cash market
+
+[216] replace source line 3698, LaTeX line 3729 (2 → 11 tokens)
+  Context before: appropriate rebalancing choice for the foundation's investment team
+  Source: circle one
+  LaTeX: should execute the rebalancing in the derivatives market rather than the
+  Context after: cash market derivatives market justify your response the
+
+[217] replace source line 3701, LaTeX line 3729 (5 → 11 tokens)
+  Context before: the foundation's investment team circle one cash market
+  Source: derivatives market justify your response
+  LaTeX: the team could for example establish a 1.2% long position in
+  Context after: the s p 500 index using short-term s
+
+[218] delete source line 3703, LaTeX line 3733 (28 → 0 tokens)
+  Context before: in the derivatives market offers the following advantages
+  Source: the foundation's investment team should execute the rebalancing in the derivatives market rather than the cash market the team could for example establish a 1.2% long position to
+  LaTeX: ∅
+  Context after: quick implementation flexibility to tactically adjust exposure and
+
+[219] replace source line 3707, LaTeX line 3738 (1 → 25 tokens)
+  Context before: as temporary and is pleased with external manager
+  Source: perforwhile
+  LaTeX: performance this suggests that a short-term rebalancing approach is warranted rather than reallocating among managers execution in the derivatives market will enable quick rebalancing while
+  Context after: leaving current allocations in place offers flexibility to
+
+[220] insert source line 3707, LaTeX line 3740 (0 → 13 tokens)
+  Context before: external manager perforwhile leaving current allocations in place
+  Source: ∅
+  LaTeX: the sell-off has increased the significance of liquidity and flexibility the derivatives market
+  Context after: offers flexibility to quickly adjust market exposures with
+
+[221] delete source line 3707, LaTeX line 3740 (63 → 0 tokens)
+  Context before: adjust market exposures with high levels of liquidity
+  Source: nature of the rebalancing serves to contain their effects the benefits to be gained using derivatives appear to more than outweigh the associated cost and risk mance this suggests that a short-term rebalancing approach is warranted rather than reallocating among managers execution in the derivatives market will enable quick rebalancing the sell-off has increased the significance of liquidity and flexibility the derivatives market
+  LaTeX: ∅
+  Context after: while derivatives can present tracking error and operational
+
+[222] replace source line 3710, LaTeX line 3740 (6 → 26 tokens)
+  Context before: tracking error and operational risks the expected short-term
+  Source: original table layout pdf p 369
+  LaTeX: nature of the rebalancing serves to contain their effects the benefits to be gained using derivatives appear to more than outweigh the associated cost and risk
+  Context after: 

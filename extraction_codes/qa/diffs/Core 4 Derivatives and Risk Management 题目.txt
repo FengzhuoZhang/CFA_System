@@ -1,0 +1,1455 @@
+Core 4 Derivatives and Risk Management 题目
+Source tokens: 21103; LaTeX tokens: 20795; exact aligned tokens: 20455
+Difference blocks: 242
+
+[1] replace source line 72, LaTeX line 81 (2 → 4 tokens)
+  Context before: the call premium received of 2.67 per share
+  Source: s₀ c₀
+  LaTeX: s 0 c 0
+  Context after: so at any share price less than 91.26
+
+[2] replace source line 86, LaTeX line 96 (2 → 4 tokens)
+  Context before: share price minus the call premium received or
+  Source: s₀ c₀
+  LaTeX: s 0 c 0
+  Context after: the current share price of izd is 93.93
+
+[3] replace source line 86, LaTeX line 96 (2 → 4 tokens)
+  Context before: breakeven underlying share price for strategy 3 is
+  Source: s₀ c₀
+  LaTeX: s 0 c 0
+  Context after: 93.93 1.68 92.25 question 4 4 based on
+
+[4] replace source line 100, LaTeX line 111 (1 → 2 tokens)
+  Context before: premium paid for the put option of 0.50
+  Source: s₀
+  LaTeX: s 0
+  Context after: x p₀ 28.49 25.00 0.50 3.99 question 5
+
+[5] replace source line 100, LaTeX line 111 (1 → 2 tokens)
+  Context before: for the put option of 0.50 s₀ x
+  Source: p₀
+  LaTeX: p 0
+  Context after: 28.49 25.00 0.50 3.99 question 5 5 strategy
+
+[6] replace source line 128, LaTeX line 141 (4 → 8 tokens)
+  Context before: 31.00 per share or higher is calculated as
+  Source: x₂ s₀ p₀ c₀
+  LaTeX: x 2 s 0 p 0 c 0
+  Context after: or 31.00 28.49 0.35 0.32 2.48 per share
+
+[7] replace source line 142, LaTeX line 156 (1 → 1 tokens)
+  Context before: the breakeven share price is 28.50 calculated as
+  Source: x_
+  LaTeX: x
+  Context after: h p_ h p_ l 31.00 3.00 0.50
+
+[8] replace source line 142, LaTeX line 156 (1 → 1 tokens)
+  Context before: share price is 28.50 calculated as x_ h
+  Source: p_
+  LaTeX: p
+  Context after: h p_ l 31.00 3.00 0.50 28.50 question
+
+[9] replace source line 142, LaTeX line 156 (1 → 1 tokens)
+  Context before: is 28.50 calculated as x_ h p_ h
+  Source: p_
+  LaTeX: p
+  Context after: l 31.00 3.00 0.50 28.50 question 8 8
+
+[10] replace source line 156, LaTeX line 171 (2 → 4 tokens)
+  Context before: the sum of the two option premiums or
+  Source: c₀ p₀
+  LaTeX: c 0 p 0
+  Context after: 2.54 3.22 5.76 the maximum gain per share
+
+[11] replace source line 369, LaTeX line 405 (1 → 2 tokens)
+  Context before: as maximum loss per share of protective put
+  Source: s₀
+  LaTeX: s 0
+  Context after: x p₀ maximum loss per share of protective
+
+[12] replace source line 369, LaTeX line 405 (1 → 2 tokens)
+  Context before: loss per share of protective put s₀ x
+  Source: p₀
+  LaTeX: p 0
+  Context after: maximum loss per share of protective put 37.41
+
+[13] replace source line 391, LaTeX line 428 (2 → 4 tokens)
+  Context before: as breakeven price per share of protective put
+  Source: s₀ p₀
+  LaTeX: s 0 p 0
+  Context after: breakeven price per share of protective put 37.41
+
+[14] replace source line 395, LaTeX line 432 (1 → 2 tokens)
+  Context before: price of 37.41 to reach the breakeven share
+  Source: price-the
+  LaTeX: price the
+  Context after: price at which the gain from the increase
+
+[15] replace source line 411, LaTeX line 449 (1 → 1 tokens)
+  Context before: maximum profit per share of bull call spread
+  Source: x_
+  LaTeX: x
+  Context after: h x_ l c_ l c_ h maximum
+
+[16] replace source line 411, LaTeX line 449 (1 → 1 tokens)
+  Context before: per share of bull call spread x_ h
+  Source: x_
+  LaTeX: x
+  Context after: l c_ l c_ h maximum profit per
+
+[17] replace source line 411, LaTeX line 449 (1 → 1 tokens)
+  Context before: of bull call spread x_ h x_ l
+  Source: c_
+  LaTeX: c
+  Context after: l c_ h maximum profit per share of
+
+[18] replace source line 411, LaTeX line 449 (1 → 1 tokens)
+  Context before: call spread x_ h x_ l c_ l
+  Source: c_
+  LaTeX: c
+  Context after: h maximum profit per share of bull call
+
+[19] replace source line 433, LaTeX line 472 (1 → 1 tokens)
+  Context before: breakeven price per share of bull call spread
+  Source: x_
+  LaTeX: x
+  Context after: l c_ l c_ h breakeven price per
+
+[20] replace source line 433, LaTeX line 472 (1 → 1 tokens)
+  Context before: per share of bull call spread x_ l
+  Source: c_
+  LaTeX: c
+  Context after: l c_ h breakeven price per share of
+
+[21] replace source line 433, LaTeX line 472 (1 → 1 tokens)
+  Context before: of bull call spread x_ l c_ l
+  Source: c_
+  LaTeX: c
+  Context after: h breakeven price per share of bull call
+
+[22] replace source line 489, LaTeX line 532 (1 → 1 tokens)
+  Context before: relationship can be expressed as follows 30,000,000 3
+  Source: n_
+  LaTeX: n
+  Context after: s mdur_ s 30,000,000 5 given the swap's
+
+[23] replace source line 489, LaTeX line 532 (1 → 1 tokens)
+  Context before: be expressed as follows 30,000,000 3 n_ s
+  Source: mdur_
+  LaTeX: mdur
+  Context after: s 30,000,000 5 given the swap's notional n_
+
+[24] replace source line 491, LaTeX line 534 (1 → 1 tokens)
+  Context before: mdur_ s 30,000,000 5 given the swap's notional
+  Source: n_
+  LaTeX: n
+  Context after: s of 20,000,000 its required modified duration can
+
+[25] replace source line 493, LaTeX line 536 (1 → 1 tokens)
+  Context before: its required modified duration can be obtained as
+  Source: mdur_
+  LaTeX: mdur
+  Context after: s 5 3 30,000,000 20,000,000 3 the following
+
+[26] replace source line 497, LaTeX line 541 (1 → 2 tokens)
+  Context before: and whitacre are currently assisting one of global's
+  Source: clients-monatize
+  LaTeX: clients monatize
+  Context after: an asset management firm-with two of its portfolios
+
+[27] replace source line 497, LaTeX line 541 (1 → 2 tokens)
+  Context before: assisting one of global's clients-monatize an asset management
+  Source: firm-with
+  LaTeX: firm with
+  Context after: two of its portfolios portfolio a and portfolio
+
+[28] delete source line 510, LaTeX line 557 (6 → 0 tokens)
+  Context before: value 127.05 conversion factor 0.72382 contract size 100,000
+  Source: original table layout pdf p 178
+  LaTeX: ∅
+  Context after: after an internal discussion monatize elects to not
+
+[29] replace source line 548, LaTeX line 592 (1 → 1 tokens)
+  Context before: correct the basis point value of portfolio a
+  Source: bpv_
+  LaTeX: bpv
+  Context after: p is 130,342.94 and the basis point value
+
+[30] replace source line 548, LaTeX line 592 (1 → 1 tokens)
+  Context before: the basis point value of the cheapest-to-deliver bond
+  Source: bpv_
+  LaTeX: bpv
+  Context after: ctd is 127.05 with a conversion factor of
+
+[31] insert source line 550, LaTeX line 594 (0 → 2 tokens)
+  Context before: number of futures contracts needed calculated as follows
+  Source: ∅
+  LaTeX: bpvhr bpv
+  Context after: _ bp v _ ctd cf 130 342.94
+
+[32] replace source line 550, LaTeX line 594 (2 → 2 tokens)
+  Context before: of futures contracts needed calculated as follows _
+  Source: bp v
+  LaTeX: p bpv
+  Context after: _ ctd cf 130 342.94 bp v p
+
+[33] delete source line 550, LaTeX line 594 (4 → 0 tokens)
+  Context before: _ bp v _ ctd cf 130 342.94
+  Source: bp v p ___________
+  LaTeX: ∅
+  Context after: 127.05 0.72382 742.58 bpvhr therefore whitacre should sell
+
+[34] delete source line 554, LaTeX line 596 (1 → 0 tokens)
+  Context before: 342.94 bp v p ___________ 127.05 0.72382 742.58
+  Source: bpvhr
+  LaTeX: ∅
+  Context after: therefore whitacre should sell 743 treasury bond futures
+
+[35] replace source line 558, LaTeX line 596 (1 → 1 tokens)
+  Context before: cheapest-to-deliver bond rather than its basis point value
+  Source: bpv_
+  LaTeX: bpv
+  Context after: ctd in the denominator of the bpvhr calculation
+
+[36] replace source line 560, LaTeX line 598 (1 → 4 tokens)
+  Context before: ctd in the denominator of the bpvhr calculation
+  Source: ____________
+  LaTeX: bpvhr bpv _ p
+  Context after: ctd bond price cf 130 342.94 bp v
+
+[37] delete source line 560, LaTeX line 598 (4 → 0 tokens)
+  Context before: calculation ____________ ctd bond price cf 130 342.94
+  Source: bp v p ___________
+  LaTeX: ∅
+  Context after: 145.20 0.72382 649.76 bpvhr c is incorrect because
+
+[38] delete source line 564, LaTeX line 600 (1 → 0 tokens)
+  Context before: 342.94 bp v p ___________ 145.20 0.72382 649.76
+  Source: bpvhr
+  LaTeX: ∅
+  Context after: c is incorrect because it does not include
+
+[39] insert source line 570, LaTeX line 602 (0 → 2 tokens)
+  Context before: factor for the cheapest-to-deliver bond when calculating bpvhr
+  Source: ∅
+  LaTeX: bpvhr bpv
+  Context after: _ bp v _ ctd 130 342.94 bp
+
+[40] replace source line 570, LaTeX line 602 (2 → 2 tokens)
+  Context before: for the cheapest-to-deliver bond when calculating bpvhr _
+  Source: bp v
+  LaTeX: p bpv
+  Context after: _ ctd 130 342.94 bp v p ___________
+
+[41] delete source line 570, LaTeX line 602 (4 → 0 tokens)
+  Context before: bpvhr _ bp v _ ctd 130 342.94
+  Source: bp v p ___________
+  LaTeX: ∅
+  Context after: 127.05 1 025.92 bpvhr question 3 3 based
+
+[42] delete source line 574, LaTeX line 605 (1 → 0 tokens)
+  Context before: 342.94 bp v p ___________ 127.05 1 025.92
+  Source: bpvhr
+  LaTeX: ∅
+  Context after: question 3 3 based on exhibit 1 the
+
+[43] replace source line 590, LaTeX line 617 (1 → 1 tokens)
+  Context before: a's modified duration to a target of 3.10
+  Source: bpv_
+  LaTeX: bpv
+  Context after: t is calculated as follows bp v _
+
+[44] replace source line 592, LaTeX line 619 (2 → 1 tokens)
+  Context before: of 3.10 bpv_ t is calculated as follows
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ t mdu r _ t 0.01% m
+
+[45] replace source line 592, LaTeX line 619 (2 → 1 tokens)
+  Context before: is calculated as follows bp v _ t
+  Source: mdu r
+  LaTeX: mdur
+  Context after: _ t 0.01% m v _ p bp
+
+[46] replace source line 592, LaTeX line 619 (2 → 1 tokens)
+  Context before: v _ t mdu r _ t 0.01%
+  Source: m v
+  LaTeX: mv
+  Context after: _ p bp v _ t 3.10 0.0001
+
+[47] replace source line 596, LaTeX line 621 (2 → 1 tokens)
+  Context before: r _ t 0.01% m v _ p
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ t 3.10 0.0001 143 234 000 44
+
+[48] replace source line 600, LaTeX line 623 (1 → 1 tokens)
+  Context before: 402.54 the basis point value of portfolio a
+  Source: bpv_
+  LaTeX: bpv
+  Context after: p is 130,342.94 and the basis point value
+
+[49] replace source line 600, LaTeX line 623 (1 → 1 tokens)
+  Context before: the basis point value of the cheapest-to-deliver bond
+  Source: bpv_
+  LaTeX: bpv
+  Context after: ctd is 127.05 with a conversion factor of
+
+[50] replace source line 602, LaTeX line 625 (3 → 3 tokens)
+  Context before: futures contracts needed is then calculated as follows
+  Source: ___________ bp v
+  LaTeX: bpvhr bpv _
+  Context after: t bp v p bp v _ ctd
+
+[51] replace source line 602, LaTeX line 625 (2 → 2 tokens)
+  Context before: then calculated as follows ___________ bp v t
+  Source: bp v
+  LaTeX: bpv _
+  Context after: p bp v _ ctd cf bpvhr bpvhr
+
+[52] replace source line 602, LaTeX line 625 (2 → 1 tokens)
+  Context before: follows ___________ bp v t bp v p
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ ctd cf bpvhr bpvhr 44 402.54 130
+
+[53] delete source line 606, LaTeX line 627 (1 → 0 tokens)
+  Context before: bp v p bp v _ ctd cf
+  Source: bpvhr
+  LaTeX: ∅
+  Context after: bpvhr 44 402.54 130 342.94 ___________________ 127.05 0.72382
+
+[54] delete source line 610, LaTeX line 627 (1 → 0 tokens)
+  Context before: ctd cf bpvhr bpvhr 44 402.54 130 342.94
+  Source: ___________________
+  LaTeX: ∅
+  Context after: 127.05 0.72382 489.6134 thus to decrease the modified
+
+[55] replace source line 616, LaTeX line 631 (1 → 1 tokens)
+  Context before: modified duration of the bond portfolio in computing
+  Source: bpv_
+  LaTeX: bpv
+  Context after: t bp v _ t 8.75 6.00 0.0001
+
+[56] replace source line 618, LaTeX line 633 (2 → 1 tokens)
+  Context before: of the bond portfolio in computing bpv_ t
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ t 8.75 6.00 0.0001 143 234 000
+
+[57] delete source line 624, LaTeX line 637 (1 → 0 tokens)
+  Context before: calculation of bpvhr bpvhr 39 389.35 130 342.94
+  Source: ___________________
+  LaTeX: ∅
+  Context after: 127.05 0.72382 518.1741 c is incorrect because it
+
+[58] delete source line 630, LaTeX line 641 (1 → 0 tokens)
+  Context before: when calculating bpvhr bpvhr 44 402.54 130 342.94
+  Source: ___________________
+  LaTeX: ∅
+  Context after: 127.05 676.4298 question 4 4 the number of
+
+[59] replace source line 648, LaTeX line 658 (5 → 3 tokens)
+  Context before: monatize's excess cash position is calculated as follows
+  Source: n f β _ f
+  LaTeX: n_f _t _f
+  Context after: s _ _ β t f 1.00 _
+
+[60] delete source line 652, LaTeX line 658 (4 → 0 tokens)
+  Context before: as follows n f β _ f s
+  Source: _ _ β t
+  LaTeX: ∅
+  Context after: f 1.00 _ 1.00 4 800 000 _
+
+[61] delete source line 652, LaTeX line 658 (1 → 0 tokens)
+  Context before: f s _ _ β t f 1.00
+  Source: _
+  LaTeX: ∅
+  Context after: 1.00 4 800 000 _ 825 000 5.82
+
+[62] delete source line 652, LaTeX line 658 (1 → 0 tokens)
+  Context before: t f 1.00 _ 1.00 4 800 000
+  Source: _
+  LaTeX: ∅
+  Context after: 825 000 5.82 or 6 contracts the actual
+
+[63] delete source line 652, LaTeX line 658 (1 → 0 tokens)
+  Context before: 1.00 4 800 000 _ 825 000 5.82
+  Source: or
+  LaTeX: ∅
+  Context after: 6 contracts the actual futures contract purchase value
+
+[64] replace source line 658, LaTeX line 662 (5 → 3 tokens)
+  Context before: s instead of portfolio b's excess cash position
+  Source: n f β _ f
+  LaTeX: n_f _t _f
+  Context after: s _ _ β t f 1.00 _
+
+[65] delete source line 662, LaTeX line 662 (4 → 0 tokens)
+  Context before: cash position n f β _ f s
+  Source: _ _ β t
+  LaTeX: ∅
+  Context after: f 1.00 _ 1.00 100 000 000 _
+
+[66] delete source line 662, LaTeX line 662 (1 → 0 tokens)
+  Context before: f s _ _ β t f 1.00
+  Source: _
+  LaTeX: ∅
+  Context after: 1.00 100 000 000 _ 825 000 121.21
+
+[67] delete source line 662, LaTeX line 662 (1 → 0 tokens)
+  Context before: t f 1.00 _ 1.00 100 000 000
+  Source: _
+  LaTeX: ∅
+  Context after: 825 000 121.21 or 121 contracts c is
+
+[68] delete source line 662, LaTeX line 662 (1 → 0 tokens)
+  Context before: 1.00 100 000 000 _ 825 000 121.21
+  Source: or
+  LaTeX: ∅
+  Context after: 121 contracts c is incorrect because 3,300 the
+
+[69] replace source line 668, LaTeX line 666 (1 → 4 tokens)
+  Context before: calculating the actual futures contract price of 825,000
+  Source: n
+  LaTeX: n_f _t _f s
+  Context after: f β _ f s _ 1.00 4
+
+[70] replace source line 672, LaTeX line 666 (5 → 1 tokens)
+  Context before: actual futures contract price of 825,000 n f
+  Source: β _ f s _
+  LaTeX: 1.00
+  Context after: 1.00 4 800 000 3 300 1 454.54
+
+[71] replace source line 672, LaTeX line 666 (2 → 2 tokens)
+  Context before: 1.00 4 800 000 3 300 1 454.54
+  Source: or 1,455
+  LaTeX: 1 455
+  Context after: contracts _ β t f 1.00 _ _
+
+[72] delete source line 672, LaTeX line 669 (7 → 0 tokens)
+  Context before: 000 3 300 1 454.54 or 1,455 contracts
+  Source: _ β t f 1.00 _ _
+  LaTeX: ∅
+  Context after: question 5 5 the derivative product first suggested
+
+[73] replace source line 704, LaTeX line 698 (4 → 2 tokens)
+  Context before: gain on the variance swap is calculated as
+  Source: varswa p _ t
+  LaTeX: varswap _t
+  Context after: variance notional p v _ t t t
+
+[74] replace source line 704, LaTeX line 698 (3 → 1 tokens)
+  Context before: calculated as varswa p _ t variance notional
+  Source: p v _
+  LaTeX: pv_t
+  Context after: t t t _ _ t realizedvol 0
+
+[75] delete source line 708, LaTeX line 698 (3 → 0 tokens)
+  Context before: t variance notional p v _ t t
+  Source: t _ _
+  LaTeX: ∅
+  Context after: t realizedvol 0 t ² t t _
+
+[76] replace source line 708, LaTeX line 698 (5 → 2 tokens)
+  Context before: t t _ _ t realizedvol 0 t
+  Source: ² t t _ _
+  LaTeX: 2 t-t
+  Context after: t impliedvol t t ² strik e ²
+
+[77] replace source line 708, LaTeX line 698 (4 → 3 tokens)
+  Context before: t t _ _ t impliedvol t t
+  Source: ² strik e ²
+  LaTeX: 2 strike 2
+  Context after: values for the inputs are as follows volatility
+
+[78] replace source line 714, LaTeX line 702 (1 → 1 tokens)
+  Context before: swap 15 variance strike on existing swap 15
+  Source: ²
+  LaTeX: 2
+  Context after: 225 ___________ vega notional 2 strike 1 000
+
+[79] replace source line 716, LaTeX line 704 (1 → 2 tokens)
+  Context before: variance strike on existing swap 15 ² 225
+  Source: ___________
+  LaTeX: variance notional
+  Context after: vega notional 2 strike 1 000 000 _
+
+[80] delete source line 716, LaTeX line 704 (1 → 0 tokens)
+  Context before: ___________ vega notional 2 strike 1 000 000
+  Source: _
+  LaTeX: ∅
+  Context after: 2 15 33 333.33 variance notional realizedvol 0
+
+[81] delete source line 720, LaTeX line 706 (2 → 0 tokens)
+  Context before: 1 000 000 _ 2 15 33 333.33
+  Source: variance notional
+  LaTeX: ∅
+  Context after: realizedvol 0 t ² 20 ² 400 impliedvol
+
+[82] replace source line 724, LaTeX line 706 (1 → 1 tokens)
+  Context before: 15 33 333.33 variance notional realizedvol 0 t
+  Source: ²
+  LaTeX: 2
+  Context after: 20 ² 400 impliedvol t t ² 18
+
+[83] replace source line 724, LaTeX line 706 (1 → 1 tokens)
+  Context before: 333.33 variance notional realizedvol 0 t ² 20
+  Source: ²
+  LaTeX: 2
+  Context after: 400 impliedvol t t ² 18 ² 324
+
+[84] replace source line 726, LaTeX line 708 (1 → 1 tokens)
+  Context before: t ² 20 ² 400 impliedvol t t
+  Source: ²
+  LaTeX: 2
+  Context after: 18 ² 324 t 5 t 12 _______________
+
+[85] replace source line 726, LaTeX line 708 (1 → 1 tokens)
+  Context before: 20 ² 400 impliedvol t t ² 18
+  Source: ²
+  LaTeX: 2
+  Context after: 324 t 5 t 12 _______________ 1 p
+
+[86] replace source line 732, LaTeX line 714 (1 → 2 tokens)
+  Context before: ² 18 ² 324 t 5 t 12
+  Source: _______________
+  LaTeX: pv_t t
+  Context after: 1 p v _ t t ₁₂ _
+
+[87] replace source line 732, LaTeX line 714 (7 → 4 tokens)
+  Context before: ² 324 t 5 t 12 _______________ 1
+  Source: p v _ t t ₁₂ _
+  LaTeX: 1 1.50% 7 12
+  Context after: 0.991326 _ 1 1.50 7 _ which is
+
+[88] delete source line 732, LaTeX line 716 (5 → 0 tokens)
+  Context before: p v _ t t ₁₂ _ 0.991326
+  Source: _ 1 1.50 7 _
+  LaTeX: ∅
+  Context after: which is the present value interest factor after
+
+[89] replace source line 738, LaTeX line 718 (4 → 2 tokens)
+  Context before: swap in five months is calculated as follows
+  Source: _ varswa p t
+  LaTeX: varswap _t
+  Context after: 33 333.33 0.991326 5 _ 12 400 12
+
+[90] delete source line 738, LaTeX line 718 (1 → 0 tokens)
+  Context before: _ varswa p t 33 333.33 0.991326 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 400 12 5 _ 12 324 225
+
+[91] delete source line 738, LaTeX line 718 (1 → 0 tokens)
+  Context before: 333.33 0.991326 5 _ 12 400 12 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 324 225 4 317 774.59 given that
+
+[92] replace source line 744, LaTeX line 722 (4 → 2 tokens)
+  Context before: present value interest factor is calculated as follows
+  Source: _ varswa p t
+  LaTeX: varswap _t
+  Context after: 33 333.33 5 _ 12 400 12 5
+
+[93] delete source line 744, LaTeX line 722 (1 → 0 tokens)
+  Context before: follows _ varswa p t 33 333.33 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 400 12 5 _ 12 324 225
+
+[94] delete source line 744, LaTeX line 722 (1 → 0 tokens)
+  Context before: 33 333.33 5 _ 12 400 12 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 324 225 4 355 555.56 c is
+
+[95] replace source line 748, LaTeX line 724 (1 → 1 tokens)
+  Context before: incorrect because the values of realizedvol 0 t
+  Source: ²
+  LaTeX: 2
+  Context after: and impliedvol t t ² are incorrectly switched
+
+[96] replace source line 748, LaTeX line 724 (1 → 1 tokens)
+  Context before: realizedvol 0 t ² and impliedvol t t
+  Source: ²
+  LaTeX: 2
+  Context after: are incorrectly switched the value of the swap
+
+[97] replace source line 748, LaTeX line 724 (1 → 2 tokens)
+  Context before: in five months incorrectly switching the values of
+  Source: realizedvol
+  LaTeX: realizedvo l
+  Context after: 0 t ² and impliedvol t t ²
+
+[98] replace source line 748, LaTeX line 724 (1 → 1 tokens)
+  Context before: incorrectly switching the values of realizedvol 0 t
+  Source: ²
+  LaTeX: 2
+  Context after: and impliedvol t t ² is calculated as
+
+[99] replace source line 748, LaTeX line 724 (1 → 1 tokens)
+  Context before: realizedvol 0 t ² and impliedvol t t
+  Source: ²
+  LaTeX: 2
+  Context after: is calculated as follows _ varswa p t
+
+[100] replace source line 750, LaTeX line 726 (4 → 2 tokens)
+  Context before: impliedvol t t ² is calculated as follows
+  Source: _ varswa p t
+  LaTeX: varswap _t
+  Context after: 33 333.33 0.991326 5 _ 12 324 12
+
+[101] delete source line 750, LaTeX line 726 (1 → 0 tokens)
+  Context before: _ varswa p t 33 333.33 0.991326 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 324 12 5 _ 12 400 225
+
+[102] delete source line 750, LaTeX line 726 (1 → 0 tokens)
+  Context before: 333.33 0.991326 5 _ 12 324 12 5
+  Source: _
+  LaTeX: ∅
+  Context after: 12 400 225 4 736 334.37 question 7
+
+[103] replace source line 770, LaTeX line 741 (1 → 2 tokens)
+  Context before: funds futures which are tied to the ffe
+  Source: rate-that
+  LaTeX: rate that
+  Context after: is the rate used in actual transactions between
+
+[104] replace source line 770, LaTeX line 741 (1 → 2 tokens)
+  Context before: funds futures which are tied to the ffe
+  Source: rate-that
+  LaTeX: rate that
+  Context after: is the rate that depository institutions actually use
+
+[105] replace source line 836, LaTeX line 815 (3 → 4 tokens)
+  Context before: portfolio beta of 1.2 is calculated as follows
+  Source: β _ f
+  LaTeX: n_f _t _s _f
+  Context after: s _ _ β t β s f
+
+[106] delete source line 836, LaTeX line 815 (10 → 0 tokens)
+  Context before: is calculated as follows β _ f s
+  Source: _ _ β t β s f n f n
+  LaTeX: ∅
+  Context after: f 1.2 0.9 _ 1.0 168 300 000
+
+[107] delete source line 844, LaTeX line 815 (1 → 0 tokens)
+  Context before: s f n f n f 1.2 0.9
+  Source: _
+  LaTeX: ∅
+  Context after: 1.0 168 300 000 _ 45 000 n
+
+[108] delete source line 844, LaTeX line 815 (1 → 0 tokens)
+  Context before: f 1.2 0.9 _ 1.0 168 300 000
+  Source: _
+  LaTeX: ∅
+  Context after: 45 000 n _ f 1 122 because
+
+[109] delete source line 852, LaTeX line 815 (3 → 0 tokens)
+  Context before: _ 1.0 168 300 000 _ 45 000
+  Source: n _ f
+  LaTeX: ∅
+  Context after: 1 122 because the number of futures contracts
+
+[110] replace source line 856, LaTeX line 817 (1 → 1 tokens)
+  Context before: 1 122 because the number of futures contracts
+  Source: n_
+  LaTeX: n
+  Context after: f is positive uff should buy 1,122 equity
+
+[111] replace source line 877, LaTeX line 842 (18 → 9 tokens)
+  Context before: target portfolio modified duration is calculated as follows
+  Source: n s mdu r t mdu r p m v p ______________ mdu r _ s n s
+  LaTeX: n_s mdur _t mdur _p mdur _s mv _p
+  Context after: 5.0000 7.8000 ____________ 90 100 000 2.4848 n
+
+[112] replace source line 885, LaTeX line 842 (1 → 1 tokens)
+  Context before: mdu r _ s n s 5.0000 7.8000
+  Source: ____________
+  LaTeX: 2.4848
+  Context after: 90 100 000 2.4848 n _ s 101
+
+[113] delete source line 885, LaTeX line 842 (4 → 0 tokens)
+  Context before: n s 5.0000 7.8000 ____________ 90 100 000
+  Source: 2.4848 n _ s
+  LaTeX: ∅
+  Context after: 101 529 298.13 therefore uff should enter into
+
+[114] replace source line 929, LaTeX line 887 (11 → 4 tokens)
+  Context before: to the target allocation is calculated as follows
+  Source: n f β _ f s _ _ β t β
+  LaTeX: n_f _t _s _f
+  Context after: s f uff needs to move to a
+
+[115] replace source line 937, LaTeX line 889 (1 → 1 tokens)
+  Context before: needs to move to a notional cash position
+  Source: β_
+  LaTeX: β
+  Context after: t 0 to reduce equity exposure and the
+
+[116] replace source line 937, LaTeX line 889 (1 → 1 tokens)
+  Context before: reduce equity exposure and the portfolio beta is
+  Source: β_
+  LaTeX: β
+  Context after: s 1.28 the beta of the equity index
+
+[117] replace source line 937, LaTeX line 889 (1 → 1 tokens)
+  Context before: the beta of the equity index futures contract
+  Source: β_
+  LaTeX: β
+  Context after: f is 1.00 so the number of equity
+
+[118] replace source line 939, LaTeX line 891 (2 → 1 tokens)
+  Context before: index futures contracts required is calculated as follows
+  Source: n f
+  LaTeX: n_f
+  Context after: 0.00 1.28 _ 13 202 500 _ 1.00
+
+[119] replace source line 939, LaTeX line 891 (1 → 1 tokens)
+  Context before: is calculated as follows n f 0.00 1.28
+  Source: _
+  LaTeX: 1.00
+  Context after: 13 202 500 _ 1.00 35 000 n
+
+[120] delete source line 939, LaTeX line 891 (2 → 0 tokens)
+  Context before: n f 0.00 1.28 _ 13 202 500
+  Source: _ 1.00
+  LaTeX: ∅
+  Context after: 35 000 n _ f 482.83 because the
+
+[121] delete source line 943, LaTeX line 891 (3 → 0 tokens)
+  Context before: _ 13 202 500 _ 1.00 35 000
+  Source: n _ f
+  LaTeX: ∅
+  Context after: 482.83 because the number of futures contracts n_
+
+[122] replace source line 947, LaTeX line 893 (1 → 1 tokens)
+  Context before: f 482.83 because the number of futures contracts
+  Source: n_
+  LaTeX: n
+  Context after: f is negative uff should sell 483 equity
+
+[123] replace source line 953, LaTeX line 895 (2 → 2 tokens)
+  Context before: the target allocation is calculated as follows bpvhr
+  Source: bp v
+  LaTeX: bpv _
+  Context after: t bp v p cf ___________ bp v
+
+[124] replace source line 953, LaTeX line 895 (2 → 2 tokens)
+  Context before: is calculated as follows bpvhr bp v t
+  Source: bp v
+  LaTeX: bpv _
+  Context after: p cf ___________ bp v _ ctd where
+
+[125] replace source line 953, LaTeX line 895 (4 → 1 tokens)
+  Context before: follows bpvhr bp v t bp v p
+  Source: cf ___________ bp v
+  LaTeX: bpv
+  Context after: _ ctd where bp v _ t mdu
+
+[126] insert source line 957, LaTeX line 895 (0 → 1 tokens)
+  Context before: v p cf ___________ bp v _ ctd
+  Source: ∅
+  LaTeX: cf
+  Context after: where bp v _ t mdu r _
+
+[127] replace source line 959, LaTeX line 899 (2 → 1 tokens)
+  Context before: p cf ___________ bp v _ ctd where
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ t mdu r _ t 0.01 m
+
+[128] replace source line 959, LaTeX line 899 (2 → 1 tokens)
+  Context before: v _ ctd where bp v _ t
+  Source: mdu r
+  LaTeX: mdur
+  Context after: _ t 0.01 m v _ p bp
+
+[129] replace source line 959, LaTeX line 899 (3 → 2 tokens)
+  Context before: bp v _ t mdu r _ t
+  Source: 0.01 m v
+  LaTeX: 0.01% mv
+  Context after: _ p bp v _ t 4.59 0.0001
+
+[130] replace source line 963, LaTeX line 901 (2 → 1 tokens)
+  Context before: r _ t 0.01 m v _ p
+  Source: bp v
+  LaTeX: bpv
+  Context after: _ t 4.59 0.0001 13 202 500 bp
+
+[131] delete source line 963, LaTeX line 901 (4 → 0 tokens)
+  Context before: v _ t 4.59 0.0001 13 202 500
+  Source: bp v _ t
+  LaTeX: ∅
+  Context after: 6 059.95 now starting with a notional cash
+
+[132] replace source line 967, LaTeX line 903 (1 → 1 tokens)
+  Context before: 059.95 now starting with a notional cash position
+  Source: bpv_
+  LaTeX: bpv
+  Context after: p 0 provided by the reduction in equity
+
+[133] replace source line 967, LaTeX line 903 (1 → 1 tokens)
+  Context before: reduction in equity exposure above and noting that
+  Source: bpv_
+  LaTeX: bpv
+  Context after: ctd 91.26 and cf 0.733194 the number of
+
+[134] insert source line 969, LaTeX line 905 (0 → 1 tokens)
+  Context before: is calculated as follows bpvhr 6 059.95 0.00
+  Source: ∅
+  LaTeX: 91.26
+  Context after: 0.733194 _____________ 91.26 bpvhr 48.69 because the bpvhr
+
+[135] delete source line 969, LaTeX line 905 (3 → 0 tokens)
+  Context before: calculated as follows bpvhr 6 059.95 0.00 0.733194
+  Source: _____________ 91.26 bpvhr
+  LaTeX: ∅
+  Context after: 48.69 because the bpvhr is positive uff should
+
+[136] replace source line 1035, LaTeX line 973 (1 → 2 tokens)
+  Context before: foreign currency amounts back to the currency of
+  Source: choice-in
+  LaTeX: choice in
+  Context after: this case the us dollar-at maturity there is
+
+[137] replace source line 1035, LaTeX line 973 (1 → 2 tokens)
+  Context before: the currency of choice-in this case the us
+  Source: dollar-at
+  LaTeX: dollar at
+  Context after: maturity there is one exchange rate specified in
+
+[138] replace source line 1071, LaTeX line 1015 (3 → 4 tokens)
+  Context before: by the designated contract multiplier f 1 247
+  Source: lld200 f lld249
+  LaTeX: lld 200 lld 249
+  Context after: 400 the target beta is the index beta
+
+[139] replace source line 1077, LaTeX line 1019 (5 → 3 tokens)
+  Context before: its excess cash position is calculated as follows
+  Source: n f β _ f
+  LaTeX: n_f _t _f
+  Context after: s _ _ β t f n _
+
+[140] delete source line 1081, LaTeX line 1019 (7 → 0 tokens)
+  Context before: as follows n f β _ f s
+  Source: _ _ β t f n _
+  LaTeX: ∅
+  Context after: f 1 _ 1 lld1 000 000 ___________
+
+[141] delete source line 1085, LaTeX line 1019 (1 → 0 tokens)
+  Context before: _ β t f n _ f 1
+  Source: _
+  LaTeX: ∅
+  Context after: 1 lld1 000 000 ___________ lld249 400 n
+
+[142] replace source line 1085, LaTeX line 1019 (1 → 2 tokens)
+  Context before: t f n _ f 1 _ 1
+  Source: lld1
+  LaTeX: lld 1
+  Context after: 000 000 ___________ lld249 400 n _ f
+
+[143] replace source line 1085, LaTeX line 1019 (2 → 2 tokens)
+  Context before: _ f 1 _ 1 lld1 000 000
+  Source: ___________ lld249
+  LaTeX: lld 249
+  Context after: 400 n _ f 4.01 rounded to 4
+
+[144] delete source line 1093, LaTeX line 1019 (3 → 0 tokens)
+  Context before: _ 1 lld1 000 000 ___________ lld249 400
+  Source: n _ f
+  LaTeX: ∅
+  Context after: 4.01 rounded to 4 therefore the cfo should
+
+[145] delete source line 1093, LaTeX line 1019 (2 → 0 tokens)
+  Context before: 000 ___________ lld249 400 n _ f 4.01
+  Source: rounded to
+  LaTeX: ∅
+  Context after: 4 therefore the cfo should buy four lushland
+
+[146] replace source line 1163, LaTeX line 1093 (2 → 1 tokens)
+  Context before: the probability of a rate hike as follows
+  Source: _____________ 2.825
+  LaTeX: 2.825%
+  Context after: 2.625% 2.875 2.625% 0.80 or 80% ko can
+
+[147] replace source line 1163, LaTeX line 1093 (1 → 1 tokens)
+  Context before: a rate hike as follows _____________ 2.825 2.625%
+  Source: 2.875
+  LaTeX: 2.875%
+  Context after: 2.625% 0.80 or 80% ko can now incorporate
+
+[148] delete source line 1163, LaTeX line 1093 (1 → 0 tokens)
+  Context before: as follows _____________ 2.825 2.625% 2.875 2.625% 0.80
+  Source: or
+  LaTeX: ∅
+  Context after: 80% ko can now incorporate this probability of
+
+[149] replace source line 1207, LaTeX line 1144 (1 → 1 tokens)
+  Context before: is multiplicative with respect to these two factors
+  Source: r_
+  LaTeX: r
+  Context after: dc 1 r_ fc 1 r_ fx 1
+
+[150] replace source line 1207, LaTeX line 1144 (1 → 1 tokens)
+  Context before: respect to these two factors r_ dc 1
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 r_ fx 1 where r_ dc
+
+[151] replace source line 1207, LaTeX line 1144 (1 → 1 tokens)
+  Context before: two factors r_ dc 1 r_ fc 1
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 where r_ dc is the domestic-currency
+
+[152] replace source line 1209, LaTeX line 1146 (1 → 1 tokens)
+  Context before: 1 r_ fc 1 r_ fx 1 where
+  Source: r_
+  LaTeX: r
+  Context after: dc is the domestic-currency return in percent r_
+
+[153] replace source line 1209, LaTeX line 1146 (1 → 1 tokens)
+  Context before: r_ dc is the domestic-currency return in percent
+  Source: r_
+  LaTeX: r
+  Context after: fc is the foreign-currency return of the asset
+
+[154] replace source line 1209, LaTeX line 1146 (1 → 1 tokens)
+  Context before: the foreign-currency return of the asset portfolio and
+  Source: r_
+  LaTeX: r
+  Context after: fx is the percentage change of the foreign
+
+[155] replace source line 1209, LaTeX line 1146 (1 → 1 tokens)
+  Context before: against the domestic currency note that in the
+  Source: r_
+  LaTeX: r
+  Context after: fx expression the domestic currency-the usd in this
+
+[156] replace source line 1209, LaTeX line 1146 (1 → 2 tokens)
+  Context before: that in the r_ fx expression the domestic
+  Source: currency-the
+  LaTeX: currency the
+  Context after: usd in this case-is the price currency solving
+
+[157] replace source line 1209, LaTeX line 1146 (1 → 2 tokens)
+  Context before: fx expression the domestic currency-the usd in this
+  Source: case-is
+  LaTeX: case is
+  Context after: the price currency solving for r_ fx 1
+
+[158] replace source line 1211, LaTeX line 1148 (1 → 1 tokens)
+  Context before: in this case-is the price currency solving for
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 15% 1 r_ fx 1 19.50%
+
+[159] replace source line 1211, LaTeX line 1148 (1 → 1 tokens)
+  Context before: currency solving for r_ fx 1 15% 1
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 19.50% r_ fx 3.91% thus the
+
+[160] replace source line 1211, LaTeX line 1148 (1 → 1 tokens)
+  Context before: fx 1 15% 1 r_ fx 1 19.50%
+  Source: r_
+  LaTeX: r
+  Context after: fx 3.91% thus the usd depreciated relative to
+
+[161] replace source line 1213, LaTeX line 1150 (1 → 1 tokens)
+  Context before: is the gbp appreciated against the usd because
+  Source: r_
+  LaTeX: r
+  Context after: fx is quoted in terms of usd gbp
+
+[162] replace source line 1213, LaTeX line 1150 (1 → 1 tokens)
+  Context before: as the base currency and in this example
+  Source: r_
+  LaTeX: r
+  Context after: fx is a positive number 3.91% question 2
+
+[163] replace source line 1247, LaTeX line 1191 (1 → 1 tokens)
+  Context before: is multiplicative with respect to these two factors
+  Source: r_
+  LaTeX: r
+  Context after: dc 1 r_ fc 1 r_ fx 1
+
+[164] replace source line 1247, LaTeX line 1191 (1 → 1 tokens)
+  Context before: respect to these two factors r_ dc 1
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 r_ fx 1 where r_ dc
+
+[165] replace source line 1247, LaTeX line 1191 (1 → 1 tokens)
+  Context before: two factors r_ dc 1 r_ fc 1
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 where r_ dc is the domestic-currency
+
+[166] replace source line 1249, LaTeX line 1193 (1 → 1 tokens)
+  Context before: 1 r_ fc 1 r_ fx 1 where
+  Source: r_
+  LaTeX: r
+  Context after: dc is the domestic-currency return in percent r_
+
+[167] replace source line 1249, LaTeX line 1193 (1 → 1 tokens)
+  Context before: r_ dc is the domestic-currency return in percent
+  Source: r_
+  LaTeX: r
+  Context after: fc is the foreign-currency return of the asset
+
+[168] replace source line 1249, LaTeX line 1193 (1 → 1 tokens)
+  Context before: the foreign-currency return of the asset portfolio and
+  Source: r_
+  LaTeX: r
+  Context after: fx is the percentage change of the foreign
+
+[169] replace source line 1249, LaTeX line 1193 (2 → 4 tokens)
+  Context before: domestic currency note that once again the domestic
+  Source: currency-the usd-is
+  LaTeX: currency the usd is
+  Context after: the price currency in the usd eur quote
+
+[170] replace source line 1249, LaTeX line 1193 (1 → 1 tokens)
+  Context before: price currency in the usd eur quote for
+  Source: r_
+  LaTeX: r
+  Context after: fx solving for r_ fc 1 r_ fc
+
+[171] replace source line 1251, LaTeX line 1195 (1 → 1 tokens)
+  Context before: usd eur quote for r_ fx solving for
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 r_ fc 1 5% 1 0%
+
+[172] replace source line 1251, LaTeX line 1195 (1 → 1 tokens)
+  Context before: for r_ fx solving for r_ fc 1
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 5% 1 0% r_ fc 4.76%
+
+[173] replace source line 1251, LaTeX line 1195 (1 → 1 tokens)
+  Context before: fc 1 r_ fc 1 5% 1 0%
+  Source: r_
+  LaTeX: r
+  Context after: fc 4.76% question 3 3 the fund manager
+
+[174] replace source line 1375, LaTeX line 1337 (1 → 1 tokens)
+  Context before: currency mathematically the domestic-currency return is expressed as
+  Source: r_
+  LaTeX: r
+  Context after: dc 1 r_ fc 1 r_ fx 1
+
+[175] replace source line 1375, LaTeX line 1337 (1 → 1 tokens)
+  Context before: domestic-currency return is expressed as r_ dc 1
+  Source: r_
+  LaTeX: r
+  Context after: fc 1 r_ fx 1 where r_ dc
+
+[176] replace source line 1375, LaTeX line 1337 (1 → 1 tokens)
+  Context before: expressed as r_ dc 1 r_ fc 1
+  Source: r_
+  LaTeX: r
+  Context after: fx 1 where r_ dc is the domestic-currency
+
+[177] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: 1 r_ fc 1 r_ fx 1 where
+  Source: r_
+  LaTeX: r
+  Context after: dc is the domestic-currency return in percent r_
+
+[178] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: r_ dc is the domestic-currency return in percent
+  Source: r_
+  LaTeX: r
+  Context after: fc is the foreign-currency return and r_ fx
+
+[179] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: percent r_ fc is the foreign-currency return and
+  Source: r_
+  LaTeX: r
+  Context after: fx is the percentage change of the foreign
+
+[180] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: currency against the domestic currency note that this
+  Source: r_
+  LaTeX: r
+  Context after: fx expression is calculated using the investor's domestic
+
+[181] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: this would result in a higher domestic-currency return
+  Source: r_
+  LaTeX: r
+  Context after: dc for the german investor relative to the
+
+[182] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: the german investor relative to the foreign-currency return
+  Source: r_
+  LaTeX: r
+  Context after: fc for the chf-denominated assets both the euro-dollar
+
+[183] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: this would result in a lower domestic-currency return
+  Source: r_
+  LaTeX: r
+  Context after: dc for the german investor relative to the
+
+[184] replace source line 1377, LaTeX line 1339 (1 → 1 tokens)
+  Context before: the german investor relative to the foreign-currency return
+  Source: r_
+  LaTeX: r
+  Context after: fc for the usd and gbp-denominated assets a
+
+[185] replace source line 1397, LaTeX line 1360 (1 → 1 tokens)
+  Context before: a function of the foreign-currency return risk σ
+  Source: r_
+  LaTeX: r
+  Context after: fc the exchange rate risk σ r_ fx
+
+[186] replace source line 1397, LaTeX line 1360 (1 → 1 tokens)
+  Context before: σ r_ fc the exchange rate risk σ
+  Source: r_
+  LaTeX: r
+  Context after: fx and the correlation between the foreign-currency returns
+
+[187] replace source line 1399, LaTeX line 1362 (2 → 3 tokens)
+  Context before: exchange rate movements mathematically this is expressed as
+  Source: σ² r_
+  LaTeX: σ 2 r
+  Context after: dc σ² r_ fc σ² r_ fx 2
+
+[188] replace source line 1399, LaTeX line 1362 (2 → 3 tokens)
+  Context before: mathematically this is expressed as σ² r_ dc
+  Source: σ² r_
+  LaTeX: σ 2 r
+  Context after: fc σ² r_ fx 2 σ r_ fc
+
+[189] replace source line 1399, LaTeX line 1362 (2 → 3 tokens)
+  Context before: expressed as σ² r_ dc σ² r_ fc
+  Source: σ² r_
+  LaTeX: σ 2 r
+  Context after: fx 2 σ r_ fc σ r_ fx
+
+[190] replace source line 1399, LaTeX line 1362 (1 → 1 tokens)
+  Context before: σ² r_ fc σ² r_ fx 2 σ
+  Source: r_
+  LaTeX: r
+  Context after: fc σ r_ fx ρ r_ fc r_
+
+[191] replace source line 1399, LaTeX line 1362 (1 → 1 tokens)
+  Context before: σ² r_ fx 2 σ r_ fc σ
+  Source: r_
+  LaTeX: r
+  Context after: fx ρ r_ fc r_ fx if the
+
+[192] replace source line 1399, LaTeX line 1362 (1 → 1 tokens)
+  Context before: 2 σ r_ fc σ r_ fx ρ
+  Source: r_
+  LaTeX: r
+  Context after: fc r_ fx if the correlation increases from
+
+[193] replace source line 1399, LaTeX line 1362 (1 → 1 tokens)
+  Context before: r_ fc σ r_ fx ρ r_ fc
+  Source: r_
+  LaTeX: r
+  Context after: fx if the correlation increases from 0.50 to
+
+[194] replace source line 1401, LaTeX line 1364 (1 → 2 tokens)
+  Context before: the variance of the expected domestic-currency return will
+  Source: increase-but
+  LaTeX: increase but
+  Context after: this will not affect the level of the
+
+[195] replace source line 1401, LaTeX line 1364 (1 → 1 tokens)
+  Context before: affect the level of the expected domestic-currency return
+  Source: r_
+  LaTeX: r
+  Context after: dc refer to the equation shown for the
+
+[196] replace source line 1401, LaTeX line 1364 (1 → 1 tokens)
+  Context before: in question 1 and note that ostermann's expected
+  Source: r_
+  LaTeX: r
+  Context after: fc has not changed once again note as
+
+[197] replace source line 1401, LaTeX line 1364 (1 → 1 tokens)
+  Context before: not changed once again note as well that
+  Source: r_
+  LaTeX: r
+  Context after: fx is defined with the domestic currency as
+
+[198] replace source line 1498, LaTeX line 1470 (1 → 1 tokens)
+  Context before: dollar return calculated as follows the domestic-currency return
+  Source: r_
+  LaTeX: r
+  Context after: dc on a portfolio of multiple foreign assets
+
+[199] replace source line 1500, LaTeX line 1472 (3 → 1 tokens)
+  Context before: on a portfolio of multiple foreign assets is
+  Source: n r _
+  LaTeX: r_
+  Context after: dc ω _ i 1 r _ fc
+
+[200] delete source line 1506, LaTeX line 1472 (1 → 0 tokens)
+  Context before: multiple foreign assets is n r _ dc
+  Source: ω
+  LaTeX: ∅
+  Context after: _ i 1 r _ fc i 1
+
+[201] replace source line 1506, LaTeX line 1472 (2 → 4 tokens)
+  Context before: n r _ dc ω _ i 1
+  Source: r _
+  LaTeX: n _i 1 r_
+  Context after: fc i 1 r _ fx i 1
+
+[202] replace source line 1506, LaTeX line 1472 (2 → 1 tokens)
+  Context before: _ i 1 r _ fc i 1
+  Source: r _
+  LaTeX: r_
+  Context after: fx i 1 i 1 where r_ fc
+
+[203] delete source line 1510, LaTeX line 1474 (2 → 0 tokens)
+  Context before: fc i 1 r _ fx i 1
+  Source: i 1
+  LaTeX: ∅
+  Context after: where r_ fc i is the foreign-currency return
+
+[204] replace source line 1512, LaTeX line 1474 (1 → 1 tokens)
+  Context before: r _ fx i 1 i 1 where
+  Source: r_
+  LaTeX: r
+  Context after: fc i is the foreign-currency return on the
+
+[205] replace source line 1512, LaTeX line 1474 (1 → 2 tokens)
+  Context before: fc i is the foreign-currency return on the
+  Source: ith
+  LaTeX: i th
+  Context after: foreign asset r_ fx i is the appreciation
+
+[206] replace source line 1512, LaTeX line 1474 (1 → 1 tokens)
+  Context before: the foreign-currency return on the ith foreign asset
+  Source: r_
+  LaTeX: r
+  Context after: fx i is the appreciation of the ith
+
+[207] replace source line 1512, LaTeX line 1474 (1 → 2 tokens)
+  Context before: r_ fx i is the appreciation of the
+  Source: ith
+  LaTeX: i th
+  Context after: foreign currency against the domestic currency andω _
+
+[208] delete source line 1512, LaTeX line 1474 (1 → 0 tokens)
+  Context before: ith foreign currency against the domestic currency andω
+  Source: _
+  LaTeX: ∅
+  Context after: i is the weight of the asset as
+
+[209] replace source line 1516, LaTeX line 1476 (3 → 1 tokens)
+  Context before: the portfolio this equation can be rearranged as
+  Source: n r _
+  LaTeX: r_
+  Context after: dc ω _ i r _ fc i
+
+[210] delete source line 1522, LaTeX line 1476 (1 → 0 tokens)
+  Context before: can be rearranged as n r _ dc
+  Source: ω
+  LaTeX: ∅
+  Context after: _ i r _ fc i r _
+
+[211] delete source line 1522, LaTeX line 1476 (17 → 0 tokens)
+  Context before: as n r _ dc ω _ i
+  Source: r _ fc i r _ fx i r _ fc i r _ fx i i
+  LaTeX: ∅
+  Context after: 1 therefore the domestic-currency return is equal to
+
+[212] insert source line 1528, LaTeX line 1476 (0 → 2 tokens)
+  Context before: fc i r _ fx i i 1
+  Source: ∅
+  LaTeX: n _i
+  Context after: therefore the domestic-currency return is equal to the
+
+[213] replace source line 1557, LaTeX line 1507 (11 → 1 tokens)
+  Context before: currency management strategy for bhatt justify your response
+  Source: determine the most appropriate currency management strategy for bhatt circle one
+  LaTeX: choices
+  Context after: passive hedging discretionary hedging active currency management justify
+
+[214] delete source line 1560, LaTeX line 1509 (9 → 0 tokens)
+  Context before: one passive hedging discretionary hedging active currency management
+  Source: justify your response original table layout pdf p 199
+  LaTeX: ∅
+  Context after: solution 14 14 determine the most appropriate currency
+
+[215] replace source line 1573, LaTeX line 1513 (1 → 8 tokens)
+  Context before: table layout pdf p 199 solution 14 14
+  Source: determine
+  LaTeX: answer active currency management active currency management is
+  Context after: the most appropriate currency management strategy for bhatt
+
+[216] replace source line 1573, LaTeX line 1513 (15 → 5 tokens)
+  Context before: 14 determine the most appropriate currency management strategy
+  Source: for bhatt circle one passive hedging discretionary hedging active currency management justify your response over
+  LaTeX: because with this approach the
+  Context after: portfolio protection from currency risk active currency management
+
+[217] replace source line 1577, LaTeX line 1513 (14 → 8 tokens)
+  Context before: active currency management justify your response over portfolio
+  Source: protection from currency risk active currency management is the most appropriate currency management strategy
+  LaTeX: manager is supposed to take currency risks and
+  Context after: manage them for profit with the primary goal
+
+[218] delete source line 1577, LaTeX line 1513 (14 → 0 tokens)
+  Context before: goal of adding alpha to the portfolio through
+  Source: because with this approach the portfolio manager is supposed to take currency risks and
+  LaTeX: ∅
+  Context after: successful trading this primary goal differs from the
+
+[219] replace source line 1580, LaTeX line 1513 (6 → 6 tokens)
+  Context before: take currency risk and seek alpha with priority
+  Source: original table layout pdf p 211
+  LaTeX: over portfolio protection from currency risk
+  Context after: passive hedging is not appropriate because with this
+
+[220] replace source line 1611, LaTeX line 1544 (22 → 1 tokens)
+  Context before: your response with two reasons supporting the approach
+  Source: currency risk spectrum consistent with ips circle one identify the most likely approach for lee to optimally locate wilson's portfolio on the
+  LaTeX: choices
+  Context after: passive hedging discretionary hedging active currency management currency
+
+[221] delete source line 1614, LaTeX line 1546 (17 → 0 tokens)
+  Context before: hedging discretionary hedging active currency management currency overlay
+  Source: justify your response with two reasons supporting the approach 1 2 original table layout pdf p 199
+  LaTeX: ∅
+  Context after: solution 16 16 rency risk spectrum consistent with
+
+[222] replace source line 1627, LaTeX line 1550 (24 → 1 tokens)
+  Context before: table layout pdf p 199 solution 16 16
+  Source: rency risk spectrum consistent with ips circle one identify the mostlikely approach for lee to optimally locate wilson's portfolio on the cur passive hedging
+  LaTeX: answer
+  Context after: discretionary hedging active currency management currency overlay justify
+
+[223] replace source line 1628, LaTeX line 1552 (14 → 9 tokens)
+  Context before: portfolio on the cur passive hedging discretionary hedging
+  Source: active currency management currency overlay justify your response with two reasons supporting the approach
+  LaTeX: the portfolio is said to be in its flat
+  Context after: natural neutral position because lee does not have
+
+[224] delete source line 1631, LaTeX line 1553 (18 → 0 tokens)
+  Context before: which is consistent with a discretionary hedging approach
+  Source: 1 the portfolio is said to be in its flat the neutral position within a 3% band 2
+  LaTeX: ∅
+  Context after: the currency hedge ratio requirement reflects some discretion
+
+[225] replace source line 1634, LaTeX line 1553 (6 → 7 tokens)
+  Context before: portfolio currency risk exposures allowed to vary from
+  Source: original table layout pdf p 212
+  LaTeX: the neutral position within a 3% band
+  Context after: passive hedging is not likely because the ips
+
+[226] replace source line 1716, LaTeX line 1638 (1 → 3 tokens)
+  Context before: come with what are known as collateral support
+  Source: annexes-csas-in
+  LaTeX: annexes csas in
+  Context after: which margin can be posted posting additional margin
+
+[227] replace source line 1732, LaTeX line 1655 (1 → 2 tokens)
+  Context before: krw usd rate to increase i e the
+  Source: won-the
+  LaTeX: won the
+  Context after: price currency-to depreciate relative to the usd this
+
+[228] replace source line 1732, LaTeX line 1655 (1 → 2 tokens)
+  Context before: rate to increase i e the won-the price
+  Source: currency-to
+  LaTeX: currency to
+  Context after: depreciate relative to the usd this would require
+
+[229] replace source line 1746, LaTeX line 1670 (1 → 2 tokens)
+  Context before: a higher forward premium on the lower yielding
+  Source: currency-the
+  LaTeX: currency the
+  Context after: usd the base currency in the inr usd
+
+[230] replace source line 1746, LaTeX line 1670 (1 → 2 tokens)
+  Context before: usd the base currency in the inr usd
+  Source: quote-would
+  LaTeX: quote would
+  Context after: effectively reflect a more profitable trading opportunity that
+
+[231] replace source line 1931, LaTeX line 1869 (15 → 1 tokens)
+  Context before: most appropriate for rivera's situation justify your selection
+  Source: situation circle one determine which type of hedge instrument combination is most appropriate for rivera's
+  LaTeX: choices
+  Context after: static forward static futures dynamic forward dynamic futures
+
+[232] delete source line 1934, LaTeX line 1871 (9 → 0 tokens)
+  Context before: static forward static futures dynamic forward dynamic futures
+  Source: justify your selection original table layout pdf p 204
+  LaTeX: ∅
+  Context after: solution 32 32 situation circle one determine which
+
+[233] replace source line 1947, LaTeX line 1875 (19 → 1 tokens)
+  Context before: table layout pdf p 204 solution 32 32
+  Source: situation circle one determine which type of hedge instrument combination is most appropriate for rivera's static forward static futures
+  LaTeX: answer
+  Context after: dynamic forward dynamic futures justify your selection static
+
+[234] delete source line 1948, LaTeX line 1877 (5 → 0 tokens)
+  Context before: for rivera's static forward static futures dynamic forward
+  Source: dynamic futures justify your selection
+  LaTeX: ∅
+  Context after: static vs dynamic justifications 1 both rivera and
+
+[235] delete source line 1951, LaTeX line 1879 (1 → 0 tokens)
+  Context before: futures justify your selection static vs dynamic justifications
+  Source: 1
+  LaTeX: ∅
+  Context after: both rivera and delgado are risk averse forward
+
+[236] insert source line 1951, LaTeX line 1880 (0 → 6 tokens)
+  Context before: 1 both rivera and delgado are risk averse
+  Source: ∅
+  LaTeX: the portfolio's ips requires monthly rebalancing
+  Context after: forward vs futures justifications 1 a forward contract
+
+[237] delete source line 1951, LaTeX line 1885 (1 → 0 tokens)
+  Context before: delgado are risk averse forward vs futures justifications
+  Source: 1
+  LaTeX: ∅
+  Context after: a forward contract is less expensive 2 a
+
+[238] delete source line 1951, LaTeX line 1886 (1 → 0 tokens)
+  Context before: justifications 1 a forward contract is less expensive
+  Source: 2
+  LaTeX: ∅
+  Context after: a forward contract has greater liquidity 2 the
+
+[239] delete source line 1951, LaTeX line 1889 (13 → 0 tokens)
+  Context before: expensive 2 a forward contract has greater liquidity
+  Source: 2 the portfolio's ips requires monthly rebalancing original table layout pdf p 216
+  LaTeX: ∅
+  Context after: the hedge instrument combination most appropriate for rivera's
+
+[240] replace source line 1958, LaTeX line 1889 (1 → 2 tokens)
+  Context before: on a monthly basis delgado must assess the
+  Source: cost-benefit
+  LaTeX: cost benefit
+  Context after: trade-offs of how frequently to dynamically rebalance the
+
+[241] replace source line 1971, LaTeX line 1905 (1 → 2 tokens)
+  Context before: assets usd 2,500,000 2,650,000 usd eur spot rate
+  Source: bid-offer
+  LaTeX: bid offer
+  Context after: 1.1713 1.1714 1.1575 1.1576 one-month forward points bid-offer
+
+[242] replace source line 1972, LaTeX line 1906 (1 → 2 tokens)
+  Context before: bid-offer 1.1713 1.1714 1.1575 1.1576 one-month forward points
+  Source: bid-offer
+  LaTeX: bid offer
+  Context after: 9 10 6 7 calculate the net cash

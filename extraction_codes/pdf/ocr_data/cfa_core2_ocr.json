@@ -1,0 +1,498 @@
+{
+  "img-000.png": {
+    "text": "Effective number of stocks = 1 / Zw? = 1/ HHI\nwhere w; is the weight of stock i in the portfolio\nTh HHI GX MBtRAS, “Hh” SST",
+    "error": ""
+  },
+  "img-001.png": {
+    "text": "Closely match benchmark Same as benchmark Exactly matched Similar to benchmark\n\nModest outperformance . ; ; . .\n\n(20 bps to 30 bps) Small deviation Primary factors matched _ Slightly higher than\n . from benchmark (in particular, duration) | benchmark\n\nLow active risk\n\nHigher outperformance Significant deviation Rickeractoredeviation Considerably higher\n\n(50 bps or more) from benchmark ee than benchmark",
+    "error": ""
+  },
+  "img-002.png": {
+    "text": "AveModDur = 2 ModDur; x (MV,/ MV)",
+    "error": ""
+  },
+  "img-003.png": {
+    "text": "AveConvexity = 2 Convexity, x (MV, / MV)",
+    "error": ""
+  },
+  "img-004.png": {
+    "text": "Effective Convexity (EffCon) = (PV. + PV,.- 2 x PV,) / (ACurve? x PV)",
+    "error": ""
+  },
+  "img-005.png": {
+    "text": "E(R) * coupon income . ;\nfroting yield\n+/- rolldown return\n+/- E (Aprice due to investor’s view of benchmark yield)\n+/— E (Aprice due to investor’s view of yield spreads)\n+/- E (Aprice due to investor’s view of currency value changes)",
+    "error": ""
+  },
+  "img-006.png": {
+    "text": "Yield (x) BTTEIEA BAERS, A rA3)C rABl Rolldown return\nCm é AR\n\nStarting Yield\n‘and Maturity\n\nYBa :\n\n| Horizon Yield H\n\n‘and Maturity '\n\nCREB REMIT, SARA\n| Teron Period Term",
+    "error": ""
+  },
+  "img-007.png": {
+    "text": "Rolldown return = (bond PriC@sna-of-horizon period — bond PICO pssinniig-ct-harzon Barto)\n/ bond PriC@yeginning-of-horizon period",
+    "error": ""
+  },
+  "img-008.png": {
+    "text": "E(change in price based on investor’s views of yields and yield volatility)\n= -ModDur x aYield + % x Convexity x (AYield)?",
+    "error": ""
+  },
+  "img-009.png": {
+    "text": "E(change in price based on investor's views of yield spreads)\n= — ModSpreadDur x ASpread + % x Convexity x (ASpread)?",
+    "error": ""
+  },
+  "img-010.png": {
+    "text": "Roc = Zwi(1 + Rec,)(1 + Rex) - 1",
+    "error": ""
+  },
+  "img-011.png": {
+    "text": "(Safa BM works for a US investment firm in its London office. She manages the firm's British\npound-denominated corporate bond portfolio. The following Exhibit shows information on the\nportfolio and BM's expectations for the next year. Expected return for the bond portfolio and its\ncomponents are on an annualized basis.\nNotional principal of portfolio (in millions) £100 Average bond convexity\nAverage bond coupon payment (per £100) (92,713) Average bond modified duration\nCoupon frequency Expected average benchmark yield change 0.26%\nCurrent average bond price £97.11 Expected currency losses\naa 0.50%\n= (£ depreciation vs. US$) f\nExpected average bond price in one year\n: . £97.27 i\n(assuming an unchanged yield curve)",
+    "error": ""
+  },
+  "img-012.png": {
+    "text": "1. Coupon income = 2.75 / 97.11 = 2.83%\n\n2. Rolldown return = (97.27 — 97.11) / 97.11 = 0.16%\n® Rolling yield=2.83% + 0.16% = 2.99%\n\n3. Expected price change due to views on benchmark yield\n= (—3.70 x 0.26%) + [0.5 x 0.18 x (0.26%)2] = —0.96%\n\n4. Expected price change due to views on yield spreads\n= [-3.70 x (—0.1%)] + [0.5 x 0.18 x (—0.1%)?] = 0.37%\n\n5. BM expects the British pound, the foreign currency in which her bond position is denominated,\nto depreciate by an annualized 50 bps over the investment horizon against the US dollar, the\nhome country currency. The expected currency loss to the portfolio is thus 0.50%.\n\nM@ E(R) = 2.83% + 0.16% — 0.96% + 0.37% — 0.5% = 1.90% yy",
+    "error": ""
+  },
+  "img-013.png": {
+    "text": "R, = portfolio return / portfolio equity = [(Ve + Vp) * R;- Vg x Reg] /Ve\n=R, + [Vg/V_ x (R, - Re) ]",
+    "error": ""
+  },
+  "img-014.png": {
+    "text": "Leverageritures = (Notional value — margin) / margin",
+    "error": ""
+  },
+  "img-015.png": {
+    "text": "Liabilit Amount Timing\nee Y | of Cash of Cash Measure of Interest Rate Risk\nyp Outlay Outlay\n* Traditional fixed-income MacDur, ModDur, money\nType | Known Known bond with no embedded duration, and PVBP can be used to\nGjouitemns measure the interest rate sensitivity.\n* Zero-coupon callable and 7\nType Il Known Uncertain putable bonds Effective duration is needed to\n* Term life insurance policy estimate interest rate Sensitivity.\nCalculated using a model for:\nType Ill Uncertain Known * Floating rate note * Uncertain amount and/or timing\n* Inflation-protected securities of the cash flows\n* Initial assumption about the\nType IV Uncertain Uncertain ~ Fite eine ese ay yield curve |\ninsurance",
+    "error": ""
+  },
+  "img-016.png": {
+    "text": "EMR RTR e ft z 3\nFAI RI BI HE\niE 100*5=500\n5 +5\n55K Bond A EX 100°5=500 11044-5500\nPar=1000 CR=10% 5 ci a 3\n= yA 50*2=100 FiA 45 *2-900\nE 25k Bond B\nPar=400 CR=12.5% 9 1 2\n<= Fit 100*34=340\n3E£345K Bond c _ q\nPar=100 CR=0% 1",
+    "error": ""
+  },
+  "img-017.png": {
+    "text": "Time to Maturity",
+    "error": ""
+  },
+  "img-018.png": {
+    "text": "Time to Maturity",
+    "error": ""
+  },
+  "img-019.png": {
+    "text": "Time to Maturity",
+    "error": ""
+  },
+  "img-020.png": {
+    "text": "WHESKNS RRS, BBA MM / West Bin\nRAMRANLM Bi BRN, HRTRBARK,\n‘a REITS ee aKa\nUWRIEK, BESKAARBOM MSR, bRFRRAK\nMSMR PRRMRRRE, EKRS\nRisk Reducing Return Enhancing\nSRR SRAM ARE, FOFRG, WiskAeAKeS\nAED Bt LE",
+    "error": ""
+  },
+  "img-021.png": {
+    "text": "IRdta\nDiversifying)\nica pitall [Allte\n\n[AssetiGlass} [Growth income) EqUitics) Safety]\nhai — Ghoveunnentes M H H\nave Cee: retarded M H H/M\n\nTine Ghadle Cedht M H M\n\nTight Chad, H M\n\nOdea Chedfit H M\nHeequuittteas TeuibiFe guuityy H M\n\nJeeta aqaithy H M M\nWell Estate Jubii Weed ase M H M\n\nJOdhetio Rell Asai M H M\nWWeanil Acsaaiis TRubbifice Weerdl Acssctes H\n\nQSveagy, Metall,\n\naie)\n\nTerdivertca Dell H H H\n\nAsssctes Citimibeay,\n\naie)\nMeedige funds Alasailuia }etunm M H\n\nJiguitty angShonit M",
+    "error": ""
+  },
+  "img-022.png": {
+    "text": "Role\nDiversifys\nCapital Public\n\nAsset Class Growth Income Equities Safety\nFixed Income Governments\nand Credit nffation-Linked\n\nInv.-Grade Credit\n\nHigh-Yield Credit\n\nPrivate Credit\nEquities Public Equity\n\nPrivate Equity\nReal Estate Public Real Estate\n\nPrivate Real Estate\nReal Assets Public Real Assets\n\n(Enexgy, Metal,\n\netc.)\n\nPrivate Real\n\nAssets (Timber,\n\netc.)\nHedge Funds Absolute Return\n\nEquity Long/Short",
+    "error": ""
+  },
+  "img-023.png": {
+    "text": "Probability\n55\n50 po 30% Private Equity\ns re\na 30% Hedge Funds 7777777\"\n40 ee\n6 30% Government Bonds.\n30\n05 415 25 35 45 55 65 75 85 95\nYears Ahead",
+    "error": ""
+  },
+  "img-024.png": {
+    "text": "Equity and Equity-Like preancome an Real Estate\nMarketable/Liquid Public Equity Fixed Income Public Real Estate\nU/S Equity Cash Commodities\nHedge Funds\nPrivate/lliquid Private Equity Private Credit Private Real Estate\nPrivate Real Assets",
+    "error": ""
+  },
+  "img-025.png": {
+    "text": "Inflation\nDeflation High Inflation\n\nHigh Growth Public Equity Real Estate\n\nPrivate Equity |Commodities\n\nHigh Yield Bonds\n\nPrivate Credit\nLow Growth or Recession Gov Bonds | fern linked Bonds\n\nIGold",
+    "error": ""
+  },
+  "img-026.png": {
+    "text": "Asset Norminal Credit 2\nclasses Fity Size Value Liquity ,OPM;TS) Inflation chvtaq currency\nGov Bonds 4.91 0.92\nNon-US Dev o.88 oe4 O88\n\nHigh-Yield\n\nCeedie 4,22 4.76 0.9\nInflation-\n\nLinked Bonds 6.43 6.88 0.86\nHedge Funds\n\nDisteece 0.33 O28 1.88 0.92\nCommodities 21.3 0.99 0.93\nPublic Real\n\nfetate 0.93 4.23 0.97 0.67\nPrivate Real\n\nfetete 0.22 o.12 2.44 0.78",
+    "error": ""
+  },
+  "img-027.png": {
+    "text": "Subscription Redemption Lock-Up\nHedge Funds ™@ Typically accept capital ® Quarterly or annual ®@ Typically one year in the US;\non a monthly or quarterly redemptions with 30 to 90 shorter in Europe.\nbasis. days’ notice required. = Redemptions prior to the\nm May be subject to a gate lock-up period may be per-\nlimiting the amount of fund mitted but are subject toa\nor investor assets that can penalty, typically 10%.\nbe redeemed at any one\nredemption date.\n= 10% holdback of the\nredemption amount\npending completion of the\nannual audit.\nPrivate Equity, Private ™ Funds typically have multi- ™ No redemption provisions. _™ Typical 10-year life, with GP\nCredit, Real Estate, and ple “closes.” The final close Fund interests may be sold option to extend fund term\nReal Asset Funds for new investors is usually on the secondary market, 1 to 2 years.\none year after the first subject to GP approval.\nclose. Committed capital Distributions paid as invest-\nis called for investment in ments are realized over the\nstages over a 3-year invest- life of the fund. Unrealized\nment period. assets may be distributed\nin kind to the LP at fund\ntermination.",
+    "error": ""
+  },
+  "img-028.png": {
+    "text": "Year Yeanfk Yeo Se\nHema Oieiilbetiions gamit ean\n4 a “a\nSCC\nv Vv Vv\nYer Yea: Yeqetk Jarrad Carvtiflbar tones",
+    "error": ""
+  },
+  "img-029.png": {
+    "text": ". Year 6: Year 8: Year 9:\nFad Distbutions\nYear 1: Year 2: Year 3: —\n= = = Fand Contributions",
+    "error": ""
+  },
+  "img-030.png": {
+    "text": "A.\nProbability of meeting spending target\n100\n90\n80\n70 el\n50\n40\n30\n20\n10\n0\noO 1 2 3 4 5 6 7 8 9 10\nYears Ahead",
+    "error": ""
+  },
+  "img-031.png": {
+    "text": "Expected Return\n9\n_*\n_\n\n8 ae\nUnconstrained -\n\n7 ae\nee 8\" Constrained\n\n: a .*\n\n5\n\n4\n\n3\n\n2\n\n1\n\n0\n\n0 2 4 6 8 10 2 “ 16 18\n\nVolatility",
+    "error": ""
+  },
+  "img-032.png": {
+    "text": "A. Constrained Portfolios\n100\n80 o#8\n60 A B\nPoe\n: LA RAL UTA\n‘ l\nWHA\naie | Ona A\nl2a45 675 90ND WE 6 Tm\nB. Unconstrained Portfolios\n10 ee\nFARA Ae\n* |\n@\nPi | |\n° |\n3 Me\nr2a 45 675 90ND WS 6 Tm\n[Cash [Equities [ll Government Bonds [J] Broad Fixed Income\n[High-Yield Credit [] Hedge Funds [fl Commodities\n[i Public Real Estate [lJ Private Real Fstate [i] Private Equity",
+    "error": ""
+  },
+  "img-033.png": {
+    "text": "Portfolio Charcterisitics\nto-Year Horizon\n\nvoopansaiay Probability\n\nBevected varseststy Lota TUR” pecctnuile Pereentite PCCM pyccbasing\nGrok “Ketura Return 58 Real TSS\n\nTapervaont\nTL 6. 22% 9. 23% 12.50% -15. 50% 1. 60% 10. 50% 37. 45% 8. 23%\n12 6. 59% 10.42%  -14. 80% -17. 60% 2. 00% 11. 40% 44, 56% 4. 43%\n13 7.13% 11.33%  -15. 90% -18. 90% 2. 20% 12. 20% 51. 33% 3. 24%\n14 7. 448 11.65% -16. 20% -19. 60% 2. 40% 12. 60% 56. 43% 2. 66%\n15 7. 74h 12.54%  -17. 60% -20. 80% 2. 40% 13. 20% 57. 89% 2.99%\n16 7. 89% 13.22% -18. 80% -21. 80% 2. 20% 13. 70% 61. 98% 3. 78%\n7 7.92% 13.56% -19. 50% -22. 60% 2.10% 14. 10% 62. 22% 4, 23%",
+    "error": ""
+  },
+  "img-034.png": {
+    "text": "Returns\n\n70\n\n60\n\n50\n\n40\n\n30\n\n20\n\n10\n\n0\n\n10\n\n20\nGlobal Size Value Liquidity Nominal Inflation Credit Currency\nEquity Duration Spread\n\nLH Exp. Factor Return",
+    "error": ""
+  },
+  "img-035.png": {
+    "text": "The capital contribution (C) in year t can be expressed with the\nfollowing formula: C, = RC, x (CC — PIC,)",
+    "error": ""
+  },
+  "img-036.png": {
+    "text": "The annual amount distributed is calculated by the following\nformula: D, = RD, [NAV,_, x (1 + G)]\nNAV, = [NAV,_, x (1 + G)] + C, — D,",
+    "error": ""
+  },
+  "img-037.png": {
+    "text": "O Example:\n\n* aninvestment portfolio: £1 billion\n\n° target for private equities: 20% based on the expected FV\n\n* current private equity investment: 0\n\n* aggregate portfolio growth rate: 6% per year\n\n° £100 million commitment would lead the NAV to peak at\naround £110 million five years from now\n\nSet realistic annual commitment targets to reach the desired asset\n\nallocation, and manage portfolio beta in aggregate.",
+    "error": ""
+  },
+  "img-038.png": {
+    "text": "O Solution:\n1 the total portfolio size in 5 years: £1 billion x 1.06° = £1.338 billion\n2 the total private equity NAV in 5 years: 20% x £1.338 billion=£268 million\n3 commitment today: £268 million/1.1=£243 million\nAn investor can choose to commit a target amount of around £70 million per year\nover a period of four years instead of concentrating his or her commitment in a\nsingle year.",
+    "error": ""
+  },
+  "img-039.png": {
+    "text": "[Assets andliabiities ‘| Client A | Client 8 | Client C\n‘Savings account ———SS~sd Casa |\n[lnable and toxadhantaged nvesmentoccoun] | 150 | 4,000 | 2500 |\nRetirement plan prvatepension | _40_| 2.200 | 450 |\n[Primaryresidence and vehicles ——+|_0 | 3000 | 800 |\nfewinessasses ———=—SSSS*dt~ | 6.000 | 30,00 |\nEdson loans cent) and mortage ent) | 240 | 2500 | 0 |\n[eusness abies |_| 4500 | 5000 |\n‘otaliabities ——~=S*~*~S~sY:«C« | 00 | 0 |",
+    "error": ""
+  },
+  "img-040.png": {
+    "text": "PT tient [cient 8 | cient |\niNetworh ——SSS~*C) | sno | |\n‘Songs account ——=S*~*~S~S~tCSiS SC\nestablenet worth __——~=S~S~*dtCiS 0 | |\n[awsnessassets———~—~S*S*~*~S~d C8000 | 30,00 |\n[ewsness tables __———~—S—S—~*dt | 4500 | 5000 |\ninvestable net worth ater businessissold | 258 | 2,300 | 27,008 |",
+    "error": ""
+  },
+  "img-041.png": {
+    "text": "Example: Lorenz curve and Gini coefficient\n\n100%\n\n4\n90% ta /\nwo” /\n\n3% ae /\n£ uw /\ng 70% Fad t\n6 “ /\n\n60% 3 7\nj a /\nBo “ bs\n5 “a /\ngy 40% oad 7\nz a /\n3 30% ae 7\n5 we /\n2 20% ae at\n\nPoa -\npea -\n10% weer os aa\nae _ yee oa\n0% ee\n0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%\nCumulative percentage of households\n—t— Gini coefficient-0 == Gini coefficient=0.27  —t— Gini coefficient=0.69",
+    "error": ""
+  },
+  "img-042.png": {
+    "text": "Muttiple\n\nObjectives\nNumber of liabilities Handful\n\nRelative size of individual Small Variable\n\nliabilities\n\nLong term/infinite Multiple\n\nsstsie Very large Usually small",
+    "error": ""
+  },
+  "img-043.png": {
+    "text": "Objective and Failing to meet specific\n\nquantifiable goals\nPerformance .\n\nIndex, benchmark Shortfall meeting a goal\nMeasurement\ninvestment Options\nOften tax-exempt Taxable and complex\nSophistication en ftowtoaverge\n‘eustomization [tow tomedum |e",
+    "error": ""
+  },
+  "img-044.png": {
+    "text": "| Developed markets Emerging markets\nVv Large, active markets v Smaller markets\nv Diverse investment v Limited investment\nalternatives alternatives\ninformation\n. . Less regulated market\nRegulation Regulated market practices\npractices",
+    "error": ""
+  },
+  "img-045.png": {
+    "text": "Financial stages of life Co\nDistribution Phase\nAccumulation Phase fa Early Retirement\n(65~75)\ny Late Retirement\nEarly Career (25~35) (>75): Longevity\nCareer Development (35~50) risk\nEducati\n(0 5) fon Peak Accumulation (50~60)\nPre-retirement (60~65)",
+    "error": ""
+  },
+  "img-046.png": {
+    "text": "Education (0~25): have little accumulated financial capital.\n\nEarly Career (25~35): may marry, have young children, incur debt to\npurchase a home and begin to save for their children’s education.\n\nCareer Development (35~50): income and housing expenses growth.\n\nPeak Accumulation (50~60): reached maximum earnings, retirement income\nplanning and minimizing taxes are usually the primary focus.\n\nPre-retirement (60~65): highest point of wealth accumulation.\n\nEarly Retirement (65~75): less likely to suffer from cognitive or mobility\nlimitations.\n\nLate Retirement (>75): unknown duration, the risk that an individual outlives\ntheir financial resources in retirement (longevity risk). wo",
+    "error": ""
+  },
+  "img-047.png": {
+    "text": "HC) = YN? (se) We-a(1+Ge).\n(1+rft+y)\n°  p (sz) = the probability of surviving to year (or age) t\n°*  We-1 = the income from employment in period t - 1\n* gz = the annual wage growth rate\n° 1% = the nominal risk-free rate\n* y= risk premium associated with occupational income volatility\ne« N= the length of working life in years",
+    "error": ""
+  },
+  "img-048.png": {
+    "text": "@ John plans to retire in 3 years. His annual wage is currently $50,000, which is\nexpected to grow 2% per year. The nominal risk-free rate is 4%, and the risk\npremium associated with occupational income volatility is 3%.\n\n@ Discount rate = Nominal risk-free rate + Risk premium associated with\noccupational income volatility = 4% + 3% = 7%\n\n(g=2%) of Wages of Survival weighted wages",
+    "error": ""
+  },
+  "img-049.png": {
+    "text": ". . v Short-term debt (Credit\nv Financial assets\nv Real assets card, taxes)\nY Personal propert v Long-term debt (House,\n\nProperty education)\nTraditional balance sheet: net worth = assets—liabilities\n. v PV of future consumption\nv Human capital\nv Bequests\n\nEconomic balance sheet:\nSurplus/Economic net worth = net worth + human capital —\n(consumption + bequests)",
+    "error": ""
+  },
+  "img-050.png": {
+    "text": "Amount\nRetirement\nat age 65\n— Tot,\n—= Vy\n~S “alth\n~N. '\n“. '\n“. t\n“. i\nHuman.\n“Apit3) \\.\n\\ | ~\n. \\ i ——~\" Pension and\nrtfolio pom en\ninvestment POM eam A Real estate\n—<—— q ™~.\nAge\nYoung age Approach retirement Retirement\nDominated —_——— Dominated by pension\nby HC Accumulate FC and real estate",
+    "error": ""
+  },
+  "img-051.png": {
+    "text": "Example\n\n@ Max is a managing director for the consulting firm McKinsey, which is\nlocated in the Asia-Pacific region. Max is 45 years old, is married, and has\ntwo children, ages 13 and 11. He and his family reside in a home that they\nown in Singapore. In a conversation with his wealth manager, Max states\nthat he wishes to fund the undergraduate tuition for his children to study\nabroad. Max expects the tuition cost to be approximately £40,000 per year.\n\n®@ Max also wishes to fund his children’s weddings at some point in the future.\nBecause the education costs will occur in the next 5-10 years, Max states\nthat they are his top priority.\n\n@ The secondary goal is to provide financially for the welfare of their elderly\nrelatives. He is concerned about the future health care expenses of his wife’s\nparents.",
+    "error": ""
+  },
+  "img-052.png": {
+    "text": "Example\n\n® Max anticipates working until age 65 and does not know how much he and\nhis wife will need to fund their retirement lifestyle.\n\n@ He mentions his desire to purchase a flat in London and rent it as part of\ntheir retirement plan. The flat would cost approximately £1.5 million.\n\n®@ Q1. Identify Max's planned goals\n\n® Q2. Identify Max's unplanned goals.\n\n® Q3. Discuss the issue of goal quantification for Max.\n\n®@ Q4. Discuss the issue of goal prioritization for Max.",
+    "error": ""
+  },
+  "img-053.png": {
+    "text": "Example-Answer to Q1\n® Q1. Identify Max's planned goals\n@ Max's planned goals are:\n° (a) funding his children’s education;\n°  (b) funding his children’s weddings;\n* (c) funding his and his wife’s retirement;\n* (d) purchasing a flat in London and then renting it.\n*  (e) providing financially for the welfare of elderly relatives.",
+    "error": ""
+  },
+  "img-054.png": {
+    "text": "Example-Answer to Q2\n® Q2. Identify Max's unplanned goals.\n@ Max's unplanned goals are:\n* (a) provide future health care support of his wife’s parents\n* (b) possible uninsured property repairs for Singapore residence and\nLondon flat if purchased.",
+    "error": ""
+  },
+  "img-055.png": {
+    "text": "Example-Answer to Q3\n® Q3. Discuss the issue of goal quantification for Max.\n® Max has quantified the education funding goal and the flat purchase.\n® He and his wealth manager should work to estimate\n° (1) the cost of the weddings for Max's children;\n° (2) the retirement lifestyle needs for Max and his wife;\n* (8) the cost of providing for the welfare of their elderly relatives\nincluding the health care cost which is difficult to estimate.",
+    "error": ""
+  },
+  "img-056.png": {
+    "text": "Example-Answer to Q4\n\n®@ Q4. Discuss the issue of goal prioritization for Max.\n\n® Max states that his first priority is education funding for his children.\nHowever, the timing of a need should not be the sole determinant of goal\npriority. If funding their children’s education costs will leave Max and his wife\nunprepared for retirement, for example, they may wish to reevaluate their\npriorities.",
+    "error": ""
+  },
+  "img-057.png": {
+    "text": "Example\n\n@ Cheung, 32, is single and in excellent health. Her professional salary covers\nall of her expenses and allows her to contribute to a variety of tax-deferred\nretirement accounts and taxable savings vehicles. Her assets and liabilities as\nof the end of last year are shown in Exhibit 2.\n\n[assets —SSSS*di eB NWO\n\nToxableiwvestments | 2500)\n\nFTaxdefered «| sooo SSCSCSSSC*d",
+    "error": ""
+  },
+  "img-058.png": {
+    "text": "Example\n\n@ Cheung is now seeking investment guidance as she recently inherited $25\nmillion of Palmyra Pharmaceuticals common stock from her father. This\nholding will now represent the bulk of her financial wealth.\n\n@ Cheung knows little about investments and portfolio management. She lives\na quiet and simple lifestyle with no major expenditures envisioned.\n\n@ Because she views the inheritance as a personal “gift from her father,” she\ndoes not want to lose any of it to bad investments or faulty decisions. If she\nhad her way, she would hold onto the stock to honor her father. However,\nher father taught her to be practical and realistic in money matters, so she\nnow seeks advice from Donovan.",
+    "error": ""
+  },
+  "img-059.png": {
+    "text": "Example\n\n@ Cheung stresses to Donovan that she is conservative and does not want to\ntake undue risks but recognizes that a large, single stock position entails\ninherent risk.\n\n@ Determine Cheung’s present risk tolerance (high, low) and risk capacity\n(high, low). Justify your responses with two reasons for each.",
+    "error": ""
+  },
+  "img-060.png": {
+    "text": "Example-Answer\n\nRisk tolerance Risk capacity\n\nY Describes self as v Large asset base after\nconservative inheritance\n\nY Emotional attachment to v Long investment time\nstock horizon\n\nY¥ Little knowledge of Y More current income not\ninvestments needed\n\n¥ “Does not want to lose any |” No major expenditures\nof it” anticipated",
+    "error": ""
+  },
+  "img-061.png": {
+    "text": "Investment | Tax due Special provisions may exist\n\nincome\n\nInterest when v Exemptions for specific types of interest income,\nthey are v Favorable tax rates,\nreceived |¥ Exclusion amounts that allow a limited amount of\noronan interest income to be tax free.\n\nDividend annual v Exemptions,\n\nincome basis Y Special tax rates,\n(Accrual | y Exclusions as mentioned for interest income,\ntaxes) Y Tax credits with respect to double taxation.\n\nCapital when the | ¥ Capital losses may offset capital gains,\n\ngains asset is v Deferred tax,\nsold v Long-term gains receive more favorable\n(Deferred treatment than short-term gains,\ntax) Vv Lifetime capital gains exemptions.",
+    "error": ""
+  },
+  "img-062.png": {
+    "text": "Example\n\n®@ Max is a high-net-worth client living in a jurisdiction with a progressive tax\nrate structure, expects to earn a taxable ordinary income of $300,000 this\nyear. He additionally expects to receive investment income: $10,000 in\ninterest income and $5,000 in dividend income.\n\n@ The graduated tax rate structure in his jurisdiction is as the former table.\n\n@ Q1. What is Max's tax liability and average tax rate on his ordinary income?\n\n®@ Q2. What is Max's total tax liability and average tax rate if all his investment\nincome is taxed at the same rate as his ordinary income?\n\n@ Q3. What is Max's total tax liability if the first $5,000 in interest income is\nexcluded from taxation and the remainder is subject to the income tax rate\nand his dividend income is taxed at 10%?",
+    "error": ""
+  },
+  "img-063.png": {
+    "text": "column 1\nSe)\n\"00900, |i 500 —S«|=SSCSmCS",
+    "error": ""
+  },
+  "img-064.png": {
+    "text": "Example-Answer to Q1\n\n@ Q1. What is Max's tax liability and average tax rate on his ordinary income?\n\n® For incomes between $200,000 and $500,000, the tax rate is 40%. For the\nfirst $200,000, the tax is $46,500, and for the next $100,000 the tax is 40% x\n($300,000 — 200,000) = $40,000. The total tax payable is $46,500 + 40,000 =\n$86,500, and the average tax rate is 28.83% (=$86,500/300,000).",
+    "error": ""
+  },
+  "img-065.png": {
+    "text": "Example-Answer to Q2\n\n®@ Q2. What is Max's total tax liability and average tax rate if all his investment\nincome is taxed at the same rate as his ordinary income?\n\n@ Max's total income is $315,000. For the first $200,000, the tax is $46,500, and\nfor the next $115,000 the tax is 40% x ($315,000 — 200,000) = $46,000. The\ntotal tax payable is $46,500 + 46,000 = $92,500, and the average tax rate is\n29.37% (=$92,500/315,000).",
+    "error": ""
+  },
+  "img-066.png": {
+    "text": "Example-Answer to Q3\n\n@ Q3. What is Max's total tax liability if the first $5,000 in interest income is\nexcluded from taxation and the remainder is subject to the income tax rate\nand his dividend income is taxed at 10%?\n\n@ The ordinary income, which comprises the regular income ($300,000) and\nthe taxable portion of the interest income ($5,000), is taxed according to the\ntable above: $46,500 + 40%x($305,000-200,000) = $88,500.\n\n®@ Investment income tax on the dividends = $5,000x 10% = $500.\n\n® Total tax liability = $88,500 + $500 = $89,000, and the average tax rate is\n28.25% (=$89,000/315,000).",
+    "error": ""
+  },
+  "img-067.png": {
+    "text": "To T, T, T; Ty\nR(1-t) R(1-t) R(1-t) esas R(1-t)\nes en ee |\nPV FV\n@ FVy =PV x[1+R(1-t,)]\"\ne Ris the pretax return\n° tx is tax rate applicable to investment income taxed annually\n° Nis investment horizon",
+    "error": ""
+  },
+  "img-068.png": {
+    "text": "Example - accrual taxes\n\n@ Max lives in a tax jurisdiction with a flat tax rate of 30%, which applies to all\ntypes of income and is taxed annually. Max expects to earn 6% per year on\nhis investment over a 20-year time horizon and has an initial portfolio of\n$100,000.\n\n@ Max's expected wealth at the end of 20 years will be 100,000x\n[1 + 6%(1 — 30%)]?°= $227,695.46",
+    "error": ""
+  },
+  "img-069.png": {
+    "text": "To Ty T, Ts Ty\nR R R tenes R\nee a Le\nPV Sold and tax on\ncapital gain\n@ FVy =PV x {1 +R) — [1+ R)% — 1] x teg}\n@ FVy =PV x[A1 +R) — teg) +1 tog]\n¢ Ris the pretax return\n*  tc¢g is tax rate applicable to capital gain\n° Nis investment horizon",
+    "error": ""
+  },
+  "img-070.png": {
+    "text": "Example - deferral taxes (B=1)\n\n@ Max expects to earn 6% per year on his investment over a 20-year time\nhorizon and has an initial portfolio of $100,000. The return comes in the\nform of deferred capital gains that are not taxed at 30% until the investment\nis sold in 20 years’ time.\n\n@ Max's expected wealth at the end of 20 years after the portfolio is sold =\n100,000x [(1 + 6%)?°x (1 — 30%) + 30% x 1] = $254,499.48",
+    "error": ""
+  },
+  "img-071.png": {
+    "text": "T Ty Ty T, Ty\nR R R see R\nee en en Se |\nPV Sold and tax on\ncapital gain\n@ FVy = PV x{(1+R)% —[+R)% —B] X tec}\n@ FVy =PV x[(1+R)% —teg) + BX te]\n* Cost basis is expressed as proportion B of the current market value of\nthe investment.",
+    "error": ""
+  },
+  "img-072.png": {
+    "text": "Example - deferral taxes (B41)\n\n@ Max has a current investment with a market value of $100,000 and cost\nbasis of $90,000. The stock price grows at 6% per year for 20 years. The\napplicable tax rate is 30%.\n\n® B= 90,000/100,000 = 0.9\n\n®@ Max's expected wealth at the end of 20 years after sold the portfolio will be\n100,000 [(1 + 6%)?°x (1 — 30%) + 30% x 0.9] = $251,499.48, smaller\nthan the FV if B = 1.",
+    "error": ""
+  },
+  "img-073.png": {
+    "text": "Tax Drag % = ae\n° FV;=09 : Assuming t = 0, calculate FV\n° FVizo : Assuming t ¥ 0, apply the correct formula to calculate FV\n° Gaing=o : Assuming t = 0, calculate the difference between FV and\ninitial investments",
+    "error": ""
+  },
+  "img-074.png": {
+    "text": "Example - Tax drag with accrual taxation\n\n@ Max lives in a tax jurisdiction with a flat tax rate of 30%, which applies to all\ntypes of income and is taxed annually. Max expects to earn 6% per year on\nhis investment over a 20-year time horizon and has an initial portfolio of\n$100,000.\n\n@ What proportion of potential investment gains was consumed by taxes?\n\n@ Ignoring taxes, FYi=o = $100,000 x (1 + 6%)?°= $320,713.55\n\n® Considering taxes, FVj=o.3 = $100,000 x [1 + 6%(1 — 30%) ]?°= $227,695.46\n\n© Taxbragys = Sears eet! = ores = 42.10%\n\n® The negative impact of taxes on the investment’s net returns reduced the\noverall performance and growth of an investment by 42%.",
+    "error": ""
+  },
+  "img-075.png": {
+    "text": "Max expects to earn 6% per year on his investment over a 20-year time\nhorizon and has an initial portfolio of $100,000. The return comes in the\nform of deferred capital gains that are not taxed at 30% until the investment\nis sold in 20 years’ time.\nWhat proportion of potential investment gains were consumed by taxes?\nIgnoring taxes, FV = $100,000 x (1 + 6%)?°= $320,713.55\nConsidering taxes, FV = 100,000 x [(1 + 6%)?°x (1 — 30%) + 30% x 1]=\n$254,499.48\n\n_$320,713.55—254,499.48 _ 66,214.07 _\nTax Drag % = $320,713.55-100,000 220,713.55 30%",
+    "error": ""
+  },
+  "img-076.png": {
+    "text": "14+R(Q-te)yy\nFVtingt = PV x(a |",
+    "error": ""
+  },
+  "img-077.png": {
+    "text": "(1+R)\" (1-teg)+tcgB.\nFVca,B,inft = PV X eo",
+    "error": ""
+  },
+  "img-078.png": {
+    "text": "Example - Inflation\n\n@ Max expects to earn a nominal 6% per year and taxed annually at 30% on his\ninvestment over a 20-year time horizon and has an initial portfolio of\n$100,000. The anticipated inflation is 2.5% annually.\n\n@ Q1. What is Max's expected inflation adjusted wealth at the end of 20 years\nwithout the impact of taxes?\n\n@ Q2. What is Max's expected inflation adjusted wealth at the end of 20 years\nwith the impact of taxes?\n\n@ Q3. How much purchasing power have taxes eroded?",
+    "error": ""
+  },
+  "img-079.png": {
+    "text": "Example-Answer\n\n© QL. FVex0,ingt = $100,000 x [=> T)20— $195,722.16\n\n® The purchasing power of $320,713.55 in nominal terms is equivalent to the\npurchasing power of $195,722.16 in real terms ignoring taxes.\n\n© Q2. FVeingi = $100,000 x [= C—1)}20— $138,955.93\n\n@ Max's expected after-tax inflation-adjusted wealth at the end of 20 years\nwith the impact of annual taxes is $138,955.93.\n\n® Q3. Taxes eroded the equivalent of $56,766.23 in purchasing power.",
+    "error": ""
+  },
+  "img-080.png": {
+    "text": "The Impact of Different Sources of Returns with Taxes\nThe prior examples demonstrate the basic mechanics of tax calculations in a simplified manner, with a single constant return exposed to a single,\nuniform, unchanging tax rate. In reality, portfolio returns often originate from various sources and may be subject to different tax rates. These rate\nof return and tax rate issues have implications for portfolio management.\nA more comprehensive return model incorporates annual income component, Rinc, taxed yearly at the tax rate, tx, and capital appreciation,\nRcapitaL, taxed upon liquidation at the capital gains rate, tcg. Incorporating the after-tax effects on annual returns and the capital gains tax upon\ninvestment liquidation on the capital gains portion of an investment’s return, we arrive at Equation 7 below as a future value accumulation factor:\nT :\nFV1Fwo,caprray,tx,rce = [1 +(Rrvc x(1 — tx))+Rearrraz] (Equation 7)\nReaprrat T\nee ey Pr [1 +(Rinc x(1 _ tx))+ReapirAc| _ 1] xtog\n\nEe x(1—tx)+Roapirat\n\nEquation 7 may be explained as consisting of two primary elements as described below:\ne The first bracketed term is the future value of the investment after incorporating the annual tax on income gains.\ne The second term in brackets consists of three intermediate terms.\n\ne The first intermediate term is the ratio of the capital gain return to the total after-tax annual return on income and capital gains.\n\ne The second intermediate term is a computation of the total gain on the investment.\n\ne The third intermediate term is the tax rate on capital gains.\n\ne Multiplying the three intermediate terms comprising the second primary element provides the total capital gains tax which is deducted\n\nfrom the investment’s future value after incorporating annual taxes on income gains.",
+    "error": ""
+  },
+  "img-081.png": {
+    "text": "F = [1+ (Rinc x (1 —tx)) + Reaprrat]|\n—_—————\nSLMS: BABE ARI AE\nReapiraL T\n= | a —_ x (]14+(R x(1-t +R —1)xt\nLi x (1—tx) + Roaprrat ([ (Rive x ( x) caprrat| ) |\nes,\nPQRBSY SEH WY BESS AY EAE ANA BL\n— Diam ANEM:\nRBSE= (SFNRKARBHATAE) - (RALZHERHAANEGHRSM)",
+    "error": ""
+  },
+  "img-082.png": {
+    "text": "RoaPITAL T\n\noo —————— 1+R 1-t R —1 t\naC\". De py ee Qe Mo: ES\nANSEL: RASBHET by RAAB REPU AS TEE A ANG: TARAS BERTI a Et . ‘\nAT 1: Rinc 1 ras\nAMA + SSSR AME\nSN: SHRIRBEKEE, AZ) RARER RN\n\n(RERA ERO A BRAD, KMARDBASERIHT)\n2: [1+ Rinc(1 — tx) + Reaprrat| -1\nB 1 BOWAE -1 TAS\nSM: THERA, —HMT Se (Ba)\nAI 3: tce\n3 A=} sr v\nAAR EGRRE",
+    "error": ""
+  },
+  "img-083.png": {
+    "text": "Answer:\nMs. Kozlowska’s expected wealth is expected to equal EUR319,792.40 after 20 years as described below.\nEquation 7 is shown below and the solution process discusses the different components of the calculation.\nT\nFVIFwo,caprrat,tx,rce = [1+(Rro x(1 — tx))+Roaprrat]\n- ee x|[t +(Rie (1 = tx))+Roaprrar]” — 1] xteo|\nRiwo x(1 —tx)+Reoaprrat\n\nAs a starting point, we compute that the after-tax annual rate of return implied by RINC and RCAPITAL is 6.6% per\nyear.\n\nAnnual after tax rate of return = 2% x(1 — 20%)+5% = 6.6%\nThus, the future value accumulation factor for an investment generating 6.6% per year for 20 years is 3.5904104. This\nis the first bracketed term in the equation above.\n\n[1 + (2% x(1 — 20%)+5%]\"° = 3.5904104",
+    "error": ""
+  },
+  "img-084.png": {
+    "text": "Next, we compute the amount of the capital gains tax by employing the three components of the second primary\nelement of the equation.\ne Ratio of the capital gain return to the total after-tax annual return on income and capital gains = 5% + 6.6% =\n75.76%\ne Total gain on the investment = 2.5904104\ne Capital gains tax rate = 20%\nTotal capital gains tax = 0.7576 x 2.59041 xz 0.20 = 0.3924864\nFVIF wo,capirat,Tx,tcg = 3.5904104 — 0.3924864 = 3.197924\nMultiplying the above result by the initial investment of EUR100,000 provides Ms. Kozlowska’s expected wealth in\nafter-tax terms after 20 years of EUR319,792.40.",
+    "error": ""
+  },
+  "img-085.png": {
+    "text": "* Threshold-based rebalancing policy\nv Reacts to changing market v Complex (require more sophisticated\nconditions, a better risk monitoring and automation systems)\nmanagement as a result. v Irregular rebalance frequency (During\nv More efficient than the time- stable markets, no balance; during\nbased rebalancing (rebalance volatile market, frequent rebalance\nonly when necessary). and more short-term focus.)\nv Minimizes transaction costs v Risk of overreacting to short-term\nand tax liabilities. market events, potentially skewing\naway from long-term investment\ngoals.",
+    "error": ""
+  },
+  "img-086.png": {
+    "text": "Investment Description\n\nApproach\n\nNorway Model 60%/40% equity/fixed-income allocation, few\nalternatives,\nPros: Low cost, transparent, suitable for large scale, easy.\nCons: Limited value-added potential.\n\nEndowment |[High alternatives exposure active management pndfoutsoureing]\n\nModel Pros: High value-added potential.\nCons: Expensive and difficult to implement for most sovereign wealth\nfunds because of their large asset sizes.\n\nCanada Model andjnsoureng\nPros: High value-added potential and development of internal\ncapabilities.\nCons: Potentially expensive and difficult to manage.\n\nLDI Model Focus on|hedging liabilities|and|interest rate risklincluding via duration-\nmatched, fixed-income exposure.\nPros: Explicit recognition of liabilities as part of the investment process.\nCons: Certain risks (e.g., longevity risk, inflation risk) may not be hedged.",
+    "error": ""
+  },
+  "img-087.png": {
+    "text": "Characteristics\n/Features\nBenefit payments | Benefit payouts are Benefit payouts are\nby a contract determined by the\nbetween the employee performance of investments\nand the pension plan. selected by the[participant]\nContributions Thefemployerlis the The is typically the\nprimary contributor. The | primary contributor.\nsize of contributions is\ndriven by several key\nfactors.\nThe pension fund he employee\nInvestment risk The employer bears the he employee bears the risk\nMortality risk risk.\nLongevity risk",
+    "error": ""
+  },
+  "img-088.png": {
+    "text": "@ Factors affecting calculation of Defined Benefit Liabilities\nThe longer the period of service or tenure, the larger the benefit\nService\npayments.\nSalar The faster salaries or earnings grow, the larger the benefit\ny payments.\nAdditional/matching | Additional or matching contributions are often rewarded by a step\ncontributions change increase in benefit payments.\nMortality/Longevity If life expectancy increases, the obligations or liabilities will\nassumptions increase.\nExpected vesting If employee turnover decreases, expected vesting will increase.\nExpected investment | In some cases, increases in expected returns will result in a higher\nreturns discount rate being used—hence, lower obligations or liabilities.\n. A higher discount rate will give a lower present value of benefits,\nDiscount rate wate\nhence a lower liability.",
+    "error": ""
+  },
+  "img-089.png": {
+    "text": "Category Impacts on risk tolerance\ncan absorb the future potential losses _\nPlan pid eile Plan funded status °°\" “°° Higher funded’status, the” “\"°°4\n(surplus or deficit) greater risk tolerance.\nDebt to total assets Lower debt ratios and higher\ncurrent and expected\nMAA\nSponsor sratitabilfy expected profitability imply greater risk\nfinancial status The sponsor has greater ability tq tolerance. a ribution when the fund suffer lpsses\nand profitability | size of plan compared to | L@\"8€ sponsor company size\nmarket capitalization of relative to pension plan size\nsponsor company implies greater risk tolerance.",
+    "error": ""
+  },
+  "img-090.png": {
+    "text": "Category Variable Impacts on risk tolerance\nwhen the plan assets suffef losses, the sponsor operating income is also terrible\nwhich limits the ability to inFrease contributions .\nSponsor and . The lower the correlation, the\n; Correlation of sponsor .\npension fund ; : greater the risk tolerance, all\n. operating results with\ncommon risk ; else equal.\npension asset returns\nexposures\nwe If there is st rovision, the ljabilities duration will be shgrter\nProvision for early Such options tend to reduce the\nlan f retirement PATBMAR duration of plan liabilities,\nPlan features Provision for lump-sum implying lower risk tolerance, all\ndistributions —xz2ex |elseequal. san mauwseane\nAge of workforce The younger the workforce and\nthe greater the proportion of\nWorkforce 8 . prop\nwae Active lives relative to active lives, the greater the\ncharacteristics : wb epas\nretired lives duration of plan liabilities and\nthe greater the risk tolerance.\nthe liabilities duration will be greater thay Mytahttho AeA",
+    "error": ""
+  },
+  "img-091.png": {
+    "text": "@ Example: Frank Smit, CFA, is chief financial officer of Andes Sports\nEquipment Company (ADSE), ADSE is a{small company|based in\nAmsterdam, and all of its revenues come from Europe. Product demand\nhas been strong in the past few years, although it is|highly cyclical] The\nis a relatively young company, and as such, its defined benefit pension plan\nhas[no retired employees] This essentially active-lives plan has €100 million\nin assets and an €8 million surplusjin relation to the projected benefit\nobligation (PBO). Several facts concerning the plan follow:\n\n* — The duration of the plan's liabilities (which are all Europe- based) is 20\nyears.\n\n* The discount rate applied to these liabilities is 6 percent.\n\n° The average age of ADSE’s workforce is] 39 years,",
+    "error": ""
+  },
+  "img-092.png": {
+    "text": "@ Based on the information provided, discuss ADSE’s risk tolerance.\n@ ADSE appears to have above average risk tolerance for the following\nreasons:\n* — The plan has a small surplus (8 percent of plan assets); that is, the plan\nis overfunded by €8 million.\n* The company's balance sheet is strong (low use of debt).\n* The company is profitable despite operating in a cyclical industry.\n* The average age of its workforce is low.",
+    "error": ""
+  },
+  "img-093.png": {
+    "text": "Type Objective (Purpose)\nBudget, sername Set up to insulate the budget and economy from commodity\nstabilization price volatility and external shocks.\n\neg. HARASS EE (ERIS ALS Se SES RO LRN LNB\nfunds PUDASERE TIE. HAIG. TRAD DURE\nDevelopment __| Allocate resources to priority socioeconomic Projects, usually\nfund BEES |e ostruct SABORARAOLSSHNE, SRLS MARH.\n\nUNOS eg sfminesey| INTASTTUCTUTE. — peaasee ym. INR. MADRAS, SRNAE/VC/PE\nSavings funds | Share wealth across generations b transforming non-\nwoe Pets ROS RR, SOM BROT iR ee\nfits ea. | renewable assets into diversified financial aSSets.a. pow casesoe\nReserve funds | Reduce the negative carry costs of holding reserves or to earn\nGHC) WEBRRES : BRR ARRSH RARE, RARER RRS ie EME\ncatwaa | higher return on ample, (eserves. soins wasyieaeseenis. poms sciom\n\nPension Meet identified future outflows with respect to pension-\nreserve funds | related contingent-type liabilities on governments’ balance\nFESMERE REMHAP ARLE SHERROD ANAT\n\neg. HARMS sheets. SORT OE, RUA GORNAIE I FaShAL RSP Me ROAR he) pom et ys",
+    "error": ""
+  },
+  "img-094.png": {
+    "text": "",
+    "error": ""
+  },
+  "img-095.png": {
+    "text": "Investment Capital preservation: to deliver returns in excess of inflation\n\nobjective with a low probability of a negative return.\nTypically avoid cyclical assets that are highly correlated with\nthe main sources of government revenue.\n\nLiabilities Uncertain liabilities linked to commodity prices or cyclical\nindustries.\n\nInvestment Short-term\n\nhorizon\n\nLiquidity High level of liquidity\n\nneeds\n\nAsset Fixed incomes and cashs\n\nAllocations",
+    "error": ""
+  },
+  "img-096.png": {
+    "text": "Investment Support a nation’s economic development with the ultimate\n\nobjective goal of raising a country’s long-term economic growth.\nAchieve a real rate of return in excess of real domestic GDP or\nproductivity growth.\n\nLiabilities Liabilities are not clearly defined and typically uncertain for\ndevelopment funds.\n\nInvestment Some long-term horizons (infrastructure, industrial\n\nhorizon developemt), some medium-term horizons (medical research).\n\nLiquidity Typically low, depend on the particular strategic economic\n\nneeds development initiatives the fund was created to support.\n\nAsset Infrastructures and private capitals.\n\nAllocations Usually have little flexibility with their asset allocations as they\noperate within a limited investment universe.",
+    "error": ""
+  },
+  "img-097.png": {
+    "text": "Investment Ensure wealth transfer to future generations.\n\nobjective Maintain purchasing power of the assets in perpetuity while\nachieving investment returns sufficient to sustain the spending\nnecessary to support ongoing governmental activities.\n\nLiabilities Transfer wealth to future generations after the sources of\nnatural wealth have been depleted.\n\nInvestment Long-term\n\nhorizon\n\nLiquidity Low\n\nneeds\n\nAsset Growth assets: equities, and alternatives.\n\nAllocations Follow the endowment investment model.",
+    "error": ""
+  },
+  "img-098.png": {
+    "text": "Investment Achieve a rate of return above the return the government\n\nobjective must pay on its monetary stabilization bonds, thereby\neliminating the negative cost-of-carry of holding excess FX\nreserves.\n\nLiabilities Liabilities are the central bank’s monetary stabilization bonds.\n\nInvestment Long-term\n\nhorizon\n\nLiquidity lower than those of stabilization funds but higher than those\n\nneeds of savings funds.\n\nAsset Equities and bonds.\n\nAllocations Tend to allocate less to alternatives.",
+    "error": ""
+  },
+  "img-099.png": {
+    "text": "Investment Earn sufficient returns to maximize the likelihood of being able\nobjective to meet future unfunded pension, social security, and/or\nhealth care liabilities of plan participants as they arise.\nLiabilities Help prefund contingent pension-related liabilities on the\ngovernment’s balance sheet.\nInvestment Generally have long-term investment horizons\nhorizon\nLiquidity Accumulation stage: hold more equities and relatively illiquid\nneeds investments\nDecumulation stage: shift toward more liquid, high-quality,\nfixed-income investments.\nAsset Equities and alternatives during accumulation phases.\nAllocations Follow the endowment investment model.",
+    "error": ""
+  },
+  "img-100.png": {
+    "text": "° Spendingt+1 = w X [Spending, X (1+ inflation)] + {(1—w) X\n(spending rate X average AUM)}\nvw =weight of the prior year's spending amount\nv  AUM: assets under management\n¥ inflation:\n° Three types of spending policies: BSA OME\n“\n“\nv_ Hybrid rule (0 < w < 1).",
+    "error": ""
+  },
+  "img-101.png": {
+    "text": "Example: The hypothetical lvy University Endowment was established in\n1901 by Ivy University and supports up to 40% of the university's operating\nbudget. Historically, the endowment has invested in a traditional 20% public\nUS equities and 80% US Treasury portfolio, through passive investment\nvehicles. The investment staff at the endowment is relatively small. With the\nappointment of a new chief investment officer(ClO), the investment policy\nis being reviewed.\n\nEndowment assets are US$250 million, and the endowment has an annual\nspending policy of paying out 5% of the 3-year rolling asset value to the\nuniversity.",
+    "error": ""
+  },
+  "img-102.png": {
+    "text": "An investment consultant hired by the new CIO to assist with the\ninvestment policy review has provided the following 10-year (nominal)\nexpected return assumptions for various asset classes:\n\nUS equities: 7%, Non-US equities: 8%, US Treasuries: 2%, hedge funds: 5%,\nand private equity: 10%.\n\nAdditionally, the investment consultant believes the endowment could\ngenerate an extra 50 bps per year in alpha from active management in\nequities. Expected inflation for the next ten years is 2% annually.",
+    "error": ""
+  },
+  "img-103.png": {
+    "text": "@ 1. Draft the investment objectives section of the IPS of the lvy University\nEndowment.\n\n@ 2. Discuss whether the current investment policy is appropriate given the\ninvestment objectives of lvy University Endowment.\n\n@ 3. What decisions could the ClO and board of the Ivy University\nEndowment take to align the investment policy and the spending policy?",
+    "error": ""
+  },
+  "img-104.png": {
+    "text": "@ Solution 1:\n\n* — The mission of the lvy University Endowment is to maintain purchasing\npower of its assets while financing up to 40% of Ivy University's\noperating budgeting in perpetuity.\n\n* The investment objective, consistent with this mission, is to achieve a\ntotal real rate of return over the Higher Education Price Index (HEPI) of\nat least 5% with a reasonable level of risk over the long term.",
+    "error": ""
+  },
+  "img-105.png": {
+    "text": "@ Solution 2:\n* — The nominal expected return of current portfolio is 3% per year (= 0.8 x\n2% + 0.2 x 7%). Given, expected inflation of 2%, this implies a 1% real\nrate of return, which falls well short of the 5% spending rate and the\nstated objective of a 5% real rate of return. The endowment will see its\npurchasing power deteriorate over time if it continues with its current\nasset mix and spending rate.",
+    "error": ""
+  },
+  "img-106.png": {
+    "text": "@ Solution 3:\n\n* 1>. Change the investment policy by adopting an asset mix that has a\nmore reasonable probability of achieving a 5% real rate of return (an\nasset allocation including non-US equities and private equity).\n\n*  2>. Change the spending rate to more accurately reflect the expected\nreal rate of return of the current investment policy.\n\n*  3>., Combination of both 1 and 2.",
+    "error": ""
+  },
+  "img-107.png": {
+    "text": "Bearer of\nInvestment Risk\nWhole and term life insurance\nUniversal life insurance Company General account\nFixed annuities\nVariable life insurance ;\n- — Policyholder Separate accounts\nVariable annuities",
+    "error": ""
+  },
+  "img-108.png": {
+    "text": "* %AE = %AA(M) - %AL(M - 1)\nv AE = percentage change in the value of equity\nv %AA = percentage change in the value of assets\nv AL = percentage change in the value of liabilities\nv¥ M= leverage multiplier (financial leverage), A/E\nA=L+E PRAT BRLAE\nE=A-L AE/E=(AA/A)*(A/E)-(AL/L)*(L/E)\nAE=AA-AL PAE=%AA'M-%AL*(M-1)\nAE=(AA/A)*A-(AL/L)*L\nA/EACIHFFA, ICM",
+    "error": ""
+  },
+  "img-109.png": {
+    "text": "@ Example\n° — ABC bank has an equity-to-assets ratio of 10%. Calculate the estimated\npercentage change in the market value of equity if liabilities rise by 2%\nand assets remain stable.\n@ Answer\n° — Equity-to-assets ratio =10%, this means Financial leverage M = 1/0.1 =\n10x. If liabilities rise by 2% and assets do not change, the percentage\nchange in the market value of equity is estimated to be: %AE = (0% x 10)\n- (2% x 9) = -18%",
+    "error": ""
+  },
+  "img-110.png": {
+    "text": "Ai\n°  D,=D,(M)- D(M Vey\nv¥ Dg = modified duration of the institution's equity capital\nY¥ Da = modified duration of the institution's assets\nYD, = modified duration of the institution's liabilities\nAi . wes an\nv yy = correlation (or sensitivity) of changes in yields of assets and\nliabilities. ModD=-(AP/P) / Ar\n%*AE=*%AA*M-%AL* (M-1)\nPRD BR DAAr\nAFArS Aine Chay, BREE, AWBRLAAi/Ay\nAyE Ea tmnt, Ae Hh lmA ENS",
+    "error": ""
+  },
+  "img-111.png": {
+    "text": "@ Example\n° ABC corp. has an equity capital ratio (E/A) for financial assets of 10%.\nThe modified duration of its assets is 2.3 and of its liabilities is 1.6. Over\nsmall changes, the yield on liabilities is expected to move by 75 bps for\nevery 100 bps of yield change in its asset portfolio.\n* Compute the modified duration of the bank’s equity capital.\n@ Answer\n* The modified duration of shareholders’ equity is therefore calculated as:\nDg = (2.3x10) - (1.6%90.75) = 12.2",
+    "error": ""
+  },
+  "img-112.png": {
+    "text": "*  OAg = Mah, + (M—1)?o4, — 2(M)(M — 1) p Gast\nE- “A- TL AL\n\nv Odz = Standard deviation of percentage change in the value of equity\nE\n\nv Oa =Standard deviation of percentage change in the value of assets\nA\n\nv oa, =standard deviation of percentage change in the value of liabilities\nL\n\nY¥ p =correlation of percentage value changes in assets and liabilities\n\nBS*ZRp=wIR1+w2R2, RPA APRA ITA St Ast",
+    "error": ""
+  },
+  "img-113.png": {
+    "text": "@ Example\n° ABC corp. maintains a common equity-to-assets ratio of 12.5% and\nestimates that the annualized volatilities of assets and liabilities are 7%\nand 4% respectively. The estimates that the correlation between asset\nand liability returns is 0.3.\n* Calculate the standard deviation of changes in the value of shareholder\ncapital.\n@ Answer\n° Ag =64 X 0.0049+49 X 0.0016-2 X 8 X 7 X 0.07 X 0.04 X 0.3=0.298\nE\n* oan =0.546\nE",
+    "error": ""
+  },
+  "img-114.png": {
+    "text": "Holdjdiversified fixed-income\ninvestments\nHold|high-quality fixed-income Decreases OA Decreases\ninvestments A\nHold|more liquid portfolio\ninvestments\n\nDecreases Aa\nDerivatives|transparency|and Decreases okt Decreases\ncollateralization Increases p L\n\nIncreases Ova\nHold \\common stock investments Lowersp 4 Increases",
+    "error": ""
+  },
+  "img-115.png": {
+    "text": "Surrender penalties|for insurance\ncontracts BRET\nOth i\n7 PRAIA AAS A LUE Decreases oa, Decreases\nPredictability of underwriting losses L\nDiversifying) insurance business\n7 ‘ Increases on\natastrophic insurance risk St Increases\nE22 Fe Bey I Ba HE A Fa",
+    "error": ""
+  },
+  "img-116.png": {
+    "text": "Prepayment penalties pn debt/loan\ninvestments HRMAREN\nVariable annuities U2\nIncrease p Decreases\nMaintain similar asset and liability\ndurations, match asset liability\nexposure to borrower and claimant\noption RAT SRMNARIE, Mimo",
+    "error": ""
+  },
+  "img-117.png": {
+    "text": "Management Establish Risk\nManagement\ni infrastructure\n. (Allocated to) Risk Mitigation te:\ng Risk Tolerance Risky Activities K Me & Management Identify Risk\n8\no | i\n8 a\ni No?\na4 6 sae\"\n¥\n|| Risk Budgeting Risk Exposures <r Monitor Risks\nPolicies & Processes Reports\n(Communications\nStrategic\nAnalysis",
+    "error": ""
+  },
+  "img-118.png": {
+    "text": "|\nO A portfolio manager wants to buy 1,000 shares of stocks.\nO Three dealers (BM, BY, BS) make a market in those\nBY 98.84 500\nshares and they have put in the following limit orders to aces\nBS $98.82 700\ntrade at an exchange market.\n™ Bid-ask spreads of BM = $100.51 — $98.85 = $1.66\n; Dealer Price Size\n™  Bid-ask spreads of BY = $100.55 — $98.84 = $1.71 eet\n™ Bid-ask spreads of BS = $100.49 — $98.82 = $1.67 BM $100.51 1,000\n™ Market bid-ask spread (inside spread) BY $100.55 500\n= $100.49 — $98.85 = $1.64\n™ Mid-quote price = ($100.49 + $98.85) / 2 = $99.67",
+    "error": ""
+  },
+  "img-119.png": {
+    "text": "Effective spread transaction cost estimate =\n. [trade price — (bid + ask) /2] for buy orders\ntrade size x . :\n[(bid + ask) / 2 — trade price] for sell orders\nSERRE AV ACHE AR\n+ 349% K 4 effective spread #il transaction cost using effective spread estimate HAA AIHA:",
+    "error": ""
+  },
+  "img-120.png": {
+    "text": "Trade Trade | Prevailing | Prevailing\nO Suppose that a buy order for 1,000 shares fills in two trades. #1 1021 400 1019 10.21\n#2 © 10.23 © 600 10.20 10.22\n\nFor trade #1\n\n| Effective spread = 2 x (10.21 - (10.19 + 10.21)/2) = 0.02\n\n@ The effective spread transaction cost = 400 x (10.21 - (10.19 + 10.21)/2) = $4\nFor trade #2\n\n| Effective spread = 2 x (10.23 - (10.20 + 10.22) /2) = 0.04\n\n™ The effective spread transaction cost = 600 x (10.23 — (10.20 + 10.22)/2) = $12\nFor the whole\n\n™ Average effective spread = (0.02 + 0.04)/2 = 0.03 SEMPRA ACHAT «\n\n. : : SHAS AT I fh SEF 9 3 A Mi BE A\n= The total transaction cost estimate measured USING ae Asrantuse mms, —ARINAR\nthe mid-quote price benchmark = 4 +12 = $16",
+    "error": ""
+  },
+  "img-121.png": {
+    "text": "it |i tade Strategy andExection\nO When the stock of JinSan is rising to $20, BM makes a decision to buy 1,000 shares.”\nO When BM calls her broker, the price reaches $20.05. :\nO Finally, 800 shares buy at $20.06 and the commission cost is $18.\nO The share price is closed at $20.09, the remain shares is unfilled.\n1. Paper portfolio return = ($20.09 — $20) x 1,000 = $90\nActual gain for the portfolio = ($20.09 — $20.06) x 800 — $18 = $6\n= Implementation shortfall = $90 - $6 = $84\n2. Wecan break this implementation shortfall down:\n1) Commission fees = $18\n(2 Delay costs = ($20.05 — $20) x 800 = $40\nMarket impact = ($20.06 - $20.05) x 800 =$8\n4) Missed trade opportunity cost = ($20.09 - $20) x 200 = $18 >",
+    "error": ""
+  },
+  "img-122.png": {
+    "text": "VWAP transaction cost estimate =\n[trade VWAP — VWAP benchmark ] for buy orders\ntrade size x {\n[VWAP benchmark — trade VWAP ] for sell orders ,",
+    "error": ""
+  },
+  "img-123.png": {
+    "text": "QO BM wants to buy 3,000 shares of JinSan, and it is filled in two trades.\n1 20.34 10,000 1,000\n2 20.35 15,000 2,000\n3 20.34 10,000\n4 20.39 20,000\n™ Trade VWAP = (1000*20.34 + 200020.35) / 3000 = $ 20.3467\n@ VWAP benchmark\n= (10000x 20.34 + 15000x20.35 + 10000x 20.34 + 20000 20.39) / 55000 = $ 20.3609\n= VWAP trading cost estimate = 3000 x (20.3467 — 20.3609) = - $42.6 “a",
+    "error": ""
+  }
+}

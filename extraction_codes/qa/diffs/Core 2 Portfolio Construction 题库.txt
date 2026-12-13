@@ -1,0 +1,603 @@
+Core 2 Portfolio Construction 题库
+Source tokens: 23400; LaTeX tokens: 23315; exact aligned tokens: 23140
+Difference blocks: 100
+
+[1] replace source line 7, LaTeX line 11 (1 → 2 tokens)
+  Context before: albright investment management company albright added four new
+  Source: funds-the
+  LaTeX: funds the
+  Context after: barboa fund the caribou fund the dogood fund
+
+[2] replace source line 7, LaTeX line 11 (1 → 2 tokens)
+  Context before: caribou fund the dogood fund and the elmer
+  Source: fund-to
+  LaTeX: fund to
+  Context after: its existing fund offering albright's new funds are
+
+[3] replace source line 237, LaTeX line 256 (1 → 2 tokens)
+  Context before: so the equity benchmark should be global as
+  Source: well-for
+  LaTeX: well for
+  Context after: example the msci all country world index b
+
+[4] replace source line 357, LaTeX line 388 (2 → 3 tokens)
+  Context before: the rolldown return will be calculated as follows
+  Source: bond price
+  LaTeX: rolldown return p_
+  Context after: end of horizon period bond price beginning of
+
+[5] replace source line 357, LaTeX line 389 (3 → 1 tokens)
+  Context before: calculated as follows bond price end of horizon
+  Source: period bond price
+  LaTeX: p_
+  Context after: beginning of horizon period _________________________________________________ bond price _
+
+[6] replace source line 357, LaTeX line 390 (5 → 1 tokens)
+  Context before: of horizon period bond price beginning of horizon
+  Source: period _________________________________________________ bond price _
+  LaTeX: p_
+  Context after: beginning of horizon period rolldown returns 114.00 117.00
+
+[7] delete source line 357, LaTeX line 391 (3 → 0 tokens)
+  Context before: period _________________________________________________ bond price _ beginning of horizon
+  Source: period rolldown returns
+  LaTeX: ∅
+  Context after: 114.00 117.00 _______________ 117.00 0.0256 or 2.56 rolling
+
+[8] delete source line 365, LaTeX line 391 (1 → 0 tokens)
+  Context before: beginning of horizon period rolldown returns 114.00 117.00
+  Source: _______________
+  LaTeX: ∅
+  Context after: 117.00 0.0256 or 2.56 rolling yield coupon income
+
+[9] replace source line 387, LaTeX line 416 (33 → 11 tokens)
+  Context before: return for aschel is 7.71% calculated as follows
+  Source: r l v e v b v b r b __________________ v _ e r _ p _ v b v _ e r _ l r _ b r _ l 6.20
+  LaTeX: r_p r_l v_e v_b v_br_b v_e r_l v_b v_e r_l-r_b 6.20%
+  Context after: 42.00 million ___________ 94.33 million 6.20 2.80% 7.71%
+
+[10] delete source line 403, LaTeX line 418 (1 → 0 tokens)
+  Context before: _ b r _ l 6.20 42.00 million
+  Source: ___________
+  LaTeX: ∅
+  Context after: 94.33 million 6.20 2.80% 7.71% question 4 4
+
+[11] replace source line 403, LaTeX line 418 (1 → 1 tokens)
+  Context before: _ l 6.20 42.00 million ___________ 94.33 million
+  Source: 6.20
+  LaTeX: 6.20%
+  Context after: 2.80% 7.71% question 4 4 based on note
+
+[12] replace source line 622, LaTeX line 657 (12 → 6 tokens)
+  Context before: current bond price 2.25 98.45 2.29% rolldown return
+  Source: bond price_ end-of-horizon period bond price_ beginning-of-horizon period bond price_ beginning-of-horizon period
+  LaTeX: p_ end p_ begin p_ begin
+  Context after: 98.62 98.45 98.45 0.17% rolling yield coupon income
+
+[13] replace source line 624, LaTeX line 659 (1 → 1 tokens)
+  Context before: benchmark yield view md yield ½ convexity yield
+  Source: ²
+  LaTeX: 2
+  Context after: 5.19 0.0015 ½ 22 0.0015 ² 0.78% e
+
+[14] replace source line 624, LaTeX line 659 (1 → 1 tokens)
+  Context before: convexity yield ² 5.19 0.0015 ½ 22 0.0015
+  Source: ²
+  LaTeX: 2
+  Context after: 0.78% e change in price due to investor's
+
+[15] replace source line 625, LaTeX line 660 (1 → 1 tokens)
+  Context before: of credit spread md spread ½ convexity spread
+  Source: ²
+  LaTeX: 2
+  Context after: 5.19 0.0013 ½ 22 0.0013 ² 0.67% e
+
+[16] replace source line 625, LaTeX line 660 (1 → 1 tokens)
+  Context before: convexity spread ² 5.19 0.0013 ½ 22 0.0013
+  Source: ²
+  LaTeX: 2
+  Context after: 0.67% e currency gains or losses given 0.65%
+
+[17] replace source line 676, LaTeX line 718 (1 → 2 tokens)
+  Context before: factor-based approach should be used rather than a
+  Source: mean-variance-optimization
+  LaTeX: mean variance-optimization
+  Context after: technique park makes the following statements statement 3
+
+[18] replace source line 682, LaTeX line 724 (1 → 2 tokens)
+  Context before: more robust asset allocation proposals statement 4 a
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization typically overallocates to the private alternative asset
+
+[19] replace source line 791, LaTeX line 842 (1 → 2 tokens)
+  Context before: asset allocations statement 4 is correct because a
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization typically overallocates to the private alternative asset
+
+[20] replace source line 1115, LaTeX line 1188 (1 → 2 tokens)
+  Context before: considers two asset allocation approaches for the endowment
+  Source: mean-variance
+  LaTeX: mean variance
+  Context after: optimization mvo and mean-cvar conditional value at risk
+
+[21] replace source line 1115, LaTeX line 1188 (1 → 2 tokens)
+  Context before: approaches for the endowment mean-variance optimization mvo and
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: conditional value at risk optimization question 19 19
+
+[22] replace source line 1123, LaTeX line 1197 (1 → 2 tokens)
+  Context before: mostsuitable for the endowment justify your response mvo
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: optimization solution 19 19 mean-cvar optimization is the
+
+[23] replace source line 1127, LaTeX line 1201 (1 → 2 tokens)
+  Context before: your response mvo mean-cvar optimization solution 19 19
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: optimization is the asset allocation approach that is
+
+[24] replace source line 1131, LaTeX line 1205 (1 → 2 tokens)
+  Context before: approach that is most suitable for the endowment
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: will better address the ic's concern about left-tail
+
+[25] replace source line 1135, LaTeX line 1209 (1 → 2 tokens)
+  Context before: the more nuanced view of risk offered by
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: optimization the portfolio has exposure to alternative investments
+
+[26] replace source line 1135, LaTeX line 1209 (1 → 2 tokens)
+  Context before: more detailed understanding of left-tail risk offered by
+  Source: mean-cvar
+  LaTeX: mean cvar
+  Context after: optimization relative to mvo mvo cannot easily accommodate
+
+[27] replace source line 1293, LaTeX line 1378 (1 → 1 tokens)
+  Context before: as shown below fva b 1 r 1
+  Source: t_
+  LaTeX: t
+  Context after: x t 1 4,000,000 1 0.02 1 0.40
+
+[28] replace source line 1295, LaTeX line 1380 (1 → 1 tokens)
+  Context before: x t 1 4,000,000 1 0.02 1 0.40
+  Source: ¹
+  LaTeX: 1
+  Context after: 1 48,000 the current value of the portfolio
+
+[29] replace source line 1297, LaTeX line 1382 (1 → 1 tokens)
+  Context before: yield from dividends and interest the tax rate
+  Source: t_
+  LaTeX: t
+  Context after: x is 40% and t equals 1 to
+
+[30] replace source line 1311, LaTeX line 1397 (1 → 1 tokens)
+  Context before: the following equation to calculate the after-tax values
+  Source: fva_
+  LaTeX: fva
+  Context after: cgb b 1 r t 1 t_ cg
+
+[31] replace source line 1311, LaTeX line 1397 (1 → 1 tokens)
+  Context before: values fva_ cgb b 1 r t 1
+  Source: t_
+  LaTeX: t
+  Context after: cg t_ cg b for the vacation home
+
+[32] replace source line 1311, LaTeX line 1397 (1 → 1 tokens)
+  Context before: cgb b 1 r t 1 t_ cg
+  Source: t_
+  LaTeX: t
+  Context after: cg b for the vacation home purchase alternative
+
+[33] replace source line 1315, LaTeX line 1401 (1 → 1 tokens)
+  Context before: 10 years and the capital gains tax rate
+  Source: t_
+  LaTeX: t
+  Context after: cg is 20% after-tax value of vacation home
+
+[34] replace source line 1319, LaTeX line 1405 (1 → 1 tokens)
+  Context before: after-tax value of vacation home 1,700,000 1 0.08
+  Source: ¹⁰
+  LaTeX: 10
+  Context after: 1 0.20 0.20 1,700,000 1,700,000 3,276,138 after-tax value
+
+[35] replace source line 1323, LaTeX line 1409 (1 → 1 tokens)
+  Context before: 3,276,138 after-tax value of reinvesting 2,000,000 1 0.065
+  Source: ¹⁰
+  LaTeX: 10
+  Context after: 1 0.20 0.20 2,000,000 2,000,000 3,403,420 thus although
+
+[36] replace source line 1335, LaTeX line 1422 (1 → 1 tokens)
+  Context before: income in 10 years 120,000 x 1 0.05
+  Source: ¹⁰
+  LaTeX: 10
+  Context after: 71,848 so in 10 years the inflation of
+
+[37] replace source line 1337, LaTeX line 1424 (1 → 1 tokens)
+  Context before: formula to the value of the securities portfolio
+  Source: fvif_
+  LaTeX: fvif
+  Context after: tx inflation 1 r 1 t_ x t
+
+[38] replace source line 1337, LaTeX line 1424 (1 → 1 tokens)
+  Context before: securities portfolio fvif_ tx inflation 1 r 1
+  Source: t_
+  LaTeX: t
+  Context after: x t 1 π t using the capital
+
+[39] replace source line 1341, LaTeX line 1428 (1 → 1 tokens)
+  Context before: securities portfolio in real purchasing power terms currently
+  Source: fvif_
+  LaTeX: fvif
+  Context after: tx inflation 1 r 1 t_ x t
+
+[40] replace source line 1341, LaTeX line 1428 (1 → 1 tokens)
+  Context before: terms currently fvif_ tx inflation 1 r 1
+  Source: t_
+  LaTeX: t
+  Context after: x t 1 π t 1 0.065 1
+
+[41] replace source line 1343, LaTeX line 1430 (1 → 1 tokens)
+  Context before: t 1 π t 1 0.065 1 0
+  Source: ¹⁰
+  LaTeX: 10
+  Context after: 1 0.05 ¹⁰ 1.27840 multiplying this amount by
+
+[42] replace source line 1343, LaTeX line 1430 (1 → 1 tokens)
+  Context before: t 1 0.065 1 0 ¹⁰ 1 0.05
+  Source: ¹⁰
+  LaTeX: 10
+  Context after: 1.27840 multiplying this amount by the current portfolio
+
+[43] delete source line 1537, LaTeX line 1642 (6 → 0 tokens)
+  Context before: 30 500,000 1,000,000 150,000 40 1,000,000 400,000 50
+  Source: original table layout pdf p 100
+  LaTeX: ∅
+  Context after: a 27% b 43% c 50% solution 20
+
+[44] delete source line 1555, LaTeX line 1657 (1 → 0 tokens)
+  Context before: tax rate is average tax rate 650 000
+  Source: _
+  LaTeX: ∅
+  Context after: 1 500 000 0.4333 or 43.33% a is
+
+[45] delete source line 1555, LaTeX line 1657 (1 → 0 tokens)
+  Context before: rate 650 000 _ 1 500 000 0.4333
+  Source: or
+  LaTeX: ∅
+  Context after: 43.33% a is incorrect because the income over
+
+[46] replace source line 1559, LaTeX line 1659 (1 → 5 tokens)
+  Context before: 000 0.4333 or 43.33% a is incorrect because
+  Source: the
+  LaTeX: it omits the tax on
+  Context after: income over 1,000,000 is not included in the
+
+[47] replace source line 1559, LaTeX line 1659 (1 → 2 tokens)
+  Context before: or 43.33% a is incorrect because the income
+  Source: over
+  LaTeX: above eur
+  Context after: 1,000,000 is not included in the tax average
+
+[48] delete source line 1559, LaTeX line 1661 (9 → 0 tokens)
+  Context before: a is incorrect because the income over 1,000,000
+  Source: is not included in the tax average tax rate
+  LaTeX: ∅
+  Context after: 400 000 _ 1 500 000 02667 or
+
+[49] delete source line 1559, LaTeX line 1661 (1 → 0 tokens)
+  Context before: in the tax average tax rate 400 000
+  Source: _
+  LaTeX: ∅
+  Context after: 1 500 000 02667 or 26.67% c is
+
+[50] replace source line 1559, LaTeX line 1661 (2 → 1 tokens)
+  Context before: tax rate 400 000 _ 1 500 000
+  Source: 02667 or
+  LaTeX: 0.2667
+  Context after: 26.67% c is incorrect because this is the
+
+[51] replace source line 1559, LaTeX line 1663 (1 → 1 tokens)
+  Context before: 000 02667 or 26.67% c is incorrect because
+  Source: this
+  LaTeX: 50%
+  Context after: is the marginal tax rate corresponding to the
+
+[52] replace source line 1563, LaTeX line 1663 (2 → 1 tokens)
+  Context before: incorrect because this is the marginal tax rate
+  Source: corresponding to
+  LaTeX: in
+  Context after: the highest income bracket question 21 21 deferred
+
+[53] replace source line 1610, LaTeX line 1716 (6 → 3 tokens)
+  Context before: committee for managing the fund justify your response
+  Source: for managing the fund circle one
+  LaTeX: 4 p 0.88
+  Context after: identify the investment approach currently being used by
+
+[54] insert source line 1611, LaTeX line 1716 (0 → 6 tokens)
+  Context before: approach currently being used by the investment committee
+  Source: ∅
+  LaTeX: for managing the fund circle one
+  Context after: norway model endowment model canadian model ldi model
+
+[55] replace source line 1614, LaTeX line 1720 (6 → 3 tokens)
+  Context before: norway model endowment model canadian model ldi model
+  Source: original table layout pdf p 106
+  LaTeX: justify your response
+  Context after: justify your response solution 1 1 for managing
+
+[56] replace source line 1627, LaTeX line 1736 (6 → 3 tokens)
+  Context before: p 106 justify your response solution 1 1
+  Source: for managing the fund circle one
+  LaTeX: 4 p 0.88
+  Context after: identify the investment approach currently being used by
+
+[57] insert source line 1628, LaTeX line 1736 (0 → 6 tokens)
+  Context before: approach currently being used by the investment committee
+  Source: ∅
+  LaTeX: for managing the fund circle one
+  Context after: norway model endowment model canadian model ldi model
+
+[58] delete source line 1631, LaTeX line 1744 (6 → 0 tokens)
+  Context before: norway model endowment model canadian model ldi model
+  Source: original table layout pdf p 113
+  LaTeX: ∅
+  Context after: justify your response the investment approach currently used
+
+[59] replace source line 1697, LaTeX line 1822 (2 → 3 tokens)
+  Context before: zang for managing the fund justify your response
+  Source: circle one
+  LaTeX: 4 p 0.88
+  Context after: identify the new investment approach proposed by zang
+
+[60] insert source line 1698, LaTeX line 1822 (0 → 2 tokens)
+  Context before: approach proposed by zang for managing the fund
+  Source: ∅
+  LaTeX: circle one
+  Context after: norway model endowment model canadian model ldi model
+
+[61] delete source line 1703, LaTeX line 1828 (6 → 0 tokens)
+  Context before: model canadian model ldi model justify your response
+  Source: original table layout pdf p 107
+  LaTeX: ∅
+  Context after: solution 4 4 circle one identify the new
+
+[62] replace source line 1712, LaTeX line 1834 (2 → 3 tokens)
+  Context before: table layout pdf p 107 solution 4 4
+  Source: circle one
+  LaTeX: 4 p 0.88
+  Context after: identify the new investment approach proposed by zang
+
+[63] insert source line 1713, LaTeX line 1834 (0 → 2 tokens)
+  Context before: approach proposed by zang for managing the fund
+  Source: ∅
+  LaTeX: circle one
+  Context after: norway model endowment model canadian model ldi model
+
+[64] delete source line 1715, LaTeX line 1838 (8 → 0 tokens)
+  Context before: model canadian model ldi model justify your response
+  Source: approach that relies more on internally managed assets
+  LaTeX: ∅
+  Context after: the new investment approach proposed by zang is
+
+[65] replace source line 1718, LaTeX line 1838 (6 → 8 tokens)
+  Context before: which distinguishes it from the canadian model an
+  Source: original table layout pdf p 114
+  LaTeX: approach that relies more on internally managed assets
+  Context after: question 5 5 after a thorough internal review
+
+[66] replace source line 1762, LaTeX line 1888 (1 → 2 tokens)
+  Context before: benefit 2 conflicts of interest are eliminated from
+  Source: principal-agent
+  LaTeX: principal agent
+  Context after: issues benefit 3 investors have access to a
+
+[67] replace source line 1766, LaTeX line 1892 (1 → 2 tokens)
+  Context before: accounting principles including accounting standards codification asc 715
+  Source: compensation-retirement
+  LaTeX: compensation retirement
+  Context after: benefits azarov's second meeting is with john spintop
+
+[68] replace source line 1776, LaTeX line 1902 (1 → 2 tokens)
+  Context before: by making an allocation to externally managed alternative
+  Source: assets-namely
+  LaTeX: assets namely
+  Context after: hedge funds and private equity ten-year nominal expected
+
+[69] replace source line 1865, LaTeX line 1999 (1 → 2 tokens)
+  Context before: solution 10 10 c is correct asc 715
+  Source: compensation-retirement
+  LaTeX: compensation retirement
+  Context after: benefits requires that an overfunded underfunded plan appear
+
+[70] replace source line 2058, LaTeX line 2217 (10 → 1 tokens)
+  Context before: average 1 above average 2 solution 17 17
+  Source: determine whether the risk tolerance of the db plan is
+  LaTeX: answer
+  Context after: below average or above average circle one justify
+
+[71] replace source line 2058, LaTeX line 2217 (13 → 1 tokens)
+  Context before: tolerance of the db plan is below average
+  Source: or above average circle one justify your response with two reasons below average
+  LaTeX: justifications
+  Context after: the plan is underfunded and the discount rate
+
+[72] delete source line 2060, LaTeX line 2219 (1 → 0 tokens)
+  Context before: the discount rate being used is fairly aggressive
+  Source: 1
+  LaTeX: ∅
+  Context after: the db plan already has a deficit despite
+
+[73] delete source line 2061, LaTeX line 2220 (1 → 0 tokens)
+  Context before: contribution the uncertain financial condition of the company
+  Source: 2
+  LaTeX: ∅
+  Context after: the uncertain condition of antiliaro may constrain its
+
+[74] delete source line 2063, LaTeX line 2221 (25 → 0 tokens)
+  Context before: the last few years imply below-average risk tolerance
+  Source: determine whether the risk tolerance of the db plan is below average or above average circle one justify your response with two reasons above average
+  LaTeX: ∅
+  Context after: the plan suffers from investment losses 3 often
+
+[75] delete source line 2065, LaTeX line 2221 (1 → 0 tokens)
+  Context before: above average the plan suffers from investment losses
+  Source: 3
+  LaTeX: ∅
+  Context after: often investment losses can lead a db plan
+
+[76] delete source line 2067, LaTeX line 2222 (1 → 0 tokens)
+  Context before: approach the older age of employees necessitates liquidity
+  Source: 4
+  LaTeX: ∅
+  Context after: the average employee age is 50 years and
+
+[77] delete source line 2069, LaTeX line 2223 (1 → 0 tokens)
+  Context before: lowers the risk tolerance of the pension plan
+  Source: 5
+  LaTeX: ∅
+  Context after: the high correlation between the operating results of
+
+[78] insert source line 2084, LaTeX line 2241 (0 → 4 tokens)
+  Context before: bank's equity capital after restructuring is 9.89 years
+  Source: ∅
+  LaTeX: d_e a e d_a
+  Context after: a e 1 d l δi δy _
+
+[79] replace source line 2084, LaTeX line 2242 (15 → 3 tokens)
+  Context before: after restructuring is 9.89 years a e 1
+  Source: d l δi δy _ e d _ a a _ _ d _ e
+  LaTeX: d_l i y
+  Context after: 1 _ 0.10 2.10 1 _ 0.10 1
+
+[80] delete source line 2088, LaTeX line 2243 (1 → 0 tokens)
+  Context before: a a _ _ d _ e 1
+  Source: _
+  LaTeX: ∅
+  Context after: 0.10 2.10 1 _ 0.10 1 1.90 0.65
+
+[81] delete source line 2088, LaTeX line 2244 (1 → 0 tokens)
+  Context before: d _ e 1 _ 0.10 2.10 1
+  Source: _
+  LaTeX: ∅
+  Context after: 0.10 1 1.90 0.65 9.89 years 11 learning
+
+[82] insert source line 2092, LaTeX line 2245 (0 → 2 tokens)
+  Context before: 0.10 2.10 1 _ 0.10 1 1.90 0.65
+  Source: ∅
+  LaTeX: 9.89 years
+  Context after: 9.89 years 11 learning module 6 trading costs
+
+[83] replace source line 2131, LaTeX line 2296 (1 → 2 tokens)
+  Context before: and the increased competition has resulted in narrower
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spreads statement 3 the introduction of electronic markets
+
+[84] replace source line 2149, LaTeX line 2315 (1 → 2 tokens)
+  Context before: 1 1 based on exhibit 1 the inside
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread for the limit order book for light
+
+[85] replace source line 2161, LaTeX line 2327 (1 → 2 tokens)
+  Context before: solution 1 1 a is correct the inside
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread or market bid-ask spread is the difference
+
+[86] replace source line 2161, LaTeX line 2327 (1 → 2 tokens)
+  Context before: is correct the inside bid-ask spread or market
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread is the difference between the highest bid
+
+[87] replace source line 2161, LaTeX line 2327 (1 → 2 tokens)
+  Context before: lowest ask price is 17.19 therefore the inside
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread 17.19 17.15 0.04 question 2 2 based
+
+[88] replace source line 2209, LaTeX line 2378 (1 → 2 tokens)
+  Context before: solution 4 4 c is correct the effective
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread for buy orders is calculated as effective
+
+[89] replace source line 2211, LaTeX line 2380 (1 → 2 tokens)
+  Context before: spread for buy orders is calculated as effective
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread buy order 2 trade price ask price
+
+[90] replace source line 2219, LaTeX line 2388 (1 → 2 tokens)
+  Context before: time an order is entered so the effective
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spreads for the three buy trades are calculated
+
+[91] replace source line 2297, LaTeX line 2470 (2 → 4 tokens)
+  Context before: be extraordinarily powerful however these systems are often
+  Source: useless-or worse-when
+  LaTeX: useless or worse when
+  Context after: trading becomes extraordinary as when volatilities shoot up
+
+[92] replace source line 2297, LaTeX line 2470 (1 → 2 tokens)
+  Context before: often instruct their electronic trading systems to stop
+  Source: trading-and
+  LaTeX: trading and
+  Context after: sometimes to close out their positions whenever they
+
+[93] replace source line 2297, LaTeX line 2470 (1 → 2 tokens)
+  Context before: uncharted territory many traders shut down when volatility
+  Source: spikes-both
+  LaTeX: spikes both
+  Context after: because high-volatility episodes are uncommon and thus not
+
+[94] replace source line 2355, LaTeX line 2534 (1 → 2 tokens)
+  Context before: conversation to axz corp bloomfield notes that axz's
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread is narrow even though axz's share price
+
+[95] replace source line 2437, LaTeX line 2614 (1 → 2 tokens)
+  Context before: wide not narrow and bloomfield noted that the
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spread for axz shares is narrow when bid-ask
+
+[96] replace source line 2437, LaTeX line 2614 (1 → 2 tokens)
+  Context before: bid-ask spread for axz shares is narrow when
+  Source: bid-ask
+  LaTeX: bid ask
+  Context after: spreads are wide dealers often are willing to
+
+[97] replace source line 2469, LaTeX line 2648 (1 → 2 tokens)
+  Context before: because the competitor did not use standing limit
+  Source: orders-those
+  LaTeX: orders those
+  Context after: orders that are used in a spoofing strategy-for
+
+[98] replace source line 2469, LaTeX line 2648 (1 → 2 tokens)
+  Context before: orders-those orders that are used in a spoofing
+  Source: strategy-for
+  LaTeX: strategy for
+  Context after: the trades the regulator is investigating spoofing is
+
+[99] replace source line 2469, LaTeX line 2648 (1 → 2 tokens)
+  Context before: because the competitor did not use commonly controlled
+  Source: accounts-those
+  LaTeX: accounts those
+  Context after: accounts that are used in a wash trading
+
+[100] replace source line 2469, LaTeX line 2648 (1 → 2 tokens)
+  Context before: accounts that are used in a wash trading
+  Source: strategy-for
+  LaTeX: strategy for
+  Context after: the trades that regulators are investigating wash trading

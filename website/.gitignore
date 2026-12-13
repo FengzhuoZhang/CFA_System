@@ -1,0 +1,7 @@
+.session_secret
+.site_password
+progress.sqlite3
+progress.sqlite3-shm
+progress.sqlite3-wal
+__pycache__/
+*.pyc

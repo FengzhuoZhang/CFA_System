@@ -1,0 +1,351 @@
+Core 3 Performance Measurement 题库
+Source tokens: 13746; LaTeX tokens: 13730; exact aligned tokens: 13666
+Difference blocks: 58
+
+[1] insert source line 78, LaTeX line 88 (0 → 2 tokens)
+  Context before: rate of return minimum acceptable return or mar
+  Source: ∅
+  LaTeX: sortino ratio
+  Context after: average portfolio return mar ________________________ target semideviation sortino
+
+[2] delete source line 78, LaTeX line 88 (1 → 0 tokens)
+  Context before: acceptable return or mar average portfolio return mar
+  Source: ________________________
+  LaTeX: ∅
+  Context after: target semideviation sortino ratio substituting the values provided
+
+[3] delete source line 82, LaTeX line 90 (2 → 0 tokens)
+  Context before: mar average portfolio return mar ________________________ target semideviation
+  Source: sortino ratio
+  LaTeX: ∅
+  Context after: substituting the values provided in exhibit 3 the
+
+[4] replace source line 88, LaTeX line 92 (1 → 1 tokens)
+  Context before: the target semideviation is as follows target semideviation
+  Source: 8.20
+  LaTeX: 8.20%
+  Context after: 5.00% ____________ 0.87 3.678 3.68% question 4 4
+
+[5] delete source line 88, LaTeX line 92 (1 → 0 tokens)
+  Context before: semideviation is as follows target semideviation 8.20 5.00%
+  Source: ____________
+  LaTeX: ∅
+  Context after: 0.87 3.678 3.68% question 4 4 based on
+
+[6] replace source line 92, LaTeX line 92 (1 → 1 tokens)
+  Context before: as follows target semideviation 8.20 5.00% ____________ 0.87
+  Source: 3.678
+  LaTeX: 3.678%
+  Context after: 3.68% question 4 4 based on exhibit 1
+
+[7] delete source line 148, LaTeX line 154 (6 → 0 tokens)
+  Context before: 274.49% c active return a b 3.99% 100.00%
+  Source: original table layout pdf p 130
+  LaTeX: ∅
+  Context after: rmrf is the return on a value-weighted equity
+
+[8] replace source line 154, LaTeX line 158 (1 → 2 tokens)
+  Context before: presented in exhibit 2 exhibit 2 fund 2
+  Source: performance-allocation
+  LaTeX: performance allocation
+  Context after: by region return attribution region level portfolio weight
+
+[9] replace source line 251, LaTeX line 263 (1 → 1 tokens)
+  Context before: allocation effect for south america is 0.20% allocation
+  Source: w_
+  LaTeX: w
+  Context after: i w_ i b_ i b 20.38% 18.82%
+
+[10] replace source line 251, LaTeX line 263 (1 → 1 tokens)
+  Context before: for south america is 0.20% allocation w_ i
+  Source: w_
+  LaTeX: w
+  Context after: i b_ i b 20.38% 18.82% 35.26 22.67%
+
+[11] replace source line 251, LaTeX line 263 (1 → 1 tokens)
+  Context before: america is 0.20% allocation w_ i w_ i
+  Source: b_
+  LaTeX: b
+  Context after: i b 20.38% 18.82% 35.26 22.67% 0.1964% 0.20%
+
+[12] replace source line 273, LaTeX line 286 (1 → 1 tokens)
+  Context before: effects for the three regions as follows allocation
+  Source: w_
+  LaTeX: w
+  Context after: i w_ i b_ i b north america
+
+[13] replace source line 273, LaTeX line 286 (1 → 1 tokens)
+  Context before: the three regions as follows allocation w_ i
+  Source: w_
+  LaTeX: w
+  Context after: i b_ i b north america 10.84% 7.67%
+
+[14] replace source line 273, LaTeX line 286 (1 → 1 tokens)
+  Context before: regions as follows allocation w_ i w_ i
+  Source: b_
+  LaTeX: b
+  Context after: i b north america 10.84% 7.67% 16.47% 22.67%
+
+[15] replace source line 315, LaTeX line 332 (1 → 1 tokens)
+  Context before: 0.1964% 3.1100% 2.9136% total 0.0329% 4.4441% 4.4112% allocation
+  Source: w_
+  LaTeX: w
+  Context after: i w_ i b_ i b north america
+
+[16] replace source line 315, LaTeX line 332 (1 → 1 tokens)
+  Context before: 2.9136% total 0.0329% 4.4441% 4.4112% allocation w_ i
+  Source: w_
+  LaTeX: w
+  Context after: i b_ i b north america 10.84% 7.67%
+
+[17] replace source line 315, LaTeX line 332 (1 → 1 tokens)
+  Context before: 0.0329% 4.4441% 4.4112% allocation w_ i w_ i
+  Source: b_
+  LaTeX: b
+  Context after: i b north america 10.84% 7.67% 16.47% 22.67%
+
+[18] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: america 20.38% 18.82% 35.26% 22.67% 0.20% selection interaction
+  Source: w_
+  LaTeX: w
+  Context after: i r_ i b_ i w_ i w_
+
+[19] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: 18.82% 35.26% 22.67% 0.20% selection interaction w_ i
+  Source: r_
+  LaTeX: r
+  Context after: i b_ i w_ i w_ i r_
+
+[20] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: 22.67% 0.20% selection interaction w_ i r_ i
+  Source: b_
+  LaTeX: b
+  Context after: i w_ i w_ i r_ i b_
+
+[21] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: selection interaction w_ i r_ i b_ i
+  Source: w_
+  LaTeX: w
+  Context after: i w_ i r_ i b_ i north
+
+[22] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: w_ i r_ i b_ i w_ i
+  Source: w_
+  LaTeX: w
+  Context after: i r_ i b_ i north america 7.67%
+
+[23] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: r_ i b_ i w_ i w_ i
+  Source: r_
+  LaTeX: r
+  Context after: i b_ i north america 7.67% 16.50% 16.47%
+
+[24] replace source line 333, LaTeX line 350 (1 → 1 tokens)
+  Context before: b_ i w_ i w_ i r_ i
+  Source: b_
+  LaTeX: b
+  Context after: i north america 7.67% 16.50% 16.47% 10.84% 7.67%
+
+[25] replace source line 645, LaTeX line 690 (1 → 2 tokens)
+  Context before: a manager with skill are less transparent to
+  Source: investors-unless
+  LaTeX: investors unless
+  Context after: the investor tracks fired managers or evaluates the
+
+[26] replace source line 802, LaTeX line 860 (1 → 2 tokens)
+  Context before: bearing a risk that is not easily diversified
+  Source: away-so-called
+  LaTeX: away so-called
+  Context after: systematic risk active strategies in contrast assume markets
+
+[27] replace source line 999, LaTeX line 1072 (1 → 2 tokens)
+  Context before: are the most liquid vehicles hedge fund liquidity
+  Source: features-such
+  LaTeX: features such
+  Context after: as redemption frequency notification period lockup and gates-limit
+
+[28] replace source line 999, LaTeX line 1072 (1 → 2 tokens)
+  Context before: features-such as redemption frequency notification period lockup and
+  Source: gates-limit
+  LaTeX: gates limit
+  Context after: the liquidity of hedge funds private equity funds
+
+[29] replace source line 1003, LaTeX line 1077 (1 → 2 tokens)
+  Context before: will rely on the terms of investment management
+  Source: contracts-specifically
+  LaTeX: contracts specifically
+  Context after: liquidity and management fee structure circue's ips indicates
+
+[30] replace source line 1021, LaTeX line 1096 (1 → 2 tokens)
+  Context before: than closed-end funds open-end funds still offer daily
+  Source: liquidity-with
+  LaTeX: liquidity with
+  Context after: circue indicating some tolerance for lower liquidity an
+
+[31] replace source line 1288, LaTeX line 1387 (1 → 2 tokens)
+  Context before: for which the base fee is the strike
+  Source: price-for
+  LaTeX: price for
+  Context after: example the 18 bps base fee plus a
+
+[32] replace source line 1350, LaTeX line 1457 (1 → 1 tokens)
+  Context before: as greater than 5% solution 4 4 january
+  Source: r_
+  LaTeX: r
+  Context after: jan 208,000 200,000 200,000 4.00% february r_ feb1-15
+
+[33] replace source line 1350, LaTeX line 1457 (1 → 1 tokens)
+  Context before: 4 4 january r_ jan 208,000 200,000 200,000
+  Source: 4.00%
+  LaTeX: 4.00
+  Context after: february r_ feb1-15 217,000 208,000 208,000 4.33% r_
+
+[34] replace source line 1354, LaTeX line 1461 (1 → 1 tokens)
+  Context before: january r_ jan 208,000 200,000 200,000 4.00% february
+  Source: r_
+  LaTeX: r
+  Context after: feb1-15 217,000 208,000 208,000 4.33% r_ feb16-28 263,000
+
+[35] replace source line 1356, LaTeX line 1463 (1 → 1 tokens)
+  Context before: 4.00% february r_ feb1-15 217,000 208,000 208,000 4.33%
+  Source: r_
+  LaTeX: r
+  Context after: feb16-28 263,000 257,000 257,000 2.33% r_ feb1-28 1
+
+[36] replace source line 1358, LaTeX line 1465 (1 → 1 tokens)
+  Context before: 208,000 4.33% r_ feb16-28 263,000 257,000 257,000 2.33%
+  Source: r_
+  LaTeX: r
+  Context after: feb1-28 1 0.0433 1 0.0233 1 6.76% march
+
+[37] replace source line 1358, LaTeX line 1465 (1 → 1 tokens)
+  Context before: 2.33% r_ feb1-28 1 0.0433 1 0.0233 1
+  Source: 6.76%
+  LaTeX: 6.76
+  Context after: march r_ mar1-21 270,000 263,000 263,000 2.66% r_
+
+[38] replace source line 1362, LaTeX line 1469 (1 → 1 tokens)
+  Context before: feb1-28 1 0.0433 1 0.0233 1 6.76% march
+  Source: r_
+  LaTeX: r
+  Context after: mar1-21 270,000 263,000 263,000 2.66% r_ mar22-31 245,000
+
+[39] replace source line 1364, LaTeX line 1471 (1 → 1 tokens)
+  Context before: 6.76% march r_ mar1-21 270,000 263,000 263,000 2.66%
+  Source: r_
+  LaTeX: r
+  Context after: mar22-31 245,000 240,000 240,000 2.08% r_ mar1-31 1
+
+[40] replace source line 1366, LaTeX line 1473 (1 → 1 tokens)
+  Context before: 263,000 2.66% r_ mar22-31 245,000 240,000 240,000 2.08%
+  Source: r_
+  LaTeX: r
+  Context after: mar1-31 1 0.0266 1 0.0208 1 4.80% quarter
+
+[41] replace source line 1366, LaTeX line 1473 (1 → 1 tokens)
+  Context before: 2.08% r_ mar1-31 1 0.0266 1 0.0208 1
+  Source: 4.80%
+  LaTeX: 4.80
+  Context after: quarter 1 r_ qt1 1 0.0400 1 0.0676
+
+[42] replace source line 1370, LaTeX line 1477 (1 → 1 tokens)
+  Context before: 1 0.0266 1 0.0208 1 4.80% quarter 1
+  Source: r_
+  LaTeX: r
+  Context after: qt1 1 0.0400 1 0.0676 1 0.0480 1
+
+[43] replace source line 1370, LaTeX line 1477 (1 → 1 tokens)
+  Context before: qt1 1 0.0400 1 0.0676 1 0.0480 1
+  Source: 16.36%
+  LaTeX: 16.36
+  Context after: question 5 5 the gips standards do not
+
+[44] replace source line 1420, LaTeX line 1530 (1 → 2 tokens)
+  Context before: commissions exchange fees and or taxes and or
+  Source: bid-offer
+  LaTeX: bid offer
+  Context after: spreads from either internal or external brokers custodial
+
+[45] delete source line 1437, LaTeX line 1552 (6 → 0 tokens)
+  Context before: value as of 31 august 85.3 109.8 128.4
+  Source: original table layout pdf p 158
+  LaTeX: ∅
+  Context after: question 8 8 calculate the returns of portfolio
+
+[46] replace source line 1451, LaTeX line 1562 (3 → 2 tokens)
+  Context before: modified dietz formula solution 8 8 portfolio returns
+  Source: r _ a
+  LaTeX: aligned r_a
+  Context after: 85.3 74.9 7.5 _______________ 74.9 7.5 0.613 2.9
+
+[47] delete source line 1451, LaTeX line 1562 (1 → 0 tokens)
+  Context before: portfolio returns r _ a 85.3 74.9 7.5
+  Source: _______________
+  LaTeX: ∅
+  Context after: 74.9 7.5 0.613 2.9 _ 79.5 0.0365 3.65%
+
+[48] delete source line 1451, LaTeX line 1562 (1 → 0 tokens)
+  Context before: 85.3 74.9 7.5 _______________ 74.9 7.5 0.613 2.9
+  Source: _
+  LaTeX: ∅
+  Context after: 79.5 0.0365 3.65% ____________________________ 127.6 15 0.742 5
+
+[49] replace source line 1455, LaTeX line 1562 (1 → 5 tokens)
+  Context before: 74.9 7.5 0.613 2.9 _ 79.5 0.0365 3.65%
+  Source: ____________________________
+  LaTeX: _b 109.8 127.6 15 5
+  Context after: 127.6 15 0.742 5 0.387 2.2 109.8 127.6
+
+[50] delete source line 1455, LaTeX line 1562 (8 → 0 tokens)
+  Context before: 3.65% ____________________________ 127.6 15 0.742 5 0.387 2.2
+  Source: 109.8 127.6 15 5 _ r _ b
+  LaTeX: ∅
+  Context after: 114.535 0.0192 1.92% r _ c 128.4 110.4
+
+[51] replace source line 1459, LaTeX line 1562 (3 → 1 tokens)
+  Context before: 5 _ r _ b 114.535 0.0192 1.92%
+  Source: r _ c
+  LaTeX: _c
+  Context after: 128.4 110.4 15 _______________ _ 3 110.4 15
+
+[52] delete source line 1459, LaTeX line 1562 (3 → 0 tokens)
+  Context before: 0.0192 1.92% r _ c 128.4 110.4 15
+  Source: _______________ _ 3
+  LaTeX: ∅
+  Context after: 110.4 15 0.387 116.205 0.0258 2.58% question 9
+
+[53] insert source line 1459, LaTeX line 1562 (0 → 1 tokens)
+  Context before: 110.4 15 _______________ _ 3 110.4 15 0.387
+  Source: ∅
+  LaTeX: 3
+  Context after: 116.205 0.0258 2.58% question 9 9 calculate the
+
+[54] insert source line 1463, LaTeX line 1562 (0 → 1 tokens)
+  Context before: _ 3 110.4 15 0.387 116.205 0.0258 2.58%
+  Source: ∅
+  LaTeX: aligned
+  Context after: question 9 9 calculate the august composite return
+
+[55] replace source line 1481, LaTeX line 1583 (1 → 1 tokens)
+  Context before: 0.408 40.8% portfolio c 110.4 312.9 0.353 35.3%
+  Source: r_
+  LaTeX: r
+  Context after: comp 0.0365 0.239 0.0192 0.408 0.0258 0.353 0.0257
+
+[56] replace source line 1505, LaTeX line 1608 (1 → 1 tokens)
+  Context before: 0.369 36.9% portfolio c 116.205 310.24 0.375 37.5%
+  Source: r_
+  LaTeX: r
+  Context after: comp 0.0365 0.256 0.0192 0.369 0.0258 0.375 0.0261
+
+[57] replace source line 1511, LaTeX line 1614 (1 → 2 tokens)
+  Context before: the return directly with the modified dietz formula
+  Source: _____________________________________
+  LaTeX: r_ comp
+  Context after: 323.5 312.9 15 7.5 10 r comp 312.9
+
+[58] delete source line 1511, LaTeX line 1614 (2 → 0 tokens)
+  Context before: dietz formula _____________________________________ 323.5 312.9 15 7.5 10
+  Source: r comp
+  LaTeX: ∅
+  Context after: 312.9 15 0.742 7.5 0.613 10 0.387 0.0261

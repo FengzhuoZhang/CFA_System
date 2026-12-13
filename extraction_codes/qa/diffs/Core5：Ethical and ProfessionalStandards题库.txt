@@ -1,0 +1,153 @@
+Core5：Ethical and ProfessionalStandards题库
+Source tokens: 24533; LaTeX tokens: 24549; exact aligned tokens: 24502
+Difference blocks: 25
+
+[1] replace source line 191, LaTeX line 205 (1 → 2 tokens)
+  Context before: supervisors 19 learning module 2 guidance for standards
+  Source: i-vii
+  LaTeX: i vii
+  Context after: source pdf pp 223 241 39 questions question
+
+[2] replace source line 215, LaTeX line 230 (1 → 2 tokens)
+  Context before: relates to standard i a knowledge of the
+  Source: law-specifically
+  LaTeX: law specifically
+  Context after: global application of the code and standards members
+
+[3] replace source line 277, LaTeX line 295 (1 → 2 tokens)
+  Context before: b and c are incorrect because the added
+  Source: benefits-free
+  LaTeX: benefits free
+  Context after: conference admission for additional staff members and an
+
+[4] replace source line 277, LaTeX line 295 (1 → 2 tokens)
+  Context before: members and an exclusive golf retreat for the
+  Source: speaker-could
+  LaTeX: speaker could
+  Context after: be viewed as inducements related to the firm's
+
+[5] replace source line 293, LaTeX line 312 (1 → 2 tokens)
+  Context before: and standards solution 5 5 the correct answer
+  Source: is
+  LaTeX: i s
+  Context after: c this question involves standard i c misrepresentation
+
+[6] replace source line 321, LaTeX line 342 (1 → 2 tokens)
+  Context before: anderb a portfolio manager for xyz investment management
+  Source: company-a
+  LaTeX: company a
+  Context after: registered investment organization that advises investment firms and
+
+[7] replace source line 323, LaTeX line 344 (1 → 2 tokens)
+  Context before: investment organization that advises investment firms and private
+  Source: accounts-was
+  LaTeX: accounts was
+  Context after: promoted to that position three years ago bates
+
+[8] replace source line 483, LaTeX line 511 (1 → 2 tokens)
+  Context before: relates to standard iii a loyalty prudence and
+  Source: care-specifically
+  LaTeX: care specifically
+  Context after: a member's or candidate's responsibility for voting proxies
+
+[9] replace source line 531, LaTeX line 561 (1 → 2 tokens)
+  Context before: and candidates should determine how to use brokerage
+  Source: commissions-that
+  LaTeX: commissions that
+  Context after: is if the use is in the best
+
+[10] replace source line 775, LaTeX line 816 (1 → 2 tokens)
+  Context before: additional compensation arrangements the arrangement described in the
+  Source: question-whereby
+  LaTeX: question whereby
+  Context after: jurgen would be compensated beyond the compensation provided
+
+[11] replace source line 775, LaTeX line 816 (1 → 2 tokens)
+  Context before: her firm on the basis of an account's
+  Source: performance-is
+  LaTeX: performance is
+  Context after: not a violation of the standards as long
+
+[12] replace source line 853, LaTeX line 898 (1 → 2 tokens)
+  Context before: question involves standard vi a avoid or disclose
+  Source: conflicts-specifically
+  LaTeX: conflicts specifically
+  Context after: the holdings of an analyst's employer in company
+
+[13] replace source line 1175, LaTeX line 1237 (1 → 2 tokens)
+  Context before: the account minimum size markoe advisers has two
+  Source: strategies-aggressive
+  LaTeX: strategies aggressive
+  Context after: growth equity and growth equity-and is always fully
+
+[14] replace source line 1175, LaTeX line 1237 (1 → 2 tokens)
+  Context before: advisers has two strategies-aggressive growth equity and growth
+  Source: equity-and
+  LaTeX: equity and
+  Context after: is always fully invested nano asks his family
+
+[15] replace source line 1213, LaTeX line 1276 (1 → 2 tokens)
+  Context before: employees from soliciting the clients of employers prior
+  Source: to-but
+  LaTeX: to but
+  Context after: not subsequent to-their departure question 8 8 is
+
+[16] replace source line 1213, LaTeX line 1276 (1 → 2 tokens)
+  Context before: the clients of employers prior to-but not subsequent
+  Source: to-their
+  LaTeX: to their
+  Context after: departure question 8 8 is nano's statement with
+
+[17] replace source line 1300, LaTeX line 1377 (2 → 1 tokens)
+  Context before: yes c yes no solution 12 12 a
+  Source: i s
+  LaTeX: is
+  Context after: correct the standards require that the supervisor promptly
+
+[18] replace source line 1436, LaTeX line 1525 (1 → 2 tokens)
+  Context before: disclosed if not avoided a conflict must be
+  Source: disclosed-prominently
+  LaTeX: disclosed prominently
+  Context after: and in plain language regardless of whether the
+
+[19] replace source line 1457, LaTeX line 1550 (1 → 2 tokens)
+  Context before: that plusaccounts are ideal for clients who trade
+  Source: often-or
+  LaTeX: often or
+  Context after: as part of a periodic investment program such
+
+[20] replace source line 1521, LaTeX line 1618 (1 → 2 tokens)
+  Context before: must disclose the nature of the consideration or
+  Source: benefit-for
+  LaTeX: benefit for
+  Context after: example whether on a flat fee or percentage
+
+[21] replace source line 1558, LaTeX line 1660 (1 → 2 tokens)
+  Context before: transactions and investment-related communications with clients and prospective
+  Source: clients-are
+  LaTeX: clients are
+  Context after: scanned and electronically stored vinken maintained the same
+
+[22] replace source line 1568, LaTeX line 1670 (1 → 2 tokens)
+  Context before: her letter to the client she blames the
+  Source: discrepancy-which
+  LaTeX: discrepancy which
+  Context after: was the result of a human typographical error-on
+
+[23] replace source line 1568, LaTeX line 1670 (1 → 2 tokens)
+  Context before: discrepancy-which was the result of a human typographical
+  Source: error-on
+  LaTeX: error on
+  Context after: a computer programming error question 24 24 in
+
+[24] delete source line 1692, LaTeX line 1804 (6 → 0 tokens)
+  Context before: execution price without markup markdown commissions or fees
+  Source: original table layout pdf p 254
+  LaTeX: ∅
+  Context after: consistent with regulatory requirements omega discloses the information
+
+[25] replace source line 2174, LaTeX line 2314 (1 → 2 tokens)
+  Context before: adds of course our fund invests in alternative
+  Source: assets-some
+  LaTeX: assets some
+  Context after: of which are very difficult to value they

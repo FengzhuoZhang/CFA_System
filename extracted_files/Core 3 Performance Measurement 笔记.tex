@@ -1,0 +1,2369 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage{amsmath,amssymb,graphicx,geometry,longtable,array}
+\graphicspath{{./}{extracted_files/}}
+\geometry{margin=22mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\emergencystretch=3em
+\begin{document}
+\section*{Core 3 Performance Measurement 笔记}
+\noindent Transcribed from the source PDF (50 pages).\par
+\subsection*{Source page 1}
+\begingroup\small
+\noindent Core 3 Performance Measurement\par
+\medskip
+\noindent \hspace*{0.13em}第一章 Portfolio Performance Evaluation 组合业绩评估\par
+\noindent \hspace*{0.39em}相关基础概念\par
+\noindent \hspace*{0.78em}业绩计量Performance measurement-what was the portfolio’s performance?\par
+\noindent \hspace*{1.17em}Provides an overall indication of the portfolio's performance, typically relative to a\par
+\noindent \hspace*{1.17em}benchmark  提供投资组合业绩的总体指标，通常相对于某个基准，包括收益计量和风\par
+\noindent \hspace*{1.17em}险计量\par
+\noindent \hspace*{1.17em}Return calculation is a critical first step in the performance evaluation process  收益计算\par
+\noindent \hspace*{1.17em}是业绩评估过程中重要的第一步\par
+\noindent \hspace*{3.12em}绝对收益\par
+\noindent \hspace*{1.69em}Portfolio return / absolute return\par
+\noindent \hspace*{1.69em}Excess return / relative return 相对收益\par
+\noindent \hspace*{1.17em}Performance measurement must consider the risk incurred to achieve that return  业绩衡\par
+\noindent \hspace*{1.17em}量必须考虑为实现该收益的风险\par
+\noindent \hspace*{3.12em}事后研究-历史收益率的标准差\par
+\noindent \hspace*{1.69em}Volatility of the past returns (ex post)\par
+\noindent \hspace*{1.69em}Value at risk (ex ante) 事前研究-在险价值\par
+\noindent \hspace*{0.78em}业绩归因Performance attribution-how was the performance achieved? \#课后\par
+\noindent \hspace*{0.78em}题\par
+\noindent \hspace*{1.17em}Builds on the foundation of the investment returns and risk, helping us explain how that\par
+\noindent \hspace*{1.17em}performance was achieved or that risk was incurred  解释业绩是如何实现的或风险是如\par
+\noindent \hspace*{1.17em}何产生的\par
+\noindent \hspace*{1.69em}Decompose the excess return or risk into its component sources  将超额收益或风险\par
+\noindent \hspace*{1.69em}分解为构成来源，即收益归因与风险归因\par
+\noindent \hspace*{0.78em}业绩评价Performance appraisal-was the performance achieved through\par
+\noindent \hspace*{0.78em}manager skill or luck? \#课后题\par
+\noindent \hspace*{1.17em}Makes use of risk, return, and attribution analyses to draw conclusions regarding the\par
+\noindent \hspace*{1.17em}quality of a portfolio’s performance  得出关于投资组合业绩质量的结论，到底是源于运\par
+\noindent \hspace*{1.17em}气还是来自能力\par
+\noindent \hspace*{0.78em}Effective Performance Attribution Process  有效的业绩归因过程 \#课后题 \#主\par
+\noindent \hspace*{0.78em}观题背诵\par
+\noindent \hspace*{1.17em}Account for all of the portfolio's return or risk exposure  考虑投资组合的全部的收益或风\par
+\noindent \hspace*{1.17em}险敞口\par
+\noindent \hspace*{1.69em}If violated, at best the attribution is incomplete and at worst the quality of the\par
+\noindent \hspace*{1.69em}attribution analysis is brought into doubt\par
+\noindent \hspace*{1.17em}Reflect the investment decision-making process  反映投资决策过程\par
+\endgroup
+\clearpage
+\subsection*{Source page 2}
+\begingroup\small
+\noindent \hspace*{1.30em}If violated, the analysis will be of little value to either the portfolio manager or the\par
+\noindent \hspace*{1.30em}client\par
+\noindent \hspace*{0.78em}Quantify the active decisions of the portfolio manager  能够量化投资组合经理的主动管\par
+\noindent \hspace*{0.78em}理\par
+\noindent \hspace*{0.78em}Provide a complete understanding of the excess return/risk of the portfolio  全面了解投\par
+\noindent \hspace*{0.78em}资组合的超额收益 风险  /\par
+\noindent \hspace*{0.39em}Categories of Attribution  归因类型\par
+\noindent \hspace*{0.78em}基于归因对象 Return attribution V.S. risk attribution\par
+\noindent \hspace*{0.78em}基于所处维度 Macro attribution V.S. micro attribution\par
+\noindent \hspace*{0.78em}基于所用数据 Returns-based attribution V.S. holdings-based attribution V.S.\par
+\noindent \hspace*{0.78em}transactions-based attribution\par
+\medskip
+\noindent Performance Attribution  业绩归因\par
+\noindent \hspace*{0.39em}基础概念\par
+\noindent \hspace*{0.78em}Arithmetic attribution算数归因\par
+\noindent \hspace*{1.30em}A=R-B （RA=RP-RB）即主动收益/超额收益等于组合收益减去基准收益\par
+\noindent \hspace*{1.30em}Are straightforward for a single period 适用于单期收益\par
+\noindent \hspace*{1.30em}When use the attribution analysis with non-practitioner clients or in marketing\par
+\noindent \hspace*{1.30em}reports与非从业者客户或在营销报告中使用\par
+\noindent \hspace*{0.78em}Geometric attribution 几何归因\par
+\noindent \hspace*{1.30em}(1+RB)(1+RA)=(1+RP)\par
+\noindent \hspace*{1.30em}RA= (1+RP/1+RB)-1=(RP-RB)/(1+RB)\par
+\noindent \hspace*{1.30em}Works across multiple periods  适用于多个期间\par
+\noindent \hspace*{1.30em}No smoothing is required to adjust the geometric attribution effects across multiple\par
+\noindent \hspace*{1.69em}跨多个时期无需平滑调整\par
+\noindent \hspace*{1.30em}periods\par
+\noindent \hspace*{1.30em}适用于专业人士\par
+\noindent \hspace*{0.39em}Return attribution  收益归因\par
+\noindent \hspace*{0.39em}做了什么*市场表现如何*结果怎样的答题思路\par
+\noindent \hspace*{0.78em}Equity\par
+\noindent \hspace*{1.30em}Brinson model \#  课后题\par
+\noindent \hspace*{1.95em}Brinson and Fachler(1985) BF  模型—考试默认使用\par
+\noindent \hspace*{2.47em}More widely used in performance attribution today\par
+\noindent \hspace*{3.12em}模型\par
+\noindent \hspace*{1.95em}Brinson, Hood, and Beebower(1986) BHB\par
+\noindent \hspace*{1.95em}BF模型和BHB模型只在allocation effect部分有计算上的差异（结果无差异），\par
+\noindent \hspace*{1.95em}在security selection effect方面无差异\par
+\noindent \hspace*{1.95em}Built on the assumption that the total portfolio and benchmark returns are\par
+\noindent \hspace*{1.95em}calculated by summing the weights and returns of the sectors within the\par
+\endgroup
+\clearpage
+\subsection*{Source page 3}
+\begingroup\small
+\noindent \hspace*{1.56em}建立在假设组合和基准收益总额是通过组合和基\par
+\noindent portfolio and the benchmark\par
+\noindent 准内各部门的权重和收益相加计算的基础上\par
+\medskip
+\noindent 案例演示\par
+\medskip
+\noindent \hspace*{0.91em}：\par
+\noindent Allocation effect The value the portfolio manager adds(or subtracts) by having\par
+\noindent \hspace*{3.12em}只\par
+\noindent portfolio sector weights that are different from the benchmark sector weights\par
+\noindent 选板块，不选公司， 变化，  wi  Ri=Bi\par
+\medskip
+\noindent \hspace*{2.73em}：\par
+\noindent Security selection effect The value the portfolio manager adds by holding\par
+\noindent individual securities or instruments within the sector in different-from-\par
+\noindent benchmark weights  只选公司，不选板块， 变化，  Ri  wi=Wi\par
+\endgroup
+\medskip
+\paragraph*{Equation from source page 3}
+\[
+\begin{aligned}R&=\sum_{i=1}^{n}w_iR_i\\B&=\sum_{i=1}^{n}W_iB_i\end{aligned}
+\]
+\paragraph*{Attribution example}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}\[
+\begin{aligned}R&=(20\%)(6\%)+(80\%)(-10\%)=-6.8\%\\
+B&=(50\%)(4\%)+(50\%)(2\%)=3\%\\
+\text{Excess return}&=-6.8\%-3\%=-9.8\%\end{aligned}\]
+\paragraph*{Allocation effect preview}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}Only the portfolio and benchmark weights and benchmark returns are used for this calculation.\[
+R_{\mathrm{alloc}}=(20\%)(4\%)+(80\%)(2\%)=2.4\%,\qquad
+R_{\mathrm{alloc}}-B=2.4\%-3\%=-0.6\%.\]
+\clearpage
+\subsection*{Source page 4}
+\begingroup\small
+\noindent \hspace*{2.21em}：\par
+\noindent Interaction effect The effect resulting from the interaction of the allocation and\par
+\noindent selection decisions combined  交互效应，两个都变\par
+\medskip
+\noindent 除了看整体的收益归因，还可以看板块的收益归因\par
+\endgroup
+\medskip
+\paragraph*{Security selection effect preview}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}Only the benchmark weights and portfolio and benchmark returns are used for this calculation.\[
+R_{\mathrm{select}}=(50\%)(6\%)+(50\%)(-10\%)=-2\%,\qquad
+R_{\mathrm{select}}-B=-2\%-3\%=-5\%.\]
+\paragraph*{Interaction effect preview}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}The three components sum to the excess return: \(-9.8\%\). Therefore\[
+\text{interaction effect}=-9.8\%-(-0.6\%)-(-5\%)=-4.2\%.\]
+\paragraph*{Allocation effect (BHB model)}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}\[
+\begin{aligned}A_i&=(w_i-W_i)B_i\\
+A_{\mathrm{Energy}}&=(20\%-50\%)(4\%)=-1.2\%\\
+A_{\mathrm{Technology}}&=(80\%-50\%)(2\%)=0.6\%\\
+A&=-1.2\%+0.6\%=-0.6\%.\end{aligned}\]
+The energy sector was underweighted relative to the benchmark; technology was overweighted.
+\clearpage
+\subsection*{Source page 5}
+\begingroup\small
+\noindent Allocation effect  在主观题中，注意两组关键词；描述权重(wi-Wi)，\par
+\noindent overweight/underweight  ；描述收益相对于整体收益(Bi-B)，\par
+\noindent outperforming/underperforming  ；结果是leading to a negative/positive\par
+\noindent allocation effect \# 主观题背诵\par
+\noindent Security selection effect在主观题中，the manager has a superior/inferior\par
+\noindent selection skill in XXX sector \#主观题背诵\par
+\noindent Interaction effect在主观题中，综合以上两点进行解读\par
+\endgroup
+\medskip
+\paragraph*{Allocation effect (BF model)}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}\[
+\begin{aligned}A_i&=(w_i-W_i)(B_i-B)\\
+A_{\mathrm{Energy}}&=(20\%-50\%)(4\%-3\%)=-0.3\%\\
+A_{\mathrm{Technology}}&=(80\%-50\%)(2\%-3\%)=-0.3\%\\
+A&=-0.3\%-0.3\%=-0.6\%.\end{aligned}\]
+\paragraph*{Security selection effect}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}\[
+\begin{aligned}S_i&=(R_i-B_i)W_i\\
+S_{\mathrm{Energy}}&=(6\%-4\%)(50\%)=1\%\\
+S_{\mathrm{Technology}}&=(-10\%-2\%)(50\%)=-6\%\\
+S&=1\%-6\%=-5\%.\end{aligned}\]
+\paragraph*{Interaction effect}\begin{center}\small
+\begin{tabular}{lcccc}
+Sector & Portfolio weight \(w_i\) & Benchmark weight \(W_i\) & Portfolio return \(R_i\) & Benchmark return \(B_i\)\\\hline
+Energy & 20\% & 50\% & 6\% & 4\%\\
+Technology & 80\% & 50\% & -10\% & 2\%\\
+Total & 100\% & 100\% & -6.8\% & 3\%\\
+\end{tabular}\end{center}\[
+\begin{aligned}I_i&=(w_i-W_i)(R_i-B_i)\\
+I_{\mathrm{Energy}}&=(20\%-50\%)(6\%-4\%)=-0.6\%\\
+I_{\mathrm{Technology}}&=(80\%-50\%)(-10\%-2\%)=-3.6\%\\
+I&=-0.6\%-3.6\%=-4.2\%.\end{aligned}\]
+\clearpage
+\subsection*{Source page 6}
+\begingroup\small
+\noindent \hspace*{0.39em}小结\par
+\medskip
+\noindent Carhart model \#  课后题\par
+\noindent \hspace*{0.39em}Factor-Based Attribution  是基于因子的归因\par
+\noindent \hspace*{0.39em}Another type of return attribution uses fundamental factor models to\par
+\noindent \hspace*{3.12em}使用基本面因子模型\par
+\noindent \hspace*{0.39em}decompose the contributions to excess return from factors\par
+\noindent \hspace*{0.39em}来分解对超额收益的贡献，即将超额收益归因到每个因子当中\par
+\noindent \hspace*{0.39em}Quantify the impact of specific active investment decisions within the portfolio,\par
+\noindent \hspace*{0.39em}showing how they add value relative to the benchmark  研究的是相对于\par
+\noindent \hspace*{0.39em}benchmark  的因子敞口\par
+\noindent \hspace*{0.39em}One of the factor models commonly used in equity attribution analyses is the\par
+\noindent \hspace*{0.39em}Carhart four-factor model, or simply the Carhart model\par
+\noindent \hspace*{0.39em}公式及解读\par
+\medskip
+\noindent \hspace*{0.91em}市场因子RMRF=Rm-Rf，即市场风险溢价\par
+\noindent \hspace*{1.17em}大于0，市场表现好；小于0，市场表现差\par
+\noindent \hspace*{1.17em}$\beta$=1，就是市场组合；$\beta$>1，对市场敏感度高，偏周期股；$\beta$<1，对市\par
+\noindent \hspace*{1.17em}场敏感度低，偏防守股\par
+\noindent \hspace*{0.91em}规模因子SMB=Rs-Rb，即小公司收益率-大公司收益率\par
+\noindent \hspace*{1.17em}大于0，小盘股表现好；小于0，大盘股表现好\par
+\noindent \hspace*{1.17em}$\beta$=0，无偏的；$\beta$>0，希望小盘股表现好，偏小盘股；$\beta$<0，希望大盘\par
+\noindent \hspace*{1.17em}股表现好，偏大盘股\par
+\noindent \hspace*{0.91em}风格因子HML=High B/P-Low B/P，即价值股收益减去成长股收益\par
+\endgroup
+\medskip
+\paragraph*{Visual from source page 6}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{pictures/core3-page006-image009.png}
+\end{center}
+\paragraph*{Equation from source page 6}
+\[
+R_p-R_f=\alpha_p+\beta_{p1}\mathrm{RMRF}+\beta_{p2}\mathrm{SMB}+\beta_{p3}\mathrm{HML}+\beta_{p4}\mathrm{WML}+\epsilon_p
+\]
+\clearpage
+\subsection*{Source page 7}
+\begingroup\small
+\noindent \hspace*{0.65em}大于0，价值股表现好；小于0，成长股表现好\par
+\noindent \hspace*{0.65em}$\beta$=0，无偏的；$\beta$>0，希望价值股表现好，偏价值股；$\beta$<0，希望成长\par
+\noindent \hspace*{0.65em}股表现好，偏成长股\par
+\noindent \hspace*{0.26em}动量因子WML=winner equity-loser equity，即过去一年表现好的股票-过去\par
+\noindent \hspace*{0.26em}一年表现差的股票\par
+\noindent \hspace*{0.65em}大于0，是个趋势市场；小于0，是个反转市场或均值复归的市场\par
+\noindent \hspace*{0.65em}$\beta$=0，无偏的；$\beta$>0，偏追涨杀跌策略；$\beta$<0，偏追跌杀涨策略\par
+\noindent \hspace*{0.26em}$\alpha$ 截距，4个系统性风险因子无法解释的非系统性风险，但是可持续，代\par
+\noindent \hspace*{0.26em}表skill\par
+\noindent \hspace*{0.26em}$\epsilon$ 残差项，代表不可持续的非系统性风险，对应luck\par
+\noindent 案例演示 \#主观题背诵\par
+\medskip
+\noindent \hspace*{0.26em}The sensitivity to RMRF of 1 indicates that the assigned benchmark has\par
+\noindent \hspace*{3.12em}基准组合\par
+\noindent \hspace*{0.26em}average market risk, consistent with it being a broad-based index\par
+\noindent \hspace*{0.26em}对 RMRF  的敏感度为 ，表明基准具有平均市场风险，类宽基指数\par
+\noindent \hspace*{2.86em}1\par
+\noindent \hspace*{0.26em}The benchmark's negative sensitivity to SMB indicates a large-cap\par
+\noindent \hspace*{1.82em}对 的负敏感度代表大盘股取向（掌握主观题写法）\par
+\noindent \hspace*{0.26em}orientation SMB\par
+\noindent \hspace*{0.26em}The benchmark can be described as large cap without a value/ growth bias\par
+\noindent \hspace*{3.12em}没有价值 增长偏差\par
+\noindent \hspace*{0.26em}(HML is zero) or a momentum bias (WML is close to zero)  /\par
+\noindent \hspace*{0.26em}（HML为零）或动量偏差（WML接近零）的大盘股（掌握主观题写法）\par
+\noindent \hspace*{0.26em}Based on the factor sensitivities shown in column 1 (positive sensitivity to\par
+\noindent \hspace*{0.26em}HML of 0.40), we would expect the portfolio to hold more value-oriented\par
+\noindent \hspace*{2.08em}基于因子敏感性（对HML的正敏感度为\par
+\noindent \hspace*{0.26em}stocks than the benchmark\par
+\noindent \hspace*{0.26em}0.40），该组合持有的价值导向型股票多于基准组合（掌握主观题写法）\par
+\noindent \hspace*{0.26em}Positive active exposure to the HML factor, the bet on value stocks,\par
+\noindent \hspace*{3.12em}对 因子正向的主动敞\par
+\noindent \hspace*{0.26em}contributed 204 bps to the realized active return HML\par
+\noindent \hspace*{0.26em}口，即对价值股押注，为实现主动收益贡献204个基点（掌握主观题写\par
+\noindent \hspace*{0.26em}法）\par
+\noindent \hspace*{0.26em}The active exposure to RMRF was a drag on performance 对RMRF的主动敞\par
+\noindent \hspace*{0.26em}口拖累了业绩（掌握主观题写法）\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 12 (page 7)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Factor sensitivity and active-return attribution}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.100\linewidth}|>{\raggedright\arraybackslash}p{0.120\linewidth}|>{\raggedright\arraybackslash}p{0.130\linewidth}|>{\raggedright\arraybackslash}p{0.130\linewidth}|}
+\hline
+\textbf{Factor} & \textbf{Portfolio sensitivity} & \textbf{Benchmark sensitivity} & \textbf{Difference} & \textbf{Factor return} & \textbf{Contribution} & \textbf{Share of total}\tabularnewline\hline
+RMRF & 0.95 & 1.00 & -0.05 & 5.52\% & -0.28\% & -13.30\%\tabularnewline\hline
+SMB & -1.05 & -1.00 & -0.05 & -3.35\% & 0.17\% & 8.10\%\tabularnewline\hline
+HML & 0.40 & 0.00 & 0.40 & 5.10\% & 2.04\% & 98.40\%\tabularnewline\hline
+WML & 0.05 & 0.03 & 0.02 & 9.63\% & 0.19\% & 9.30\%\tabularnewline\hline
+Factor tilts return &  &  &  &  & 2.12\% & 102.40\%\tabularnewline\hline
+Security selection &  &  &  &  & -0.05\% & -2.40\%\tabularnewline\hline
+Active return &  &  &  &  & 2.07\% & 100.00\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 8}
+\begingroup\small
+\noindent \hspace*{1.17em}Active return from security selection is the portion of return not explained by\par
+\noindent \hspace*{3.12em}证券选择的主动收益是指未被因子敏感性解释\par
+\noindent \hspace*{1.17em}factor sensitivities (- 0.05\%)\par
+\noindent \hspace*{1.17em}的收益部分（-0.05\%）\par
+\noindent \hspace*{1.17em}In the aggregate, the manager's positive active return was largely the result\par
+\noindent \hspace*{1.17em}of the large active bet on HML (+0.40) and a high return to that factor during\par
+\noindent \hspace*{1.17em}the period (+ 5.10\%) 总的来说，经理的正向主动回报主要是对  HML\par
+\noindent \hspace*{1.43em}（+0.40）的大量积极押注以及在此期间对该因素的高回报（+5.10\%）的\par
+\noindent \hspace*{1.43em}结果 （掌握主观题写法）\par
+\noindent Fixed income（三种方法对数据的要求越来越高、计算越来越复杂，也越来越精确）\par
+\noindent \hspace*{0.52em}Exposure decomposition-duration based 敞口分解-基于久期（重点掌握）\par
+\noindent \hspace*{0.65em}A top-down attribution approach that seeks to explain the active management of\par
+\noindent \hspace*{2.60em}自上而下的归因方法（关注宏观因素，如\par
+\noindent \hspace*{0.65em}a portfolio relative to its benchmark\par
+\noindent \hspace*{0.65em}利率变动、央行加息降息等对收益的影响）旨在解释投资组合相对于基准组\par
+\noindent \hspace*{0.65em}合的主动管理\par
+\noindent \hspace*{0.65em}Grouping the portfolio by its market value weights in different economic sectors\par
+\noindent \hspace*{0.65em}$\rightarrow$ similar to Brionson model 按不同经济部门的市值权重对投资组合进行分组\par
+\noindent \hspace*{0.65em}（如长期/短期国债、长期/短期公司债等，看投资的比例）\par
+\noindent \hspace*{0.65em}This approach simplifies the data requirements and allows straightforward\par
+\noindent \hspace*{0.65em}presentation of results relative to other fixed- income approaches 这种方法简化\par
+\noindent \hspace*{0.65em}了数据要求，直接呈现结果\par
+\noindent \hspace*{0.65em}It is used primarily for marketing and client reports  它主要用于营销和客户报告\par
+\noindent \hspace*{0.65em}等对数据精确度要求不高的场合\par
+\noindent \hspace*{0.65em}案例分析\par
+\endgroup
+\medskip
+\paragraph*{Bond attribution example}
+The portfolio overweighted long maturity bonds and underweighted short and intermediate maturities, expecting interest rates to fall. It also overweighted corporate bonds and underweighted government bonds, expecting credit spreads to narrow. Bond prices fell as market interest rates rose; corporate bonds lost more than government bonds as credit spreads widened. Both expectations were wrong.
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\multicolumn{6}{c}{Portfolio weights (\%)}\\
+& & Short & Mid & Long & Total\\\hline
+& Government & 10 & 10 & 20 & 40\\
+& Corporate & 10 & 20 & 30 & 60\\
+& Total & 20 & 30 & 50 & 100\\\hline
+\multicolumn{6}{c}{Benchmark weights (\%)}\\
+& Government & 20 & 20 & 15 & 55\\
+& Corporate & 15 & 15 & 15 & 45\\
+& Total & 35 & 35 & 30 & 100
+\end{tabular}\end{center}
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\multicolumn{6}{c}{Duration: portfolio / benchmark}\\
+& & Short & Mid & Long & Total\\\hline
+Portfolio & Government & 4.42 & 7.47 & 10.21 & 8.08\\
+Portfolio & Corporate & 4.40 & 7.40 & 10.06 & 8.23\\
+Portfolio & Total & 4.41 & 7.43 & 10.12 & 8.17\\
+Benchmark & Government & 4.42 & 7.47 & 10.21 & 7.11\\
+Benchmark & Corporate & 4.40 & 7.40 & 10.06 & 7.29\\
+Benchmark & Total & 4.41 & 7.43 & 10.12 & 7.22
+\end{tabular}\end{center}
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\multicolumn{6}{c}{Contribution to duration: portfolio / benchmark}\\
+& & Short & Mid & Long & Total\\\hline
+Portfolio & Government & 0.44 & 0.75 & 2.04 & 3.23\\
+Portfolio & Corporate & 0.44 & 1.48 & 3.02 & 4.94\\
+Portfolio & Total & 0.88 & 2.23 & 5.06 & 8.17\\
+Benchmark & Government & 0.88 & 1.49 & 1.53 & 3.91\\
+Benchmark & Corporate & 0.66 & 1.11 & 1.51 & 3.28\\
+Benchmark & Total & 1.54 & 2.60 & 3.04 & 7.19
+\end{tabular}\end{center}
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\multicolumn{6}{c}{Return: portfolio / benchmark (\%)}\\
+& & Short & Mid & Long & Total\\\hline
+Portfolio & Government & -3.48 & -5.16 & -4.38 & -4.35\\
+Portfolio & Corporate & -4.33 & -6.14 & -5.42 & -5.48\\
+Portfolio & Total & -3.91 & -5.81 & -5.00 & -5.03\\
+Benchmark & Government & -3.48 & -5.16 & -4.38 & -4.34\\
+Benchmark & Corporate & -4.33 & -6.14 & -5.86 & -5.44\\
+Benchmark & Total & -3.84 & -5.58 & -5.12 & -4.83
+\end{tabular}\end{center}
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\multicolumn{6}{c}{Contribution to return: portfolio / benchmark (\%)}\\
+& & Short & Mid & Long & Total\\\hline
+Portfolio & Government & -0.35 & -0.52 & -0.88 & -1.74\\
+Portfolio & Corporate & -0.43 & -1.23 & -1.63 & -3.29\\
+Portfolio & Total & -0.78 & -1.74 & -2.50 & -5.03\\
+Benchmark & Government & -0.70 & -1.03 & -0.66 & -2.39\\
+Benchmark & Corporate & -0.65 & -0.92 & -0.88 & -2.45\\
+Benchmark & Total & -1.35 & -1.95 & -1.54 & -4.83
+\end{tabular}\end{center}
+The active return was \(-5.03\%-(-4.83\%)=-0.20\%\).
+\clearpage
+\subsection*{Source page 9}
+\begingroup\small
+\noindent \hspace*{0.91em}拆解超额收益 (-0.2\%) 的来源\par
+\noindent \hspace*{0.91em}Duration Effect：收益率平移带来的影响；本案例中，收益率上升，债券\par
+\noindent \hspace*{0.91em}价格下降；低配中短期债券，带来收益 (0.4\%+0.23\%)；超配长期债券，\par
+\noindent \hspace*{0.91em}带来亏损 (-1.25\%)；整体 (-0.62\%) 带来负的contribution\par
+\noindent \hspace*{1.43em}62 bps were lost by taking a long-duration position during a period when\par
+\noindent \hspace*{1.43em}yields increased\par
+\noindent \hspace*{1.69em}：收益率曲线非平行移动带来的影响；本案例中，低配中短\par
+\noindent \hspace*{0.91em}Curve Effect\par
+\noindent \hspace*{0.91em}期债券，带来收益，说明债券价格下降，中短期利率上升；超配长期债\par
+\noindent \hspace*{0.91em}券，带来收益，说明债券价格上升，长期利率下降；因此，收益率曲线\par
+\noindent \hspace*{0.91em}整体变平坦\par
+\noindent \hspace*{1.43em}52 bps were gained as a result of changes in the shape of the yield curve\par
+\noindent \hspace*{1.43em}(yield curve flattened and the manager's overweighting in the long-\par
+\noindent \hspace*{1.43em}duration bucket)\par
+\noindent \hspace*{1.82em}：本案例中，信用利差扩大，超配公司债、低配国债，\par
+\noindent \hspace*{0.91em}Sector Allocation\par
+\noindent \hspace*{0.91em}是错误决策，带来负收益\par
+\noindent \hspace*{1.43em}23 bps were lost because the manager over-weighted corporate sector\par
+\noindent \hspace*{1.43em}when credit spreads widened\par
+\noindent \hspace*{1.69em}：本案例中，在中短期未进行债券选择，在长期公司债上\par
+\noindent \hspace*{0.91em}Bond Selection\par
+\noindent \hspace*{0.91em}的进行了债券选择 (-5.42\%>-5.86\%)，是正确决策，带来了正收益\par
+\noindent \hspace*{1.43em}13 bps were added through bond selection\par
+\noindent Yield curve decomposition-duration based  收益率曲线分解-基于久期\par
+\noindent \hspace*{0.39em}This approach (either top-down or bottom-up) estimates the return of securities,\par
+\noindent \hspace*{0.39em}sector buckets, or years-to- maturity buckets using the known relationship\par
+\noindent \hspace*{3.12em}这种方法\par
+\noindent \hspace*{0.39em}between duration and changes in yield to maturity (YTM), as follows:\par
+\noindent \hspace*{0.39em}（既可以自上而下，也可以自下而上）使用久期与到期收益率（YTM）变化\par
+\noindent \hspace*{0.39em}之间的已知关系来估计收益率\par
+\noindent \hspace*{0.91em}\% Total return = \% Income return + \% Price return\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 14 (page 9)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Fixed-income attribution; portfolio underperformed benchmark by 20 bps}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.130\linewidth}|>{\raggedright\arraybackslash}p{0.110\linewidth}|>{\raggedright\arraybackslash}p{0.130\linewidth}|>{\raggedright\arraybackslash}p{0.120\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|}
+\hline
+\textbf{Duration bucket} & \textbf{Sector} & \textbf{Duration effect} & \textbf{Curve effect} & \textbf{Sector allocation} & \textbf{Bond selection} & \textbf{Total}\tabularnewline\hline
+Short & Government &  &  &  &  & \tabularnewline\hline
+Short & Corporate &  &  &  &  & \tabularnewline\hline
+Short & Total & 0.40\% & 0.12\% & 0.04\% & 0.00\% & 0.56\%\tabularnewline\hline
+Mid & Government &  &  &  &  & \tabularnewline\hline
+Mid & Corporate &  &  &  &  & \tabularnewline\hline
+Mid & Total & 0.23\% & 0.03\% & -0.05\% & 0.00\% & 0.21\%\tabularnewline\hline
+Long & Government &  &  &  &  & \tabularnewline\hline
+Long & Corporate &  &  &  &  & \tabularnewline\hline
+Long & Total & -1.25\% & 0.37\% & -0.22\% & 0.13\% & -0.97\%\tabularnewline\hline
+Total &  & -0.62\% & 0.52\% & -0.23\% & 0.13\% & -0.20\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 10}
+\begingroup\small
+\noindent \hspace*{0.91em}\% Price return $\approx$ -ModDuration x Change in YTM\par
+\noindent \hspace*{0.91em}\% Income return  还可以拆解为yield income (coupon income) 和rolldown\par
+\noindent \hspace*{0.91em}return\par
+\noindent \hspace*{0.39em}This approach is applied to both the portfolio and the benchmark, we require\par
+\noindent \hspace*{0.39em}more data points to calculate the separate absolute attribution analyses for the\par
+\noindent \hspace*{0.39em}portfolio and the benchmark  这种方法同时适用于组合和基准，我们需要更多\par
+\noindent \hspace*{0.39em}的数据点来计算组合和基准分别的绝对归因分析\par
+\noindent \hspace*{0.39em}It is typically used when preparing reports for analysts and portfolio managers 它\par
+\noindent \hspace*{0.39em}通常用于为分析师和投资组合经理准备报告\par
+\noindent \hspace*{0.39em}案例分析\par
+\medskip
+\noindent \hspace*{0.52em}该案例同之前超配长期债，低配中短期债，超配公司债，低配国债的例子；\par
+\noindent \hspace*{0.52em}该组合中含有7只债券，表格中展示的是归因结果\par
+\noindent \hspace*{0.52em}Yield指的是yield income (coupon income)；0.11\%指组合yield income与\par
+\noindent \hspace*{0.52em}benchmark的yield income之差；组合coupon income高的原因在于超配长期债\par
+\noindent \hspace*{0.52em}Roll指rolldown return；-0.04\%的原因在于，中短期债券收益率曲线相对更\par
+\noindent \hspace*{0.52em}陡，rolldown return更大，长期债券的收益率曲线更平坦，rolldown return更\par
+\noindent \hspace*{0.52em}小，本案例中超配长期债，低配中短期债，导致整体收益更低\par
+\noindent \hspace*{0.52em}Shift指收益率曲线的平行移动；收益率上升使组合收益降低\par
+\noindent \hspace*{0.52em}Slope指收益率曲线斜率的变化；斜率降低，收益率曲线更加平缓\par
+\noindent \hspace*{0.52em}Curvature指曲度；\par
+\noindent \hspace*{0.52em}Spread指信用利差；信用利差扩大\par
+\noindent \hspace*{0.52em}Specific指选股；\par
+\noindent \hspace*{0.52em}Residual指不能被久期解释的部分；\par
+\noindent Yield curve decomposition-full repricing based 收益率曲线分解-完全重定价\par
+\noindent \hspace*{0.39em}Instead of estimating price changes from changes in duration and yields to\par
+\noindent \hspace*{3.12em}债券可以\par
+\noindent \hspace*{0.39em}maturity, bonds can be repriced from zero-coupon curves (spot rates)\par
+\noindent \hspace*{0.39em}从零息债券曲线（即期利率）重新定价，而不是从久期和收益率的变化对价\par
+\noindent \hspace*{0.39em}格变化进行估计\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 15 (page 10)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Bond-level attribution example}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.080\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.110\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.100\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.070\linewidth}|}
+\hline
+\textbf{Bond} & \textbf{Yield} & \textbf{Roll} & \textbf{Shift} & \textbf{Slope} & \textbf{Curvature} & \textbf{Spread} & \textbf{Specific} & \textbf{Residual} & \textbf{Total}\tabularnewline\hline
+1 & -0.19\% & -0.04\% & 0.43\% & 0.01\% & 0.15\% & 0.00\% & 0.00\% & -0.01\% & 0.35\%\tabularnewline\hline
+2 & -0.22\% & -0.03\% & 0.71\% & 0.04\% & 0.04\% & 0.00\% & 0.00\% & -0.03\% & 0.52\%\tabularnewline\hline
+3 & 0.12\% & 0.01\% & -0.48\% & 0.05\% & 0.09\% & 0.00\% & 0.00\% & -0.01\% & -0.22\%\tabularnewline\hline
+4 & -0.11\% & -0.02\% & 0.21\% & 0.05\% & 0.05\% & 0.04\% & 0.02\% & -0.02\% & 0.22\%\tabularnewline\hline
+5 & 0.12\% & 0.01\% & -0.35\% & -0.02\% & -0.02\% & -0.07\% & 0.00\% & 0.02\% & -0.31\%\tabularnewline\hline
+6 & -0.39\% & -0.03\% & 1.41\% & -0.26\% & -0.11\% & 0.30\% & 0.00\% & -0.04\% & 0.88\%\tabularnewline\hline
+7 & 0.78\% & 0.06\% & -2.82\% & 0.52\% & 0.33\% & -0.60\% & 0.15\% & -0.05\% & -1.63\%\tabularnewline\hline
+Total & 0.11\% & -0.04\% & -0.89\% & 0.39\% & 0.53\% & -0.33\% & 0.17\% & -0.14\% & -0.20\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 11}
+\begingroup\small
+\noindent \hspace*{1.43em}This bottom-up security- level repricing can then be translated into a\par
+\noindent \hspace*{1.43em}contribution to a security's return and aggregated for portfolios, benchmarks,\par
+\noindent \hspace*{1.43em}and active management  自下而上的证券级重新定价\par
+\noindent \hspace*{1.43em}Provides more precise pricing 提供更精确的定价\par
+\noindent \hspace*{1.43em}Its complex nature can make it more difficult and costly to administer\par
+\noindent \hspace*{1.43em}operationally and can make the results more difficult to understand  它的复杂性\par
+\noindent \hspace*{1.43em}会使操作管理变得更加困难和昂贵，并使结果更加难以理解\par
+\noindent Risk attribution  风险归因\par
+\noindent \hspace*{0.39em}Risk attribution identifies the sources of risk in the investment process  风险归因识别投\par
+\noindent \hspace*{0.39em}资过程中的风险来源\par
+\noindent \hspace*{0.39em}Risk attribution should reflect the investment decision- making process  风险归因应反映\par
+\noindent \hspace*{0.39em}投资决策过程\par
+\noindent \hspace*{0.39em}It needs to be combined with return attribution to understand the full impact of those\par
+\noindent \hspace*{0.39em}decisions 它需要与收益归因相结合才能理解这些决策的全部影响\par
+\noindent \hspace*{0.39em}两个维度：从风险类型看分为相对风险 (tracking risk)、绝对风险 (total risk)；从决策\par
+\noindent \hspace*{0.39em}流程看，分为自下而上 (position)、自上而下 (relative allocation and selection\par
+\noindent \hspace*{0.39em}decisions) 和基于因子 (factor) ；要区分这6种归因方法的的语句表达 \#课后题 \#主观题\par
+\noindent \hspace*{0.39em}背诵\par
+\medskip
+\noindent Macro attribution vs. micro attribution\par
+\noindent \hspace*{0.39em}Macro attribution  宏观归因\par
+\noindent \hspace*{0.91em}Can be conducted to evaluate the asset owner's tactical asset allocation and\par
+\noindent \hspace*{0.91em}manager selection decisions  可用于评估资产所有者的战术资产配置和经理选择决\par
+\noindent \hspace*{0.91em}策\par
+\noindent \hspace*{0.91em}At the top level (e.g. fund sponsor)\par
+\noindent \hspace*{0.39em}Micro attribution  微观归因\par
+\noindent \hspace*{0.91em}Evaluate the impact of the portfolio manager's decisions on the performance of the\par
+\noindent \hspace*{0.91em}asset owner's total fund 评估投资组合经理的决策对资产所有者总业绩的影响\par
+\noindent \hspace*{0.91em}At the next level (e.g. portfolio manager)\par
+\noindent \hspace*{0.39em}案例分析\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 16 (page 11)}
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3pt}
+\textbf{Attribution by investment-decision process}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.200\linewidth}|>{\raggedright\arraybackslash}p{0.350\linewidth}|>{\raggedright\arraybackslash}p{0.350\linewidth}|}
+\hline
+\textbf{Decision process} & \textbf{Relative to benchmark} & \textbf{Absolute}\tabularnewline\hline
+Bottom up & Position marginal contribution to tracking risk & Position marginal contribution to total risk\tabularnewline\hline
+Top down & Attribute tracking risk to relative allocation and selection decisions & Factor marginal contribution to total and specific risk\tabularnewline\hline
+Factor based & Factor marginal contribution to tracking risk and active specific risk & Factor marginal contribution to total and specific risk\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 12}
+\begingroup\small
+\endgroup
+\medskip
+\paragraph*{Text from source image 17 (page 12)}
+Benchmark: 50\% large-cap value, 25\% small-cap value, and 25\% large-cap growth equities. The fund sponsor hires value and growth portfolio managers.
+\begingroup\scriptsize
+\setlength{\tabcolsep}{3pt}
+\textbf{Value and growth manager attribution}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|}
+\hline
+\textbf{Portfolio component} & \textbf{Fund weight} & \textbf{Fund return} & \textbf{Benchmark weight} & \textbf{Benchmark return}\tabularnewline\hline
+Value portfolio manager & 78\% & 0.99 & 75\% & 0.32\tabularnewline\hline
+Small-cap value equities & 20\% & 2.39 & 25\% & 1.52\tabularnewline\hline
+Large-cap value equities & 58\% & 0.51 & 50\% & -0.28\tabularnewline\hline
+Growth portfolio manager & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Large-cap growth equities & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Total & 100\% & 0.95 & 100\% & -0.03\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Text from source image 18 (page 12)}
+For the value portfolio manager (macro decision):
+\[
+\begin{aligned}
+\text{Allocation effect} &=(78\%-75\%)(0.32-(-0.03))=0.01,\\
+\text{Selection effect} &=75\%(0.99-0.32)=0.50,\\
+\text{Interaction effect} &=(78\%-75\%)(0.99-0.32)=0.02.
+\end{aligned}
+\]
+\begingroup\scriptsize
+\setlength{\tabcolsep}{3pt}
+\textbf{Value and growth manager attribution}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|}
+\hline
+\textbf{Portfolio component} & \textbf{Fund weight} & \textbf{Fund return} & \textbf{Benchmark weight} & \textbf{Benchmark return}\tabularnewline\hline
+Value portfolio manager & 78\% & 0.99 & 75\% & 0.32\tabularnewline\hline
+Small-cap value equities & 20\% & 2.39 & 25\% & 1.52\tabularnewline\hline
+Large-cap value equities & 58\% & 0.51 & 50\% & -0.28\tabularnewline\hline
+Growth portfolio manager & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Large-cap growth equities & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Total & 100\% & 0.95 & 100\% & -0.03\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Text from source image 19 (page 12)}
+For the growth portfolio manager (macro decision):
+\[
+\begin{aligned}
+\text{Allocation effect} &=(22\%-25\%)(-1.08-(-0.03))=0.03,\\
+\text{Selection effect} &=25\%(0.82-(-1.08))=0.475,\\
+\text{Interaction effect} &=(22\%-25\%)(0.82-(-1.08))=-0.057.
+\end{aligned}
+\]
+\begingroup\scriptsize
+\setlength{\tabcolsep}{3pt}
+\textbf{Value and growth manager attribution}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|}
+\hline
+\textbf{Portfolio component} & \textbf{Fund weight} & \textbf{Fund return} & \textbf{Benchmark weight} & \textbf{Benchmark return}\tabularnewline\hline
+Value portfolio manager & 78\% & 0.99 & 75\% & 0.32\tabularnewline\hline
+Small-cap value equities & 20\% & 2.39 & 25\% & 1.52\tabularnewline\hline
+Large-cap value equities & 58\% & 0.51 & 50\% & -0.28\tabularnewline\hline
+Growth portfolio manager & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Large-cap growth equities & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Total & 100\% & 0.95 & 100\% & -0.03\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 13}
+\begingroup\small
+\noindent Return based vs. holding based vs. transaction based \#  课后题\par
+\noindent \hspace*{0.39em}Returns based attribution  基于收益数据的归因\par
+\noindent \hspace*{0.91em}Uses only the total portfolio returns over a period to identify the components of the\par
+\noindent \hspace*{0.91em}investment process that have generated the returns  仅使用一段时间内的总投资组\par
+\noindent \hspace*{0.91em}合收益数据\par
+\noindent \hspace*{0.91em}It is most appropriate when the underlying portfolio holding information is not\par
+\noindent \hspace*{0.91em}available with sufficient frequency at the required level of detail (e.g. hedge fund)  最\par
+\noindent \hspace*{0.91em}适用于组合持仓不可用的情况（如对冲基金）\par
+\noindent \hspace*{0.91em}It is the easiest method to implement 最容易实现的方法\par
+\noindent \hspace*{0.91em}It is the least accurate of the three approaches and the most vulnerable to data\par
+\noindent \hspace*{0.91em}manipulation 最不准确的，最容易受到数据操纵的影响\par
+\noindent \hspace*{0.39em}Holdings based attribution 基于持仓数据的归因\par
+\noindent \hspace*{0.91em}Holdings-based attribution references the beginning-of- period holdings of the\par
+\noindent \hspace*{0.91em}portfolio指投资组合的期初持仓\par
+\noindent \hspace*{0.91em}Calculated with monthly, weekly, or daily data, the accuracy of holdings- based\par
+\noindent \hspace*{3.12em}以月、周或日数据\par
+\noindent \hspace*{0.91em}attribution improves when using data with shorter time intervals\par
+\noindent \hspace*{0.91em}计算，当使用时间间隔较短的数据时，基于持仓数据的归因准确度会提高\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 20 (page 13)}
+For small-cap value equities (micro decision):
+\[
+\begin{aligned}
+\text{Allocation effect} &=(20\%-25\%)(1.52-(-0.03))=-0.08,\\
+\text{Selection effect} &=25\%(2.39-1.52)=0.21,\\
+\text{Interaction effect} &=(20\%-25\%)(2.39-1.52)=-0.04.
+\end{aligned}
+\]
+\begingroup\scriptsize
+\setlength{\tabcolsep}{3pt}
+\textbf{Value and growth manager attribution}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|}
+\hline
+\textbf{Portfolio component} & \textbf{Fund weight} & \textbf{Fund return} & \textbf{Benchmark weight} & \textbf{Benchmark return}\tabularnewline\hline
+Value portfolio manager & 78\% & 0.99 & 75\% & 0.32\tabularnewline\hline
+Small-cap value equities & 20\% & 2.39 & 25\% & 1.52\tabularnewline\hline
+Large-cap value equities & 58\% & 0.51 & 50\% & -0.28\tabularnewline\hline
+Growth portfolio manager & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Large-cap growth equities & 22\% & 0.82 & 25\% & -1.08\tabularnewline\hline
+Total & 100\% & 0.95 & 100\% & -0.03\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Text from source image 21 (page 13)}
+\begingroup\footnotesize\raggedright
+\noindent Extension\par
+\noindent * The manager may have an investment process that specifically targets\par
+\noindent country allocations. At this level of analysis, the same allocation\par
+\noindent formula will calculate the impact of country allocation decisions within\par
+\noindent the manager's portfolio and the selection formula will calculate the\par
+\noindent impact of selection decisions within each country.\par
+\endgroup
+\clearpage
+\subsection*{Source page 14}
+\begingroup\small
+\noindent \hspace*{1.04em}Timing or trading effect: it fails to capture the impact of any transactions made\par
+\noindent \hspace*{3.12em}时\par
+\noindent \hspace*{1.04em}during the measurement period, it may not reconcile to the actual portfolio return\par
+\noindent \hspace*{1.17em}机或交易效应：未能捕捉到计量期内任何交易的影响，可能与实际组合收益不符\par
+\noindent \hspace*{1.17em}Is most appropriate for passive strategies with little turnover 最适合于周转率很低的\par
+\noindent \hspace*{1.17em}被动策略\par
+\noindent \hspace*{0.65em}Transactions based attribution 基于交易数据的归因\par
+\noindent \hspace*{1.04em}This approach uses both the holdings of the portfolio and the transactions that\par
+\noindent \hspace*{1.04em}occurred during the evaluation period  这种方法既使用投资组合的持仓数据，也使\par
+\noindent \hspace*{1.04em}用交易数据\par
+\noindent \hspace*{1.04em}Both the weights and returns reflect all transactions during the period, including\par
+\noindent \hspace*{1.04em}transaction costs\par
+\noindent \hspace*{1.04em}It is the most accurate type of attribution analysis but also the most difficult and\par
+\noindent \hspace*{1.04em}time-consuming to implement  它是归因分析中最准确的类型，也是实施起来最困\par
+\noindent \hspace*{1.04em}难、最耗时的类型\par
+\noindent \hspace*{1.04em}The underlying data must be complete, accurate, and reconciled from period to\par
+\noindent \hspace*{1.04em}period 数据必须完整、准确，并在不同时期进行对账\par
+\noindent \hspace*{0.65em}总结\par
+\medskip
+\noindent Benchmarking Investments  基准投资\par
+\noindent \hspace*{0.26em}Types of benchmark  基准的类型\par
+\noindent \hspace*{0.65em}Use of Benchmarks\par
+\noindent \hspace*{1.04em}An investment benchmark is typically a collection of securities that represents the\par
+\noindent \hspace*{1.04em}pool of assets available to the portfolio manager  投资基准通常是能够代表投资经理\par
+\noindent \hspace*{1.04em}的可投资集合\par
+\noindent \hspace*{1.04em}Benchmarks help analysts measure the effectiveness of a manager's decisions to\par
+\noindent \hspace*{1.04em}depart from benchmark weights  基准可以帮助分析师衡量基金经理偏离基准权重\par
+\noindent \hspace*{1.04em}的决策的有效性\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 22 (page 14)}
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3pt}
+\textbf{Attribution-method comparison}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.240\linewidth}|>{\raggedright\arraybackslash}p{0.250\linewidth}|>{\raggedright\arraybackslash}p{0.250\linewidth}|}
+\hline
+\textbf{} & \textbf{Return based} & \textbf{Holding based} & \textbf{Transaction based}\tabularnewline\hline
+Advantage & Easiest &  & Most accurate\tabularnewline\hline
+Disadvantage & Least accurate & Ignores timing or trading effect & Time-consuming\tabularnewline\hline
+Suitable for & No holding data; marketing & Passive investment & Active investment\tabularnewline\hline
+\end{longtable}
+\endgroup\par The choice depends on data availability and quality, client reporting requirements, and investment-decision complexity.
+\clearpage
+\subsection*{Source page 15}
+\begingroup\small
+\noindent \hspace*{0.39em}A “market index” may be considered for use as a benchmark for passive managers.\par
+\noindent \hspace*{0.39em}However, for active managers, the most appropriate benchmark for an investment\par
+\noindent \hspace*{3.12em}市场指数 可能会被考虑用作被动管理\par
+\noindent \hspace*{0.39em}manager is not necessarily a market index “  ”\par
+\noindent \hspace*{0.52em}者的基准，但对于主动型经理来说最适合的基准不一定是市场指数\par
+\noindent Liability-based benchmarks \#课后题\par
+\noindent \hspace*{0.39em}A category of benchmarks is liability- based benchmarks, which focus on the cash\par
+\noindent \hspace*{0.39em}flows that the asset must generate  它关注资产必须产生的现金流以应对负债\par
+\noindent \hspace*{0.91em}E.g. liability-driven investment (LDI) indexes\par
+\noindent \hspace*{0.39em}Liability-based benchmarks are most often used when the assets are required to pay\par
+\noindent \hspace*{3.12em}当资产被要求支\par
+\noindent \hspace*{0.39em}a specific future liability (e.g., as in a defined benefit pension plan)\par
+\noindent \hspace*{0.39em}付特定的未来负债时，最常使用基于负债的基准（例如，在固定收益养老金计划\par
+\noindent \hspace*{0.39em}中）\par
+\noindent \hspace*{0.39em}It is important because it would be possible for the portfolio to outperform a market\par
+\noindent \hspace*{3.12em}基于负债的基准很重要，因为有可能出现投资\par
+\noindent \hspace*{0.39em}index but still not meet its liabilities\par
+\noindent \hspace*{0.39em}组合跑赢市场指数，但仍无法满足其负债要求的情况\par
+\noindent \hspace*{0.39em}Should be constructed based on the nature of the liabilities 应根据负债性质构建\par
+\noindent Asset-based benchmarks\par
+\noindent \hspace*{0.39em}Absolute return benchmarks  绝对收益基准\par
+\noindent \hspace*{0.91em}A minimum target return that the manager is expected to beat  以一个绝对的收\par
+\noindent \hspace*{0.91em}益率作为目标的基准，不满足合理基准的可投资性\par
+\noindent \hspace*{0.39em}Broad market indexes 广基市场指数基准\par
+\noindent \hspace*{3.12em}具有清晰性、可投资\par
+\noindent \hspace*{0.91em}Are well known, readily available, and easily understood\par
+\noindent \hspace*{0.91em}性、可计量性以及事先确定性，但这些基准有可能无法与投资经理的风格完\par
+\noindent \hspace*{0.91em}全契合\par
+\noindent \hspace*{0.39em}Style indexes benchmarks 风格指数基准\par
+\noindent \hspace*{0.91em}An investment style is a natural grouping of investment disciplines that has some\par
+\noindent \hspace*{0.91em}predictive power in explaining the future dispersion of returns across portfolios\par
+\noindent \hspace*{0.91em}最大的优点是可以和投资经理的风格相契合，但某些风格指数中对于某些证\par
+\noindent \hspace*{0.91em}券的权重过高\par
+\noindent \hspace*{0.39em}Factor- model- based benchmarks 基于因子模型的基准\par
+\noindent \hspace*{0.91em}More closely capture the investment decision- making process\par
+\noindent \hspace*{0.91em}将投资组合的收益与多个系统性风险因子的收益相关联，利于经理和投资人\par
+\noindent \hspace*{0.91em}理解投资风格，但缺点在于风险因素敞口不够直观，清晰性不足\par
+\noindent \hspace*{0.39em}Return-based benchmarks (Sharpe style analysis)\par
+\noindent \hspace*{0.91em}Are similar with factor-model -based benchmark, but the factors are the returns\par
+\noindent \hspace*{0.91em}for various style indexes  用因子模型和投资风格指数共同构建的基准\par
+\noindent \hspace*{0.91em}E.g., small-cap value, small-cap growth, large-cap value, and large- cap growth\par
+\noindent \hspace*{0.91em}将风格指数收益作为自变量，得到一个同时包含多种投资风格的基准组合\par
+\endgroup
+\clearpage
+\subsection*{Source page 16}
+\begingroup\small
+\noindent \hspace*{1.43em}Portfolio's sensitivities are forced to be non-negative and sum to 1\par
+\noindent \hspace*{0.91em}Manager universe (peer group)  管理人基准\par
+\noindent \hspace*{1.43em}A peer may not truly be substitutable\par
+\noindent \hspace*{1.43em}Ranking within the peer group might change considerably with very small\par
+\noindent \hspace*{1.43em}changes in performance, often in response to factors outside of the manager 's\par
+\noindent \hspace*{1.43em}control\par
+\noindent \hspace*{1.43em}仅满足合理基准的可计量性，不能满足其他特征，如清晰性、事先确定性、\par
+\noindent \hspace*{1.43em}恰当性；还会引发幸存者偏差\par
+\noindent \hspace*{0.91em}Custom security-based benchmarks (Strategy benchmarks) 定制基准\par
+\noindent \hspace*{1.43em}Constructed by selecting securities and weightings consistent with the\par
+\noindent \hspace*{1.43em}investment process and client restrictions\par
+\noindent \hspace*{1.43em}Are more precise but are costly to calculate and maintain\par
+\noindent \hspace*{1.43em}满足所有的合理基准特征，有助于投资经理和基金发起人有效监控及分配风\par
+\noindent \hspace*{1.43em}险，但是此基准构建和维护的费用较高，并且缺乏足够的透明度\par
+\noindent Evaluating benchmark quality  评估基准的好坏-SAMURAI\par
+\noindent \hspace*{0.39em}Properties of A Valid Benchmark \#  课后题\par
+\noindent \hspace*{0.91em}不模糊的Unambiguous: individual securities and their weights in a benchmark\par
+\noindent \hspace*{0.91em}should be clearly identifiable\par
+\noindent \hspace*{0.91em}可投资的Investable: must be possible to replicate\par
+\noindent \hspace*{0.91em}可测量的Measurable: return can be measured frequently and timely\par
+\noindent \hspace*{0.91em}匹配恰当Appropriate: consistent with the manager's investment style\par
+\noindent \hspace*{0.91em}反映当前的投资观点Reflective of current investment opinions: the manager should\par
+\noindent \hspace*{0.91em}be familiar with the securities that constitute the benchmark\par
+\noindent \hspace*{0.91em}事先确认Specified in advance: constructed prior to the evaluation period\par
+\noindent \hspace*{0.91em}负责任的Accountable: The manager becomes responsible for differences between\par
+\noindent \hspace*{0.91em}the benchmark and her performance.\par
+\noindent \hspace*{0.39em}P=M+S+A\par
+\noindent \hspace*{0.91em}将组合收益拆解为三个部分：A portfolio return(P) is a result of the market index\par
+\noindent \hspace*{0.91em}return(M), a style return(S), and active management return(A)\par
+\noindent \hspace*{0.91em}P=M+S+A\par
+\endgroup
+\clearpage
+\subsection*{Source page 17}
+\begingroup\small
+\noindent \hspace*{0.39em}M=M-0 ：即市场收益率\par
+\noindent \hspace*{0.39em}S=B-M：即风格收益，是benchmark return与market return之间的差异，是\par
+\noindent \hspace*{0.39em}sponsor的选择导致的\par
+\noindent \hspace*{0.39em}A=P-B：即主动收益，是portfolio return和benchmark return之间的差异，是基金\par
+\noindent \hspace*{0.39em}经理主动管理导致的\par
+\noindent \hspace*{0.39em}E=S+A=P-M，是portfolio return和market return之间的差异\par
+\noindent \hspace*{0.91em}E>0，即P>M，代表跑赢市场\par
+\noindent \hspace*{0.91em}E<0，即P<M，代表跑输市场\par
+\noindent \hspace*{0.39em}案例分析\par
+\medskip
+\noindent \hspace*{0.39em}For a good benchmark, the correlation between A and S should not be statistically\par
+\noindent \hspace*{0.39em}different from zero  对于一个好的基准，A 和 S 之间的相关性应为0，互相独立\par
+\noindent \hspace*{0.39em}A good benchmark will have a statistically significant positive correlation coefficient\par
+\noindent \hspace*{0.39em}between S and E  对于一个好的基准， 和 之间应显著正相关 S E\par
+\noindent Importance of choosing the correct benchmark\par
+\noindent \hspace*{0.39em}When benchmarks are misspecified, subsequent performance measurement will be\par
+\noindent \hspace*{0.39em}incorrect; both the attribution and the appraisal analyses will be useless  当基准设定\par
+\noindent \hspace*{0.39em}错误时，后续的业绩衡量将不正确；归因分析和评估分析都是无用的\par
+\endgroup
+\medskip
+\paragraph*{Visual from source page 17}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{pictures/core3-page017-image022.png}
+\end{center}
+\paragraph*{Text from source image 24 (page 17)}
+\begingroup\footnotesize\raggedright
+\noindent Example\par
+\medskip
+\noindent e — Assume that the Courtland account has a return of —5.3\% in a given\par
+\noindent month, during which the portfolio benchmark has a return of —5.5\%\par
+\noindent and the market index has a return of —2.8\%.\par
+\medskip
+\noindent e 1. Calculate the Courtland account’s return due to the manager’s style.\par
+\noindent ¥ S\$=B-M=-5.5\% — (-2.8\%) = -2.7\%.\par
+\medskip
+\noindent * — 2. Calculate the Courtland account’s return due to active management.\par
+\noindent ¥ A=P-B=-5.3\%- (-5.5\%) = 0.2\%.\par
+\endgroup
+\clearpage
+\subsection*{Source page 18}
+\begingroup\small
+\noindent \hspace*{0.91em}Underperforming managers have been known to change benchmarks to improve\par
+\noindent \hspace*{3.12em}表现不佳的\par
+\noindent \hspace*{0.91em}their measured excess return, which is both inappropriate and unethical\par
+\noindent \hspace*{0.91em}基金经理会改变基准，以提高他们的超额回报率，这既不恰当也不道德\par
+\noindent \hspace*{0.91em}Benchmark misspecification can lead to mismeasurement of the value added by the\par
+\noindent \hspace*{0.91em}portfolio managers  基准设定错误可能会导致投资组合经理对增加值的错误计量\par
+\noindent Benchmarking alternative investments  另类投资的基准\par
+\noindent \hspace*{0.39em}Performance evaluation for alternative asset classes presents many challenges  另类资产\par
+\noindent \hspace*{0.39em}的业绩评估面临诸多挑战 \#主观题背诵\par
+\noindent \hspace*{0.91em}Lack of high-quality, investible market indexes缺乏高质量、可投资的市场指数\par
+\noindent \hspace*{0.91em}The frequent use of leverage in many strategies 在很多策略中频繁使用杠杆\par
+\noindent \hspace*{0.91em}The limited liquidity and lack of readily available market values for many underlying\par
+\noindent \hspace*{0.91em}assets  流动性有限且许多标的资产缺乏现成的市场价值\par
+\noindent \hspace*{0.91em}The use of internal rates of return rather than time-weighted rates of return  使用内部\par
+\noindent \hspace*{0.91em}收益率而非时间加权收益率\par
+\noindent \hspace*{0.39em}Benchmarking Hedge Fund Investments  对冲基金投资基准\par
+\noindent \hspace*{0.91em}Various strategies, unlimited investment universe, use of leverage and lack of\par
+\noindent \hspace*{0.91em}transparency, these characteristics of hedge funds make it clear that broad market\par
+\noindent \hspace*{3.12em}对冲基金策略多样、投资对象没\par
+\noindent \hspace*{0.91em}indexes are unsuitable as hedge fund benchmarks\par
+\noindent \hspace*{0.91em}有限制、杠杆使用多和缺乏透明度等特点，使得宽基市场指数不宜作为对冲基金\par
+\noindent \hspace*{0.91em}的基准\par
+\noindent \hspace*{0.91em}The risk-free rate plus a spread is sometimes advocated as a hedge fund benchmark\par
+\noindent \hspace*{0.91em}for arbitrage-based hedge fund strategies. However, most funds are not completely\par
+\noindent \hspace*{2.08em}无风险利率加利差有时被提倡作为基于套利的对冲基金策略\par
+\noindent \hspace*{0.91em}free of systematic risk\par
+\noindent \hspace*{0.91em}的基准；但是，大多数对冲基金并非完全没有系统性风险\par
+\noindent \hspace*{0.91em}Because of the shortcomings of broad market indexes and the risk-free rate, hedge\par
+\noindent \hspace*{0.91em}fund manager universes are often used as hedge fund benchmarks  由于宽市场指数\par
+\noindent \hspace*{0.91em}和无风险利率的缺陷，对冲基金经理宇宙往往被用作对冲基金基准\par
+\noindent \hspace*{0.91em}Hedge fund peer universes are subject to a number of limitations 对冲基金同行宇宙\par
+\noindent \hspace*{0.91em}也同样存在很多问题：\par
+\noindent \hspace*{1.43em}The characteristics of a strategy peer group is unlikely to be representative of the\par
+\noindent \hspace*{1.43em}approach taken by a single fund\par
+\noindent \hspace*{1.43em}Hedge fund peer groups suffer from survivorship and backfill bias\par
+\noindent \hspace*{1.43em}Hedge fund performance data are often self-reported and typically not\par
+\noindent \hspace*{1.43em}confirmed by the index provider\par
+\noindent \hspace*{1.43em}Illiquid assets require some subjectivity in pricing\par
+\noindent \hspace*{1.43em}Appraisal price leads to smoothing effect, underestimating standard deviation\par
+\noindent \hspace*{1.43em}and correlation\par
+\noindent \hspace*{0.39em}Benchmarking Real Estate Investments  房地产投资基准\par
+\endgroup
+\clearpage
+\subsection*{Source page 19}
+\begingroup\small
+\noindent \hspace*{0.26em}The following are some limitations of the available real estate benchmarks:\par
+\noindent \hspace*{0.78em}The benchmarks are based on a subset of the real estate opportunity set and,\par
+\noindent \hspace*{3.12em}很多基准都基于房地产\par
+\noindent \hspace*{0.78em}therefore, are not fully representative of the asset class\par
+\noindent \hspace*{0.78em}投资机会集的一个子集，并不完全代表房地产资产类别\par
+\noindent \hspace*{0.78em}Index performance is likely to be highly correlated with the returns of the largest\par
+\noindent \hspace*{0.78em}fund data contributors  指数表现可能与最大基金数据贡献者的收益高度相关\par
+\noindent \hspace*{0.78em}Benchmark returns are based on manager-reported performance and may be\par
+\noindent \hspace*{0.78em}inherently biased  基准回报基于经理报告的业绩，可能存在内在偏差\par
+\noindent \hspace*{0.78em}Benchmarks weighted by fund or asset value may place a disproportionate\par
+\noindent \hspace*{0.78em}emphasis on the most expensive cities and asset types  按资产价值加权的基准\par
+\noindent \hspace*{0.78em}可能会过度强调最昂贵的城市和资产类型\par
+\noindent \hspace*{0.78em}Valuations of the underlying properties are typically based on appraisals, leading\par
+\noindent \hspace*{0.78em}to smoothing effect  基于估值，导致平滑效应\par
+\noindent \hspace*{1.30em}Transaction-based indexes are becoming more readily available  基于交易的\par
+\noindent \hspace*{1.30em}指数正在变得流行（而非评估）\par
+\noindent \hspace*{0.78em}Some benchmark returns are unlevered, whereas others contain varying degrees\par
+\noindent \hspace*{0.78em}of leverage 一些基准收益是无杠杆的，而另一些则包含不同程度的杠杆\par
+\noindent \hspace*{0.78em}Real estate indexes do not reflect the high transaction costs, limited\par
+\noindent \hspace*{0.78em}transparency, and lack of liquidity 房地产指数未反映交易成本高、透明度有\par
+\noindent \hspace*{0.78em}限、流动性不足等问题\par
+\noindent \hspace*{0.78em}Open-end funds generally use time-weighted rates of return while closed- end\par
+\noindent \hspace*{3.12em}开放式基金一般使用时间加\par
+\noindent \hspace*{0.78em}funds generally report using internal rates of return\par
+\noindent \hspace*{0.78em}权收益率，而封闭式基金一般使用内部收益率进行报告\par
+\noindent Benchmarking Private Equity 私募股权基准\par
+\noindent \hspace*{0.26em}When measuring the performance of a private equity investment, investors typically\par
+\noindent \hspace*{0.26em}calculate an internal rate of return(IRR)在衡量私募股权投资的业绩时，投资者通常\par
+\noindent \hspace*{0.26em}会计算内部收益率（ ）  IRR\par
+\noindent \hspace*{0.26em}There are several limitations to be aware of when comparing returns among\par
+\noindent \hspace*{0.26em}managers:\par
+\noindent \hspace*{0.78em}Valuation methodology used by the managers may differ  使用的估值方法有所\par
+\noindent \hspace*{0.78em}不同\par
+\noindent \hspace*{0.78em}A fund's IRR can be meaningfully influenced by an early loss or an early win in the\par
+\noindent \hspace*{0.78em}portfolio一只基金的内部收益率可能会受到投资组合中早亏或早盈的显著影\par
+\noindent \hspace*{0.78em}响\par
+\noindent \hspace*{0.78em}The data are from a specific point in time, and the companies in a fund can be at\par
+\noindent \hspace*{0.78em}different stages of development  一只基金中的公司可能处于不同的发展阶段\par
+\noindent \hspace*{0.26em}The public market equivalent(PME) methodology allows comparisons of private\par
+\noindent \hspace*{3.12em}公开市场等价（PME）方\par
+\noindent \hspace*{0.26em}equity IRRs with returns of publicly traded equity indexes\par
+\noindent \hspace*{0.26em}法允许将私募股权内部收益率与公开交易权益指数的收益进行比较\par
+\endgroup
+\clearpage
+\subsection*{Source page 20}
+\begingroup\small
+\noindent \hspace*{0.65em}Benchmarking Commodity Investments  大宗商品投资基准\par
+\noindent \hspace*{1.17em}Commodity benchmarks tend to use indexes based on the performance of futures-\par
+\noindent \hspace*{1.17em}based commodity investments  大宗商品基准往往使用基于期货的大宗商品投资表\par
+\noindent \hspace*{1.17em}现的指数\par
+\noindent \hspace*{1.69em}Passive long positions in listed futures contracts\par
+\noindent \hspace*{1.69em}E.g. RJ/CRB, GSCI, BCOM\par
+\noindent \hspace*{1.17em}Benchmarking of commodity investments presents similar challenges to other\par
+\noindent \hspace*{1.17em}alternatives\par
+\noindent \hspace*{1.69em}The use of derivatives to represent actual commodity assets  使用衍生品来代表\par
+\noindent \hspace*{1.69em}实际大宗商品\par
+\noindent \hspace*{1.69em}Varying degrees of leverage among funds  杠杆程度不一\par
+\noindent \hspace*{1.69em}The discretionary weighting of exposures within the index  指数内各种敞口的权\par
+\noindent \hspace*{1.69em}重是不同的\par
+\noindent \hspace*{0.65em}Benchmarking Managed Derivatives  管理期货基准\par
+\noindent \hspace*{1.17em}Because market indexes do not exist for managed derivatives, the benchmarks are\par
+\noindent \hspace*{1.17em}typically specific to a single investment strategy  由于管理期货不存在市场指数，基\par
+\noindent \hspace*{1.04em}准通常针对单一投资策略\par
+\noindent \hspace*{1.04em}其他缺点类对冲基金，不再赘述\par
+\noindent \hspace*{0.65em}Benchmarking Distressed Securities 危机证券基准\par
+\noindent \hspace*{1.17em}Distressed securities are illiquid and almost non-marketable at the time of purchase,\par
+\noindent \hspace*{1.17em}making it very difficult to find suitable benchmarks  危机证券缺乏流动性，几乎不可\par
+\noindent \hspace*{1.17em}流通，因此很难找到合适的基准\par
+\noindent \hspace*{1.69em}It is difficult to estimate the true market values of distressed securities  危机证券\par
+\noindent \hspace*{1.69em}的真实市值难以估计\par
+\noindent \hspace*{1.17em}One possible strategy is to use market indexes, such as the Barclay Distressed\par
+\noindent \hspace*{1.17em}Securities Index. This index is constructed from fund managers who invest in\par
+\noindent \hspace*{3.12em}一种可能的策略是使用市场指数，比如巴克莱危机证券指\par
+\noindent \hspace*{1.17em}distressed securities\par
+\noindent \hspace*{1.17em}数。该指数由投资危机证券的基金经理构建而成\par
+\noindent \hspace*{1.43em}However, the index is constructed from multiple strategies 但是这个指数也是从\par
+\noindent \hspace*{1.43em}多个策略构建的，难以互相对比\par
+\noindent Performance Appraisal  业绩评估\par
+\noindent \hspace*{0.26em}Risk-adjusted return  风险调整收益 (return/risk)\par
+\noindent \hspace*{0.65em}Sharpe ratio  夏普比率\par
+\noindent \hspace*{1.17em}The Sharpe ratio measures the additional return for bearing risk above the risk-free\par
+\noindent \hspace*{3.12em}夏普比率衡量的是在承担风险的情况下，相\par
+\noindent \hspace*{1.17em}rate, stated per unit of return volatility\par
+\noindent \hspace*{1.17em}对于无风险利率的额外回报，以每单位回报波动率表示\par
+\endgroup
+\clearpage
+\subsection*{Source page 21}
+\begingroup\small
+\noindent \hspace*{3.12em}夏普比率衡量总风险，既包\par
+\noindent \hspace*{0.39em}Sharpe ratio is most useful for a concentrated portfolio\par
+\noindent \hspace*{0.39em}括系统性风险，也包括非系统性风险；适用于集中投资组合\par
+\noindent \hspace*{0.39em}The weakness of the Sharpe ratio is that the use of standard deviation as a measure\par
+\noindent \hspace*{3.12em}夏\par
+\noindent \hspace*{0.39em}of risk assumes investors are indifferent between upside and downside volatility\par
+\noindent \hspace*{0.52em}普比率的缺点在于，使用标准差作为风险指标，是假设投资者对上涨和下跌的波\par
+\noindent \hspace*{0.52em}动性持中立态度\par
+\noindent \hspace*{0.52em}当收益不对称时，上行风险和下行风险不一致时，投资者特别关注下行风险，夏\par
+\noindent \hspace*{0.52em}普比率就不适合使用\par
+\noindent Treynor ratio 特雷诺比率\par
+\noindent \hspace*{0.52em}The Treynor ratio measures the excess return per unit of systematic risk 特雷诺比率\par
+\noindent \hspace*{0.52em}衡量的是每单位系统风险的超额收益\par
+\medskip
+\noindent \hspace*{0.39em}Treynor ratio is most useful if the portfolios whose performance is being evaluated\par
+\noindent \hspace*{0.39em}are being combined in a broader, fully diversified portfolio  特雷诺比率适用于完全分\par
+\noindent \hspace*{0.52em}散化的投资组合\par
+\noindent Information ratio 信息比率\par
+\noindent \hspace*{0.39em}The information ratio (IR) is calculated by dividing the portfolio's mean excess return\par
+\noindent \hspace*{0.39em}relative to its benchmark by the variability of that excess return  主动收益除以主动风\par
+\noindent \hspace*{0.39em}险 主动收益的标准差\par
+\noindent \hspace*{0.78em}(  )\par
+\medskip
+\noindent \hspace*{0.39em}Measures the reward of active management relative to the risk of active management\par
+\noindent \hspace*{0.39em}衡量基金经理主动管理的能力\par
+\noindent Appraisal ratio 评估比率\par
+\noindent \hspace*{0.39em}It is the annualized alpha divided by the annualized residual risk. Both the alpha and\par
+\noindent \hspace*{0.39em}the residual risk are computed from a factor regression  阿尔法值和剩余风险都是通\par
+\noindent \hspace*{0.39em}过因子回归计算得出的\par
+\medskip
+\noindent \hspace*{0.39em}分子Jensen's $\alpha$ = Rp - CAPM，是超额收益，abnormal return，不承担系统性风险\par
+\noindent \hspace*{0.39em}的收益\par
+\endgroup
+\medskip
+\paragraph*{Equation from source page 21}
+\[
+S_A=\frac{\overline{R_A}-\overline{R_f}}{\widehat\sigma_A}
+\]
+\paragraph*{Equation from source page 21}
+\[
+T_A=\frac{\overline{R_A}-\overline{R_f}}{\widehat\beta_A}
+\]
+\paragraph*{Equation from source page 21}
+\[
+IR=\frac{E(r_P)-E(r_B)}{\sigma(r_P-r_B)}
+\]
+\paragraph*{Equation from source page 21}
+\[
+\text{Appraisal ratio}=\frac{\alpha}{\sigma_\epsilon}
+\]
+\clearpage
+\subsection*{Source page 22}
+\begingroup\small
+\noindent \hspace*{0.91em}分母是残差项的标准差，代表非系统性风险的大小\par
+\noindent \hspace*{0.91em}代表每单位非系统性风险带来的超额收益\par
+\noindent \hspace*{0.91em}Measures the reward of active management relative to the risk of active management\par
+\noindent \hspace*{0.91em}衡量基金经理主动管理的能力\par
+\noindent \hspace*{0.39em}Sortino ratio 索提诺比率 \#课后题\par
+\noindent \hspace*{0.91em}The Sortino ratio is a modification of the Sharpe ratio that penalizes only those\par
+\noindent \hspace*{3.12em}索提诺比率是夏普比率的改进\par
+\noindent \hspace*{0.91em}returns that are lower than a user-specified return\par
+\noindent \hspace*{0.91em}版，它只对那些低于用户指定回报率的收益进行惩罚\par
+\medskip
+\noindent \hspace*{0.91em}分子是组合收益减去目标收益\par
+\noindent \hspace*{0.91em}分母是目标半标准差（只把收益率小于等于目标收益的数据纳入计算，不管有几\par
+\noindent \hspace*{0.91em}个纳入计算，N都是完整的sample size）\par
+\noindent \hspace*{0.91em}每单位下行风险所对应的收益水平，单独衡量下行风险\par
+\noindent \hspace*{0.91em}The Sortino ratio is arguably a better performance metric for such assets as hedge\par
+\noindent \hspace*{0.91em}funds or commodity trading funds, whose return distributions are purposefully\par
+\noindent \hspace*{2.60em}对于对冲基金或商品交易基金等资产而言，索提诺\par
+\noindent \hspace*{0.91em}skewed away from the normal\par
+\noindent \hspace*{0.91em}比率可以说是更好的绩效衡量指标，因为这些资产的收益分布故意偏离正态分布\par
+\noindent Capture ratio  捕获比率 \#课后题\par
+\noindent \hspace*{0.39em}Capture ratios measure the manager's participation in up and down markets-that is, the\par
+\noindent \hspace*{3.12em}捕获比率衡量的是基金\par
+\noindent \hspace*{0.39em}manager's percentage return relative to that of the benchmark\par
+\noindent \hspace*{0.39em}经理在市场上涨和下跌时的参与度（好的基金经理：市场涨的时候可以一起涨，市场\par
+\noindent \hspace*{0.39em}跌的时候不要一起跌），即基金经理的收益率相对于基准的百分比\par
+\noindent \hspace*{0.39em}The upside capture(UC) measures capture when the benchmark return is positive. The\par
+\noindent \hspace*{3.12em}上行捕\par
+\noindent \hspace*{0.39em}downside capture(DC) measures capture when the benchmark return is negative\par
+\noindent \hspace*{0.39em}获（ ）衡量的是基准回报为正时的捕获情况，下行捕获（ ）衡量的是基准回报\par
+\noindent \hspace*{0.78em}UC  DC\par
+\noindent \hspace*{0.39em}为负时的捕获情况\par
+\medskip
+\noindent \hspace*{0.39em}分子：投资组合在t时间内的收益水平；分母：比较基准在t时间内的收益水平\par
+\endgroup
+\medskip
+\paragraph*{Target semideviation and Sortino ratio}
+\[
+SR_D=\frac{E(r_p)-r_T}{\sigma_D}
+=\frac{\text{average portfolio return}-\mathrm{MAR}}{\text{target semideviation}}.
+\]
+Target semideviation is \(\sqrt{\sum(r_p-r_T)^2/N}\), using only observations where \(r_p\leq r_T\).
+\paragraph*{Equation from source page 22}
+\[
+\begin{aligned}UC(p,B,t)&=\frac{R(p,t)}{R(B,t)},\quad R(B,t)\geq0\\DC(p,B,t)&=\frac{R(p,t)}{R(B,t)},\quad R(B,t)<0\end{aligned}
+\]
+\clearpage
+\subsection*{Source page 23}
+\begingroup\small
+\noindent UC  和1进行对比，大于1则outperform；等于1则in line with the benchmark；小于1则\par
+\noindent underperform\par
+\noindent DC 1 和 进行对比，大于1则underperform；等于1则in line with the benchmark；小于1\par
+\noindent 则 outperform\par
+\noindent 案例：题目中给了很多期数据，要求计算UC或DC时\par
+\medskip
+\noindent \hspace*{0.65em}步骤一：先按照基准回报Rb的正负将多期数据分类U或D\par
+\noindent \hspace*{0.65em}步骤二：求出N期U或D的Rp和Rb的几何平均数\par
+\noindent \hspace*{0.65em}步骤三：根据平均的Rp和Rb计算UC或DC的值（不是每期数据求完UC或DC后求平\par
+\noindent \hspace*{0.65em}均）\par
+\noindent Capture ratio (CR), is the upside capture divided by the downside capture. It measures\par
+\noindent \hspace*{3.12em}捕获比\par
+\noindent the asymmetry of return and, as such, is like bond convexity and option gamma\par
+\noindent 率（ ）是指上行捕获除以下行捕获。它衡量的是收益的不对称性，因此类似于债\par
+\noindent \hspace*{0.65em}CR\par
+\noindent 券的凸性和期权的伽马值\par
+\medskip
+\noindent \hspace*{0.13em}和1进行对比，CR大于1则UC>DC，上涨时参与度更高，下跌参与度更低，涨快跌\par
+\noindent CR\par
+\noindent 慢；等于1则涨跌对称；小于1则上涨时参与度更低，下跌参与度更高，涨慢跌快\par
+\noindent 通过CR的值和1做比较，不能直接得出跑赢benchmark或跑输benchmark的结论，只\par
+\noindent 能得到不对称性如何；UC、DC的值才是跟benchmark做比较\par
+\noindent A capture ratio greater than 1 indicates positive asymmetry, or a convex return profile,\par
+\noindent whereas a capture ratio less than 1 indicates negative asymmetry, or a concave return\par
+\endgroup
+\medskip
+\paragraph*{Upside and downside capture example}
+Classify each month by the sign of benchmark return \(R(B)\); then compute geometric averages for upside and downside separately.
+\begin{center}\small
+\begin{tabular}{r r r l}
+Month & Manager return \(R(m)\) & Benchmark return \(R(B)\) & Classification\\\hline
+1 & 0.6\% & 1.0\% & Upside\\
+2 & -0.3\% & -0.5\% & Downside\\
+3 & 1.0\% & 1.5\% & Upside\\
+4 & 0.1\% & 0.2\% & Upside\\
+5 & -1.0\% & -2.0\% & Downside\\
+6 & 0.5\% & 0.6\% & Upside\\
+7 & 0.2\% & 0.1\% & Upside\\
+8 & -0.8\% & -1.0\% & Downside\\
+9 & 0.8\% & 1.0\% & Upside\\
+10 & 0.4\% & 0.5\% & Upside
+\end{tabular}\end{center}
+Geometric averages: upside manager 0.51\%, upside benchmark 0.70\%; downside manager -0.70\%, downside benchmark -1.17\%. Thus \(UC=72.8\%\) and \(DC=59.8\%\).
+\paragraph*{Equation from source page 23}
+\[
+\text{Capture ratio}=\frac{UC(m,B,t)}{DC(m,B,t)}
+\]
+\clearpage
+\subsection*{Source page 24}
+\begingroup\small
+\noindent \hspace*{1.30em}捕获比大于1表示正不对称性，即回报曲线呈凸形（笑脸）；而捕获比小于1则\par
+\noindent \hspace*{0.91em}profile\par
+\noindent \hspace*{0.91em}表示负不对称性，即回报曲线呈凹形（哭脸）\par
+\noindent \hspace*{0.52em}Drawdown  回撤 \#课后题\par
+\noindent \hspace*{0.91em}Drawdown is measured as the cumulative peak-to-trough loss during a continuous\par
+\noindent \hspace*{0.91em}period. Drawdown duration is the total time from the start of the drawdown until the\par
+\noindent \hspace*{2.99em}回撤是指在连续一段时间内从最高点到最低点\par
+\noindent \hspace*{0.91em}cumulative drawdown recovers to zero\par
+\noindent \hspace*{0.91em}的累计亏损。回撤持续时间是指从回撤开始到累计回撤恢复到零的总时间\par
+\noindent \hspace*{0.91em}Investors with shorter horizons, with lower risk capacity, or who are prone to overreact to\par
+\noindent \hspace*{0.91em}losses may bias selection toward managers with shallower and shorter expected\par
+\noindent \hspace*{1.56em}投资期限较短、风险承受能力较低或容易对亏损反应过度的投资者，可能\par
+\noindent \hspace*{0.91em}drawdowns\par
+\noindent \hspace*{0.91em}会偏向选择预期回撤幅度较小、时间较短的基金经理\par
+\medskip
+\noindent \hspace*{1.43em}累计回撤的计算方法是使用几何连乘，如June 2011是(1-1.13\%)(1-1.67\%)-1=2.78\%\par
+\noindent 第二章 Investment Manager Selection 投资经理选择\par
+\noindent \hspace*{0.26em}Framework for Manager Selection  投资经理选择框架\par
+\noindent \hspace*{0.52em}Defining the manager universe  界定投资经理范围\par
+\noindent \hspace*{0.91em}Suitability适合：是否符合IPS\par
+\noindent \hspace*{0.91em}Style风格：风格是否匹配\par
+\noindent \hspace*{0.91em}Active VS. passive：主动投资还是被动投资\par
+\noindent \hspace*{0.91em}做初步筛选，得到备选的投资经理范围；不要过多关注历史业绩，而是更关注是否和\par
+\noindent \hspace*{0.91em}自己匹配，风格是否适合自己\#课后题\par
+\noindent \hspace*{0.52em}Investment due diligence  投资尽职调查 \#课后题\par
+\noindent \hspace*{0.91em}Examines and evaluates the qualitative considerations that illustrate that the manager's\par
+\noindent \hspace*{0.91em}investment process is repeatable and consistently implemented  评估投资经理的的投资\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 33 (page 24)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Monthly returns and drawdown}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.170\linewidth}|>{\raggedright\arraybackslash}p{0.150\linewidth}|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.120\linewidth}|>{\raggedright\arraybackslash}p{0.170\linewidth}|>{\raggedright\arraybackslash}p{0.130\linewidth}|}
+\hline
+\textbf{Month} & \textbf{Monthly return} & \textbf{Cumulative return} & \textbf{Drawdown} & \textbf{Cumulative drawdown} & \textbf{Note}\tabularnewline\hline
+Jan 2011 & 2.37\% & 2.37\% &  & 0.00\% & \tabularnewline\hline
+Feb 2011 & 3.43\% & 5.88\% &  & 0.00\% & \tabularnewline\hline
+Mar 2011 & 0.04\% & 5.92\% &  & 0.00\% & \tabularnewline\hline
+Apr 2011 & 2.96\% & 9.06\% &  & 0.00\% & \tabularnewline\hline
+May 2011 & -1.13\% & 7.83\% & -1.13\% & -1.13\% & Drawdown begins\tabularnewline\hline
+Jun 2011 & -1.67\% & 6.03\% & -1.67\% & -2.78\% & \tabularnewline\hline
+Jul 2011 & -2.03\% & 3.87\% & -2.03\% & -4.75\% & \tabularnewline\hline
+Aug 2011 & -5.43\% & -1.77\% & -5.43\% & -9.93\% & \tabularnewline\hline
+Sep 2011 & -7.03\% & -8.67\% & -7.03\% & -16.26\% & Maximum drawdown\tabularnewline\hline
+Oct 2011 & 10.93\% & 1.31\% &  & -7.11\% & Recovery begins\tabularnewline\hline
+Nov 2011 & -0.22\% & 1.09\% & -0.22\% & -7.31\% & \tabularnewline\hline
+Dec 2011 & 1.02\% & 2.12\% &  & -6.36\% & \tabularnewline\hline
+Jan 2012 & 4.48\% & 6.69\% &  & -2.17\% & \tabularnewline\hline
+Feb 2012 & 4.32\% & 11.30\% &  & 0.00\% & Recovered\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 25}
+\begingroup\small
+\noindent \hspace*{0.91em}过程是否可重复且一贯执行的\par
+\noindent \hspace*{0.91em}Quantitative：Attribution and Appraisal, Capture ratio, Drawdown 定量分析：归因与评\par
+\noindent \hspace*{0.91em}估、捕获比率、回撤\par
+\noindent \hspace*{0.91em}Qualitative：Philosophy, Process, People, Portfolio 定性分析4P：投资理念、投资流\par
+\noindent \hspace*{0.91em}程、人员素质、投资组合监测\par
+\noindent \hspace*{0.39em}Operational due diligence  运营尽职调查 \#课后题\par
+\noindent \hspace*{0.91em}Examines and evaluates the firm's policies and procedures, to identify potential risks that\par
+\noindent \hspace*{3.12em}检\par
+\noindent \hspace*{0.91em}might not be captured in historical performance and to assess the firm's sustainability\par
+\noindent \hspace*{0.91em}查并评估公司的政策和程序，以识别可能未在历史业绩中发现的潜在风险，并评估公\par
+\noindent \hspace*{0.91em}司的可持续性\par
+\noindent \hspace*{0.91em}Qualitative：Process and procedure, Firm,Investment vehicle, Terms, Monitoring 定性分\par
+\noindent \hspace*{0.91em}析：(公司的) 流程与程序 (如back office 中后台、审计、风控监督等)、公司的表现\par
+\noindent \hspace*{0.91em}（是否盈利、文化是否健康、是否持续经营）、投资工具（是否合适）、条款（是否\par
+\noindent \hspace*{0.91em}可以接受并适合）、监控（投资经理是否持续满足组合需求）\par
+\noindent Defining the Manager Universe  界定投资经理选择范围\par
+\noindent \hspace*{0.39em}The manager selection process begins by defining the universe of feasible managers, those\par
+\noindent \hspace*{3.12em}投资经理选拔流程首先从确定\par
+\noindent \hspace*{0.39em}managers that potentially satisfy the identified portfolio need\par
+\noindent \hspace*{0.39em}可行的经理范围开始，即那些可能满足已确定的投资组合需求的经理\par
+\noindent \hspace*{0.65em}Too narrow: potentially excludes interesting managers 范围过窄：可能会将一些有趣的\par
+\noindent \hspace*{0.65em}基金经理排除在外\par
+\noindent \hspace*{0.65em}Too broad: insufficient resources and time to evaluate it 范围过广：资源和时间不足以\par
+\noindent \hspace*{0.65em}对其进行评估\par
+\noindent \hspace*{0.39em}The IPS and the reason for the manager search largely determine the universe of managers\par
+\noindent \hspace*{3.12em}投资政策说明（IPS）和寻\par
+\noindent \hspace*{0.39em}considered and the benchmark against which they are compared\par
+\noindent \hspace*{0.39em}找投资经理的原因在很大程度上决定了所考虑的范围以及与他们进行比较基准的选择\par
+\noindent \hspace*{0.39em}Typically, a search starts with a benchmark that represents the manager's role within the\par
+\noindent \hspace*{1.04em}通常，选择范围的确定开始于确定基准组合，该基准代表经理在投资组合中的角\par
+\noindent \hspace*{0.39em}portfolio\par
+\noindent \hspace*{0.39em}色 \#课后题\par
+\noindent \hspace*{0.39em}There are several approaches to assigning a manager to a benchmark:\par
+\noindent \hspace*{0.91em}Third-party categorization第三方分类\par
+\noindent \hspace*{0.91em}Returns-based style analysis 基于收益的风格分析\par
+\noindent \hspace*{0.91em}Holdings- based style analysis 基于持仓的风格分析\par
+\noindent \hspace*{0.91em}Manager experience 经理的经验\par
+\noindent \hspace*{0.39em}Style Analysis\par
+\noindent \hspace*{0.91em}Style analysis helps define the universe of potential managers and the monitoring of\par
+\noindent \hspace*{0.91em}selected managers  风格分析有助于界定潜在投资经理的范围，并对选定的投资经理进\par
+\noindent \hspace*{0.91em}行监控\par
+\endgroup
+\clearpage
+\subsection*{Source page 26}
+\begingroup\small
+\noindent The results should be tracked over time in order to ascertain if the risk trends or\par
+\noindent exposures are out of line with expectations or the manager's stated style, which is a style\par
+\noindent \hspace*{0.26em}应随时间追踪结果，以确定风险趋势或敞口是否与预期或管理者所述风格不符，\par
+\noindent drift\par
+\noindent 即风格漂移\par
+\noindent Style analysis must be:\par
+\noindent \hspace*{1.95em}有意义的 报告风险必须代表收益主要来源\par
+\noindent \hspace*{1.04em}Meaningful\par
+\noindent \hspace*{0.52em}Accurate 准确的 反映实际的风险敞口\par
+\noindent \hspace*{0.52em}Consistent 一致的 允许跨期比较及同业比较\par
+\noindent \hspace*{0.52em}Timely 及时的\par
+\noindent Returns-based style analysis(RBSA) \#课后题\par
+\noindent \hspace*{1.04em}RBSA is a top-down approach and little additional data is needed to perform the\par
+\noindent \hspace*{1.56em}是一种自上而下的方法，执行分析时几乎不需要额外的数据\par
+\noindent \hspace*{1.04em}analysis\par
+\noindent \hspace*{1.04em}本质是时间序列的多元回归，隐含假设投资组合对一系列风格指数的暴露程度在\par
+\noindent \hspace*{1.04em}一段时间内保持不变\par
+\noindent \hspace*{1.04em}RBSA is comparable across managers and time. It provides an objective style check\par
+\noindent \hspace*{3.12em}该方法在投资经理和时间上具有可比性，它\par
+\noindent \hspace*{1.04em}that is not subject to window dressing\par
+\noindent \hspace*{1.04em}提供了一种客观的风格检查，不受粉饰报表的影响\par
+\noindent \hspace*{1.04em}Attributes performance to an unchanging average portfolio during the period,\par
+\noindent \hspace*{1.04em}leading to imprecise estimates  将业绩归因于该期间内的不变的平均投资组合，从\par
+\noindent \hspace*{1.04em}而导致估算不准确\par
+\noindent \hspace*{3.12em}识别动态投资\par
+\noindent \hspace*{1.04em}Limited ability to identify the impact of dynamic investment decisions\par
+\noindent \hspace*{1.04em}决策影响的能力有限 (如2个月大盘股投资、2个月小盘股投资、再2个月大盘股投\par
+\noindent \hspace*{1.04em}资，一直在变化)，该方法更加静态，结果更加稳定stable，所以无法识别动态投\par
+\noindent \hspace*{1.04em}资\par
+\noindent \hspace*{1.04em}If the portfolio contains illiquid securities, stale prices may understate the risk\par
+\noindent \hspace*{1.04em}exposure of the strategy  如果投资组合包含非流动性证券，则过时的价格可能会低\par
+\noindent \hspace*{1.04em}估该策略的风险敞口\par
+\noindent \hspace*{1.04em}小结：Returns-based style analysis is a top-down approach that involves estimating\par
+\noindent \hspace*{1.04em}the risk exposures from an actual return series for a given period. Although RBSA\par
+\noindent \hspace*{1.04em}adds an additional analytical step, the analysis is straightforward and should identify\par
+\noindent \hspace*{1.04em}the important drivers of return and risk factors for the period analyzed. It can be\par
+\noindent \hspace*{1.04em}estimated even for complicated strategies and is comparable across managers and\par
+\noindent \hspace*{1.04em}through time. The disadvantage is that RBSA is an imprecise tool, attributing\par
+\noindent \hspace*{1.04em}performance to an unchanging average portfolio during the period that might not\par
+\noindent \hspace*{1.04em}reflect the current or future portfolio exposures\par
+\noindent Holdings-based style analysis (HBSA) \#  课后题\par
+\noindent \hspace*{1.04em}HBSA is a bottom-up approach that estimates the risk exposures from the actual\par
+\noindent \hspace*{3.12em}是一种自下而上的方法，用于估算\par
+\noindent \hspace*{1.04em}securities held in the portfolio at a point in time\par
+\noindent \hspace*{1.04em}在某一时间点投资组合中实际持有的证券所面临的风险敞口\par
+\endgroup
+\clearpage
+\subsection*{Source page 27}
+\begingroup\small
+\noindent \hspace*{0.91em}更加动态，横截面回归，关注不同时点的实际持仓情况，并不要求投资组合对风\par
+\noindent \hspace*{0.91em}格指数的暴露程度保持不变，可以随时间变化，可以观察不同时点风格是否发生\par
+\noindent \hspace*{0.91em}了漂移\par
+\noindent \hspace*{0.91em}HBSA is also comparable across managers and time, although potentially subject to\par
+\noindent \hspace*{0.91em}window dressing  尽管可能存在粉饰账目的现象，但在不同投资经理和不同时间之\par
+\noindent \hspace*{0.91em}间仍具有可比性\par
+\noindent \hspace*{0.91em}The computational effort increases with the complexity of the strategy and depends\par
+\noindent \hspace*{3.12em}计算工作量\par
+\noindent \hspace*{0.91em}on the timing and degree of the transparency provided by the manager\par
+\noindent \hspace*{0.91em}随着策略复杂度的增加而增加，并取决于投资经理提供信息的时机和透明度\par
+\noindent \hspace*{1.43em}Easier with equity strategies, particularly for ETFs because holdings are\par
+\noindent \hspace*{3.12em}采用股票策略会更容易，尤其是对于ETF而言，因为其持仓情\par
+\noindent \hspace*{1.43em}published daily\par
+\noindent \hspace*{1.17em}况每天都会公布\par
+\noindent \hspace*{1.17em}Challenging for hedge fund, private equity, and venture capital managers 对冲基\par
+\noindent \hspace*{1.17em}金、私募股权和风险投资经理面临挑战\par
+\noindent \hspace*{1.17em}不适合频繁调仓的策略\par
+\noindent \hspace*{0.91em}小结：Holdings-based style analysis is a bottom-up approach that estimates the risk\par
+\noindent \hspace*{0.91em}exposures from the actual securities held in the portfolio at a point in time. HBSA\par
+\noindent \hspace*{0.91em}allows for the estimation of current risk factors and should identify all important\par
+\noindent \hspace*{0.91em}drivers of return and risk factors, be comparable across managers and through time,\par
+\noindent \hspace*{0.91em}and provide an accurate view of the manager's risk exposures. The disadvantages are\par
+\noindent \hspace*{0.91em}the additional computational effort dependence on the degree of transparency\par
+\noindent \hspace*{0.91em}provided by the manager, and the possibility that accuracy may be compromised by\par
+\noindent \hspace*{0.91em}stale pricing and window dressing\par
+\noindent Type I and Type II errors \#  课后题 \#主观题背诵\par
+\noindent \hspace*{0.39em}Null hypothesis H0: the manager is not skillful  原假设 (想被拒绝的)：投资经理是能力不\par
+\noindent \hspace*{0.39em}足的\par
+\noindent \hspace*{2.86em}H0  真  H0  伪\par
+\noindent \hspace*{0.52em}拒绝  $\times$ Type I error $\checkmark$\par
+\noindent \hspace*{0.52em}不拒绝（存） $\checkmark$  $\times$ Type II error\par
+\noindent \hspace*{0.39em}Type I error （主观题中两句话都要写）\par
+\noindent \hspace*{0.78em}Rejecting the null hypothesis when it is correct 拒真\par
+\noindent \hspace*{0.91em}Hiring or retaining a manager who subsequently underperforms expectations  雇佣或\par
+\noindent \hspace*{0.78em}留用了一位表现不如预期的经理\par
+\noindent \hspace*{0.78em}亲小人\par
+\noindent \hspace*{0.39em}Type II error （主观题中两句话都要写）\par
+\noindent \hspace*{0.91em}Not rejecting the null hypothesis when it is incorrect  存伪\par
+\endgroup
+\clearpage
+\subsection*{Source page 28}
+\begingroup\small
+\noindent \hspace*{1.30em}Not hiring or firing a manager who subsequently outperforms, or performs in line\par
+\noindent \hspace*{1.30em}with, expectations  不聘用或解雇后来表现优于预期或表现符合预期的经理\par
+\noindent \hspace*{1.30em}远贤臣\par
+\noindent \hspace*{0.78em}Decision makers worry more about Type I errors than Type ll errors. Potential reasons for\par
+\noindent \hspace*{3.12em}二类错误发生的概率此消彼长，但决策者更担心第一类错误，而非\par
+\noindent \hspace*{0.78em}this are as follows:\par
+\noindent \hspace*{0.78em}第二类错误。可能的原因如下：\par
+\noindent \hspace*{1.04em}Psychologically, people seek to avoid feelings of regret 从心理上讲，人们会努力避\par
+\noindent \hspace*{1.04em}免产生后悔的感觉\par
+\noindent \hspace*{1.04em}Type I errors create explicit costs, whereas Type ll errors create opportunity costs 第\par
+\noindent \hspace*{1.04em}一类错误会产生显性成本，而第二类错误会产生机会成本\par
+\noindent \hspace*{1.30em}Type I errors are relatively straightforward to measure and are often directly linked to\par
+\noindent \hspace*{1.30em}the decision maker's compensation  第一类错误相对容易衡量，并且往往与决策者\par
+\noindent \hspace*{1.30em}的薪酬直接相关\par
+\noindent \hspace*{1.30em}TypeI errors are more transparent to investors  第一类错误对投资者来说更为透明\par
+\noindent \hspace*{0.78em}Recommendation: monitor not only managers currently held but also managers that\par
+\noindent \hspace*{3.12em}建议：不仅要监控当\par
+\noindent \hspace*{0.78em}were evaluated and not hired as well as managers that were fired\par
+\noindent \hspace*{0.78em}前在职的投资经理，还要监控那些经过评估但未被录用的投资经理以及被解雇的投资\par
+\noindent \hspace*{0.78em}经理\par
+\noindent \hspace*{0.78em}The cost of error is driven by the size, shape, mean, and dispersion of the return\par
+\noindent \hspace*{3.12em}错误成本受该领\par
+\noindent \hspace*{0.78em}distributions of the skilled and unskilled managers within the universe\par
+\noindent \hspace*{0.78em}域内有能力和无能力投资经理回报分布的规模、形状、均值和离散度的驱动（有两个\par
+\noindent \hspace*{0.78em}收益分布，一个是有能力投资经理的，一个是无能力投资经理的）\par
+\noindent \hspace*{0.78em}The expected cost of the Type I or Type II error is smaller when:\par
+\noindent \hspace*{1.30em}The difference in sample size is smaller 样本量差异较小\par
+\noindent \hspace*{1.30em}The difference in distribution mean is smaller 收益分布均值的差异较小（有能力、\par
+\noindent \hspace*{1.30em}无能力投资经理平均收益越接近，错误的成本越小）\par
+\noindent \hspace*{1.30em}The dispersion of the distributions is wider 分布的离散度更宽（有能力、无能力投\par
+\noindent \hspace*{1.30em}资经理平均收益的离散度越大，二者更有可能重合，选择错误的成本更小）\par
+\noindent \hspace*{0.78em}More-efficient markets are likely to exhibit smaller differences in the distributions of\par
+\noindent \hspace*{0.78em}skilled and unskilled managers  在效率更高的市场中，有能力、无能力投资经理分布差\par
+\noindent \hspace*{0.78em}异更小，错误选择的成本更小\par
+\noindent \hspace*{0.78em}A mean-reverting strategy also has effect on the cost of errors  均值回归策略也会对错误\par
+\noindent \hspace*{0.78em}成本产生影响（如去年表现差，今年表现好）\par
+\noindent Investment due diligence  投资尽职调查\par
+\noindent \hspace*{0.39em}Capture Ratios and Drawdowns\par
+\noindent \hspace*{0.78em}Capture ratios help assess manager suitability relative to the investor's IPS, especially in\par
+\noindent \hspace*{0.78em}relation to the investor's time horizon and risk tolerance\par
+\endgroup
+\clearpage
+\subsection*{Source page 29}
+\begingroup\small
+\noindent \hspace*{0.91em}Positive asymmetry is desired, but we need to understand whether the strategy is\par
+\noindent \hspace*{3.12em}正不对称性是可\par
+\noindent \hspace*{0.91em}inherently convex or whether the profile is a result of manager skill\par
+\noindent \hspace*{0.91em}取的，但我们需要弄清楚，是这种策略本身具有凸性，还是这种特点是由投资经\par
+\noindent \hspace*{0.91em}理的技能所决定的\par
+\noindent \hspace*{0.39em}Drawdowns are stress tests of the investment process and can expose potentially flawed\par
+\noindent \hspace*{0.39em}or inconsistently implemented investment processes, inadequate risk controls, or\par
+\noindent \hspace*{1.43em}回撤是对投资过程的压力测试，可以暴露出投资过程中可能存在的\par
+\noindent \hspace*{0.39em}operational issues\par
+\noindent \hspace*{0.39em}缺陷或执行不一致、风险控制不足或运营问题\par
+\noindent Investment philosophy  投资理念 \#课后题\par
+\noindent \hspace*{0.39em}Passive strategies seek to capture return through exposure to systematic risk premiums\par
+\noindent \hspace*{0.39em}(e.g. equity risk, credit risk, liquidity risk)  被动策略旨在通过承担系统性风险溢价来获取\par
+\noindent \hspace*{0.39em}回报\par
+\noindent \hspace*{0.91em}Assume markets are sufficiently efficient  假设市场足够有效\par
+\noindent \hspace*{0.39em}Active strategies assume markets are sufficiently inefficient that security mispricing can\par
+\noindent \hspace*{0.39em}be exploited  主动策略假定市场效率足够低下，可以利用证券的错误定价\par
+\noindent \hspace*{0.91em}Behavioral inefficiencies: perceived mispricings created by the actions of other\par
+\noindent \hspace*{0.91em}market participants, usually associated with biases  行为低效：其他市场参与者的\par
+\noindent \hspace*{0.91em}行为所造成的感知错误定价，通常与偏见有关\par
+\noindent \hspace*{1.17em}These inefficiencies are temporary 这些效率低下是暂时的\par
+\noindent \hspace*{0.91em}Structural inefficiencies: perceived mispricing created by external or internal rules\par
+\noindent \hspace*{0.91em}and regulations  结构性低效：由外部或内部规章制度造成的感知错误定价\par
+\noindent \hspace*{1.56em}These inefficiencies can be long lived 这些低效现象可能会长期存在\par
+\noindent \hspace*{0.39em}Active strategies also typically make assumptions about the dynamics and structures of\par
+\noindent \hspace*{0.39em}the market. It is important to evaluate these assumptions and the role they play in the\par
+\noindent \hspace*{0.39em}investment process主动策略通常还会对市场的动态和结构做出假设。评估这些假设\par
+\noindent \hspace*{0.39em}及其在投资过程中所起的作用至关重要\par
+\noindent \hspace*{0.65em}Can the manager clearly and consistently articulate their investment philosophy? 经\par
+\noindent \hspace*{0.65em}理能否清晰且始终如一地阐述其投资理念？\par
+\noindent \hspace*{0.65em}Are the assumptions credible and consistent?这些假设是否可信且一致？\par
+\noindent \hspace*{0.65em}How has the philosophy developed over time?这一理念是如何随着时间发展的？\par
+\noindent \hspace*{0.65em}Are the return sources linked to credible and consistent inefficiencies? 收益是否与可\par
+\noindent \hspace*{0.65em}信且持续的低效相关联？\par
+\noindent \hspace*{0.39em}If the source of return is linked to a credible inefficiency, there is the additional issue of\par
+\noindent \hspace*{0.39em}capacity: 如果收益与可信的低效相关，那么还存在以下几个关于低效的能力问题\par
+\noindent \hspace*{0.91em}Does the inefficiency provide a sufficient frequency of opportunity and level of return\par
+\noindent \hspace*{0.91em}to cover transaction costs?  这种低效是否提供了足够的机会频率和回报水平来弥补\par
+\noindent \hspace*{0.91em}交易成本？\par
+\noindent \hspace*{0.91em}Does the inefficiency provide a repeatable source of return?  这种低效是否提供了一\par
+\endgroup
+\clearpage
+\subsection*{Source page 30}
+\begingroup\small
+\noindent \hspace*{0.91em}个可重复的回报来源？\par
+\noindent \hspace*{0.91em}Is the inefficiency sustainable?  这种低效状态能持续下去吗？\par
+\noindent Investment Personnel  投资人员\par
+\noindent \hspace*{0.39em}An investment process can only be as good as the people who create and implement it:\par
+\noindent \hspace*{0.91em}Does the investment team have sufficient expertise and experience to effectively\par
+\noindent \hspace*{0.91em}execute the investment process?  投资团队是否具备足够的专业知识和经验来有效\par
+\noindent \hspace*{0.91em}执行投资流程？\par
+\noindent \hspace*{0.91em}Does the investment team have sufficient depth to effectively execute the investment\par
+\noindent \hspace*{0.91em}process? 投资团队是否具备足够的深度来有效执行投资流程？\par
+\noindent \hspace*{0.91em}What is the level of key person risk? 关键人物风险的水平如何？\par
+\noindent \hspace*{0.91em}What kinds of agreements and incentives exist to retain and attract key employees to\par
+\noindent \hspace*{0.91em}join and stay at the firm?  有哪些协议和激励措施可以留住并吸引关键员工加入并\par
+\noindent \hspace*{0.91em}留在公司？\par
+\noindent \hspace*{0.91em}What has been the turnover of firm personnel?  公司的人员流动情况如何？\par
+\noindent Behavioral Biases among Investment Teams\par
+\noindent \hspace*{0.39em}While teams can mitigate some individual behavioral biases, such as overconfidence in\par
+\noindent \hspace*{3.12em}虽然团队可以减轻一\par
+\noindent \hspace*{0.39em}forecasting, teams also introduce new biases or exacerbate others\par
+\noindent \hspace*{0.39em}些个人行为偏差，如预测时的过度自信，但团队也会引入新的偏差或加剧其他偏差\par
+\noindent \hspace*{0.39em}Groupthink occurs when a team minimizes conflict and dissent in reaching and\par
+\noindent \hspace*{1.82em}趋同思维：当团队在达成和维持共识的过程中尽量减少冲突\par
+\noindent \hspace*{0.39em}maintaining a consensus\par
+\noindent \hspace*{0.39em}和异议时，就会发生趋同思维\par
+\noindent \hspace*{0.39em}Authority bias involves groups deferring to a group member that is a subject matter\par
+\noindent \hspace*{2.21em}权威偏差：指的是群体倾向于服从某一群体成员，\par
+\noindent \hspace*{0.39em}expert or in a position of authority\par
+\noindent \hspace*{0.39em}而该成员是某一领域的专家或处于权威地位\par
+\noindent \hspace*{0.39em}Aversion to complexity means disproportionate attention is given to trivial issues at the\par
+\noindent \hspace*{3.12em}复杂厌恶：意味着人们会\par
+\noindent \hspace*{0.39em}expense of important but harder-to-grasp or contested topics\par
+\noindent \hspace*{0.39em}不成比例地关注琐碎问题，而忽略了那些重要但更难理解或有争议的话题\par
+\noindent \hspace*{0.91em}A.k.a Parkinson's law of triviality or bike-shedding\par
+\noindent \hspace*{0.39em}投资团队可以通过以下几种方式减少行为偏差的影响：\par
+\noindent \hspace*{0.65em}将投资团队规模控制在3-5人\par
+\noindent \hspace*{0.65em}采用无记名投票，避免公开讨论\par
+\noindent \hspace*{0.65em}事先确定会议议程meeting agenda，将最重要的议题放在首位，并分配最长的讨\par
+\noindent \hspace*{0.65em}论时间\par
+\noindent \hspace*{0.65em}实现团队多元化\par
+\noindent Investment Decision-Making Process\par
+\noindent \hspace*{0.39em}Signal Creation (Idea Generation): an investment signal is a data point or fact that can be\par
+\noindent \hspace*{0.39em}observed early enough to implement as an investment position  发现交易信号（要及\par
+\endgroup
+\clearpage
+\subsection*{Source page 31}
+\begingroup\small
+\noindent \hspace*{0.78em}时、独特）：投资信号是指那些能够及早观察到并足以作为投资头寸实施的数据点或\par
+\noindent \hspace*{0.78em}事实\par
+\noindent \hspace*{0.78em}Signal Capture (Idea Implementation): translating the generated investment idea into an\par
+\noindent \hspace*{0.78em}investment position  捕捉交易信号：将产生的投资想法转化为投资头寸\par
+\noindent \hspace*{0.78em}Portfolio Construction: how investment positions are implemented within the portfolio\par
+\noindent \hspace*{0.78em}组合构建 （开始进行风险评估）：如何在投资组合中实施投资头寸\par
+\noindent \hspace*{0.78em}Portfolio Monitoring: ongoing monitoring of the portfolio in light of new information and\par
+\noindent \hspace*{0.78em}analysis  组合监控：根据新信息和分析持续监控投资组合\par
+\noindent Operational due diligence  运营尽职调查\par
+\noindent \hspace*{0.39em}概述 \#课后题\par
+\noindent \hspace*{0.78em}Operational due diligence analyzes the integrity of the business and seeks to understand\par
+\noindent \hspace*{3.12em}运营尽职\par
+\noindent \hspace*{0.78em}and evaluate misalignment of interests between the manager and the investor\par
+\noindent \hspace*{0.78em}调查旨在分析企业的诚信状况，并寻求理解和评估管理者与投资者之间的利益冲突\par
+\noindent \hspace*{0.78em}A strong back office (support staff) is critical for safeguarding assets and ensuring that\par
+\noindent \hspace*{0.78em}accurate reports are issued in a timely manner  一个强大的后台团队（支持人员）对于\par
+\noindent \hspace*{0.78em}保护资产和确保及时发布准确报告至关重要\par
+\noindent \hspace*{0.78em}An important constituent of the infrastructure is third-party service providers, including\par
+\noindent \hspace*{3.12em}基础设施的一个重要组\par
+\noindent \hspace*{0.78em}the firm's prime broker, administrator, auditor, and legal counsel\par
+\noindent \hspace*{0.78em}成部分是第三方服务提供商，包括公司的主要经纪人、管理人、审计师和法律顾问\par
+\noindent \hspace*{0.39em}Firm\par
+\noindent \hspace*{0.78em}A firm that is independently owned may have greater autonomy and flexibility than a firm\par
+\noindent \hspace*{0.78em}owned by a larger organization, but it may have a higher cost structure and lack financial\par
+\noindent \hspace*{0.78em}support  独立所有的公司可能比大型组织所有的公司拥有更大的自主权和灵活性，但\par
+\noindent \hspace*{0.78em}它的成本结构可能更高，且缺乏财务支持\par
+\noindent \hspace*{0.78em}It is critical that the firm's interests are aligned with those of the investor 公司的利益与\par
+\noindent \hspace*{0.78em}投资者的利益保持一致至关重要\par
+\noindent \hspace*{0.39em}Investment Vehicle \#  课后题\par
+\noindent \hspace*{0.78em}There are two broad options for implementing investment strategies: individual separate\par
+\noindent \hspace*{0.78em}accounts and pooled (or commingled) vehicles\par
+\noindent \hspace*{0.78em}The advantages of a separately managed account (SMA): \#  主观题背诵\par
+\noindent \hspace*{1.30em}Ownership: In an SMA, the investor owns the individual securities directly  直接所有\par
+\noindent \hspace*{1.30em}权\par
+\noindent \hspace*{1.30em}Customization: SMAs can more closely address the investor's particular investment\par
+\noindent \hspace*{1.30em}objectives  定制化\par
+\noindent \hspace*{3.12em}节税效率\par
+\noindent \hspace*{1.30em}Tax efficiency: SMAs offer potentially improved tax efficiency\par
+\noindent \hspace*{1.30em}Transparency: SMAs provides complete transparency to the investor 透明度高\par
+\noindent \hspace*{0.78em}The considerations of a separately managed account(SMA): \#主观题背诵\par
+\endgroup
+\clearpage
+\subsection*{Source page 32}
+\begingroup\small
+\noindent \hspace*{0.91em}Cost: Separate accounts represent an additional operational burden on the manager,\par
+\noindent \hspace*{0.91em}which translates into potentially higher costs for the investor  成本高\par
+\noindent \hspace*{0.91em}Tracking risk: Customization of the strategy creates tracking risk relative to the\par
+\noindent \hspace*{0.91em}benchmark  跟踪风险\par
+\noindent \hspace*{0.91em}Investor behavior: Transparency, combined with control and customization, allows\par
+\noindent \hspace*{0.91em}for potential micromanagement by the investor  投资者行为微操投资经理\par
+\noindent \hspace*{0.91em}Unlimited responsibility  无限责任\par
+\noindent Investment’s Terms \#  课后题\par
+\noindent \hspace*{0.39em}Although investment contracts cover a wide variety of terms, the focus will be on liquidity\par
+\noindent \hspace*{0.39em}and management fees  尽管投资合同涵盖众多条款，但重点关注流动性和管理费\par
+\noindent \hspace*{0.91em}The most liquid vehicles are closed-end funds and ETFs. As listed securities, they can\par
+\noindent \hspace*{2.73em}最具流动性的投资工具是封闭式基金和交易所交易基\par
+\noindent \hspace*{0.91em}be bought and sold intra-day\par
+\noindent \hspace*{0.91em}金（ETF），它们可以在日内进行买卖（有二级市场）\par
+\noindent \hspace*{0.91em}Open-end funds are slightly less liquid, shares are bought and sold at the end-of-day\par
+\noindent \hspace*{0.91em}NAV  开放式基金的流动性略差，股票在交易日结束时按净值（ ）进行买卖  NAV\par
+\noindent \hspace*{0.91em}Hedge funds usually have lockup period 对冲基金通常设有锁定期\par
+\noindent \hspace*{0.91em}Private equity and venture capital funds provide the least liquidity 私募股权和风险\par
+\noindent \hspace*{0.91em}投资基金提供的流动性最低\par
+\noindent \hspace*{0.91em}Because SMA assets are held in the investor's name, the securities in the portfolio\par
+\noindent \hspace*{0.91em}can be sold at any time. As a result, an SMA's liquidity will depend on the liquidity of\par
+\noindent \hspace*{1.95em}由于 资产是以投资者名义持有的，投资组合中的证券可以\par
+\noindent \hspace*{0.91em}the securities held  SMA\par
+\noindent \hspace*{0.91em}随时出售，因此SMA的流动性将取决于所持证券的流动性\par
+\noindent Management Fees\par
+\noindent \hspace*{0.39em}Fee structures can influence which managers will be willing to accept a particular\par
+\noindent \hspace*{0.39em}investment mandate\par
+\noindent \hspace*{0.39em}Assets under management fees  （也称为base fee）also called ad valorem fees(from the\par
+\noindent \hspace*{0.39em}Latin for“according to value”), result from applying stated percentage rates to assets\par
+\noindent \hspace*{0.39em}under management\par
+\noindent \hspace*{0.91em}A management fee lowers the level of realized return without affecting the standard\par
+\noindent \hspace*{0.91em}deviation\par
+\noindent \hspace*{0.39em}Performance-based fees  （也称为sharing fee）are determined by portfolio returns and\par
+\noindent \hspace*{0.39em}are designed to reward managers with a share of return for their skill in creating value\par
+\noindent \hspace*{0.91em}A performance fee has the added effect of lowering the realized standard deviation\par
+\noindent \hspace*{0.91em}可以降低组合收益的波动率\par
+\noindent \hspace*{3.12em}对称结构，\par
+\noindent \hspace*{0.39em}Symmetrical structure with fully exposed to both the downside and upside:\par
+\noindent \hspace*{0.39em}上行与下行均是完全敞口；收益为 时只有  ；收益为正的时候有  ；\par
+\noindent \hspace*{3.12em}0  base fee  sharing fee\par
+\noindent \hspace*{0.39em}收益为负的时候会赔钱；可以让投资人和投资经理双方利益一致；对投资人有利，对\par
+\noindent \hspace*{0.39em}投资经理不利，实际中使用较少；可能导致投资经理过于保守\par
+\endgroup
+\clearpage
+\subsection*{Source page 33}
+\begingroup\small
+\noindent \hspace*{0.91em}Computed fee= Base+ Sharing of performance\par
+\noindent \hspace*{0.39em}Bonus structure with limited exposed to the downside but is fully exposed to the upside:\par
+\noindent \hspace*{0.39em}奖金结构，下行风险有限，但上行敞口无限；收益小于等于 时，只有  ；收益  0  base fee\par
+\noindent \hspace*{0.39em}为正的时候有sharing fee；不对称的，对投资人不利，赚钱时给投资经理钱，但是亏\par
+\noindent \hspace*{0.39em}钱时没有惩罚；实际中使用更多，可以吸引更好的投资经理；双方利益不一致，可能\par
+\noindent \hspace*{0.39em}导致投资经理承担过多风险\par
+\noindent \hspace*{0.91em}Computed fee= Higher of either(1) Base or(2) Base plus sharing of positive\par
+\noindent \hspace*{0.91em}performance\par
+\noindent \hspace*{3.12em}奖金结构，\par
+\noindent \hspace*{0.39em}Bonus structure with limited exposed to either the downside or the upside:\par
+\noindent \hspace*{0.39em}无论下行还是上行风险，暴露程度都有限；收益小于等于0时，只有base fee；收益为\par
+\noindent \hspace*{0.39em}正的时候有sharing fee，但是也有上限；对称的收费结构，投资经理不会承担过多风\par
+\noindent \hspace*{0.39em}险，双方利益较为一致\par
+\noindent \hspace*{0.91em}Computed fee= Higher of either(1) Base or(2) Base plus sharing of positive\par
+\noindent \hspace*{0.91em}performance with up limit\par
+\noindent Sample Performance-Based Fee Schedule  收费结构案例\par
+\noindent \hspace*{0.39em}The simple performance-based fee specifies a base fee below which the computed fee\par
+\noindent \hspace*{0.39em}can never fall. In this case, the manager is protected against sharing for performance\par
+\noindent \hspace*{0.39em}below 25 bps. To make the result symmetrical around the commonplace 50 bps fee, the\par
+\noindent \hspace*{0.39em}manager does not share in active performance beyond 2.75\%\par
+\medskip
+\noindent \hspace*{0.39em}Bonus-style fees are the close equivalent of a manager's call option on a share of active\par
+\noindent \hspace*{2.99em}奖金式费用等同于基金经理对主动收益\par
+\noindent \hspace*{0.39em}return, for which the base fee is the strike price\par
+\noindent \hspace*{0.39em}份额的看涨期权，而基本费用则相当于行权价格\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 34 (page 33)}
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3pt}
+\textbf{Sample fee structure}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.650\linewidth}|>{\raggedright\arraybackslash}p{0.250\linewidth}|}
+\hline
+\textbf{Fee component} & \textbf{Rate}\tabularnewline\hline
+Standard fee & 0.50\%\tabularnewline\hline
+Base fee & 0.25\%\tabularnewline\hline
+Sharing on active return beyond base fee & 20\%\tabularnewline\hline
+Breakeven active return & 1.50\%\tabularnewline\hline
+Maximum annual fee & 0.75\%\tabularnewline\hline
+\end{longtable}
+\endgroup\par\noindent 图中批注：标准费是另一种固定收费结构；底费为固定保底收费；分成费按超出底费的主动回报计算；最高年费封顶为 0.75\%。
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Numerical examples for annual periods}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.190\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|>{\raggedright\arraybackslash}p{0.140\linewidth}|}
+\hline
+\textbf{Active return} & \textbf{\(\leq0.25\%\)} & \textbf{1.00\%} & \textbf{1.50\%} & \textbf{2.00\%} & \textbf{\(\geq2.75\%\)}\tabularnewline\hline
+Billed fee & 0.25\% & 0.40\% & 0.50\% & 0.60\% & 0.75\%\tabularnewline\hline
+Net active return & \(\leq0.00\%\) & 0.60\% & 1.00\% & 1.40\% & \(\geq2.00\%\)\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 34}
+\begingroup\small
+\noindent 第三章 Overview of the Global Investment Performance Standards\par
+\noindent 全球投资业绩标准概述\par
+\noindent \hspace*{0.26em}Introduction\par
+\noindent \hspace*{0.65em}Overview\par
+\noindent \hspace*{1.04em}The GIPS standards meet the need for globally accepted standards for investment\par
+\noindent \hspace*{1.04em}management firms in calculating and presenting their investment returns to prospective\par
+\noindent \hspace*{3.12em}标准满足了投资管理公司向潜在客户和潜在投资\par
+\noindent \hspace*{1.04em}clients and prospective investors GIPS\par
+\noindent \hspace*{1.04em}者在计算和展示其投资回报时，对全球公认标准的需求\par
+\noindent \hspace*{1.04em}核心：资产管理公司要遵守GIPS，是公司层面的；规范的是业绩计算和业绩展示行\par
+\noindent \hspace*{1.04em}为；非强制性的，自愿遵守\par
+\noindent \hspace*{1.04em}对比道德准则7大条23小条：针对CFA会员和考生，是个人层面；强制性的\par
+\noindent \hspace*{1.04em}对比AMC资产管理人准则：也是针对资产管理公司；规范的不仅是业绩展示，还有其\par
+\noindent \hspace*{1.04em}他方面的规定，更加全面；也是非强制性的，自愿遵守\par
+\noindent \hspace*{0.65em}Objectives \#  主观题背诵\par
+\noindent \hspace*{1.04em}promote investor interests and instill investor confidence  提升投资者利益，增强投资者\par
+\noindent \hspace*{1.04em}信心\par
+\noindent \hspace*{1.04em}ensure accurate and consistent data  确保数据准确且一致\par
+\noindent \hspace*{1.04em}obtain worldwide acceptance of a single standard for calculating and presenting\par
+\noindent \hspace*{1.04em}performance  使计算和展示业绩的单一标准获得全球范围内的认可\par
+\noindent \hspace*{1.04em}promote fair, global competition among investment firms 促进投资公司之间的公平、全\par
+\noindent \hspace*{1.04em}球性竞争\par
+\noindent \hspace*{1.04em}promote industry self-regulation on a global basis 在全球范围内推动行业自律\par
+\noindent \hspace*{0.65em}Benefits\par
+\noindent \hspace*{1.04em}To prospective and current clients  对潜在客户和现有客户：\par
+\noindent \hspace*{1.56em}Increasing clients' confidence and enabling them to make reasonable comparisons\par
+\noindent \hspace*{1.69em}增强客户的信心，使他们能够进行合理的比较\par
+\noindent \hspace*{1.69em}Showing an appropriate benchmark 展示一个合适的基准\par
+\noindent \hspace*{1.04em}To investment management firms 对投资管理公司\par
+\noindent \hspace*{1.69em}Reassuring investors about compliant firms' integrity 让投资者对合规公司的诚信度\par
+\noindent \hspace*{1.69em}感到放心\par
+\noindent \hspace*{1.69em}Winning new institutional business and competing in international markets 赢得新\par
+\noindent \hspace*{1.69em}的机构业务，并在国际市场上展开竞争\par
+\noindent \hspace*{1.69em}Identifying opportunities to strengthen managerial controls 识别加强管理控制的机\par
+\noindent \hspace*{1.69em}会\par
+\noindent \hspace*{0.65em}Key concepts\par
+\noindent \hspace*{1.04em}The GIPS standards are voluntary GIPS  标准是自愿遵守的\par
+\endgroup
+\clearpage
+\subsection*{Source page 35}
+\begingroup\small
+\noindent \hspace*{0.39em}The GIPS standards consist of requirements which must be followed, and\par
+\noindent \hspace*{0.39em}recommendations which are optional but should be followed GIPS  标准包括必须遵守的\par
+\noindent \hspace*{0.39em}要求，以及可选择性但应遵守的建议\par
+\noindent \hspace*{0.39em}Firms must satisfy all of the applicable requirements before claiming compliance with the\par
+\noindent \hspace*{0.39em}GIPS standards. (1.A.4)  企业在声称符合GIPS标准时，必须满足所有适用的要求\par
+\noindent \hspace*{0.39em}When the GIPS standards conflict with laws and/or regulations regarding the calculation\par
+\noindent \hspace*{0.39em}and presentation of performance, the GIPS standards obligate firms to comply with laws\par
+\noindent \hspace*{3.12em}当 与有关业\par
+\noindent \hspace*{0.39em}and regulations and to disclose the conflict in the GIPS Report.(4.C.27) GIPS\par
+\noindent \hspace*{0.39em}绩计算和展示的法律法规发生冲突时，GIPS标准要求企业必须遵守法律法规，并在\par
+\noindent \hspace*{0.39em}GIPS报告中披露这一冲突\par
+\noindent \hspace*{0.91em}对比记忆：道德准则Knowledge of law规定，发生冲突时，遵守更加严格的；GIPS\par
+\noindent \hspace*{0.91em}是遵守法律法规并披露冲突\par
+\noindent Scope\par
+\noindent \hspace*{0.39em}The GIPS standards for firms apply to investment management firms and asset owners\par
+\noindent \hspace*{3.12em}标准适用于\par
+\noindent \hspace*{0.39em}that manage assets on a discretionary basis- and compete for business GIPS\par
+\noindent \hspace*{0.39em}投资管理公司和资产所有者；但要满足两个条件，一是在帮客户投资时有自主决定权\par
+\noindent \hspace*{0.39em}的，二是参与业务竞争（compete for business），即主营业务是投资并通过投资达到\par
+\noindent \hspace*{0.39em}客户要求\par
+\noindent \hspace*{1.04em}有些机构并不是compete for business，如证券公司的自营部，是自己帮自己理\par
+\noindent \hspace*{1.04em}财，并不是帮客户理财，则适用GIPS for asset owners\par
+\noindent \hspace*{1.04em}咨询顾问、软件公司或第三方业绩评估机构则适用于GIPS for verifier\par
+\noindent \hspace*{0.39em}GIPS compliance can be achieved only on a firm-wide basis GIPS合规性只能在全公司范\par
+\noindent \hspace*{0.39em}围内实现，不能宣称股票业务符合GIPS而其他业务不符合GIPS。即一旦宣称符合\par
+\noindent \hspace*{0.39em}GIPS，公司内所有业务都要按照GIPS披露业绩 \#课后题\par
+\noindent \hspace*{0.39em}Segregated account 独立账户: a portfolio owned by a single client, sometimes referred to\par
+\noindent \hspace*{0.39em}in practice as a separately managed account(SMA) ：由单一客户拥有的投资组合，实践\par
+\noindent \hspace*{0.39em}中有时称为独立管理账户（SMA）\par
+\noindent \hspace*{0.39em}Pooled fund 集合投资基金\par
+\noindent \hspace*{1.04em}Broad distribution pooled fund(BDPF) 公募基金\par
+\noindent \hspace*{1.04em}Limited distribution pooled fund(LDPF) 私募基金\par
+\noindent \hspace*{0.39em}Composite组合群: an aggregation of one or more portfolios that are managed according\par
+\noindent \hspace*{0.39em}to a similar investment mandate, objective, or strategy 根据相似的投资委托、目标或策\par
+\noindent \hspace*{0.39em}略管理的一个或多个投资组合的集合\par
+\noindent \hspace*{1.04em}如Large-cap, growth composite\par
+\noindent Eight Sections of GIPS Standards\par
+\noindent \hspace*{0.39em}1. Fundamentals of Compliance\par
+\noindent \hspace*{0.39em}2. Input Data and Calculation Methodology\par
+\noindent \hspace*{0.39em}3. Composite and Pooled Fund Maintenance\par
+\endgroup
+\clearpage
+\subsection*{Source page 36}
+\begingroup\small
+\noindent \hspace*{0.91em}4. Composite Time-Weighted Return Report\par
+\noindent \hspace*{0.91em}5. Composite Money-Weighted Return Report\par
+\noindent \hspace*{0.91em}6. Pooled Fund Time-Weighted Return Report\par
+\noindent \hspace*{0.91em}7. Pooled Fund Money-Weighted Return Report\par
+\noindent \hspace*{0.91em}8. GIPS Advertising Guidelines\par
+\medskip
+\noindent Fundamentals of Compliance\par
+\noindent \hspace*{0.39em}Required fundamentals of compliance with the GlPS standards include properly defining the\par
+\noindent \hspace*{0.39em}firm, providing GIPS Reports to all prospective clients/investors, adhering to applicable laws\par
+\noindent \hspace*{3.12em}遵守\par
+\noindent \hspace*{0.39em}and regulations, and ensuring that information presented is not false or misleading  GIPS\par
+\noindent \hspace*{0.39em}标准的基本要求包括：正确定义公司、向所有潜在客户/投资者提供 GIPS 报告、遵守适用\par
+\noindent \hspace*{0.39em}的法律法规，以及确保所提供的信息不虚假或具有误导性\par
+\noindent \hspace*{0.39em}Definition of the firm \#  课后题\par
+\noindent \hspace*{0.91em}The firm must be defined as an investment firm, subsidiary, or division held out to the\par
+\noindent \hspace*{0.91em}public as a distinct business entity(1.A.2)  该公司必须被界定为作为独立业务实体向公众\par
+\noindent \hspace*{0.91em}展示的投资公司、子公司或部门\par
+\noindent \hspace*{0.91em}Possible criteria for identifying a distinct business entity  识别独立业务实体的可能标\par
+\noindent \hspace*{0.91em}准：\par
+\noindent \hspace*{1.43em}the organization being a legal entity 该组织为法人实体\par
+\noindent \hspace*{1.43em}having a distinct market or client type 具有独特的市场或客户类型\par
+\noindent \hspace*{1.43em}using a separate and distinct investment process 采用一套独立且完整的投资流程\par
+\noindent \hspace*{0.39em}Definition of firm assets\par
+\noindent \hspace*{0.91em}Total firm assets refers to the aggregate fair value of all assets  企业总资产是指所有资产\par
+\noindent \hspace*{0.91em}的公允价值总和（不是book value也不是market value）\par
+\noindent \hspace*{1.43em}Include all discretionary and non-discretionary assets managed by the firm  包括公司\par
+\noindent \hspace*{1.43em}管理的所有自主决定和不可自主决定的资产\par
+\noindent \hspace*{1.43em}Include both fee-paying and non-fee-paying portfolios  包括收管理费和不收管理费\par
+\noindent \hspace*{1.43em}的投资组合\par
+\noindent \hspace*{1.43em}Including assets managed by sub-advisors that the firm has authority to select  包括\par
+\noindent \hspace*{1.30em}公司有权选择的外部基金经理所管理的资产（如客户指定的外部基金经理，不是\par
+\noindent \hspace*{1.30em}公司自己选的就不算）\par
+\noindent \hspace*{1.30em}Exclude advisory-only assets or uncalled committed capital (2.A.1) 排除仅提供咨询\par
+\noindent \hspace*{1.30em}的资产和未缴承诺资本\par
+\noindent \hspace*{0.91em}Apart from correcting errors, historical performance is not to be altered (1.A.28) 除更正错\par
+\noindent \hspace*{0.91em}误外，历史业绩不得更改\par
+\noindent \hspace*{1.30em}：\par
+\noindent Portfolio return calculation\par
+\noindent \hspace*{0.39em}Firms must formulate, document, and adhere to composite and pooled fund-specific policies\par
+\noindent \hspace*{0.39em}for the treatment of external cash flows and to adhere to those policies consistently公司必须\par
+\endgroup
+\clearpage
+\subsection*{Source page 37}
+\begingroup\small
+\noindent 制定、记录并遵守针对综合基金和集合基金的特定外部现金流处理政策，并始终如一地\par
+\noindent 遵守这些政策\par
+\noindent Time-Weighted Return\par
+\noindent \hspace*{0.39em}Definition\par
+\noindent \hspace*{0.91em}Time-weighted return (TWR) : calculating period-by-period returns that reflects the\par
+\noindent \hspace*{0.91em}change in value and negates the effects of external cash flows  计算逐期回报，该回\par
+\noindent \hspace*{0.91em}报反映了价值的变化，并抵消了外部现金流的影响\par
+\noindent \hspace*{0.91em}每个period的return计算出来，然后连乘，即(1+R1)(1+R2)(1+R3)(1+R4)……\par
+\noindent \hspace*{0.91em}(1+Rn)-1\par
+\noindent \hspace*{0.91em}这是因为基金经理无法控制外部现金流的流入流出(对投资回报有很大影响)，\par
+\noindent \hspace*{0.91em}TWR方法可以抵消了外部现金流的影响，更好地展示基金经理的能力\par
+\noindent \hspace*{0.39em}Frequency\par
+\noindent \hspace*{0.91em}Except for private market investment portfolios, portfolios using TWR must be valued\par
+\noindent \hspace*{0.91em}at least monthly (2.A.23-2.A.24)  除私募市场投资组合外，使用TWR计算的投资组合\par
+\noindent \hspace*{0.91em}必须至少每月进行一次估值\par
+\noindent \hspace*{0.91em}Private market investment portfolios must be valued quarterly (2.A.40-2.A.42)  私募市\par
+\noindent \hspace*{0.91em}场投资组合必须至少每季度进行估值\par
+\noindent \hspace*{0.91em}The TWR must be calculated as of the calendar month end or last business day of the\par
+\noindent \hspace*{2.99em}必须在日历月末或当月最后一个工作日进行计算\par
+\noindent \hspace*{0.91em}month (2.A.23-2.A.24) TWR\par
+\noindent \hspace*{0.91em}如果Pool fund和其他独立账户包含在某一个composite里，就按照前述要求频率\par
+\noindent \hspace*{0.91em}进行计算\par
+\noindent \hspace*{0.91em}If the portfolio is a pooled fund, and the pooled fund is not included in one of the\par
+\noindent \hspace*{0.91em}firm's composites, the fund must be valued and returns must be calculated at least\par
+\noindent \hspace*{2.21em}如果投资组合为集合基金，且该集合基金未纳入公司任一\par
+\noindent \hspace*{0.91em}annually (2.A.25-2.A.26)\par
+\noindent \hspace*{0.91em}综合指数，则必须至少每年对该基金进行估值并计算收益\par
+\noindent \hspace*{1.43em}The pooled fund must be valued at the time of any subscriptions or redemptions\par
+\noindent \hspace*{1.43em}and a sub-period return calculated as of that date.(2.A.25-2.A.26)未纳入\par
+\noindent \hspace*{2.86em}的\par
+\noindent \hspace*{1.43em}composite pool fund  在任何认购或赎回发生时，必须对重新进行估值，并计\par
+\noindent \hspace*{1.56em}算截至该日期的子期回报；即利用申购赎回的时间点，将投资期限分为若干\par
+\noindent \hspace*{1.56em}period，分别计算并进行连乘\par
+\noindent \hspace*{0.39em}Calculation \#课后题\par
+\noindent \hspace*{0.91em}最精确的算法True TWR: sub-period returns are calculated either daily or at the time\par
+\noindent \hspace*{0.91em}of each external cash flow and then geometrically linked together to derive a return\par
+\noindent \hspace*{0.91em}for the period 最精确的算法是以天为频率计算daily return进行连乘再减1，也可以\par
+\noindent \hspace*{0.91em}利用出现现金流的时间节点进行计算\par
+\endgroup
+\medskip
+\paragraph*{Time-weighted return}
+\[
+r_{TWR}=\prod_{i=1}^{n}(1+r_{t,i})-1.
+\]
+Here \(r_{t,1}\) through \(r_{t,n}\) are the subperiod returns.
+\clearpage
+\subsection*{Source page 38}
+\begingroup\small
+\noindent When no external cash flows occur during the period  当该期间没有发生外部现金流\par
+\noindent 时\par
+\medskip
+\noindent Example\par
+\medskip
+\noindent If returns are not calculated daily and the portfolio receives an intra-month large\par
+\noindent cash flow, the portfolio must be valued and a sub-period return must be calculated at\par
+\noindent \hspace*{2.47em}如果收益不是每日计算，且投资组合\par
+\noindent the time of the large cash flow (2.A.23-2.A.24)\par
+\noindent 在月内收到大额现金流，则必须对投资组合进行估值，并在大额现金流发生时计\par
+\noindent 算子期收益\par
+\noindent What constitutes a large cash flow is defined by the firm. A large cash flow may be\par
+\noindent defined either relative to an absolute monetary threshold or as a percentage of the\par
+\noindent \hspace*{1.56em}大额现金流的构成由公司自行定义，大额现金流可以\par
+\noindent portfolio or composite assets\par
+\noindent 定义为相对于一个绝对货币阈值，或者定义为投资组合或综合资产的某个百分比\par
+\endgroup
+\medskip
+\paragraph*{Simple portfolio return}
+\[
+r_t=\frac{V_1-V_0}{V_0}.
+\]
+\(V_1\) is the ending portfolio value and \(V_0\) is the beginning value.
+\paragraph*{Visual from source page 38}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{pictures/core3-page038-image036.png}
+\end{center}
+\paragraph*{True time-weighted rate of return: example answer}
+\[
+\begin{aligned}
+r_{t,1}&=\frac{(109{,}000-10{,}000)-100{,}000}{100{,}000}=-1\%,\\
+r_{t,2}&=\frac{110{,}550-109{,}000}{109{,}000}=1.42\%,\\
+r_{TWR}&=(1+r_{t,1})(1+r_{t,2})-1\\
+&=(1-0.01)(1+0.0142)-1=0.41\%.
+\end{aligned}
+\]
+\clearpage
+\subsection*{Source page 39}
+\begingroup\small
+\noindent Modified Dietz method: If the portfolio experiences cash flows that are not large cash\par
+\noindent flows, and the firm does not calculate daily performance  如果投资组合的现金流不\par
+\noindent 是大额现金流，且公司不计算每日业绩\par
+\medskip
+\noindent Modified IRR method: If the portfolio experiences cash flows that are not large cash\par
+\noindent flows, and the firm does not calculate daily performance如果投资组合的现金流不\par
+\noindent 是大额现金流，且公司不计算每日业绩；The Modified IRR method generates the\par
+\noindent same as the rate of return with the Modified Dietz method 修正内部收益率法\par
+\noindent （Modified IRR）得出的结果与修正迪茨法（Modified Dietz）得出的收益率相同\par
+\endgroup
+\medskip
+\paragraph*{Modified Dietz return}
+\[
+r_{\mathrm{ModDietz}}=\frac{V_1-V_0-CF}{V_0+\sum_{i=1}^{n}CF_iw_i},
+\qquad w_i=\frac{CD-D_i}{CD}.
+\]
+Cash inflows have a positive sign and cash outflows a negative sign. \(CD\) is the number of calendar days in the period; \(D_i\) is the number of days from the period's beginning to the cash flow \(CF_i\).
+\paragraph*{Modified Dietz and modified IRR: example answer}
+\[
+\begin{aligned}
+r_{\mathrm{ModDietz}}&=\frac{110{,}550-100{,}000-10{,}000}{100{,}000+10{,}000(25/30)}=0.51\%,\\
+110{,}550&=10{,}000(1+r)^{25/30}+100{,}000(1+r),\\
+r&=0.51\%.
+\end{aligned}
+\]
+\paragraph*{Equation from source page 39}
+\[
+V_1=\sum_{i=1}^{n}\left[CF_i(1+r)^{w_i}\right]+V_0(1+r)
+\]
+\clearpage
+\subsection*{Source page 40}
+\begingroup\small
+\noindent Money-Weighted Return  （不考计算）\par
+\noindent \hspace*{0.39em}Money-weighted return (MWRs): the implied discount rate or effective compounded rate\par
+\noindent \hspace*{0.39em}of return that equates the present value of cash outflows with the present value of cash\par
+\noindent \hspace*{0.39em}inflows  隐含折现率或有效复合回报率，它将现金流流入的现值与现金流流出的现值\par
+\noindent \hspace*{0.39em}相等，即IRR\par
+\noindent \hspace*{0.39em}A firm may choose to present MWRs instead of TWRs if (1.A.35)如果满足以下条件，公司\par
+\noindent \hspace*{0.39em}可能会选择MWR而非TWR\par
+\noindent \hspace*{1.04em}the firm has control over the external cash flows 公司对外部现金流拥有控制权\par
+\noindent \hspace*{1.04em}the portfolios are closed-end, fixed life, or fixed commitment or 投资组合是封闭\par
+\noindent \hspace*{1.04em}式、固定期限、固定承诺的\par
+\noindent \hspace*{1.04em}illiquid investments are a significant part of the investment strategy 非流动性投资是\par
+\noindent \hspace*{1.04em}投资策略的重要组成部分\par
+\noindent \hspace*{0.39em}Portfolios for which a money-weighted return is calculated must be valued at least\par
+\noindent \hspace*{0.39em}annually (2.A.28)  计算MWR投资组合必须至少每年进行一次估值\par
+\noindent \hspace*{0.39em}Annualized, since-inception MWRs must be calculated at least annually (2.A.29)  必须至少\par
+\noindent \hspace*{0.39em}每年计算一次自公司成立以来的年化  MWR\par
+\noindent \hspace*{0.39em}For periods beginning with the effective date of the 2020 GIPS Standards, daily external\par
+\noindent \hspace*{0.39em}cash flows must be used (2.A.29)  必须使用每日外部现金流\par
+\noindent \hspace*{0.39em}Returns for periods of less than one year must not be annualized (2.A.12)  对于期限少于\par
+\noindent \hspace*{0.39em}一年的收益，不得进行年化处理\par
+\noindent Miscellaneous Return Calculation Topics\par
+\noindent \hspace*{0.39em}Treatment of cash equivalents \#  课后题\par
+\noindent \hspace*{0.91em}Returns from cash and cash equivalents held in portfolios must be included in all\par
+\noindent \hspace*{0.91em}total return calculations (2.A.11)  投资组合中持有的现金及现金等价物的收益必须\par
+\noindent \hspace*{0.91em}纳入所有总收益计算中\par
+\noindent \hspace*{0.91em}The portfolio return will be affected by how much cash the manager elects to hold,\par
+\noindent \hspace*{0.91em}and thus return calculations must reflect the contribution of the cash and cash\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 42 (page 40)}
+\noindent\textbf{Answer: Modified Dietz and modified IRR methods.}\par
+\[
+\begin{aligned}
+r_{\mathrm{ModDietz}}&=\frac{110{,}550-100{,}000-10{,}000}
+ {100{,}000+10{,}000(25/30)}=0.51\%,\\
+110{,}550&=10{,}000(1+r)^{25/30}+100{,}000(1+r),\\
+r&=0.51\%.
+\end{aligned}
+\]
+\clearpage
+\subsection*{Source page 41}
+\begingroup\small
+\noindent \hspace*{0.91em}equivalents to investment results 投资组合的回报将受到基金经理选择持有多少现\par
+\noindent \hspace*{0.91em}金的影响，因此，回报计算必须反映现金及现金等价物对投资结果的贡献\par
+\noindent \hspace*{0.39em}Treatment of expenses and fees \#课后题\par
+\noindent \hspace*{0.91em}Returns must be calculated after the deduction of transaction costs (2.A.13) 收益必须\par
+\noindent \hspace*{0.91em}在扣除交易成本后计算\par
+\noindent \hspace*{1.43em}These costs typically take the form of brokerage commissions, exchange fees\par
+\noindent \hspace*{3.12em}这些成本通常以\par
+\noindent \hspace*{1.43em}and/or taxes, or spreads from either internal or external brokers\par
+\noindent \hspace*{1.43em}经纪佣金、交易所费用和税费，或内部或外部经纪商的差价的形式出现\par
+\noindent \hspace*{1.43em}For private market investments, transaction costs include all legal, financial,\par
+\noindent \hspace*{1.43em}advisory, and investment banking fees 对于私募市场投资而言，交易成本包括\par
+\noindent \hspace*{1.43em}所有法律、财务、咨询和投资银行费用\par
+\noindent \hspace*{1.43em}Custody fees should not be considered transaction costs 托管费不应被视为交易\par
+\noindent \hspace*{1.43em}成本\par
+\noindent \hspace*{0.91em}Bundled fees include any combination of investment management fees, transaction\par
+\noindent \hspace*{0.91em}costs, custody fees, and/or administrative fees  捆绑费用包括投资管理费、交易费、\par
+\noindent \hspace*{0.91em}托管费和行政管理费的组合\par
+\noindent \hspace*{0.91em}If transaction costs cannot be identified and segregated from a bundle fee,\par
+\noindent \hspace*{0.91em}composites for institutional investors must reduce the gross-of-fees return by the\par
+\noindent \hspace*{0.91em}entire amount of the bundled fee or by that portion of the bundled fee that includes\par
+\noindent \hspace*{2.47em}如果交易成本无法从捆绑费用中识别和分离，那么机\par
+\noindent \hspace*{0.91em}the transaction costs (2.A.14)\par
+\noindent \hspace*{0.91em}构投资者的综合收益必须减去捆绑费用的全部金额，或减去捆绑费用中包含交易\par
+\noindent \hspace*{0.91em}成本的那部分金额\par
+\noindent Valuation Requirements-Valuation hierarchy\par
+\noindent \hspace*{0.39em}Firms are required to apply a fair value methodology when valuing assets (2.B.6)  企业在\par
+\noindent \hspace*{0.39em}对资产进行估值时，必须采用公允价值计量方法\par
+\noindent \hspace*{0.39em}If available, the valuation must be determined using the 1\par
+\noindent \hspace*{3.12em}objective, observable,\par
+\noindent \hspace*{0.39em}unadjusted quoted market price for an 2\par
+\noindent \hspace*{3.12em}identical investment in an 3\par
+\noindent \hspace*{3.12em}active market on\par
+\noindent \hspace*{2.08em}若可行，必须使用计量日活跃市场上相同投资的客观、\par
+\noindent \hspace*{0.39em}the measurement date (2.B.6)\par
+\noindent \hspace*{0.39em}可观察、未调整的公开市场报价来确定估值（最优方法）\par
+\noindent \hspace*{0.39em}If not available, the GIPS standards recommend the following alternatives, in declining\par
+\noindent \hspace*{0.39em}order of preference (2.B.6)  若不可用，GIPS标准推荐以下替代方案，按优先顺序递减排\par
+\noindent \hspace*{0.39em}列\par
+\noindent \hspace*{0.91em}1. Quoted prices for similar investments in active markets  活跃市场中类似投资的报\par
+\noindent \hspace*{0.91em}价\par
+\noindent \hspace*{0.91em}2. Quoted prices for identical or similar investments in markets that are not active  在\par
+\noindent \hspace*{0.91em}非活跃市场中，对相同或类似投资的报价\par
+\noindent \hspace*{0.91em}3. Market-based inputs, other than quoted prices, that are observable for the\par
+\noindent \hspace*{0.91em}investment  可观察到的投资市场相关输入数据（基于市场数据的估值方法）\par
+\noindent \hspace*{0.91em}4. Subjective, unobservable inputs 主观且不可观察的输入数据（主观估值）\par
+\endgroup
+\clearpage
+\subsection*{Source page 42}
+\begingroup\small
+\noindent \hspace*{1.30em}：\par
+\noindent Composite return calculation \#  课后题\par
+\noindent \hspace*{0.26em}Methods\par
+\noindent \hspace*{0.26em}本质上是加权平均的计算，即Rcomposition=W1R1+W2R2+……+WnRn，组合收益的计算前文已经解\par
+\noindent \hspace*{0.26em}决，现在要解决的是权重的计算\par
+\noindent \hspace*{0.65em}Beginning assets weighting method  期初资产加权法\par
+\medskip
+\noindent \hspace*{0.65em}Beginning assets plus weighted cash flows method  期初资产加加权现金流量法\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 43 (page 42)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Beginning-assets weighting method; amounts in thousands of dollars}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.280\linewidth}|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.100\linewidth}|}
+\hline
+\textbf{Item} & \textbf{Cash-flow weight} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{D} & \textbf{Total}\tabularnewline\hline
+Beginning assets (31 Aug) &  & 100 & 98.3 & 116.83 & 137.69 & 452.82\tabularnewline\hline
+6 Sep & 0.80 &  & 16 &  & -5.5 & 10.5\tabularnewline\hline
+10 Sep & 0.67 & 12 &  &  &  & 12\tabularnewline\hline
+18 Sep & 0.40 &  &  &  & -18 & -18\tabularnewline\hline
+26 Sep & 0.13 &  & -7 &  & -3.5 & -10.5\tabularnewline\hline
+29 Sep & 0.03 &  & -2.5 &  &  & -2.5\tabularnewline\hline
+Ending assets (30 Sep) &  & 121.36 & 107.90 & 119.65 & 107.35 & 456.26\tabularnewline\hline
+Share of total beginning assets &  & 22.08\% & 21.71\% & 25.80\% & 30.41\% & 100.00\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Text from source image 44 (page 42)}
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3pt}
+\textbf{Beginning-assets composite return}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.300\linewidth}|}
+\hline
+\textbf{Portfolio} & \textbf{Share of beginning assets} & \textbf{September return}\tabularnewline\hline
+A & 22.08\% & 8.67\%\tabularnewline\hline
+B & 21.71\% & 2.82\%\tabularnewline\hline
+C & 25.80\% & 2.41\%\tabularnewline\hline
+D & 30.41\% & -2.66\%\tabularnewline\hline
+Total & 100.00\% & 2.34\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\clearpage
+\subsection*{Source page 43}
+\begingroup\small
+\noindent \hspace*{2.73em}总收益法\par
+\noindent \hspace*{0.39em}Aggregate return method\par
+\noindent \hspace*{0.91em}将整个composite视为一个大的portfolio进行计算\par
+\medskip
+\noindent Criteria for including portfolios in composites\par
+\noindent \hspace*{0.39em}The criteria for including portfolios in composites (3.A.1-3.A.5)\par
+\endgroup
+\medskip
+\paragraph*{Text from source image 45 (page 43)}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{1pt}
+\textbf{Beginning assets plus weighted cash flows; thousands of dollars}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.280\linewidth}|>{\raggedright\arraybackslash}p{0.160\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.090\linewidth}|>{\raggedright\arraybackslash}p{0.100\linewidth}|}
+\hline
+\textbf{Item} & \textbf{Cash-flow weight} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{D} & \textbf{Total}\tabularnewline\hline
+Beginning assets (31 Aug) &  & 100 & 98.3 & 116.83 & 137.69 & 452.82\tabularnewline\hline
+6 Sep & 0.80 &  & 16 &  & -5.5 & 10.5\tabularnewline\hline
+10 Sep & 0.67 & 12 &  &  &  & 12\tabularnewline\hline
+18 Sep & 0.40 &  &  &  & -18 & -18\tabularnewline\hline
+26 Sep & 0.13 &  & -7 &  & -3.5 & -10.5\tabularnewline\hline
+29 Sep & 0.03 &  & -2.5 &  &  & -2.5\tabularnewline\hline
+Ending assets (30 Sep) &  & 121.36 & 107.90 & 119.65 & 107.35 & 456.26\tabularnewline\hline
+Beginning assets + weighted cash flows &  & 108.00 & 110.08 & 116.83 & 125.62 & 460.54\tabularnewline\hline
+Share of total &  & 23.45\% & 23.90\% & 25.37\% & 27.28\% & 100.00\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Text from source image 46 (page 43)}
+\begingroup\footnotesize
+\setlength{\tabcolsep}{3pt}
+\textbf{Weighted-cash-flow composite return}\par
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.300\linewidth}|>{\raggedright\arraybackslash}p{0.300\linewidth}|}
+\hline
+\textbf{Portfolio} & \textbf{Share of beginning assets + weighted flows} & \textbf{September return}\tabularnewline\hline
+A & 23.45\% & 8.67\%\tabularnewline\hline
+B & 23.90\% & 2.82\%\tabularnewline\hline
+C & 25.37\% & 2.41\%\tabularnewline\hline
+D & 27.28\% & -2.66\%\tabularnewline\hline
+Total & 100.00\% & 2.59\%\tabularnewline\hline
+\end{longtable}
+\endgroup
+\paragraph*{Modified Dietz composite return example}
+\[
+\begin{aligned}
+r_{\mathrm{ModDietz}}&=\frac{V_1-V_0-CF}{V_0+\sum_{i=1}^{n}CF_iw_i}\\
+&=\frac{456.26-452.82-10.5-12-(-18)-(-10.5)-(-2.5)}{460.54}\\
+&=2.59\%.
+\end{aligned}
+\]
+\clearpage
+\subsection*{Source page 44}
+\begingroup\small
+\noindent \hspace*{0.26em}The firm must create composites for the firm's strategies that are managed for or\par
+\noindent \hspace*{0.26em}offered as a segregated account 公司必须为其管理或作为独立账户提供的策略创建\par
+\noindent \hspace*{0.26em}组合产品\par
+\noindent \hspace*{0.26em}All actual, fee-paying, discretionary segregated accounts must be included in at least\par
+\noindent \hspace*{1.04em}所有真实的（不包括模拟账户）、付费的、可自由支配的独立账\par
+\noindent \hspace*{0.26em}one composite\par
+\noindent \hspace*{0.26em}户都必须至少纳入一个composite中（一个portfolio可纳入多个composite）\#课后\par
+\noindent \hspace*{0.26em}题\par
+\noindent \hspace*{0.78em}Discretionary segregated accounts that are non-fee paying may be included in\par
+\noindent \hspace*{0.78em}composites  非付费的全权委托独立账户可纳入综合账户\par
+\noindent \hspace*{0.78em}Non-discretionary nor simulated or model portfolios must not be included in any\par
+\noindent \hspace*{0.78em}composite  非全权委托投资组合、模拟投资组合或模型投资组合不得纳入任何\par
+\noindent \hspace*{0.78em}composite\par
+\noindent \hspace*{0.26em}No model or hypothetical portfolios may be included in any composite. Firms may\par
+\noindent \hspace*{0.26em}not link the theoretical performance of simulated or model portfolios with actual\par
+\noindent \hspace*{1.30em}任何  中均不得包含模型或假设投资组合，公司不得\par
+\noindent \hspace*{0.26em}performance (2.A.4)  composite\par
+\noindent \hspace*{0.26em}将模拟或模型投资组合的理论表现与实际表现相联系 课后题  \#\par
+\noindent \hspace*{0.78em}Model, hypothetical, backtested, or simulated returns are all considered\par
+\noindent \hspace*{0.78em}theoretical performance.These returns can be shown as supplemental\par
+\noindent \hspace*{3.12em}模\par
+\noindent \hspace*{0.78em}information but cannot be linked to actual composite or pooled fund returns\par
+\noindent \hspace*{0.78em}型、假设、回测或模拟收益均被视为理论表现。这些收益可作为补充信息展\par
+\noindent \hspace*{0.78em}示，但不能与实际的综合或集合基金收益挂钩\par
+\noindent \hspace*{0.26em}If the firm created a new strategy and managed portfolios in this strategy with its own\par
+\noindent \hspace*{0.26em}assets-sometimes called seed money-it could include those portfolios from inception\par
+\noindent \hspace*{0.26em}in appropriate composites, subject to any presentation and reporting requirements\par
+\noindent \hspace*{3.12em}如果公司制定了\par
+\noindent \hspace*{0.26em}related to the inclusion of non-fee-paying portfolios in composites\par
+\noindent \hspace*{0.26em}一项新策略，并使用自有资产（有时称为种子资金）来管理该策略下的投资组\par
+\noindent \hspace*{0.26em}合，那么公司可以将那些投资组合纳入适当的composite中，但须遵守与非付费\par
+\noindent \hspace*{0.26em}投资组合纳入composite相关的任何展示和报告要求\par
+\noindent \hspace*{0.26em}If a strategy is offered as a pooled fund and a segregated account, the pooled fund\par
+\noindent \hspace*{2.99em}如果一项策略同时以集合基金和\par
+\noindent \hspace*{0.26em}must be included in a composite for that strategy\par
+\noindent \hspace*{0.26em}独立账户的形式提供，则该集合基金必须纳入该策略的composite中\par
+\noindent \hspace*{0.78em}The firm is not required to create a composite that only includes one or more\par
+\noindent \hspace*{0.78em}pooled funds  公司无需创建仅包含一个或多个集合基金的  composite\par
+\noindent \hspace*{0.26em}A composite must include all portfolios that meet the composite definition  一个\par
+\noindent \hspace*{0.26em}composite  必须包含所有符合其定义的投资组合\par
+\noindent Defining discretion \#课后题\par
+\noindent \hspace*{0.26em}A portfolio is discretionary if the manager is able to implement the intended\par
+\noindent \hspace*{1.30em}如果投资组合经理能够实施既定的投资策略，那么该投资组\par
+\noindent \hspace*{0.26em}investment strategy\par
+\noindent \hspace*{0.26em}合就是有自主决定权的\par
+\endgroup
+\clearpage
+\subsection*{Source page 45}
+\begingroup\small
+\noindent \hspace*{0.52em}Restrictions that impede the investment process to an extent that the strategy\par
+\noindent \hspace*{3.12em}若限制因\par
+\noindent \hspace*{0.52em}cannot be implemented as intended may be defined as non-discretionary\par
+\noindent \hspace*{0.52em}素对投资流程的阻碍程度达到使策略无法按预期实施的程度（限制太多或任何决\par
+\noindent \hspace*{0.52em}策都需要客户批准），则可将其定义为无自主决定权的\par
+\noindent \hspace*{0.52em}如果限制没有达到无法按照既有投资策略的程度，就不算是无自主决定权\par
+\noindent \hspace*{0.52em}The portfolio manager must determine whether the client- imposed constraints are\par
+\noindent \hspace*{3.12em}投资组合经理\par
+\noindent \hspace*{0.52em}likely to materially affect her ability to execute the investment strategy\par
+\noindent \hspace*{0.52em}必须判断客户施加的限制是否可能对其执行投资策略的能力产生重大影响\par
+\noindent \hspace*{1.04em}If the constraint is not material, the manager could include the portfolio in a\par
+\noindent \hspace*{1.04em}composite  如果约束条件不重大，管理者可以将该投资组合纳入  composite  中\par
+\noindent \hspace*{1.04em}If the constraint is material, the manager may include the portfolio in a\par
+\noindent \hspace*{1.04em}composite with other, similarly constrained portfolios or classify it as non-\par
+\noindent \hspace*{3.12em}如果约束条件是有\par
+\noindent \hspace*{1.04em}discretionary and exclude the portfolio from all composites\par
+\noindent \hspace*{1.04em}重大影响的，经理可以将该投资组合与其他同样受到类似约束的投资组合合\par
+\noindent \hspace*{1.04em}并为一个composite，或者将其归类为无自主决定权的投资组合，并将该投资\par
+\noindent \hspace*{1.04em}组合排除在所有composite之外\par
+\noindent \hspace*{0.52em}The firm must consider whether the restriction is pertinent 公司必须考虑该限制是\par
+\noindent \hspace*{0.52em}否恰当\par
+\noindent \hspace*{1.04em}For example, a client's investment policy might prohibit the use of derivative\par
+\noindent \hspace*{1.04em}securities such as futures. If a portfolio manager is managing a domestic mid-cap\par
+\noindent \hspace*{1.04em}stock portfolio, the fact that the client prohibits the use of derivatives may be\par
+\noindent \hspace*{1.04em}irrelevant if the manager's typical investment approach simply buys, holds, and\par
+\noindent \hspace*{1.04em}sells common stocks  例如，客户的投资政策可能禁止使用期货等衍生证券。\par
+\noindent \hspace*{1.04em}如果投资组合经理管理的是国内中盘股投资组合，那么即使客户禁止使用衍\par
+\noindent \hspace*{1.04em}生品，如果经理的典型投资方法只是买入、持有和卖出普通股，这一事实可\par
+\noindent \hspace*{1.04em}能就无关紧要了\par
+\noindent \hspace*{0.52em}The pattern of external cash flows might make a portfolio non-discretionary 外部现\par
+\noindent \hspace*{0.52em}金流的模式可能会使投资组合变得无自主决定权\par
+\noindent \hspace*{1.04em}For example, if a client frequently makes large withdrawals, perhaps on a regular\par
+\noindent \hspace*{1.04em}schedule, a portfolio manager might have to maintain such a high level of\par
+\noindent \hspace*{1.04em}liquidity that he cannot truly implement the investment strategy as he does for\par
+\noindent \hspace*{1.04em}other portfolios with a similar stated investment mandate, objective, or strategy\par
+\noindent \hspace*{1.04em}例如，如果客户经常进行大额赎回，或许还定期进行，那么投资组合经理可\par
+\noindent \hspace*{1.04em}能不得不保持如此高的流动性水平，以至于他无法像执行其他具有类似既定\par
+\noindent \hspace*{1.04em}投资授权、目标或策略的投资组合那样，真正实施投资策略\par
+\noindent Defining investment strategies\par
+\noindent \hspace*{0.52em}Investment mandate: “Global Equities”\par
+\noindent \hspace*{0.52em}Asset classes (possibly with an asset-class modifier): “equity”, “fixed income”  ，如\par
+\noindent \hspace*{2.08em}，\par
+\noindent \hspace*{0.52em}100\%Equity 90\%Equity+10\%Fixed income\par
+\endgroup
+\clearpage
+\subsection*{Source page 46}
+\begingroup\small
+\noindent \hspace*{0.91em}Style or strategy: equity style portfolios may be classified by capitalization (large cap,\par
+\noindent \hspace*{0.91em}mid-cap, small cap) and by style (value, growth, blend), fixed-income portfolios may\par
+\noindent \hspace*{0.91em}be classified by a combination of duration and/or market segment\par
+\noindent \hspace*{0.91em}Benchmarks: particularly appropriate if the portfolios are limited to holding stocks\par
+\noindent \hspace*{0.91em}that are held in the index\par
+\noindent \hspace*{0.91em}Distinctive risk/return characteristics: for example, enhanced index funds with\par
+\noindent \hspace*{0.91em}benchmark-specific targeted excess returns and tracking error tolerances might fall\par
+\noindent \hspace*{0.91em}into natural groups\par
+\noindent Including and excluding portfolios\par
+\noindent \hspace*{0.39em}Including portfolios\par
+\noindent \hspace*{0.91em}Firms are required to establish, document, and consistently apply a policy of\par
+\noindent \hspace*{3.12em}企业\par
+\noindent \hspace*{0.91em}including new portfolios in the appropriate composites on a timely basis (3.A.7)\par
+\noindent \hspace*{0.91em}必须制定、记录并持续执行及时将新投资组合纳入相应composite中的政策，即\par
+\noindent \hspace*{0.91em}要有制度\par
+\noindent \hspace*{0.91em}New portfolios should be included as of the beginning of the next full performance\par
+\noindent \hspace*{0.91em}measurement period after the firm receives the funds (3.A.8)  公司收到资金后，应在\par
+\noindent \hspace*{0.91em}下一个完整的业绩衡量期开始时纳入新的投资组合\par
+\noindent \hspace*{1.43em}For example, If composite returns are calculated monthly and a portfolio is\par
+\noindent \hspace*{1.43em}funded on 17June, the composite should include the new portfolio as of the\par
+\noindent \hspace*{3.12em}例如，如果收益按月计算，且新的投资组合于 月 日入\par
+\noindent \hspace*{1.43em}beginning of July  6 17\par
+\noindent \hspace*{1.43em}资，那么composite应从7月初起包含新的投资组合\par
+\noindent \hspace*{0.39em}Excluding portfolios \#课后题\par
+\noindent \hspace*{0.91em}Firm must include a terminated portfolio in the historical performance of the\par
+\noindent \hspace*{0.91em}appropriate composite through the last full measurement period in which the firm\par
+\noindent \hspace*{3.12em}公司必须将已终止\par
+\noindent \hspace*{0.91em}had the discretion to manage the portfolio to the strategy (3.A.9)\par
+\noindent \hspace*{0.91em}的投资组合纳入相应composite的历史业绩中，纳入的时间段为该公司有权根据\par
+\noindent \hspace*{0.91em}策略管理该投资组合的最后一个完整衡量期\par
+\noindent \hspace*{1.43em}For example, if a firm that calculates performance monthly is informed on 17\par
+\noindent \hspace*{1.43em}June that its management contract is being terminated effective 30 June and is\par
+\noindent \hspace*{1.43em}instructed to stop trading forthwith, then the firm should include the portfolio in\par
+\noindent \hspace*{1.43em}its composite only through 31 May 例如，如果一家每月计算业绩的公司于 月  6\par
+\noindent \hspace*{1.43em}17 日获悉其管理合同将于 月 日终止，并被指示立即停止交易，那么该公司\par
+\noindent \hspace*{3.12em}6 30\par
+\noindent \hspace*{1.43em}应仅将截至5月31日的投资组合纳入其composite数据中\par
+\noindent \hspace*{0.39em}Switching portfolios \#课后题\par
+\noindent \hspace*{0.91em}Portfolios cannot be switched from one composite to another unless: (3.A.10) 投资组\par
+\noindent \hspace*{0.91em}合不得从一个组合切换到另一个组合，除非：\par
+\noindent \hspace*{1.43em}the client revises the mandate, objective, or strategy governing the investment of\par
+\noindent \hspace*{3.12em}客户修订了投资\par
+\noindent \hspace*{1.43em}portfolio assets and the guideline changes are documented; or\par
+\noindent \hspace*{1.43em}组合的协议、目标或策略，且指导方针的变更已记录在案；或\par
+\endgroup
+\clearpage
+\subsection*{Source page 47}
+\begingroup\small
+\noindent \hspace*{1.69em}the original composite is redefined in such a way that the portfolio no longer fits\par
+\noindent \hspace*{1.69em}it原始  composite  被重新定义，使得投资组合不再符合其要求\par
+\noindent \hspace*{1.17em}The historical performance of the portfolio must remain with the original composite\par
+\noindent \hspace*{1.17em}(3.A.10)  投资组合的历史表现必须保留在其原始的composite中\par
+\noindent \hspace*{0.65em}Impact of significant cash flows\par
+\noindent \hspace*{1.17em}In the event of significant cash flows, a portfolio may be temporarily removed from\par
+\noindent \hspace*{1.17em}the composite (3.A.12)  若出现重大现金流，该投资组合可能会暂时从  composite  中\par
+\noindent \hspace*{1.17em}移除\par
+\noindent \hspace*{1.69em}Firms must define“significant" on an ex ante, composite- specific basis and must\par
+\noindent \hspace*{3.12em}企业必须\par
+\noindent \hspace*{1.69em}consistently follow the composite- specific significant cash flow policy\par
+\noindent \hspace*{1.69em}在事前定义 重大 ，基于不同的\par
+\noindent \hspace*{3.12em}“  ”  composite  定义 重大 ，并且必须始终遵循特\par
+\noindent \hspace*{3.12em}“  ”\par
+\noindent \hspace*{1.69em}定  的重大现金流政策\par
+\noindent \hspace*{1.95em}composite\par
+\noindent \hspace*{1.17em}Firms may use temporary new accounts to remove the effect of a significant cash\par
+\noindent \hspace*{1.17em}flow (3.A.13)企业可以利用临时新账户来消除重大现金流的影响\par
+\noindent \hspace*{0.65em}Portfolios below minimum asset level 资产低于最低标准的投资组合 \#课后题\par
+\noindent \hspace*{1.17em}If a firm establishes a minimum asset level for portfolios to be included in a\par
+\noindent \hspace*{1.17em}composite, the firm must not include portfolios below the composite-specific\par
+\noindent \hspace*{3.12em}如果公司为纳入  的投资组\par
+\noindent \hspace*{1.17em}minimum asset level in that composite (3.A.11)  composite\par
+\noindent \hspace*{1.17em}合设定了最低资产水平，则该公司不得将低于该composite特定最低资产水平的\par
+\noindent \hspace*{1.17em}投资组合纳入该composite\par
+\noindent \hspace*{1.17em}Portfolios below the minimum asset level would be considered non-discretionary\par
+\noindent \hspace*{3.12em}低于最低资产水平的投资组合将被视为对该\par
+\noindent \hspace*{1.17em}with respect to that composite (3.A.11)\par
+\noindent \hspace*{1.17em}composite的无自主决定权的投资组合\par
+\noindent \hspace*{1.17em}Firm must document policies addressing how portfolios will be treated if they fall\par
+\noindent \hspace*{1.17em}below the minimum (3.A.11)  公司必须制定相关政策，明确在投资组合低于最低标\par
+\noindent \hspace*{1.17em}准时应如何处理\par
+\noindent \hspace*{0.65em}Treatment on prior performance \#  课后题\par
+\noindent \hspace*{1.17em}If a portfolio is removed from a composite because it fell below the minimum, its\par
+\noindent \hspace*{1.17em}prior performance must remain in the composite. The firm must determine if the\par
+\noindent \hspace*{1.17em}portfolio that has been removed meets any other composite definition and include it\par
+\noindent \hspace*{3.12em}如果一个投\par
+\noindent \hspace*{1.17em}in the appropriate composite in a timely and consistent manner.(3.A.11)\par
+\noindent \hspace*{1.17em}资组合因低于最低标准而被composite移除，其之前的业绩必须保留在组合中。\par
+\noindent \hspace*{1.17em}公司必须确定被移除的投资组合是否符合任何其他composite的定义，并及时、\par
+\noindent \hspace*{1.17em}一致地将其纳入适当的composite中\par
+\noindent \hspace*{1.17em}Any changes to a composite-specific minimum asset level must not be applied\par
+\noindent \hspace*{1.17em}retroactively.(3.A.11)  对特定组合的最低资产水平的任何变更不得追溯适用\par
+\noindent \hspace*{1.30em}：\par
+\noindent Composite presentation and reporting\par
+\noindent \hspace*{0.26em}Minimum years of performance \#  课后题\par
+\endgroup
+\clearpage
+\subsection*{Source page 48}
+\begingroup\small
+\noindent \hspace*{0.39em}Firms must show at least 5 years of annual performance and the GIPS-compliant\par
+\noindent \hspace*{0.39em}performance record must then be extended each year until at least 10 years of\par
+\noindent \hspace*{2.86em}企业必须展示至少 年的年度业绩（宣称当年\par
+\noindent \hspace*{0.39em}performance have been presented.(4.A.1)  5\par
+\noindent \hspace*{0.39em}的第一份GIPS报告），且符合全球投资表现标准（GIPS）的业绩记录必须逐年延长，\par
+\noindent \hspace*{0.39em}直至至少展示10年的业绩\par
+\noindent \hspace*{0.39em}If the composite has been in existence for less than 5 years, the firm may present returns\par
+\noindent \hspace*{3.12em}如果该组合\par
+\noindent \hspace*{0.39em}since inception and build over time to the 10 years of required returns.(4.A.1)\par
+\noindent \hspace*{0.39em}成立时间少于5年，公司可展示自成立以来的收益，并逐步累积至达到要求的10年收\par
+\noindent \hspace*{0.39em}益\par
+\noindent Required elements of a GIPS report\par
+\noindent \hspace*{0.39em}composite and benchmark annual returns for all years  所有年份的组合（gross of fee\par
+\noindent \hspace*{1.17em}和\par
+\noindent \hspace*{0.39em}return net of fee return 扣费前和扣费后的回报）和基准年回报率\par
+\noindent \hspace*{0.39em}the number of portfolios(if six or more) in the composite at each period end 每个期末组\par
+\noindent \hspace*{0.39em}合中的投资组合数量（组合大于等于6个时需要披露）\par
+\noindent \hspace*{0.39em}the amount of assets in the composite 组合中的资产金额\par
+\noindent \hspace*{0.39em}the amount of total firm assets at the end of each period 每个时期结束时的企业总资产\par
+\noindent \hspace*{0.39em}额\par
+\noindent \hspace*{0.39em}a measure of internal dispersion of individual portfolio returns for each annual period if\par
+\noindent \hspace*{3.12em}如果综合指数包含全\par
+\noindent \hspace*{0.39em}the composite contains six or more portfolios for the full year; and\par
+\noindent \hspace*{0.39em}年六个或更多投资组合，则衡量每个年度期间单个投资组合收益的内部离散度；和\par
+\noindent \hspace*{0.39em}if monthly composite returns are available, a three-year annualized ex post standard\par
+\noindent \hspace*{3.12em}如果可\par
+\noindent \hspace*{0.39em}deviation of the composite and benchmark returns as of each annual period end\par
+\noindent \hspace*{0.39em}获得月度综合收益率，则计算截至每个年度期末的综合收益率和基准收益率的三年期\par
+\noindent \hspace*{0.39em}事后年化标准差\par
+\noindent Dispersion measures\par
+\medskip
+\noindent \hspace*{0.39em}High/low range: 0.79\% or 79 bps\par
+\noindent \hspace*{0.91em}High/low: the highest return is 2.95\% and the lowest is 2.16\%\par
+\endgroup
+\medskip
+\paragraph*{Dispersion measures: Golden equity composites, full year 20XX}
+\begin{center}\small
+\begin{tabular}{lrr}
+Portfolio & Beginning value (\$) & 20XX return\\\hline
+A & 116,358 & 2.95\%\\
+B & 80,836 & 2.81\%\\
+C & 120,179 & 2.76\%\\
+D & 87,250 & 2.70\%\\
+E & 103,281 & 2.62\%\\
+F & 113,071 & 2.58\%\\
+G & 99,963 & 2.52\%\\
+H & 106,870 & 2.39\%\\
+I & 78,725 & 2.33\%\\
+J & 61,869 & 2.16\%
+\end{tabular}\end{center}
+\clearpage
+\subsection*{Source page 49}
+\begingroup\small
+\noindent \hspace*{1.30em}Advantage: easy to understand and calculate  优点：易于理解和计算\par
+\noindent \hspace*{1.30em}Disadvantage: an outlier may be presented, resulting in a measure of dispersion that\par
+\noindent \hspace*{1.30em}is not entirely representative of the distribution of returns缺点：可能会出现异常\par
+\noindent \hspace*{1.30em}值，从而导致离散度指标不能完全代表收益分布\par
+\noindent \hspace*{0.78em}Equal-weighted standard deviation\par
+\medskip
+\noindent \hspace*{0.78em}Asset-weighted standard deviation\par
+\medskip
+\noindent \hspace*{0.39em}Portability  可移植性\#课后题\par
+\noindent \hspace*{0.78em}Performance from a past firm or affiliation may be linked to the performance of the new\par
+\noindent \hspace*{3.12em}如果在综合组合群的基础上，\par
+\noindent \hspace*{0.78em}or acquiring firm if, on a composite-specific basis: (1.A.32)\par
+\noindent \hspace*{0.78em}被收购公司的业绩可以与收购方的业绩相关联展示的\par
+\noindent \hspace*{1.30em}substantially all the investment decision makers are employed by the new or\par
+\noindent \hspace*{1.30em}acquiring firm 被收购方的主要投资决策者都受雇于新成立的公司或收购方\par
+\noindent \hspace*{1.30em}the decision-making process remains substantially intact and independent within\par
+\noindent \hspace*{1.30em}the new or acquiring firm  在新公司或收购公司内部，决策过程基本上保持不变且\par
+\noindent \hspace*{1.30em}独立\par
+\noindent \hspace*{1.30em}the new or acquiring firm has records that document and support the reported\par
+\noindent \hspace*{1.30em}performance  新成立或收购的公司拥有记录并支持所报告业绩的档案\par
+\noindent \hspace*{1.30em}there must be no break in the track record between the past firm or affiliation and\par
+\noindent \hspace*{1.30em}the new or acquiring firm  被收购方与新公司或收购公司之间的业绩记录不得中断\par
+\noindent \hspace*{0.78em}If there is a break in the track record between the past firm and the new or acquiring firm,\par
+\noindent \hspace*{0.78em}and if the first three portability tests are met, then the performance from the past firm or\par
+\noindent \hspace*{0.78em}affiliation may be used to represent the historical performance of the new or acquiring\par
+\noindent \hspace*{3.12em}如果被收购方与新公司\par
+\noindent \hspace*{0.78em}firm-but the two performance records may not be linked.(1.A.33)\par
+\noindent \hspace*{0.78em}或收购公司之间的业绩记录存在中断，但满足前三个可转移性测试，则可以用被收购\par
+\noindent \hspace*{0.78em}方业绩来代表新公司或收购公司的历史业绩，但这两份业绩记录不得相互关联（可以\par
+\noindent \hspace*{0.78em}分开展示）\par
+\noindent \hspace*{0.78em}If a GIPS-compliant firm acquires another firm or affiliation, the firm is given a one-year to\par
+\noindent \hspace*{3.12em}如果\par
+\noindent \hspace*{0.78em}bring any non-compliant assets into compliance for future reporting periods(1.A.34)\par
+\noindent \hspace*{0.78em}一家符合 的公司收购另一家公司，则该公司在未来报告期内有一年的时间将任何\par
+\noindent \hspace*{1.95em}GIPS\par
+\noindent \hspace*{0.78em}不符合标准的资产调整至符合标准\par
+\noindent Verification\par
+\endgroup
+\medskip
+\paragraph*{Equation from source page 49}
+\[
+S_c=\sqrt{\frac{1}{n}\sum_{i=1}^{n}(r_i-\overline r_c)^2}
+\]
+\paragraph*{Equation from source page 49}
+\[
+S_{caw}=\sqrt{\sum_{i=1}^{n}(r_i-\overline r_{proxy})^2w_i}
+\]
+\clearpage
+\subsection*{Source page 50}
+\begingroup\small
+\noindent Purpose of verification \#  课后题\par
+\noindent \hspace*{0.39em}Verification is intended to provide the firm and the users of its GIPS Reports greater\par
+\noindent \hspace*{0.39em}confidence in its claim of compliance with the GIPS standards  验证旨在让公司及其GIPS\par
+\noindent \hspace*{0.39em}报告的用户对其声称符合 标准更有信心  GIPS\par
+\noindent \hspace*{0.39em}Verification supports the guiding principles of fair representation and full disclosure of\par
+\noindent \hspace*{0.39em}investment performance  验证工作支持公允陈述和全面披露投资业绩的指导原则\par
+\noindent \hspace*{0.39em}Verification does not provide assurance as to the accuracy of any particular composite or\par
+\noindent \hspace*{0.39em}pooled fund presentation  验证并不能保证任何特定composite或集合基金列报数据的\par
+\noindent \hspace*{0.39em}准确性\par
+\noindent \hspace*{0.39em}The GIPS standards recommend that firms undergo verification GIPS  标准建议企业进行\par
+\noindent \hspace*{0.39em}验证\par
+\noindent Scope of verification \#  课后题\par
+\noindent \hspace*{0.39em}Verification must be performed by a qualified and independent third party  验证必须由具\par
+\noindent \hspace*{0.39em}备资质且独立的第三方执行\par
+\noindent \hspace*{0.39em}A single verification report is issued only with respect to the whole firm; verification\par
+\noindent \hspace*{0.39em}cannot be carried out on a single composite or pooled fund  针对整个公司出具一份核查\par
+\noindent \hspace*{0.39em}报告；无法对单个组合基金或集合基金进行核查\par
+\noindent \hspace*{0.39em}A firm that is verified may choose to have a detailed performance examination conducted\par
+\noindent \hspace*{3.12em}经过验证的公司可以选择对一个或\par
+\noindent \hspace*{0.39em}on one or more specific composites or pooled funds\par
+\noindent \hspace*{0.39em}多个特定的  composite  或集合基金进行详细的业绩检查\par
+\noindent Process of verification\par
+\noindent \hspace*{0.39em}the firm satisfies certain fundamental requirements\par
+\noindent \hspace*{0.39em}the input data is consistent with the firm's policies and the GIPS standards by reviewing\par
+\noindent \hspace*{0.39em}selected portfolios\par
+\noindent \hspace*{0.39em}portfolio holdings, income, and cash flows used are supported by independent third\par
+\noindent \hspace*{0.39em}parties\par
+\noindent \hspace*{0.39em}the firm has calculated and presented performance in accordance with the GIPS\par
+\noindent \hspace*{0.39em}standards and the firm's policies and procedures\par
+\noindent \hspace*{0.39em}the selected portfolios are appropriately classified as discretionary or non-discretionary\par
+\noindent \hspace*{0.39em}the calculations are accurate and that the report includes all the required information\par
+\noindent \hspace*{0.39em}and disclosures\par
+\noindent \hspace*{0.39em}the classification of portfolios and the timing of portfolios' inclusion in and exclusion is in\par
+\noindent \hspace*{0.39em}accordance with the firm's policies and procedures\par
+\noindent \hspace*{0.39em}portfolios' movements are appropriate and consistent with redefinition of the composite\par
+\endgroup
+\end{document}

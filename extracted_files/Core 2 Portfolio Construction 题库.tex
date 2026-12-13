@@ -1,0 +1,2723 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=0.8in]{geometry}
+\usepackage{longtable,booktabs,array}
+\setlength{\tabcolsep}{3pt}
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{learning-module-1-overview-of-equity-portfolio-management}{%
+\section{06 \textbar{} Learning Module 1 --- Overview of Equity Portfolio Management}\label{learning-module-1-overview-of-equity-portfolio-management}}
+
+Source PDF pp. 65--71 • 11 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-8}{%
+\subsubsection{The following information relates to questions 1-8}\label{the-following-information-relates-to-questions-1-8}}
+
+Three years ago, the Albright Investment Management Company (Albright) added four new funds---the Barboa Fund, the Caribou Fund, the DoGood Fund, and the Elmer Fund---to its existing fund offering. Albright's new funds are described in Exhibit 1.
+
+\textbf{Exhibit 1: Albright Investment Management Company New Funds}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Fund} & \textbf{Fund Description}\tabularnewline
+Barboa Fund & Invests solely in the equity of companies in oil production and transportation industries in many countries.\tabularnewline
+Caribou Fund & Uses an aggressive strategy focusing on relatively new, fast-growing companies in emerging industries.\tabularnewline
+DoGood Fund & Investment universe includes all US companies and sectors that have favorable environmental, social, and governance (ESG) ratings and specifically excludes companies with products or services related to aerospace and defense.\tabularnewline
+Elmer Fund & Investments selected to track the S\&P 500 Index. Minimizes trading based on the assumption that markets are efficient.\tabularnewline
+\bottomrule
+\end{longtable}
+
+Hans Smith, an Albright portfolio manager, makes the following notes after examining these funds:
+
+Note 1 The fee on the Caribou Fund is a 15\% share of any capital appreciation above a 7\% threshold and the use of a high-water mark.
+
+Note 2 The DoGood Fund invests in Fleeker Corporation stock, which is
+
+highly rated in the ESG space, and Fleeker's pension fund has a significant investment in the DoGood Fund. This dynamic has the potential for a conflict of interest on the part of Fleeker Corporation but not for the DoGood Fund.
+
+Note 3 The DoGood Fund's portfolio manager has written policies stating
+
+that the fund does not engage in shareholder activism. Therefore, the DoGood Fund may be a free rider on the activism by these shareholders.
+
+Note 4 Of the four funds, the Elmer Fund is most likely to appeal to investors
+
+who want to minimize fees and believe that the market is efficient.
+
+Note 5 Adding investment-grade bonds to the Elmer Fund will decrease the
+
+portfolio's short-term risk.
+
+Smith discusses means of enhancing income for the three funds with the junior analyst, Kolton Frey, including engaging in securities lending or writing covered calls. Frey tells Smith the following:
+
+Statement 1 Securities lending would increase income through reinvestment
+
+of the cash collateral but would require the fund to miss out on dividend income from the lent securities.
+
+Statement 2 Writing covered calls would generate income, but doing so
+
+would limit the upside share price appreciation for the underlying shares.
+
+\hypertarget{question-1}{%
+\subsection{Question 1}\label{question-1}}
+
+\textbf{1.} The Barboa Fund can be \emph{best} described as a fund segmented by:
+
+\textbf{A.} size/style.
+
+\textbf{B.} geography.
+
+\textbf{C.} economic activity.
+
+\textbf{Solution 1}
+
+1. C is correct. The Barboa Fund invests solely in the equity of companies in the oil
+
+production and transportation industries in many countries. The fund's description is consistent with the production-oriented approach, which groups companies that manufacture similar products or use similar inputs in their manufacturing processes. A is incorrect because the fund description does not mention the firms' size or style (i.e., value, growth, or blend). Size is typically measured by market capitalization and often categorized as large cap, mid-cap, or small cap. Style is typically classified as value, growth, or a blend of value and growth. In addition, style is often determined through a ``scoring'' system that incorporates multiple metrics or ratios, such as price-to-book ratios, price-to-earnings ratios, earnings growth, dividend yield, and book value growth. These metrics are then typically ``scored'' individually for each company, assigned certain weights, and then aggregated. B is incorrect because the fund is invested in many countries, which indicates that the fund is not segmented by geography. Segmentation by geography is typically based on the stage of countries' macroeconomic development and wealth. Common geographic categories are developed markets, emerging markets, and frontier markets.
+
+\hypertarget{question-2}{%
+\subsection{Question 2}\label{question-2}}
+
+\textbf{2.} The Caribou Fund is \emph{most likely} classified as a:
+
+\textbf{A.} large-cap value fund.
+
+\textbf{B.} small-cap value fund.
+
+\textbf{C.} small-cap growth fund.
+
+\textbf{Solution 2}
+
+2. C is correct because the fund focuses on new companies that are generally classified as small firms, and the fund has a style classified as aggressive. A widely used approach to segment the equity universe incorporates two factors: size and style. Size is typically measured by market capitalization and often categorized as large cap, mid-cap, or small cap. Style is typically classified as value, growth, or a blend of value and growth.
+
+\hypertarget{question-3}{%
+\subsection{Question 3}\label{question-3}}
+
+\textbf{3.} The DoGood Fund's approach to the aerospace and defense industry is \emph{best} described as:
+
+\textbf{A.} positive screening.
+
+\textbf{B.} negative screening.
+
+\textbf{C.} thematic investing.
+
+\textbf{Solution 3}
+
+3. B is correct. The DoGood fund excludes companies based on specified activities
+
+(e.g., aerospace and defense), which is a process of negative screening. Negative, or exclusionary, screening refers to the practice of excluding certain sectors or companies that deviate from accepted standards in such areas as human rights or environmental concerns. A is incorrect because positive screening attempts to identify companies or sectors that score most favorably regarding ESG-related risks and/or opportunities. The restrictions on investing indicate that a negative screen is established. C is incorrect because thematic investing focuses on investing in companies in a specific sector or following a specific theme, such as energy efficiency or climate change. The DoGood Fund's investment universe includes all companies and sectors that have favorable ESG ratings (no specific sectors or screens) but with specific exclusions.
+
+\hypertarget{question-4}{%
+\subsection{Question 4}\label{question-4}}
+
+\textbf{4.} The Elmer fund's management strategy is:
+
+\textbf{A.} active.
+
+\textbf{B.} index.
+
+\textbf{C.} blended.
+
+\textbf{Solution 4}
+
+4. B is correct. The fund is managed under the assumption that the market is
+
+efficient, and investments are selected to mimic an index. Compared with active strategies, index strategies generally have lower turnover and generate a higher percentage of long-term gains. An index fund that replicates its benchmark can have minimal rebalancing.
+
+\hypertarget{question-5}{%
+\subsection{Question 5}\label{question-5}}
+
+\textbf{5.} Based on Note 1, the fee on the Caribou Fund is \emph{best} described as a:
+
+\textbf{A.} performance fee.
+
+\textbf{B.} management fee.
+
+\textbf{C.} administrative fee.
+
+\textbf{Solution 5}
+
+5. A is correct. Performance fees serve as an incentive for portfolio managers to
+
+achieve or outperform return objectives, to the benefit of both the manager and investors. Several performance fee structures exist, although performance fees tend to be ``upward only''; that is, fees are earned by the manager when performance objectives are met, but fund investors are not reimbursed when performance is negative. Performance fees could be reduced, however, following a
+
+period of poor performance. Fee calculations also reflect high-water marks. As described in Note 1, the fee for the Caribou Fund is a 15\% share of any capital appreciation above a 7\% threshold, with the use of a high-water mark, and is therefore a performance fee. B is incorrect because management fees include direct costs of research (such as remuneration and expenses for investment analysts and portfolio managers) and the direct costs of portfolio management (e.g., software, trade processing costs, and compliance). Management fees are typically determined as a percentage of the funds under management. C is incorrect because administrative fees include the processing of corporate actions, such as rights issues and optional stock dividends; the measurement of performance and risk of a portfolio; and voting at company meetings. Generally, these functions are provided by an investment management firm itself and are included as part of the management fee.
+
+\hypertarget{question-6}{%
+\subsection{Question 6}\label{question-6}}
+
+\textbf{6.} Which of the following notes about the DoGood Fund is correct?
+
+\textbf{A.} Only Note 2
+
+\textbf{B.} Only Note 3
+
+\textbf{C.} Both Note 2 and Note 3
+
+\textbf{Solution 6}
+
+6. B is correct because the fund becomes a free rider if it allows other shareholders to engage in actions that benefit the fund, and therefore Note 3 is correct. Investors benefit from the shareholder engagement of others under the so-called free-rider problem. Specifically, assume that a portfolio manager using an active strategy actively engages with a company to improve its operations and was successful in increasing the company's stock price. The manager's actions in this case improved the value of his portfolio and also benefited other investors that own the same stock in their portfolios. Those investors that did not participate in shareholder engagement benefit from improved performance but without the costs necessary for engagement. Note 2 is incorrect because a conflict of interest arises on the part of the DoGood Fund if it owns shares of a company that invests in the fund. Conflicts of interest can result for a company. For example, a portfolio manager could engage with a company that also happens to be an investor in the manager's portfolio. In such a situation, a portfolio manager may be unduly influenced to support the company's management so as not to jeopardize the company's investment mandate with the portfolio manager.
+
+\hypertarget{question-7}{%
+\subsection{Question 7}\label{question-7}}
+
+\textbf{7.} Which of the notes regarding the Elmer Fund is correct?
+
+\textbf{A.} Only Note 4
+
+\textbf{B.} Only Note 5
+
+\textbf{C.} Both Note 4 and Note 5
+
+\textbf{Solution 7}
+
+7. A is correct. For index-based portfolios, management fees are typically low
+
+because of lower direct costs of research and portfolio management relative to actively managed portfolios. Therefore, Note 4 is correct. Note 5 is incorrect because the predictability of correlations is uncertain.
+
+\hypertarget{question-8}{%
+\subsection{Question 8}\label{question-8}}
+
+\textbf{8.} Which of Frey's statements about securities lending and covered call writing is
+
+correct?
+
+\textbf{A.} Only Statement 1
+
+\textbf{B.} Only Statement 2
+
+\textbf{C.} Both Statement 1 and Statement 2
+
+\textbf{Solution 8}
+
+8. B is correct. Writing covered calls also generates additional income for an equity
+
+portfolio, but doing so limits the upside from share price appreciation of the underlying shares. Therefore, Statement 2 is correct. A is incorrect because dividends on loaned stock are ``manufactured'' by the stock borrower for the stock lender; that is, the stock borrower ensures that the stock lender is compensated for any dividends that the lender would have received had the stock not been loaned. Therefore, Statement 1 is incorrect. Frey is incorrect in stating that the funds would miss out on dividend income on lent securities.
+
+\hypertarget{the-following-information-relates-to-questions-9-11}{%
+\subsubsection{The following information relates to questions 9-11}\label{the-following-information-relates-to-questions-9-11}}
+
+Evan Winthrop, a senior officer of a US-based corporation, meets with Rebecca Tong, a portfolio manager at Cobalt Wealth Management. Winthrop recently moved his investments to Cobalt in response to his previous manager's relative underperformance and high expenses. Winthrop resides in Canada and plans to retire there. His annual salary covers his current spending needs, and his vested defined benefit pension plan is sufficient to meet retirement income goals. Winthrop desires exposure to global equity markets with a focus on low management costs and minimal tracking error to any index benchmarks. The fixed-income portion of the portfolio may consist of laddered maturities with a home-country bias. Tong proposes using an index-based equity strategy and reviews the most important requirements for an appropriate benchmark. With regard to investable indexes, Tong tells Winthrop the following:
+
+Statement 1 A free-float adjustment to a market-capitalization-weighted
+
+index lowers its liquidity.
+
+Statement 2 An index provider that incorporates a buffering policy makes
+
+the index more investable.
+
+Winthrop asks Tong to select a benchmark for the equity allocation that holds all sectors of the Canadian equity market and to focus the portfolio on highly liquid, well-known companies. In addition, Winthrop specifies that any stock purchased should have a relatively low beta, a high dividend yield, a low P/E, and a low price-to-book ratio (P/B).
+
+\hypertarget{question-9}{%
+\subsection{Question 9}\label{question-9}}
+
+\textbf{9.} Which of Tong's statements regarding equity index benchmarks is correct?
+
+\textbf{A.} Only Statement 1
+
+\textbf{B.} Only Statement 2
+
+\textbf{C.} Both Statement 1 and Statement 2
+
+\textbf{Solution 9}
+
+9. B is correct. The three requirements for an index to become the basis for an equity investment strategy are that the index be (a) rule based, (b) transparent, and (c) investable. Buffering makes index benchmarks more investable (Statement 2) by making index transitions a more gradual and orderly process. A is incorrect because basing the index weight of an individual security solely on the total number of shares outstanding without using a free-float adjustment may make the index less investable. If a stock market cap excludes shares held by founders, governments, or other companies, then the remaining shares more accurately reflect the stock's true liquidity. Thus a free-float adjustment (Statement 1) to a market index more accurately reflects its actual liquidity (it does not lower its liquidity). Many indexes require that individual stocks have float and average shares traded above a certain percentage of shares outstanding.
+
+\hypertarget{question-10}{%
+\subsection{Question 10}\label{question-10}}
+
+\textbf{10.} To satisfy Winthrop's benchmark and security selection specifications, the equity
+
+index benchmark Tong selects should be:
+
+\textbf{A.} small capitalization with a core tilt.
+
+\textbf{B.} large capitalization with a value tilt.
+
+\textbf{C.} mid-capitalization with a growth tilt.
+
+\textbf{Solution 10}
+
+10. B is correct. To address Winthrop's concerns (sector diversification, liquidity, risk,
+
+dividend yield, P/E, and P/B), the benchmark should consist of large-capitalization stocks with a value tilt. A large-capitalization index contains the largest-cap stocks, which tend to have the highest liquidity. Value stocks tend to exhibit high dividend yields and low P/E and P/B ratios. A is incorrect because small-capitalization stocks tend to be riskier than large-capitalization stocks. Winthrop has a preference for low-beta (low-risk) stocks. C is incorrect because a growth index will not address Winthrop's preference for a low P/E. Growth stocks exhibit such characteristics as high price momentum, high P/Es, and high EPS growth.
+
+\hypertarget{question-11}{%
+\subsection{Question 11}\label{question-11}}
+
+\textbf{11.} What is a problem with Winthrop's benchmark preference?
+
+\textbf{A.} The geographic limitation to Canadian equities
+
+\textbf{B.} The exclusion of fixed-income securities given Winthrop's significant exposure
+
+\textbf{C.} The inclusion of all sectors
+
+\textbf{Solution 11}
+
+11. A is correct. Winthrop desires exposure to global equity markets, so the equity
+
+benchmark should be global as well---for example, the MSCI All Country World Index. B is incorrect because Winthrop was stating a preference for the benchmark for his equity allocation. Including fixed income would be inappropriate. C is incorrect because including all sectors is appropriate because his investment strategy includes all sectors.
+
+\hypertarget{learning-module-2-overview-of-fixed-income-portfolio-management}{%
+\section{07 \textbar{} Learning Module 2 --- Overview of Fixed-Income Portfolio Management}\label{learning-module-2-overview-of-fixed-income-portfolio-management}}
+
+Source PDF pp. 72--80 • 12 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-6}{%
+\subsubsection{The following information relates to questions 1-6}\label{the-following-information-relates-to-questions-1-6}}
+
+Cécile is a junior analyst for an international wealth management firm. Her supervisor, Margit, asks Cécile to evaluate three fixed-income funds as part of the firm's global fixed-income offerings. Selected financial data for the funds Aschel, Permot, and Rosaiso are presented in Exhibit 1. In Cécile's initial review, she assumes that there is no reinvestment income and that the yield curve remains unchanged.
+
+\textbf{Exhibit 1: Selected Data on Fixed-Income Funds}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Aschel} & \textbf{Permot} & \textbf{Rosaiso}\tabularnewline
+Current average bond price & \$117.00 & \$91.50 & \$94.60\tabularnewline
+Expected average bond price in one year (end of Year 1) & \$114.00 & \$96.00 & \$97.00\tabularnewline
+Average modified duration & 7.07 & 7.38 & 6.99\tabularnewline
+Average annual coupon payment & \$3.63 & \$6.07 & \$6.36\tabularnewline
+Present value of portfolio's assets (millions) & \$136.33 & \$68.50 & \$74.38\tabularnewline
+\emph{Bond type}* & & &\tabularnewline
+Fixed-coupon bonds & 95\% & 38\% & 62\%\tabularnewline
+Floating-coupon bonds & 2\% & 34\% & 17\%\tabularnewline
+Inflation-linked bonds & 3\% & 28\% & 21\%\tabularnewline
+\emph{Quality}* & & &\tabularnewline
+AAA & 65\% & 15\% & 20\%\tabularnewline
+BBB & 35\% & 65\% & 50\%\tabularnewline
+B & 0\% & 20\% & 20\%\tabularnewline
+Not rated & 0\% & 0\% & 10\%\tabularnewline
+Value of portfolio's equity (millions) & \$94.33 & &\tabularnewline
+Value of borrowed funds (millions) & \$42.00 & &\tabularnewline
+Borrowing rate & 2.80\% & &\tabularnewline
+Return on invested funds & 6.20\% & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{*Bond type and quality are shown as a percentage of the total for each fund.}
+
+After further review of the composition of each of the funds, Cécile makes the following notes:
+
+Note 1 Aschel is the only fund of the three that uses leverage.
+
+Note 2 Rosaiso is the only fund of the three that holds a significant number
+
+of bonds with embedded options.
+
+Margit asks Cécile to analyze liability-based mandates for a meeting with Villash Foundation. Villash Foundation is a tax-exempt client. Prior to the meeting,
+
+Cécile identifies what she considers to be two key features of a liability-based mandate.
+
+Feature 1 It matches expected liability payments with future projected cash
+
+inflows.
+
+Feature 2 It can minimize the risk of deficient cash inflows for a company.
+
+Two years later, Margit learns that Villash Foundation needs \$5 million in cash to meet liabilities. She asks Cécile to analyze two bonds for possible liquidation. Selected data on the two bonds are presented in Exhibit 2.
+
+\textbf{Exhibit 2: Selected Data for Bonds 1 and 2}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Bond 1} & \textbf{Bond 2}\tabularnewline
+Current market value & \$5,000,000 & \$5,000,000\tabularnewline
+Capital gain/loss & \$400,000 & --\$400,000\tabularnewline
+Coupon rate & 2.05\% & 2.05\%\tabularnewline
+Remaining maturity & 8 years & 8 years\tabularnewline
+Investment view & Overvalued & Undervalued\tabularnewline
+Income tax rate Capital gains tax rate & & 39\% 30\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-1-1}{%
+\subsection{Question 1}\label{question-1-1}}
+
+\textbf{1.} Based on Exhibit 1, which fund provides the highest level of protection against
+
+inflation for coupon payments?
+
+\textbf{A.} Aschel
+
+\textbf{B.} Permot
+
+\textbf{C.} Rosaiso
+
+\textbf{Solution 1}
+
+1. B is correct. Permot has the highest percentage of floating-coupon bonds and
+
+inflation-linked bonds. Bonds with floating coupons protect interest income from inflation because the reference rate should adjust for inflation. Inflation-linked bonds protect against inflation by paying a return that is directly linked to an index of consumer prices and adjusting the principal for inflation. Inflation-linked bonds protect both coupon and principal payments against inflation. The level of inflation protection for coupons equals the percentage of the portfolio in floating-coupon bonds plus the percentage of the portfolio in inflation-linked bonds:
+
+Aschel = 2\% + 3\% = 5\%.
+
+Permot = 34\% + 28\% = 62\%.
+
+Rosaiso = 17\% + 21\% = 38\%.
+
+Thus, Permot has the highest level of inflation protection, with 62\% of its portfolio in floating-coupon and inflation-linked bonds.
+
+\hypertarget{question-2-1}{%
+\subsection{Question 2}\label{question-2-1}}
+
+\textbf{2.} Based on Exhibit 1, the rolling yield of Aschel over a one-year investment horizon
+
+is \emph{closest} to:
+
+\textbf{A.} 2.56\%.
+
+\textbf{B.} 0.54\%.
+
+\textbf{C.} 5.66\%.
+
+\textbf{Solution 2}
+
+2. B is correct. The rolling yield is the sum of the coupon income and the rolldown
+
+return. Coupon income is the sum of the bond's annual current yield and interest on reinvestment income. Cécile assumes that there is no reinvestment income for any of the three funds, and the yield income for Aschel will be calculated as follows:
+
+Coupon income = Annual average coupon payment/Current bond price
+
+= \$3.63/\$117.00
+
+= 0.0310, or 3.10\%.
+
+The rolldown return is equal to the bond's percentage price change assuming an unchanged yield curve over the horizon period. The rolldown return will be calculated as follows:
+
+\[
+\begin{aligned}
+\text{Rolldown return}
+&=\frac{P_{\text{end of horizon}}-P_{\text{beginning of horizon}}}
+{P_{\text{beginning of horizon}}}\\
+&=\frac{\$114.00-\$117.00}{\$117.00}
+\end{aligned}
+\]
+
+= − 0.0256, or − 2.56 \% .
+
+Rolling yield = Coupon income + Rolldown return = 3.10\% -- 2.56\% = 0.54\%.
+
+\hypertarget{question-3-1}{%
+\subsection{Question 3}\label{question-3-1}}
+
+\textbf{3.} The leveraged portfolio return for Aschel is \emph{closest} to:
+
+\textbf{A.} 7.25\%.
+
+\textbf{B.} 7.71\%.
+
+\textbf{C.} 8.96\%.
+
+\textbf{Solution 3}
+
+3. B is correct. The return for Aschel is 7.71\%, calculated as follows:
+
+\[
+\begin{aligned}
+r_P&=\frac{r_l(V_E+V_B)-V_Br_B}{V_E}\\
+&=r_l+\frac{V_B}{V_E}(r_l-r_B)\\
+&=6.20\%+\frac{\$42.00\text{ million}}{\$94.33\text{ million}}(6.20\%-2.80\%).
+\end{aligned}
+\]
+
+= 7.71\%.
+
+\hypertarget{question-4-1}{%
+\subsection{Question 4}\label{question-4-1}}
+
+\textbf{4.} Based on Note 2, Rosaiso is the only fund for which the expected change in price
+
+based on the investor's views of yields to maturity and yield spreads should be calculated using:
+
+\textbf{A.} convexity.
+
+\textbf{B.} modified duration.
+
+\textbf{C.} effective duration.
+
+\textbf{Solution 4}
+
+4. C is correct. Rosaiso is the only fund that holds bonds with embedded options.
+
+Effective duration should be used for bonds with embedded options. For bonds with embedded options, the duration and convexity measures used to calculate the expected change in price based on the investor's views of yields to maturity and yield spreads are effective duration and effective convexity. For bonds without embedded options, convexity and modified duration are used in this calculation.
+
+\hypertarget{question-5-1}{%
+\subsection{Question 5}\label{question-5-1}}
+
+\textbf{5.} Is Cécile correct with respect to key features of liability-based mandates?
+
+\textbf{A.} Yes.
+
+\textbf{B.} No, only Feature 1 is correct.
+
+\textbf{C.} No, only Feature 2 is correct.
+
+\textbf{Solution 5}
+
+5. A is correct. Liability-based mandates are investments that take an investor's
+
+future obligations into consideration. Liability-based mandates are managed to match expected liability payments with future projected cash inflows. These types of mandates are structured in a way to ensure that a liability or a stream of liabilities can be covered and that any risk of shortfalls or deficient cash inflows for a company are minimized.
+
+\hypertarget{question-6-1}{%
+\subsection{Question 6}\label{question-6-1}}
+
+\textbf{6.} Based on Exhibit 2, the optimal strategy to meet Villash Foundation's cash needs
+
+is the sale of:
+
+\textbf{A.} 100\% of Bond 1.
+
+\textbf{B.} 100\% of Bond 2.
+
+\textbf{C.} 50\% of Bond 1 and 50\% of Bond 2.
+
+\textbf{Solution 6}
+
+6. A is correct. The optimal strategy for Villash is the sale of 100\% of Bond 1, which
+
+Cécile considers to be overvalued. Because Villash is a tax-exempt foundation, tax considerations are not relevant and Cécile's investment views drive her trading recommendations.
+
+\hypertarget{the-following-information-relates-to-questions-7-12}{%
+\subsubsection{The following information relates to questions 7-12}\label{the-following-information-relates-to-questions-7-12}}
+
+Celia is chief investment officer for the Topanga Investors Fund, which invests in equities and fixed income. The clients in the fund are all taxable investors. The fixed-income allocation includes a domestic (US) bond portfolio and an externally managed global bond portfolio. The domestic bond portfolio has a total return mandate, which specifies a long-term return objective of 25 basis points (bps) over the benchmark index. Relative to the benchmark, small deviations in sector weightings are permitted, such risk factors as duration must closely match, and tracking error is expected to be less than 50 bps per year. These features are typical of enhanced indexing. The objectives for the domestic bond portfolio include the ability to fund future liabilities, protect interest income from short-term inflation, and minimize the correlation with the fund's equity portfolio. The correlation between the fund's domestic bond portfolio and equity portfolio is currently 0.14. Celia plans to reduce the fund's equity allocation and increase the allocation to the domestic bond portfolio. She reviews two possible investment strategies.
+
+Strategy 1 Purchase AAA-rated fixed-coupon corporate bonds with a modified duration of two years and a correlation coefficient with the equity portfolio of --0.15.
+
+Strategy 2 Purchase US government agency floating-coupon bonds with a
+
+modified duration of one month and a correlation coefficient with the equity portfolio of --0.10.
+
+Celia realizes that the fund's return may decrease if the equity allocation of the fund is reduced. Celia decides to liquidate \$20 million of US Treasuries that are currently owned and to invest the proceeds in the US corporate bond sector. To fulfill this strategy, Celia asks Dan, a newly hired analyst for the fund, to recommend specific Treasuries to sell and corporate bonds to purchase. Dan recommends Treasuries from the existing portfolio that he believes are overvalued and will generate capital gains. Celia asks Dan why he chose only overvalued bonds with capital gains and did not include any bonds with capital losses.
+
+Dan responds with two statements.
+
+Statement 1 Taxable investors should prioritize selling overvalued bonds and
+
+always sell them before selling bonds that are viewed as fairly valued or undervalued.
+
+Statement 2 Taxable investors should never intentionally realize capital
+
+losses.
+
+Regarding the purchase of corporate bonds, Dan collects relevant data, which are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Selected Data on Three US Corporate Bonds}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Bond Characteristics} & \textbf{Bond 1} & \textbf{Bond 2} & \textbf{Bond 3}\tabularnewline
+Credit quality & AA & AA & A\tabularnewline
+Issue size (\$ millions) & 100 & 75 & 75\tabularnewline
+Maturity (years) & 5 & 7 & 7\tabularnewline
+Total issuance outstanding (\$ millions) & 1,000 & 1,500 & 1,000\tabularnewline
+Months since issuance & New issue & 3 & 6\tabularnewline
+\bottomrule
+\end{longtable}
+
+Celia and Dan review the total expected 12-month return (assuming no reinvestment income) for the global bond portfolio. Selected financial data are presented in Exhibit 2.
+
+\textbf{Exhibit 2: Selected Data on Global Bond Portfolio}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Notional principal of portfolio (in millions) & €200\tabularnewline
+Average bond coupon payment (per €100 par value) & €2.25\tabularnewline
+Coupon frequency & Annual\tabularnewline
+Investment Horizon & 1 year\tabularnewline
+Current average bond price & €98.45\tabularnewline
+Expected average bond price in one year (assuming an unchanged yield curve) & €98.62\tabularnewline
+Average bond convexity & 22\tabularnewline
+Average bond modified duration & 5.19\tabularnewline
+Expected average benchmark yield-to-maturity change & 0.15\%\tabularnewline
+Expected change in credit spread (widening) & 0.13\%\tabularnewline
+Expected currency gains (€ appreciation vs. \$) & 0.65\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Celia contemplates adding a new manager to the global bond portfolio. She reviews three proposals and determines that each manager uses the same index as its benchmark but pursues a different total return approach, as presented in Exhibit 3.
+
+\textbf{Exhibit 3: New Manager Proposals: Fixed-Income Portfolio Characteristics}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Sector Weights (\%)} & \textbf{Manager A} & \textbf{Manager B} & \textbf{Manager C} & \textbf{Index}\tabularnewline
+Government & 53.5 & 52.5 & 47.8 & 54.1\tabularnewline
+Agency/quasi-agency & 16.2 & 16.4 & 13.4 & 16.0\tabularnewline
+Corporate & 20.0 & 22.2 & 25.1 & 19.8\tabularnewline
+MBS & 10.3 & 8.9 & 13.7 & 10.1\tabularnewline
+\textbf{Risk and Return Characteristics} & \textbf{Manager A} & \textbf{Manager B} & \textbf{Manager C} & \textbf{Index}\tabularnewline
+Average maturity (years) & 7.63 & 7.84 & 8.55 & 7.56\tabularnewline
+Modified duration (years) & 5.23 & 5.25 & 6.16 & 5.22\tabularnewline
+Average yield to maturity (\%) & 1.98 & 2.08 & 2.12 & 1.99\tabularnewline
+Turnover (\%) & 207 & 220 & 290 & 205\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-7-1}{%
+\subsection{Question 7}\label{question-7-1}}
+
+\textbf{7.} Which approach to its total return mandate is the fund's domestic bond portfolio
+
+\emph{most likely} to use?
+
+\textbf{A.} Pure indexing
+
+\textbf{B.} Enhanced indexing
+
+\textbf{C.} Active management
+
+\textbf{Solution 7}
+
+7. B is correct. The domestic bond portfolio's return objective is to modestly outperform the benchmark. Its risk factors, such as duration, are to closely match the benchmark. Small deviations in sector weights are allowed, and tracking error should be less than 50 bps per year. These features are typical of enhanced indexing.
+
+\hypertarget{question-8-1}{%
+\subsection{Question 8}\label{question-8-1}}
+
+\textbf{8.} Strategy 2 is \emph{most likely} preferred to Strategy 1 for meeting the objective of:
+
+\textbf{A.} protecting against inflation.
+
+\textbf{B.} funding future liabilities.
+
+\textbf{C.} minimizing the correlation of the fund's domestic bond portfolio and equity
+
+portfolio.
+
+\textbf{Solution 8}
+
+8. A is correct. Floating-coupon bonds provide inflation protection for the interest income because the reference rate should adjust for inflation. The purchase of fixed-coupon bonds as outlined in Strategy 1 provides no protection against inflation for either interest or principal. Strategy 1 would instead be superior to Strategy 2 in funding future liabilities (better predictability as to the amount of cash flows) and reducing the correlation between the fund's domestic bond portfolio and equity portfolio (better diversification).
+
+\hypertarget{question-9-1}{%
+\subsection{Question 9}\label{question-9-1}}
+
+\textbf{9.} Are Dan's statements to Celia that support Dan's choice of bonds to sell correct?
+
+\textbf{A.} Only Statement 1 is correct.
+
+\textbf{B.} Only Statement 2 is correct.
+
+\textbf{C.} Neither Statement 1 nor Statement 2 is correct.
+
+\textbf{Solution 9}
+
+9. C is correct. Since the fund's clients are taxable investors, there is value in harvesting tax losses. These losses can be used to offset capital gains within the fund that will otherwise be distributed to the clients and result in higher tax payments, which decreases the total value of the investment to clients. The fund has to consider the overall value of the investment to its clients, including taxes, which may result in the sale of bonds that are not viewed as overvalued. Tax-exempt investors' decisions are driven by their investment views without regard to offsetting gains and losses for tax purposes.
+
+\hypertarget{question-10-1}{%
+\subsection{Question 10}\label{question-10-1}}
+
+\textbf{10.} Based on Exhibit 1, which bond \emph{most likely} has the highest liquidity premium?
+
+\textbf{A.} Bond 1
+
+\textbf{B.} Bond 2
+
+\textbf{C.} Bond 3
+
+\textbf{Solution 10}
+
+10. C is correct. Bond 3 is most likely to be the least liquid of the three bonds presented in Exhibit 1 and will thus most likely require the highest liquidity premium. Low credit ratings, longer time since issuance, smaller issuance size, smaller issuance outstanding, and longer time to maturity typically are associated with lower liquidity (and thus a higher liquidity premium). Bond 3 has the lowest credit quality and the longest time since issuance of the three bonds. Bond 3 also has a smaller issue size and a longer time to maturity than Bond 1. The total issuance outstanding for Bond 3 is smaller than that of Bond 2 and equal to that of Bond 1.
+
+\hypertarget{question-11-1}{%
+\subsection{Question 11}\label{question-11-1}}
+
+\textbf{11.} Based on Exhibit 2, the total expected return of the fund's global bond portfolio is
+
+\emph{closest} to:
+
+\textbf{A.} 0.90\%.
+
+\textbf{B.} 1.66\%.
+
+\textbf{C.} 3.76\%.
+
+\textbf{Solution 11}
+
+11. B is correct. The total expected return is calculated as follows:
+
+Total expected return =
+
+Rolling yield
+
++/-- \emph{E}(Change in price based on investor's benchmark yield view)
+
++/-- \emph{E}(Change in price due to investor's view of credit spread)
+
++/-- \emph{E}(Currency gains or losses),
+
+where Rolling yield = Coupon income + Rolldown return.
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Return Component} & \textbf{Formula} & \textbf{Calculation}\tabularnewline
+Coupon income & Annual coupon payment/Current bond price & €2.25/€98.45 = 2.29\%\tabularnewline
++ Rolldown return & \((P_{\mathrm{end}}-P_{\mathrm{begin}})/P_{\mathrm{begin}}\) & (€98.62 − €98.45)/€98.45 = 0.17\%\tabularnewline
+= Rolling yield & Coupon income + Rolldown return & 2.29\% + 0.17\% = 2.46\%\tabularnewline
++/− \emph{E}(Change in price based on investor's benchmark yield view) & (−MD × ∆Yield) + {[}½ × Convexity × (∆Yield)\textsuperscript{2} {]} & (−5.19 × 0.0015) + {[}½ × 22 × (0.0015)\textsuperscript{2} {]} = −0.78\%\tabularnewline
++/− \emph{E}(Change in price due to investor's view of credit spread) & (−MD × ∆Spread) + {[}½ × Convexity × (∆Spread)\textsuperscript{2} {]} & (−5.19 × 0.0013) + {[}½ × 22 × (0.0013)\textsuperscript{2} {]} = −0.67\%\tabularnewline
++/− \emph{E}(Currency gains or losses) & Given & 0.65\%\tabularnewline
+\textbf{= Total expected return} & & \textbf{1.66\%}\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-12}{%
+\subsection{Question 12}\label{question-12}}
+
+\textbf{12.} Based on Exhibit 3, which manager is \emph{most likely} to have an active management
+
+total return mandate?
+
+\textbf{A.} Manager A
+
+\textbf{B.} Manager B
+
+\textbf{C.} Manager C
+
+\textbf{Solution 12}
+
+12. C is correct. The sector weights, risk and return characteristics, and turnover for
+
+Manager C differ significantly from those of the index, which is typical of an active management mandate. In particular, Manager C's modified duration of 6.16 represents a much larger deviation from the benchmark index modified duration of 5.22 than that of the other managers, which is a characteristic unique to an active management mandate.
+
+\hypertarget{learning-module-3-asset-allocation-to-alternative-investments}{%
+\section{08 \textbar{} Learning Module 3 --- Asset Allocation to Alternative Investments}\label{learning-module-3-asset-allocation-to-alternative-investments}}
+
+Source PDF pp. 81--95 • 20 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-8-1}{%
+\subsubsection{The following information relates to questions 1-8}\label{the-following-information-relates-to-questions-1-8-1}}
+
+Kevin Kroll is the chair of the investment committee responsible for the governance of the Shire Manufacturing Corporation (SMC) defined benefit pension plan. The pension fund is currently fully funded and has followed an asset mix of 60\% public equities and 40\% bonds since Kroll has been chair. Kroll meets with Mary Park, an actuarial and pension consultant, to discuss issues raised at the last committee meeting. Kroll notes that the investment committee would like to explore the benefits of adding alternative investments to the pension plan's strategic asset allocation. Kroll states:
+
+Statement 1 The committee would like to know which alternative asset
+
+would best mitigate the risks to the portfolio due to unexpected inflation and also have a relatively low correlation with public equities to provide diversification benefits.
+
+The SMC pension plan has been able to fund the annual pension payments without any corporate contributions for a number of years. The committee is interested in potential changes to the asset mix that could increase the probability of achieving the long-term investment target return of 5.5\% while maintaining the funded status of the plan. Park notes that fixed-income yields are expected to remain low for the foreseeable future. Kroll asks:
+
+Statement 2 If the public equity allocation remains at 60\%, is there a single
+
+asset class that could be used for the balance of the portfolio to achieve the greatest probability of maintaining the pension funding status over a long time horizon? Under this hypothetical scenario, the balance of the portfolio can be allocated to either bonds, hedge funds, or private equities.
+
+Park confirms with Kroll that the committee has historically used a traditional approach to define the opportunity set based on distinct macroeconomic regimes, and she proposes that a risk-based approach might be a better method. Although the traditional approach is relatively powerful for its ability to handle liquidity and manager selection issues compared to a risk-based approach, they both acknowledge that a number of limitations are associated with the existing approach. Park presents a report (Exhibit 1) that proposes a new strategic asset allocation for the pension plan. Kroll states that one of the concerns that the investment committee will have regarding the new allocation is that the pension fund needs to be able to fund an upcoming early retirement incentive program (ERIP) that SMC will be offering to its employees within the next two years. Employees who have reached the age of 55 and whose age added to the number of years of company service sum to 75 or more can retire 10 years early and receive the defined benefit pension normally payable at age 65.
+
+\textbf{Exhibit 1: Proposed Asset Allocation of SMC Defined Benefit Pension Plan}
+
+\begin{longtable}[]{@{}*{7}{>{\raggedright\arraybackslash}p{0.12571\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset} \textbf{Class} & \textbf{Public} \textbf{Equities} & \textbf{Broad Fixed} \textbf{Income} & \textbf{Private} \textbf{Equities} & \textbf{Hedge} \textbf{Funds} & \textbf{Public Real} \textbf{Estate} & \textbf{Total}\tabularnewline
+Target & 45\% & 25\% & 10\% & 10\% & 10\% & 100\%\tabularnewline
+Range & 35\%--55\% & 15\%--35\% & 0\%--12\% & 0\%--12\% & 0\%--12\% & --\tabularnewline
+\bottomrule
+\end{longtable}
+
+Kroll and Park then discuss suitability considerations related to the allocation in Exhibit 1. Kroll understands that one of the drawbacks of including the proposed alternative asset classes is that daily reporting will no longer be available. Investment reports for alternatives will likely be received after monthly or quarter-end deadlines used for the plan's traditional investments. Park emphasizes that in a typical private equity structure, the pension fund makes a commitment of capital to a blind pool as part of the private investment partnership. In order to explain the new strategic asset allocation to the investment committee, Kroll asks Park why a risk factor-based approach should be used rather than a mean--variance-optimization technique. Park makes the following statements:
+
+Statement 3 Risk factor-based approaches to asset allocation produce more
+
+robust asset allocation proposals.
+
+Statement 4 A mean--variance optimization typically overallocates to the
+
+private alternative asset classes due to stale pricing.
+
+Park notes that the current macroeconomic environment could lead to a bear market within a few years. Kroll asks Park to discuss the potential impact on liquidity planning associated with the actions of the fund's general partners in the forecasted environment. Kroll concludes the meeting by reviewing the information in Exhibit 2 pertaining to three potential private equity funds analyzed by Park. Park discloses the following due diligence findings from a recent manager search: Fund A retains administrators, custodians, and auditors with impeccable reputations; Fund B has achieved its performance in a manner that appears to conflict with its reported investment philosophy; and Fund C has recently experienced the loss of three key persons.
+
+\textbf{Exhibit 2: Potential Private Equity Funds, Internal Rate of Return (IRR)}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Private Equity Fund} & \textbf{Fund A} & \textbf{Fund B} & \textbf{Fund C}\tabularnewline
+5-year IRR & 12.9\% & 13.2\% & 13.1\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-1-2}{%
+\subsection{Question 1}\label{question-1-2}}
+
+\textbf{1.} Based on Statement 1, Park should recommend:
+
+\textbf{A.} hedge funds.
+
+\textbf{B.} private equities.
+
+\textbf{C.} commodity futures.
+
+\textbf{Solution 1}
+
+1. C is correct. Real assets (which include energy, infrastructure, timber, commodities, and farmland) are generally believed to mitigate the risks to the portfolio arising from unexpected inflation. Commodities act as a hedge against a core constituent of inflation measures. Rather than investing directly in the actual commodities, commodity futures may be incorporated using a managed futures strategy. In addition, the committee is looking for an asset class that has a low correlation with public equities, which will provide diversification benefits. Commodities are regarded as having much lower correlation coefficients with public equities than with private equities and hedge funds. Therefore, commodities will provide the greatest potential to fulfill the indicated role and to diversify public equities.
+
+\hypertarget{question-2-2}{%
+\subsection{Question 2}\label{question-2-2}}
+
+\textbf{2.} In answering the question raised in Statement 2, Park would \emph{most likely}
+
+recommend:
+
+\textbf{A.} bonds.
+
+\textbf{B.} hedge funds.
+
+\textbf{C.} private equities.
+
+\textbf{Solution 2}
+
+2. C is correct. When projecting expected returns, the order of returns from highest
+
+to lowest is typically regarded as private equities, hedge funds, bonds. Therefore, the probability of achieving the highest portfolio return while maintaining the funded status of the plan would require the use of private equities in conjunction with public equities. In addition, private equities have a high/strong potential to fulfill the role of capital growth. Fixed-income investments are expected to have a high/strong potential to fulfill the role of safety.
+
+\hypertarget{question-3-2}{%
+\subsection{Question 3}\label{question-3-2}}
+
+\textbf{3.} A limitation of the existing approach used by the committee to define the opportunity set is that it:
+
+\textbf{A.} is difficult to communicate.
+
+\textbf{B.} overestimates the portfolio diversification.
+
+\textbf{C.} is sensitive to the historical look-back period.
+
+\textbf{Solution 3}
+
+3. B is correct. A traditional approach has been used to define the opportunity
+
+set based on different macroeconomic conditions. The primary limitations of traditional approaches are that they overestimate the portfolio diversification and obscure the primary drivers of risk.
+
+\hypertarget{question-4-2}{%
+\subsection{Question 4}\label{question-4-2}}
+
+\textbf{4.} Based on Exhibit 1 and the proposed asset allocation, the greatest risk associated
+
+with the ERIP is:
+
+\textbf{A.} liability.
+
+\textbf{B.} leverage.
+
+\textbf{C.} liquidity.
+
+\textbf{Solution 4}
+
+4. C is correct. With the introduction of the early retirement incentive plan (ERIP),
+
+the defined benefit pension plan will likely be called upon to make pension payments earlier than originally scheduled. As a result, the near term liquidity of the plan is the greatest risk arising from the addition of the alternative asset classes (e.g., private equities, hedge funds, and real estate). Investments in alternatives, such as private equities, can take upwards of five years to reach a full commitment and potentially another decade to unwind.
+
+\hypertarget{question-5-2}{%
+\subsection{Question 5}\label{question-5-2}}
+
+\textbf{5.} The suitability concern discussed by Kroll and Park \emph{most likely} deals with:
+
+\textbf{A.} governance.
+
+\textbf{B.} transparency.
+
+\textbf{C.} investment horizon.
+
+\textbf{Solution 5}
+
+5. B is correct. The pension plan's investment in private equities via a blind pool
+
+presents the prospect that less than perfect transparency will be associated with the underlying holdings of the alternative asset manager. Capital is committed for an investment in a portfolio of assets that are not specified in advance. In addition, reporting for alternative funds is often less transparent than investors are accustomed to seeing on their stock and bond portfolios.
+
+\hypertarget{question-6-2}{%
+\subsection{Question 6}\label{question-6-2}}
+
+\textbf{6.} Which of Park's statements regarding the asset allocation approaches is correct?
+
+\textbf{A.} Only Statement 3
+
+\textbf{B.} Only Statement 4
+
+\textbf{C.} Both Statement 3 and Statement 4
+
+\textbf{Solution 6}
+
+6. C is correct. Statement 3 is correct because risk factor-based approaches to asset
+
+allocation can be applied to develop more robust asset allocations. Statement 4 is correct because a mean--variance optimization typically overallocates to the private alternative asset classes, partly because of underestimated risk due to stale pricing and the assumption that returns are normally distributed
+
+\hypertarget{question-7-2}{%
+\subsection{Question 7}\label{question-7-2}}
+
+\textbf{7.} Based on the forecasted environment, liquidity planning should take into account
+
+that general partners may:
+
+\textbf{A.} call capital at a slower pace.
+
+\textbf{B.} make distributions at a faster pace.
+
+\textbf{C.} exercise an option to extend the life of the fund.
+
+\textbf{Solution 7}
+
+7. C is correct. Park notes that the current macroeconomic environment could lead
+
+to a bear market within a few years. Liquidity planning should take into account that under a scenario in which public equities and fixed-income investments are expected to perform poorly, general partners may exercise an option to extend the life of the fund.
+
+\hypertarget{question-8-2}{%
+\subsection{Question 8}\label{question-8-2}}
+
+\textbf{8.} Based on Exhibit 2 and Park's due diligence, the pension committee should consider investing in:
+
+\textbf{A.} Fund A.
+
+\textbf{B.} Fund B.
+
+\textbf{C.} Fund C.
+
+\textbf{Solution 8}
+
+8. A is correct. Fund A should be selected based on both quantitative and qualitative factors. Fund A has a five-year IRR (12.9\%) that is slightly lower than, but comparable to, both Fund B (13.2\%) and Fund C (13.1\%). Given the sensitivity to the timing of cash flows into and out of a fund associated with the IRR calculation, however, the final decision should not be based merely on quantitative returns. It is also important to monitor the investment process and the investment management firm itself, particularly in alternative investment structures. Considering the qualitative factors identified by Park, Fund A is the only fund with a strong, positive factor: It benefits from service providers (administrators, custodians, and auditors) with impeccable reputations. Fund B seems to be experiencing style drift, which suggests that the returns are not consistent with the manager's advertised investment edge (hence, a negative factor). Fund C has experienced the departure of key persons, which puts future fund returns in jeopardy (hence, a negative factor).
+
+\hypertarget{the-following-information-relates-to-questions-9-13}{%
+\subsubsection{The following information relates to questions 9-13}\label{the-following-information-relates-to-questions-9-13}}
+
+Eileen Gension is a portfolio manager for Zen-Alt Investment Consultants (Zen-Alt), which assists institutional investors with investing in alternative investments. Charles Smittand is an analyst at Zen-Alt and reports to Gension. Gension and Smittand discuss a new client, the Benziger University Endowment Fund (the fund), as well as a prospective client, the Opeptaja Pension Plan (the plan). The fund's current portfolio is invested primarily in public equities, with the remainder invested in fixed income. The fund's investment objective is to support a 6\% annual spending rate and to preserve the purchasing power of the asset base over a 10-year time horizon. The fund also wants to invest in assets that provide the highest amount of diversification against its dominant equity risk. Gension considers potential alternative investment options that would best meet the fund's diversification strategy. In preparation for the first meeting between Zen-Alt and the fund, Gension and Smittand discuss implementing a short-biased equity strategy within the fund. Smittand makes the following three statements regarding short-biased equity strategies:
+
+Statement 1 Short-biased equity strategies generally provide alpha when
+
+used to diversify public equities.
+
+Statement 2 Short-biased equity strategies are expected to provide a higher
+
+reduction in volatility than bonds over a long time horizon.
+
+Statement 3 Short-biased equity strategies are expected to mitigate the risk
+
+of public equities by reducing the overall portfolio beta of the fund.
+
+Gension directs Smittand to prepare asset allocation and portfolio characteristics data on three alternative portfolios. The fund's risk profile is one factor that potential lenders consider when assigning a risk rating to the university. A loan covenant with the university's primary lender states that a re-evaluation of the university's creditworthiness is triggered if the fund incurs a loss greater than 20\% over any one-year period. Smittand states that the recommended asset allocation should achieve the following three goals, in order of priority and importance:
+
+■ Minimize the probability of triggering the primary lender's loan covenant.
+
+■ Minimize the probability of purchasing power impairment over a 10-year horizon.
+
+■ Maximize the probability of achieving a real return target of 6\% over a 10-year horizon.
+
+Smittand provides data for three alternative portfolios, which are presented in Exhibits 1 and 2.
+
+\textbf{Exhibit 1: Asset Allocation}
+
+\begin{longtable}[]{@{}>{\raggedright\arraybackslash}p{0.150\textwidth}*{7}{>{\raggedright\arraybackslash}p{0.104\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Alternative} \textbf{Portfolio} & \textbf{Cash} & \textbf{Public} \textbf{Equity} & \textbf{Gov't.} & \textbf{Credit} & \textbf{Hedge} \textbf{Fund} & \textbf{Real} \textbf{Estate} & \textbf{Private} \textbf{Equity}\tabularnewline
+\textbf{A} & 4.0\% & 35.0\% & 6.0\% & 5.0\% & 20.0\% & 10.0\% & 20.0\%\tabularnewline
+\textbf{B} & 2.0\% & 40.0\% & 8.0\% & 3.0\% & 15.0\% & 7.0\% & 25.0\%\tabularnewline
+\textbf{C} & 1.0\% & 50.0\% & 3.0\% & 6.0\% & 10.0\% & 0.0\% & 30.0\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Exhibit 2: Portfolio Characteristics}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Alternative} \textbf{Portfolio} & \textbf{1-Year} \textbf{99\% VaR} & \textbf{1-Year 99\%} \textbf{CVaR} & \textbf{Probability of} \textbf{Meeting 6\% Real} \textbf{Return (10-Year} \textbf{Horizon)} & \textbf{Probability of} \textbf{Purchasing Power} \textbf{Impairment (10-Year} \textbf{Horizon)}\tabularnewline
+\textbf{A} & −16.3\% & −19.4\% & 56.1\% & 2.5\%\tabularnewline
+\textbf{B} & −17.4\% & −20.6\% & 58.8\% & 2.8\%\tabularnewline
+\textbf{C} & −19.3\% & −22.7\% & 61.0\% & 4.0\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{Notes:}
+
+■ One-year horizon 99\% VaR: the lowest return over any one-year period at a 99\% confidence level
+
+■ One-year horizon 99\% CVaR: the expected return if the return falls below the 99\% VaR threshold
+
+■ Probability of purchasing power impairment: the probability of losing 40\% of the fund's purchasing power over 10 years, after consideration of new gifts received by the fund, spending from the fund, and total returns
+
+Gension next meets with the investment committee (IC) of the Opeptaja Pension Plan to discuss new opportunities in alternative investments. The plan is a \$1 billion public pension fund that is required to provide detailed reports to the public and operates under specific government guidelines. The plan's IC adopted a formal investment policy that specifies an investment horizon of 20 years. The plan has a team of in-house analysts with significant experience in alternative investments. During the meeting, the IC indicates that it is interested in investing in private real estate. Gension recommends a real estate investment managed by an experienced team with a proven track record. The investment will require multiple capital calls over the next few years. The IC proceeds to commit to the new real estate investment and seeks advice on liquidity planning related to the future capital calls.
+
+\hypertarget{question-9-2}{%
+\subsection{Question 9}\label{question-9-2}}
+
+\textbf{9.} Which asset class would \emph{best} satisfy the Fund's diversification strategy?
+
+\textbf{A.} Private equity
+
+\textbf{B.} Private real estate
+
+\textbf{C.} Absolute return hedge fund
+
+\textbf{Solution 9}
+
+9. C is correct. An absolute return hedge fund has a greater potential to diversify
+
+the fund's dominant public equity risk than either private equity or private real estate. Absolute return hedge funds exhibit an equity beta that is often less than that of private equity or private real estate. Also, absolute return hedge funds tend to exhibit a high potential to diversify public equities, whereas equity long/ short hedge funds exhibit a moderate potential to fulfill this role. A is incorrect because although private equity provides moderate diversification against public equity, an absolute return hedge fund has a greater potential to do so. The primary advantage of private equity is capital growth. B is incorrect because private real estate provides only moderate diversification against public equity, whereas absolute return hedge funds have a greater potential to do so. The primary advantage of private real estate is income generation.
+
+\hypertarget{question-10-2}{%
+\subsection{Question 10}\label{question-10-2}}
+
+\textbf{10.} Which of Smittand's statements regarding short-biased equity strategies is
+
+\emph{incorrect?}
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 10}
+
+10. B is correct. While bonds reduce the probability of achieving a target return over
+
+time, they have been more effective as a volatility mitigator than alternatives over an extended period of time. A is incorrect because Statement 1 is correct. Short-biased strategies are expected to provide some measure of alpha in addition to lowering a portfolio's overall equity beta. C is incorrect because Statement 3 is correct. Short-biased equity strategies help reduce an equity-dominated portfolio's overall beta. Short-biased strategies are believed to deliver equity-like returns with less-than-full exposure to the equity premium but with an additional source of return that might come from the manager's shorting of individual stocks.
+
+\hypertarget{question-11-2}{%
+\subsection{Question 11}\label{question-11-2}}
+
+\textbf{11.} Based on Exhibit 2, which alternative portfolio should Gension recommend for
+
+the fund given Smittand's stated three goals?
+
+\textbf{A.} Portfolio A
+
+\textbf{B.} Portfolio B
+
+\textbf{C.} Portfolio C
+
+\textbf{Solution 11}
+
+11. A is correct. Among the three portfolios, Portfolio A minimizes the probability
+
+of triggering the primary lender's loan covenant, which is the highest-priority goal, because it has the lowest one-year 99\% CVaR, --19.4\%. Portfolio A also has the lowest probability of purchasing power impairment over a 10-year horizon (2.5\%). While Portfolio A has the lowest probability of achieving a real return target of 6\% over a 10-year horizon (56.1\%), that is the least important goal to be met. Therefore, Gension should recommend Portfolio A for the fund. B is incorrect because Portfolio B has a one-year 99\% CVaR of --20.6\%, which crosses the loan covenant threshold of a 20\% loss. Portfolio A is the only one that satisfies the most important goal and is the portfolio least likely to trigger the loan covenant. Since Portfolio B does not achieve the most important goal of minimizing the probability of triggering the primary lender's loan covenant, Portfolio B should not be the recommended portfolio. C is incorrect because despite the fact that Portfolio C has the highest probability of meeting the 6\% real return over a 10-year horizon, 61.0\%, it also has a one-year 99\% CVaR of --22.7\% and thus the highest probability of triggering the loan
+
+covenant. Portfolio A is the only one that satisfies the most important goal and is the portfolio least likely to trigger the loan covenant. Since Portfolio C does not achieve the most important goal of minimizing the probability of triggering the primary lender's loan covenant, Portfolio C should not be the recommended portfolio.
+
+\hypertarget{question-12-1}{%
+\subsection{Question 12}\label{question-12-1}}
+
+\textbf{12.} Which of the following investor characteristics would \emph{most likely} be a primaryconcern for the plan's IC with respect to investing in alternatives?
+
+\textbf{A.} Governance
+
+\textbf{B.} Transparency
+
+\textbf{C.} Investment horizon
+
+\textbf{Solution 12}
+
+12. B is correct. As a public pension fund that is required to provide detailed reports
+
+to the public, a primary concern for the IC is transparency. Investors in alternative investments must be comfortable with less than 100\% transparency in their holdings. Private equity funds often necessitate buying into a ``blind pool.'' Although an investor can look at the assets acquired in a manager's previous funds, there is no assurance that future investments will exactly replicate the previous funds. A is incorrect because the IC has a formal investment policy, as well as an in-house team with experience in alternatives and the knowledge and capacity to critically evaluate alternative investments. C is incorrect because the IC has a long-term investment horizon. While investors with less than a 15-year horizon should generally avoid investing in alternatives, the IC has a 20-year investment horizon that should easily accommodate an investment in private equity.
+
+\hypertarget{question-13}{%
+\subsection{Question 13}\label{question-13}}
+
+\textbf{13.} With respect to liquidity planning relating to the plan's new real estate investment, Gension should recommend that the fund set aside appropriate funds and invest them in:
+
+\textbf{A.} 100\%REITs.
+
+\textbf{B.} 100\% cash equivalents.
+
+\textbf{C.} 80\% cash equivalents and 20\% REITs.
+
+\textbf{Solution 13}
+
+13. A is correct. REITs are most appropriate for funds committed to private real
+
+estate investments since they will have the most similar return and risk characteristics and will help maintain the strategic asset allocation of the plan. Although cash equivalents have less volatility over a short-term horizon, they are less likely to meet the plan's long-term return objectives. B is incorrect because the opportunity cost of being out of the markets over the next few years during the capital call period makes cash equivalents an inappropriate investment. Although cash equivalents have lower volatility, which is often desirable over a short-term period, they will not help the plan meet its long-term return objectives. C is incorrect because, although REITs will have the return and risk characteristics most similar to private real estate, a 20\% allocation is not large enough to achieve the plan's long-term return objectives. The 80\% allocation to cash equivalents will greatly affect the return, making the plan less likely to meet the long-term return objectives.
+
+\hypertarget{the-following-information-relates-to-questions-14-15}{%
+\subsubsection{The following information relates to questions 14-15}\label{the-following-information-relates-to-questions-14-15}}
+
+Ingerðria Greslö is an adviser with an investment management company and focuses on asset allocation for the company's high-net-worth investors. She prepares for a meeting with Maarten Pua, a new client who recently inherited a \$10 million portfolio solely comprising public equities. Greslö meets with Pua and proposes that she create a multi-asset portfolio by selling a portion of his equity holdings and investing the proceeds in another asset class. Greslö advises Pua that his investment objective should be to select an asset class that has a high potential to fulfill two functional roles: risk diversification and capital growth. Greslö suggests the following three asset classes:
+
+■ Public real estate
+
+■ Private real assets (timber)
+
+■ Equity long/short hedge funds
+
+\hypertarget{question-14}{%
+\subsection{Question 14}\label{question-14}}
+
+\textbf{14. Determine} which asset class is \emph{most likely} to meet Pua's investment objective.
+
+\textbf{Justify} your response.
+
+■ Public real estate
+
+■ Private real assets (timber)
+
+■ Equity long/short hedge funds
+
+\textbf{Solution 14}
+
+14. Private real assets (timber) is \emph{most likely} to meet Pua's investment objective.
+
+■ Timber exhibits a low correlation with public equities and can fulfill the functional role of risk diversification.
+
+■ Timber provides high long-term returns and can fulfill the functional role of capital growth.
+
+Private real assets (timber) is the asset class most likely to meet Pua's objective. Private real assets, such as timber, tend to exhibit a low correlation with public equities and therefore have a high potential to fulfill the functional role of risk diversification in Pua's current all-equity portfolio. In addition, timber has a high potential to fulfill the functional role of capital growth in the portfolio since growth is provided by the underlying biological growth of the tree as well as through appreciation in the underlying land value.
+
+Compared with timber, public real estate as an asset class would likely offer less opportunity for capital growth and lower diversification benefits. Also, equity long/short hedge funds as an asset class would provide a moderate degree of risk diversification in Pua's all-equity portfolio but do not carry significant capital growth potential.
+
+\hypertarget{question-15}{%
+\subsection{Question 15}\label{question-15}}
+
+\textbf{15.} Five years after his first meeting with Pua, Greslö monitors a private real estate
+
+investment that Pua has held for one year. Until recently, the investment had been managed by a local real estate specialist who had a competitive advantage in this market; the specialist's strategy was to purchase distressed local residential housing properties, make strategic property improvements, and then sell them. Pua is one of several clients who have invested in this opportunity. Greslö learns that the specialist recently retired and the investment is now managed by a national real estate company. The company has told investors that it now plans to invest throughout the region in both distressed housing and commercial properties. The company also lengthened the holding period for each investment property from the date of the initial capital call because of the complexity of the property renovations, and it altered the interim profit distribution targets. \textbf{Discuss} the qualitative risk issues that have \emph{most likely} materialized over the past year.
+
+\textbf{Solution 15}
+
+15.
+
+■ Pua's investment has been affected by key person risk as shown by the effect of the management change.
+
+■ Style drift has occurred as shown by the change from a local to a regional investment strategy and the expansion of the investment strategy to include commercial properties.
+
+■ The risk of the investment has changed owing to the added complexity of the property renovations.
+
+■ The longer holding periods and the change in interim profit distribution targets will affect this investment.
+
+■ Client/asset turnover following the management change may now affect the performance of the investment.
+
+■ The management change may alter the client profile, which could have a negative effect on investment performance.
+
+Qualitative considerations can lead to a better understanding of the revised strategy for the investment and whether this investment remains suitable for Pua. Pua's investment has been affected by key person risk as shown by the management change from the local manager to a national company. Style drift has occurred as shown by the change from a local to a regional investment strategy and the expansion of the strategy to include commercial properties. The risk of the investment has changed because of the added complexity of the renovations, and monitoring the company's risk management will be important for Greslö as she manages Pua's portfolio. Monitoring of the private real estate investment has revealed discrepancies in the new management strategy of the national company relative to the initial investment strategy of the local manager, including the longer holding periods and the changed interim profit distribution targets. Client/asset turnover following the management change may now significantly affect the performance of the investment. Finally, the change in management may alter the client profile, which could have a negative effect on investment performance.
+
+\hypertarget{the-following-information-relates-to-questions-16-18}{%
+\subsubsection{The following information relates to questions 16-18}\label{the-following-information-relates-to-questions-16-18}}
+
+The Ælfheah Group is a US-based company with a relatively small pension plan. Ælfheah's investment committee (IC), whose members collectively have a relatively basic understanding of the investment process, has agreed that Ælfheah is willing to accept modest returns while the IC gains a better understanding of the process Two key investment considerations for the IC are maintaining low overhead costs and minimizing taxes in the portfolio. Ælfheah has not been willing to incur the costs of in-house investment resources. Qauhtèmoc Ng is the investment adviser for Ælfheah. He discusses with the IC its goal of diversifying Ælfheah's portfolio to include alternative assets. Ng suggests considering the following potential investment vehicles:
+
+■ Publicly traded US REIT
+
+■ Relative value hedge fund
+
+■ Tax-efficient angel investment
+
+Ng explains that for the relative value hedge fund alternative, Ælfheah would be investing alongside tax-exempt investors.
+
+\hypertarget{question-16}{%
+\subsection{Question 16}\label{question-16}}
+
+\textbf{16. Determine} which of the potential investment vehicles \emph{best} meets the investment
+
+considerations for Ælfheah. \textbf{Justify} your response. \textbf{Explain} for \emph{each} investment not selected why the investment considerations are not met.
+
+■ Publicly traded US REIT
+
+■ Relative value hedge fund
+
+■ Tax-efficient angel investment
+
+\textbf{Solution 16}
+
+16. Publicly traded US REIT \emph{best} meets the investment considerations for Ælfheah.
+
+The publicly traded US REIT offers tax advantages to Ælfheah from the depreciation of its US real estate assets. The depreciation would help offset income received on those assets. In addition, the REIT would not require an in-house management team; thus, Ælfheah can maintain low overhead costs. The relative value hedge fund is unlikely to be a tax-efficient strategy for Ælfheah. This tax inefficiency is seen frequently with many hedge fund strategies, especially those funds and fund companies where tax-exempt investors dominate the client base. The fund manager may be insensitive to tax considerations for a taxable investor such as Ælfheah. The tax-efficient angel investment is a specialized investment that will require a highly customized investment approach. Researching and managing this type of investment will require an in-house team to locate and supervise these more specialized investments. Adding these resources would increase overhead costs and violate the IC's investment consideration of maintaining low overhead costs.
+
+\hypertarget{question-17}{%
+\subsection{Question 17}\label{question-17}}
+
+\textbf{17.} Ng and the IC review the optimal approach to determine the asset allocation
+
+for Ælfheah, including the traditional and risk-based approaches to defining the investment opportunity set. \textbf{Determine} which approach to determine the asset allocation is \emph{most appropriate} for Ælfheah. \textbf{Justify} your response.
+
+■ Traditional
+
+■ Risk based
+
+\textbf{Solution 17}
+
+17. The traditional approach to determine the asset allocation is \emph{most appropriate} for
+
+Ælfheah.
+
+■ The traditional approach is more appropriate since describing the roles of various asset classes is intuitive.
+
+■ This approach will be easier for Ng to explain to the IC, whose members have only a basic understanding of the investment process.
+
+■ This approach will make it easier to identify relevant mandates for the port- folio's alternative investments.
+
+■ Since Ælfheah seeks to maintain low overhead costs, the risk-based approach would not be appropriate.
+
+The traditional approach is more appropriate for Ælfheah. The IC is less sophisticated in its understanding of alternative investments but may have some familiarity with the traditional asset class-based approach. Listing the roles of various asset classes will be more intuitive and easy for Ng to explain to the IC.
+
+The traditional approach has relevance for the IC's liquidity and operational considerations. This approach will make it easier to identify relevant mandates for the alternative investments in the portfolio. The traditional approach also will allow the IC to obtain a better understanding of how various asset classes behave so that Ng can tailor the asset allocation to address any concerns. The traditional approach will be easier to implement, and the IC does not want to add costly in-house resources, which would likely be necessary with the risk-based approach.
+
+\hypertarget{question-18}{%
+\subsection{Question 18}\label{question-18}}
+
+\textbf{18.} The following year, Ng and the IC review the portfolio's performance. The IC has
+
+gained a better understanding of the investment process. The portfolio is meeting Ælfheah's liquidity needs, and Ng suggests that Ælfheah would benefit from diversifying into an additional alternative asset class. After discussing suitable investment vehicles for the proposed alternative asset class, Ng proposes the following three investment vehicles for further review:
+
+■ Funds of funds (FOFs)
+
+■ Separately managed accounts (SMAs)
+
+■ Undertakings for collective investment in transferable securities (UCITS)
+
+\textbf{Determine} the investment vehicle that would be \emph{most appropriate} for Ælfheah's proposed alternative asset class. \textbf{Justify} your response.
+
+\textbf{Solution 18}
+
+18. FOFs is the the investment vehicle that would be \emph{most appropriate} for Ælfheah's
+
+proposed alternative asset class.
+
+■ An FOF would allow Ælfheah to co-invest with other investors in alternative investment opportunities for which Ælfheah might otherwise be too small to participate.
+
+■ An in-house team would not be necessary to review and maintain an FOF, which uses an outside manager.
+
+■ Ælfheah is unlikely to meet the very high minimum investment of an SMA, which may also require enhanced in-house investment resources.
+
+■ Ælfheah does not need the higher liquidity of UCITS, which have a less attractive risk/return profile for Ælfheah's relatively small-sized portfolio.
+
+An FOF is the most appropriate investment vehicle for Ælfheah. This vehicle allows Ælfheah to co-invest alongside other investors in order to participate in alternative investment opportunities for which it would otherwise be too small to participate. An expert in-house team would not be necessary to review and maintain the types of investments in an FOF since this investment vehicle uses an outside manager.
+
+SMAs are available for certain large portfolios, such as those of large family offices or foundations, but it is unlikely that Ælfheah would meet the very high minimum investment requirement. This type of investment poses greater operational challenges for the investor; thus, an SMA may require enhanced in-house investment resources. UCITS are less appropriate for Ælfheah since its liquidity needs are being met. Ælfheah should instead invest in a vehicle that offers lower liquidity with a more attractive risk/ return profile. Also, UCITS have regulatory restrictions that can make them more difficult for a fund manager to implement the desired investment strategy.
+
+\hypertarget{the-following-information-relates-to-questions-19-20}{%
+\subsubsection{The following information relates to questions 19-20}\label{the-following-information-relates-to-questions-19-20}}
+
+Mbalenhle Calixto is a global institutional portfolio manager who prepares for an annual meeting with the investment committee (IC) of the Estevão University Endowment. The endowment has €450 million in assets, and the current asset allocation is 42\% equities, 22\% fixed income, 19\% private equity, and 17\% hedge funds. The IC's primary investment objective is to maximize returns subject to a given level of volatility. A secondary objective is to avoid a permanent loss of capital, and the IC has indicated to Calixto its concern about left-tail risk. Calixto considers two asset allocation approaches for the endowment: mean--variance optimization (MVO) and mean--CVaR (conditional value at risk) optimization.
+
+\hypertarget{question-19}{%
+\subsection{Question 19}\label{question-19}}
+
+\textbf{19. Determine} the asset allocation approach that is \emph{mostsuitable} for the Endowment. \textbf{Justify} your response.
+
+■ MVO
+
+■ Mean--CVaR optimization
+
+\textbf{Solution 19}
+
+19. Mean--CVaR optimization is the asset allocation approach that is \emph{most suitable}
+
+for the Endowment.
+
+■ Mean--CVaR will better address the IC's concern about left-tail risk (the risk of a permanent capital loss).
+
+■ If the portfolio contains asset classes and investment strategies with nega- tive skewness and long tails, CVaR optimization could materially alter the asset allocation decision.
+
+Given the IC's investment objectives for the endowment, using a mean-- CVaR optimization approach is more suitable for determining the asset allocation. The IC has 36\% of its portfolio invested in alternative assets, 19\% in private equity, and 17\% in hedge funds. Thus, the IC has a more sophisticated understanding of risk and will appreciate the more nuanced view of risk offered by mean--CVaR optimization. The portfolio has exposure to alternative investments, and the IC is concerned about left-tail risk (the risk of a permanent loss of capital), as indicated to Calixto. Thus, the asset allocation decision will be enhanced by the more detailed understanding of left-tail risk offered by mean--CVaR optimization relative to MVO. MVO cannot easily accommodate the characteristics of most alternative investments. MVO characterizes an asset's risk using standard deviation. Standard deviation, a one-dimensional view of risk, is a poor representation of the risk characteristics of alternative investments for which asset returns may be not normally distributed. MVO typically over-allocates to alternative asset classes, partly because risk is underestimated because of stale or infrequent pricing and the underlying assumption that returns are normally distributed.
+
+An investor particularly concerned with the downside risk of a proposed asset allocation may choose to minimize the portfolio's CVaR rather than its volatility relative to a return target. If the portfolio contains asset classes and investment strategies with negative skewness and long tails, CVaR optimization could materially alter the asset allocation decision.
+
+\hypertarget{question-20}{%
+\subsection{Question 20}\label{question-20}}
+
+\textbf{20.} Calixto reviews the endowment's future liquidity requirements and analyzes one
+
+of its holdings in a private distressed debt fund. He notes the following about the fund:
+
+■ As of the most recent year end:
+
+● The NAV of the endowment's investment in the fund was €25,000,000.
+
+● All capital had been called.
+
+■ At the end of the current year, Calixto expects a distribution of 18\% to be paid.
+
+■ Calixto estimates an expected growth rate of 11\% for the fund.
+
+\textbf{Calculate} the expected NAV of the fund at the end of the current year.
+
+\textbf{Solution 20}
+
+20. The expected NAV of the fund at the end of the current year is €22,755,000, calculated as follows: First, the expected distribution at the end of the current year is calculated as
+
+Expected distribution
+
+= {[}Prior-year NAV × (1 + Growth rate){]} × (Distribution rate).
+
+Expected distribution = {[}(€25,000,000 × 1.11) × 18\%{]} = €4,995,000.
+
+Therefore, the expected NAV of the fund at the end of the current year is
+
+Expected NAV
+
+= Prior-year NAV × (1 + Growth rate) + Capital contributions -- Distributions.
+
+Expected NAV = (€25,000,000 × 1.11) + 0 − €4,995,000 = €22,755,000.
+
+\hypertarget{learning-module-4-an-overview-of-private-wealth-management}{%
+\section{09 \textbar{} Learning Module 4 --- An Overview of Private Wealth Management}\label{learning-module-4-an-overview-of-private-wealth-management}}
+
+Source PDF pp. 96--105 • 22 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-6-1}{%
+\subsubsection{The following information relates to questions 1-6}\label{the-following-information-relates-to-questions-1-6-1}}
+
+Henlopen McZhao is a private wealth manager and is meeting with a new client, Nescopeck Cree, to plan a wealth management strategy. To begin this meeting, McZhao seeks additional background information from Cree necessary as part of preparing the IPS. McZhao learns that Cree is 45 years old and is married with three children (ages 8, 5, and 1). Cree is currently employed as an attorney with annual salary of EUR300,000. Cree has several specific financial goals that he wishes to achieve in the future but has no particular return objective for his portfolio currently valued at EUR2,500,000. Because he has been investing for 20 years, Cree is comfortable with moderate levels of market volatility. His employment provides for his current expenses, so Cree's liquidity requirements are minimal. Cree prefers to have his environmental and social concerns reflected in his investment choices. McZhao then focuses on Cree's financial goals. Cree plans to retire in 17 years and expects to need EUR200,000 per year on an inflation-adjusted basis to fund a desired retirement lifestyle for himself and his spouse. However, he is also concerned about how increasing medical expenses might affect his portfolio's ability to fund their retirement. As a potential solution to this concern, Cree hopes to purchase an apartment building within the next three years and use the rental income from this investment property to help fund medical expenses during retirement. Cree wants to fund university expenses for his three children, with the first payment starting in 10 years and continuing for 12--15 years. Cree's wife enjoys donating to philanthropic causes. She currently donates EUR10,000 per year, but by the time Cree retires, she hopes to increase this amount to EUR30,000 per year. Cree collects antique furniture and budgets EUR15,000 per year for additions to his collection. He mentions that this year's antique purchase will be his next large expense and currently has the highest priority of all his goals. McZhao continues the discussion with Cree in order to evaluate his degree of risk tolerance. Cree considers retirement a long-term goal and is willing to endure a 10\% drop in expected retirement spending. However, he is very concerned with having sufficient funds to cover medical expenses and views purchasing an investment property as a source of stable income to cover these expenses, so it is very important to him to purchase the building.
+
+\hypertarget{question-1-3}{%
+\subsection{Question 1}\label{question-1-3}}
+
+\textbf{1.} Which of the following investment parameter categories of the IPS is \emph{least likely}
+
+to include Cree's preference for investments that reflect his environmental and social concerns?
+
+\textbf{A.} Asset class preference
+
+\textbf{B.} Other investment preferences
+
+\textbf{C.} Constraints
+
+\textbf{Solution 1}
+
+1. The correct answer is B because this ``Other investment preferences'' category
+
+typically includes legacy holdings such as shares of stock of a former employer or an investment that the client wishes to make countering the wealth manager's advice. A is incorrect because it represents a category that may include a client's preference for environmental and socially oriented investments. C is incorrect because it represents a category that may include a client's preference for environmental and socially oriented investments. In fact, depending on the strength of McZhao's preference, it could potentially be included in investment objectives, as well.
+
+\hypertarget{question-2-3}{%
+\subsection{Question 2}\label{question-2-3}}
+
+\textbf{2.} Identify and discuss at least one important missing component of Cree's financial
+
+background necessary to preparing the IPS.
+
+\textbf{Solution 2}
+
+2. Two potentially important missing pieces of Cree's financial background needed
+
+to prepare the IPS are the following:
+
+■ The financial background omits the tax status (i.e., taxable versus tax deferred) of the portfolio. As the taxation of the portfolio will have a significant impact on the after-tax return performance necessary to conduct capital sufficiency analysis, this is a vitally important aspect that needs to be included in the IPS.
+
+■ Another financial factor omitted from the financial background discussion is whether Cree's employment provides a pension and the expected amount of pension income. Future pension income may provide an important component with respect to Cree's financial background in the IPS.
+
+\hypertarget{question-3-3}{%
+\subsection{Question 3}\label{question-3-3}}
+
+\textbf{3.} Which one of the following would most likely be described as an unplanned goal
+
+for Cree?
+
+\textbf{A.} Medical expenses
+
+\textbf{B.} Apartment building purchase
+
+\textbf{C.} University expenses
+
+\textbf{Solution 3}
+
+3. The correct answer is A because medical expenses are more difficult to quantify,
+
+since either the funding need or the timing of the financial need, or both, may not be estimated. B is incorrect because the apartment building purchase can be reasonably estimated or quantified at the onset and can be achieved within an expected time horizon. C is incorrect because university expenses can be reasonably estimated or quantified at the onset and can be achieved within an expected time horizon.
+
+\hypertarget{question-4-3}{%
+\subsection{Question 4}\label{question-4-3}}
+
+\textbf{4.} Identify and discuss two areas in which Cree needs to improve goal
+
+quantification.
+
+\textbf{Solution 4}
+
+4. Cree has neglected to quantify goals related to
+
+\textbf{1.} His children's university expenses, and
+
+\textbf{2.} The scope of the planned apartment building purchase.
+
+Given Cree's goal of funding university expenses for his three children beginning in 10 years, these amounts may compete for funds with his planned retirement in 17 years. By better quantifying amounts expected, McZhao can help determine whether the education-funding goal is consistent with the retirement-funding goal. The apartment building purchase presents a short-term financial need in that Cree must budget for how much he is willing to spend on the building, and furthermore, the amount of future rental income that will be available from the purchased building (along with budgeted expenses to maintain the building). A specific plan will assist Cree in assessing whether the building purchase will be consistent with the longer-term goals of funding retirement and his children's education.
+
+\hypertarget{question-5-3}{%
+\subsection{Question 5}\label{question-5-3}}
+
+\textbf{5.} Discuss how a capital sufficiency analysis may assist McZhao in helping Cree
+
+with goal prioritization across his identified goals.
+
+\textbf{Solution 5}
+
+5. Capital sufficiency analysis is the process of evaluating whether a client has sufficient capital resources to determine if their current and future capital resources can adequately support their lifestyle, financial goals, and long-term financial
+
+stability. Whenever the capital sufficiency analysis does not support the investment objective, the wealth manager must work with the client to revise objectives and create those that the wealth manager judges to be achievable. After quantifying his children's education goals and the apartment building purchase goal, a capital sufficiency analysis would allow Cree to assess the likelihood of being able to achieve each of the stated quantified goals (retirement, children's education, apartment building purchase, philanthropy, and antique furniture collection). If his capital resources appear to be insufficient based on McZhao's capital sufficiency analysis, then Cree can choose to prioritize which goals should be adjusted downward or eliminated and which are most important to maintain.
+
+\hypertarget{question-6-3}{%
+\subsection{Question 6}\label{question-6-3}}
+
+\textbf{6.} Determine Cree's degree of risk tolerance (lower versus higher) with respect to
+
+his retirement goal. Justify your response.
+
+\textbf{Solution 6}
+
+6. Retirement goal: Higher risk tolerance.
+
+Retirement is a long-term goal with a very long time horizon given that his planned retirement date is in 17 years, so this time frame reflects the beginning of his financial needs for this goal. Cree is willing to incur a moderate drop in his planned expenses, so he likely has a higher risk tolerance for that goal. Cree is concerned about paying future medical expenses in retirement, and since his retirement is still 17 years in the future, he likely has a higher risk tolerance with the medical expenses goal, especially given that he views the planned investment property purchase as providing a stable income stream.
+
+\hypertarget{the-following-information-relates-to-questions-7-9}{%
+\subsubsection{The following information relates to questions 7-9}\label{the-following-information-relates-to-questions-7-9}}
+
+Sharfepto Zik, a private wealth manager, is meeting with a 60-year-old client, Garbanzo Patel, in order to create an IPS for Patel's upcoming retirement in the next year. Patel estimates that he will require EUR200,000 per year, with annual increases for inflation, during retirement. Patel's primary spending goals during retirement are to provide for his family's needs and maintain his retirement lifestyle. His secondary goals are to fund his philanthropic activities and leave a significant inheritance to his children. During his retirement, Patel will receive union pension payments of EUR50,000 per year with annual increases for inflation. In his spare time, Patel runs a small business that provides him with an annual income of EUR120,000 and is valued at EUR1 million. He will continue running his business during retirement. Patel holds a portfolio of securities valued at approximately EUR4 million with a cost basis of EUR1 million. Patel expects an annual pretax capital gains return of 6.5\% per year on his securities portfolio. The capital gains tax rate is 20\%. The portfolio primarily contains dividend-paying stocks and interest-bearing bonds, and the yield on the portfolio is 2\%. Both stock dividend and bond interest are taxed annually at a rate of 40\%. In the past, Patel has reinvested all these distributions back into his portfolio but anticipates that after retirement he may need to use some of the distributions to fund his expenses. Additionally, Patel plans to buy a vacation home to enjoy his early retirement years and expects to hold the home for 10 years. His budget for the vacation home is approximately EUR1.7 million. He expects an 8\% annual pretax appreciation in the value of his vacation home and expects to pay capital gains tax of 20\% on the sale of this vacation home. Patel is considering selling half of his securities portfolio to fund the vacation home purchase. Patel is also worried about the effects of inflation. While his pension income will adjust for inflation, he is concerned that the income from his small business is unlikely to adjust with inflation. He asks Zik to do an analysis to assess whether his income sources are expected to be sufficient in 10 years to cover the effects of inflation of 5\% per year.
+
+\hypertarget{question-7-3}{%
+\subsection{Question 7}\label{question-7-3}}
+
+\textbf{7.} Determine whether the distributions from Patel's portfolio are expected to be
+
+sufficient to cover the expected shortfall between his retirement needs and his
+
+anticipated income.
+
+\textbf{Solution 7}
+
+7. The solution below shows that the expected distributions of EUR48,000 are
+
+greater than the expected shortfall of EUR30,000. Thus, the distributions are expected to be more than sufficient to help Patel meet his annual income needs in retirement. The expected shortfall between Patel's retirement needs and his anticipated income is equal to EUR30,000 (=200,000 -- 50,000 -- 120,000). The expected after-tax distributions from his portfolio are EUR48,000, as shown below:
+
+\emph{FVA} = \emph{B} \{ {[}1 + \emph{r} (1 -- \emph{t\textsubscript{x}}){]}\emph{\textsuperscript{T}} \} -- 1 =
+
+4,000,000 \{ {[}1 + 0.02 (1 -- 0.40) {]}\emph{\textsuperscript{1}} -- 1 \} = 48,000
+
+The current value of the portfolio or basis, \emph{B}, is EUR4,000,000. The before-tax return, \emph{r}, is the 2\% yield from dividends and interest. The tax rate, \emph{t\textsubscript{x}}, is 40\%, and \emph{T} equals 1 to reflect the annual cash distributions to augment the shortfall. Note that this return ignores the after-tax return from capital appreciation, which would add to the excess of after-tax earnings over annual income needs.
+
+\hypertarget{question-8-3}{%
+\subsection{Question 8}\label{question-8-3}}
+
+\textbf{8.} Determine whether Patel should sell half of his securities portfolio to buy the
+
+vacation home.
+
+\textbf{Solution 8}
+
+8. To determine whether Patel should sell the securities, an analysis can be done
+
+to compare the expected after-tax value of the home purchase and the expected after-tax value of the securities portfolio at the end of the 10-year time horizon. To avoid additional complexity, the analysis may initially avoid considering the cash distributions of the securities portfolio. If half of the securities portfolio (i.e., EUR2,000,000) is sold, then Patel will realize a capital gain of EUR1,500,000 (i.e., half of the capital gain of the full portfolio). Thus, the tax on the sale of the securities will be EUR300,000 (=20\% x 1,500,000), and Patel will have EUR1,700,000 (=2,000,000 -- 300,000) to buy the house. Alternatively, Patel could choose to forego buying the vacation home and maintain his securities portfolio for another 10 years (i.e., continue to invest EUR2,000,000). For both alternatives, use the following equation to calculate the after-tax values:
+
+\emph{FVA\textsubscript{cgb}} = \emph{B} {[}(1 + \emph{r})\emph{\textsuperscript{T}} (1 -- \emph{t\textsubscript{cg}}) + \emph{t\textsubscript{cg}} (\emph{B}){]}
+
+For the vacation home purchase alternative, the basis (\emph{B}) is equal to EUR1,700,000 and the expected pretax rate of return \emph{r} is equal to 8\%. If the vacation home is foregone and the portfolio is fully reinvested, the basis is equal
+
+to EUR2,000,000 and the expected pretax rate of return is equal to 6.5\%. In both cases, the time horizon (\emph{T}) is 10 years and the capital gains tax rate (\emph{t\textsubscript{cg}}) is 20\%.
+
+After-tax value of vacation home =
+
+1,700,000 {[}(1 + 0.08)\textsuperscript{10} (1 -- 0.20) + 0.20 (1,700,000/1,700,000){]} = 3,276,138
+
+After-tax value of reinvesting =
+
+2,000,000 {[}(1 + 0.065)\textsuperscript{10} (1 -- 0.20) + 0.20 (2,000,000/2,000,000){]} = 3,403,420
+
+Thus, although the pretax investment return on the securities portfolio is lower than the pretax return on the vacation, the higher-value solution on an after-tax basis is to keep the securities portfolio in place. This is because a return can be earned on the capital gains tax amount that would have to be paid if the securities were liquidated. Patel should consider an alternative source of funding for the vacation home.
+
+\hypertarget{question-9-3}{%
+\subsection{Question 9}\label{question-9-3}}
+
+\textbf{9.} Evaluate Patel's ability to generate his retirement needs in 10 years after accounting for the effects of inflation on his small business income and his securities portfolio value.
+
+\textbf{Solution 9}
+
+9. Patel requires EUR200,000 of real purchasing power throughout retirement. His
+
+pension income will adjust for inflation, so this amounts to EUR50,000 of real income. So, he needs EUR150,000 of real income from his securities portfolio and his small business income. The effects of inflation on his small business income are as follows if it remains at a nominal amount of EUR120,000 per year: Real business income in 10 years = 120,000 x (1 -- 0.05)\textsuperscript{10} = 71,848 So, in 10 years, the inflation of 5\% annually is expected to reduce the purchasing power of Patel's small business income to EUR71,848. Deducting this amount from EUR150,000 gives a subtotal of EUR78,152. Can the securities portfolio provide this amount of income in 10 years? Applying the following formula to the value of the securities portfolio:
+
+\emph{FVIF\textsubscript{tx,inflation}} = {[}1 + \emph{r} (1 -- \emph{t\textsubscript{x}}){]}\emph{\textsuperscript{T}} -- (1 -- \emph{π})\emph{\textsuperscript{T}}
+
+Using the capital gains appreciation of 6.5\% for r, 0\% for the annual tax rate, 10 for \emph{T}, and 5\% for inflation (\emph{π}), we can determine the future value of the securities portfolio in real purchasing power terms currently.
+
+\emph{FVIF\textsubscript{tx,inflation}} = {[}1 + \emph{r} (1 -- \emph{t\textsubscript{x}}) {]}\emph{\textsuperscript{T}} -- (1 -- \emph{π}) \emph{\textsuperscript{T}} =
+
+{[}1 + 0.065 (1 -- 0){]}\textsuperscript{10} -- (1 -- 0.05)\textsuperscript{10} = 1.27840
+
+Multiplying this amount by the current portfolio value of EUR4 million gives EUR5,113,600. The securities portfolio generates a 2\% pretax cash distribution taxed annually at a 40\% rate; thus, the after-tax distribution is 1.2\% of the portfolio value.
+
+Cash distribution in real terms in 10 years = 0.012 x 5,113,600 = EUR61,363
+
+Thus, Patel faces an income shortfall in 10 years of EUR16,789 (= 78,152 -- 61,363). To cover the shortfall, Patel may have to consider liquidating small portions of his securities portfolio to generate additional cash flow each year. Of course, such reductions will cause a decline in the value of his portfolio, thus also reducing future cash distributions from the portfolio, so these would have to be considered as well.
+
+\hypertarget{the-following-information-relates-to-questions-10-14}{%
+\subsubsection{The following information relates to questions 10-14}\label{the-following-information-relates-to-questions-10-14}}
+
+Val Sili, age 22, has just graduated from university and begins making ambitious plans for her future. She has accepted a position as a data science analyst in a start-up company starting next month. Her starting annual salary is USD96,000 per year (after tax), and as part of her compensation, will also receive stock options in the company annually worth USD50,000. She expects to be able to set aside 25\% of her after-tax salary into investments in a taxable account while also maximizing her investment contributions to a defined-contribution account. Sili believes that by the age of 28, she will be earning several times more than her starting salary at the age of 22. She further believes that she will have realized a payoff from her company stock options of at least USD5 million and plans to use her option proceeds to purchase real estate and make selected investments in other start-up ventures. She expects the value of her financial assets to be approximately USD300,000. By the age of 35, Sili is expecting to be a top executive at a technology firm, with personal investable net worth in excess of USD20 million and a net worth of at least USD100 million. Between the ages of 35 and 40, Sili expects to have gained sufficient experience and access to financial capital to start her own technology company, with an initial public offering several years later that will generate a payoff of at least USD1 billion. After serving as chair and CEO of the company for two years while it transitions to being a public company, Sili plans to retire from life as a technology company senior executive. She plans to live a relatively minimalist lifestyle financially in retirement while using her vast wealth to invest in young technology startups and provide advisory services for startup managers. As her abilities to provide such services decline, she plans to gradually donate her wealth to fund endowments to nonprofit scientific organizations devoted to solving important world problems with a specific focus on targeted investments in countries with high Gini coefficients.
+
+\hypertarget{question-10-3}{%
+\subsection{Question 10}\label{question-10-3}}
+
+\textbf{10.} Which of the following investments would be most appropriate for Sili during the
+
+beginning years of her career?
+
+\textbf{A.} Technology equity funds
+
+\textbf{B.} Lower-risk equity funds and fixed-income funds
+
+\textbf{C.} Fixed-income funds
+
+\textbf{Solution 10}
+
+10. The correct answer is B. In her early career stage, the value of Sili's human capital is significant, and she plans to begin building financial capital. Her option position in her employer's stock creates an undiversified equity position, and her early-career stage in a high-income job suggests that she would benefit from additional equity exposure as long as it provides diversification relative to
+
+her employer's stock. Because of the start-up nature of her new employer, her compensation is riskier, implying that she may benefit from some fixed-income exposure. A is incorrect because this investment would ensure that Sili's financial capital is quite high risk, thus not providing much diversification to her employment compensation. C is incorrect because of her early career stage. The diversification benefit of fixed-income investments ignores the potential for adding some additional equity exposure, as the value of her human capital is very high and she is able to take reasonable amounts of investment risk.
+
+\hypertarget{question-11-3}{%
+\subsection{Question 11}\label{question-11-3}}
+
+\textbf{11.} Discuss the expected roles of Sili's financial asset portfolio and her plan to purchase real estate at the age of 30 in terms of the value of her future wealth.
+
+\textbf{Solution 11}
+
+11. As Sili progresses in her career, the value of her human capital is likely to begin
+
+declining. To help offset the decline in her human capital, the value of her financial assets and real estate is likely to increase over time. Thus, these assets help protect the value of her future total wealth.
+
+\hypertarget{question-12-2}{%
+\subsection{Question 12}\label{question-12-2}}
+
+\textbf{12.} Explain the assumptions that Sili is making regarding the change in her wealth
+
+between the ages of 28 and 35.
+
+\textbf{Solution 12}
+
+12. The most important assumption that Sili is making reflects a belief that one or
+
+more of the start-up ventures in which she invests will become quite valuable, but these investments will not yet be liquid during this seven-year time frame. The value of these business interests will account for the USD80 million difference between Sili's net worth and investible net worth. A second assumption is that the value of Sili's financial assets will continue to grow significantly during the stated time period in order for investible net worth to reach USD20 million. A secondary assumption that Sili may be making is that the equity in her real estate assets increases in value significantly.
+
+\hypertarget{question-13-1}{%
+\subsection{Question 13}\label{question-13-1}}
+
+\textbf{13.} Discuss the implications of Sili's retirement plan with respect to the value of her
+
+human capital, financial capital, and total wealth, as well as with respect to the decumulation phase of her economic life cycle.
+
+\textbf{Solution 13}
+
+13. While Sili's human capital value likely declines in retirement as she ages, her
+
+ability to earn money from her investments and advisory work for start-ups may negate significant declines in the value of her human capital. However, eventually she may decide to make fewer investments and take on fewer advisory assignments, and at this stage, her human capital will decline in value more significantly. Sili's financial capital is likely to continue to increase as long as she remains effective at identifying good candidate start-ups in which to invest. As these companies succeed financially, Sili will continue to realize profits from these investments. Eventually, she will begin converting some of her financial capital into donations to her philanthropic interests during the decumulation phase of her economic life. At this point in time, her total wealth may finally begin to decline.
+
+\hypertarget{question-14-1}{%
+\subsection{Question 14}\label{question-14-1}}
+
+\textbf{14.} Which of the following is most likely considered investable wealth for an
+
+individual?
+
+\textbf{A.} Checking account used for day-to-day expenses
+
+\textbf{B.} Savings account representing funds not needed for day-to-day needs
+
+\textbf{C.} Defined benefit pension plan participation with payments only after reaching age 60
+
+\textbf{Solution 14}
+
+14. The correct answer is B. The savings account can be used for investments, especially if the checking account is sufficient to meet ordinary expenses. A is incorrect because this is a transactions account and may not be considered investable. C is incorrect because the individual does not make the investment decisions until payments begin, and the individual may then invest the payments once living expenses are covered.
+
+\hypertarget{question-15-1}{%
+\subsection{Question 15}\label{question-15-1}}
+
+\textbf{15.} A client reports the following assets and liabilities in thousands:
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Checking account & 50\tabularnewline
+Savings account & 100\tabularnewline
+Taxable investment account & 200\tabularnewline
+Tax-advantaged investment account & 150\tabularnewline
+Vehicles & 80\tabularnewline
+Primary residence & 500\tabularnewline
+Business assets & 800\tabularnewline
+Short-term credit card debt & 25\tabularnewline
+Business liabilities & 250\tabularnewline
+\bottomrule
+\end{longtable}
+
+The client's investable net worth in thousands is closest to:
+
+\textbf{A.} 475
+
+\textbf{B.} 975
+
+\textbf{C.} 1,175
+
+\textbf{Solution 15}
+
+15. The correct answer is A. The investable net worth in thousands is calculated as
+
+Investable net worth =100 + 200 + 150 -- 25 = 475.
+
+B is incorrect because it includes the business assets and liabilities: Investable net worth = 100 + 200 + 150 + 800 -- 25 -- 250 = 975. C is incorrect because it includes a checking account and business assets and liabilities, as well as nonliquid personal assets: Investable net worth = 50 + 100 + 200 + 150 + 80 + 800 -- 25 -- 250 = 1,175
+
+\hypertarget{question-16-1}{%
+\subsection{Question 16}\label{question-16-1}}
+
+\textbf{16.} A Gini wealth coefficient of 0.50 most likely indicates that there is:
+
+\textbf{A.} perfect wealth equality.
+
+\textbf{B.} greater inequality compared to a Gini coefficient of 0.35.
+
+\textbf{C.} less inequality compared to a Gini coefficient of 0.35.
+
+\textbf{Solution 16}
+
+16. The correct answer is B. Gini coefficients range from 0 (perfect equality) to 1
+
+(perfect inequality). Because 0.50 is greater than 0.35, this indicates that there is greater inequality for the situation with a coefficient of 0.50. A is incorrect because perfect equality would have a Gini coefficient equal to 0. C in incorrect because 0.50 is closer to perfect inequality (that is, a coefficient equal to 1.0) than a coefficient of 0.35.
+
+\hypertarget{question-17-1}{%
+\subsection{Question 17}\label{question-17-1}}
+
+\textbf{17.} Longevity risk is most likely associated with which phase in the wealth life cycle?
+
+\textbf{A.} Preretirement
+
+\textbf{B.} Early retirement
+
+\textbf{C.} Later retirement
+
+\textbf{Solution 17}
+
+17. The correct answer is C. Longevity risk is the risk of outliving one's financial
+
+resources. A is incorrect because longevity risk is the risk of outliving one's financial resources. B is incorrect because longevity risk is the risk of outliving one's financial resources.
+
+\hypertarget{question-18-1}{%
+\subsection{Question 18}\label{question-18-1}}
+
+\textbf{18.} The estimation of the value of human capital, the future income, is discounted at
+
+the:
+
+\textbf{A.} real risk-free rate.
+
+\textbf{B.} nominal risk-free rate plus a premium for inflation.
+
+\textbf{C.} nominal risk-free rate plus a premium associated with occupational income volatility.
+
+\textbf{Solution 18}
+
+18. C is correct. A premium associated with the occupational income is added to
+
+the nominal interest rate. The numerator in the human capital valuation is the anticipated income. A is incorrect because the income that is being discounted is in nominal terms. B is incorrect because the nominal risk-free rate includes an inflation premium.
+
+\hypertarget{question-19-1}{%
+\subsection{Question 19}\label{question-19-1}}
+
+\textbf{19.} The value of human capital tends to:
+
+\textbf{A.} increase over time until retirement.
+
+\textbf{B.} stay the same until retirement.
+
+\textbf{C.} decrease over time until retirement.
+
+\textbf{Solution 19}
+
+19. The correct answer is C. The value of human capital diminishes over time because this value includes projected income, so as time progresses, there is less of this future income included in the valuation. B is incorrect. The value of human capital diminishes over time because this value includes projected income, so as time progresses, there is less of this future income included in the valuation. A is incorrect. The value of human capital diminishes over time because this value includes projected income, so as time progresses, there is less of this future income included in the valuation.
+
+\hypertarget{question-20-1}{%
+\subsection{Question 20}\label{question-20-1}}
+
+\textbf{20.} Suppose a client has taxable income of EUR1,500,000. Based on the tax rate
+
+schedule, what is the client's average tax rate?
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Taxable income (EUR)} & \textbf{Tax on} & \textbf{Percentage on excess}\tabularnewline
+\textbf{Over} & \textbf{Up to} & \textbf{column 1} & \textbf{over column 1}\tabularnewline
+0 & 30,000 & --- & 5\tabularnewline
+30,000 & 60,000 & 1,500 & 10\tabularnewline
+60,000 & 90,000 & 6,000 & 15\tabularnewline
+90,000 & 250,000 & 13,500 & 20\tabularnewline
+250,000 & 500,000 & 50,000 & 30\tabularnewline
+500,000 & 1,000,000 & 150,000 & 40\tabularnewline
+1,000,000 & & 400,000 & 50\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{A.} 27\%
+
+\textbf{B.} 43\%
+
+\textbf{C.} 50\%
+
+\textbf{Solution 20}
+
+20. The correct answer is B. The tax is
+
+Tax = 400,000 + 0.50(1,500,000 -- 1,000,000) = 650,000
+
+And the average tax rate is
+
+\[
+\text{Average tax rate}=\frac{650{,}000}{1{,}500{,}000}=0.4333=43.33\%.
+\]
+A is incorrect because it omits the tax on income above EUR~1,000,000:
+\[
+\frac{400{,}000}{1{,}500{,}000}=0.2667=26.67\%.
+\]
+C is incorrect because 50\% is the marginal tax rate in the highest income bracket.
+
+\hypertarget{question-21}{%
+\subsection{Question 21}\label{question-21}}
+
+\textbf{21.} Deferred taxes on income, relative to accrual taxes,
+
+\textbf{A.} decrease tax drag.
+
+\textbf{B.} do not affect tax drag.
+
+\textbf{C.} increase tax drag.
+
+\textbf{Solution 21}
+
+21. The correct answer is A. Deferred taxes, with taxes on gains, are deferred until
+
+the end of the investment horizon, and the tax rate equals the tax drag on capital accumulation. C is incorrect because with accrual taxation, the tax drag on capital accumulation compounds over time. B is incorrect because accrual taxes create more tax drag relative to deferred taxes.
+
+\hypertarget{question-22}{%
+\subsection{Question 22}\label{question-22}}
+
+\textbf{22.} Which of the following investment parameters categories of an IPS is least likely
+
+to include a client's preferences for investments that reflect his environmental and social concerns?
+
+\textbf{A.} Asset class preferences
+
+\textbf{B.} Other investment preferences
+
+\textbf{C.} Constraints
+
+\textbf{Solution 22}
+
+22. The correct answer is B. The ``Other investment preferences'' category typically includes legacy holdings such as shares of stock of a former employer or an investment the client wishes to make countering the wealth manager's advice. A is incorrect because it represents a category that may include a client's preference for environmentally and socially oriented investments. C is incorrect because it represents a category that may include client's preferences for environmentally and socially oriented investments.
+
+\hypertarget{learning-module-5-portfolio-management-for-institutional-investors}{%
+\section{10 \textbar{} Learning Module 5 --- Portfolio Management for Institutional Investors}\label{learning-module-5-portfolio-management-for-institutional-investors}}
+
+Source PDF pp. 106--118 • 18 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-5}{%
+\subsubsection{The following information relates to questions 1-5}\label{the-following-information-relates-to-questions-1-5}}
+
+Bern Zang is the recently hired chief investment officer of the Janson University Endowment Investment Office. The Janson University Endowment Fund (the Fund) is based in the United States and has current assets under management of \$12 billion. It has a long-term investment horizon and relatively low liquidity needs. The Fund is overseen by an Investment Committee consisting of board members for the Fund. The Investment Office is responsible for implementing the investment policy set by the Fund's Investment Committee. The Fund's current investment approach includes an internally managed fund that holds mostly equities and fixed-income securities. It is largely passively managed with tight tracking error limits. The target asset allocation is 55\% equities, 40\% fixed income, and 5\% alternatives. The Fund currently holds private real estate investments to meet its alternative investment allocation.
+
+\hypertarget{question-1-4}{%
+\subsection{Question 1}\label{question-1-4}}
+
+\textbf{1. Identify} the investment approach currently being used by the Investment Committee for managing the Fund. \textbf{Justify} your response.
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22\textwidth}}@{}}
+\toprule
+\multicolumn{4}{@{}p{0.88\textwidth}@{}}{\textbf{Identify the investment approach currently being used by the Investment Committee for managing the Fund. (circle one)}}\tabularnewline
+Norway Model & Endowment Model & Canadian Model & LDI Model\tabularnewline
+\bottomrule
+\end{longtable}
+\textbf{Justify your response.} 
+
+\begin{longtable}[]{@{}*{1}{>{\raggedright\arraybackslash}p{0.88000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Justify your response.}\tabularnewline
+\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 1}
+
+1.
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22\textwidth}}@{}}
+\toprule
+\multicolumn{4}{@{}p{0.88\textwidth}@{}}{\textbf{Identify the investment approach currently being used by the Investment Committee for managing the Fund. (circle one)}}\tabularnewline
+\textbf{Norway Model} & Endowment Model & Canadian Model & LDI Model\tabularnewline
+\bottomrule
+\end{longtable}
+
+\begin{longtable}[]{@{}*{1}{>{\raggedright\arraybackslash}p{0.88000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Justify your response.}\tabularnewline
+The investment approach currently used to manage the Fund's assets is the Norway model. This approach is characterized by a heavy allocation to public equities and fixed-income securities with little allocation to alternatives and largely passively managed assets with tight tracking error limits.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-2-4}{%
+\subsection{Question 2}\label{question-2-4}}
+
+\textbf{2. Discuss} the advantages and the disadvantages of the investment approach currently being used by the Investment Committee.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the advantages and the disadvantages of the investment approach currently being used by the Investment} \textbf{Committee.}\tabularnewline
+Advantages &\tabularnewline
+Disadvantages &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 2}
+
+2.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the advantages and the disadvantages of the} \textbf{investment approach currently being used by the Investment} \textbf{Committee.}\tabularnewline
+Advantages & Advantages of using the Norway model are that investment costs/fees are low, investments are transparent, manager risk is low, and there is little complexity for a governing board (the model is easy to understand).\tabularnewline
+Disadvantages & The disadvantage of using the Norway model is that there is limited potential for value-added (i.e., alpha from security selection skills), above-market returns.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-3-4}{%
+\subsection{Question 3}\label{question-3-4}}
+
+\textbf{3. Describe} how \emph{each} of the following common characteristics of institutional
+
+investors supports the Fund's allocation to private real estate:
+
+i. Scale
+
+ii. Investment horizon
+
+iii. Governance framework
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Describe how \emph{each} of the following common characteristics of institutional investors supports the Fund's} \textbf{allocation to private real estate.}\tabularnewline
+Scale &\tabularnewline
+Investment Horizon &\tabularnewline
+Governance Framework &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 3}
+
+3.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Describe how \emph{each} of the following common characteristics of} \textbf{institutional investors supports the Fund's allocation to private} \textbf{real estate.}\tabularnewline
+Scale & The Fund has \$12 billion of assets under management. Its relatively large size allows it access to a broad investment universe and to investments that have a high minimum investment size, such as private real estate.\tabularnewline
+Investment Horizon & Alternative investments, such as private real estate, require a long-term investment horizon. Janson, like most university endowments, has a long-term investment horizon and relatively low liquidity needs. This makes private real estate an appropriate investment and also helps the endowment maintain long-term purchasing power.\tabularnewline
+Governance Framework & Institutional investors usually operate under a formal governance framework. Janson has a well-structured governance framework that includes an Investment Committee that is part of the board overseeing the endowment's investment portfolio. This framework also includes an Investment Office that implements the investment policy approved by the Investment Committee. The decision to invest in private real estate had to go through an approval process that is set and maintained by the governance structure in place.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-4-4}{%
+\subsection{Question 4}\label{question-4-4}}
+
+\textbf{4.} After a thorough internal review, Zang concludes that the current investment
+
+approach will result in a deterioration of the purchasing power of the Fund over time. He proposes a new, active management approach that will substantially decrease the allocation to publicly traded equities and fixed income in order to pursue a higher allocation to private investments. The management of the new investments will be outsourced. \textbf{Identify} the new investment approach proposed by Zang for managing the Fund. \textbf{Justify} your response.
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22\textwidth}}@{}}
+\toprule
+\multicolumn{4}{@{}p{0.88\textwidth}@{}}{\textbf{Identify the new investment approach proposed by Zang for managing the Fund. (circle one)}}\tabularnewline
+Norway Model & Endowment Model & Canadian Model & LDI Model\tabularnewline
+\bottomrule
+\end{longtable}
+\textbf{Justify your response.} 
+
+\textbf{Solution 4}
+
+4.
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22\textwidth}}@{}}
+\toprule
+\multicolumn{4}{@{}p{0.88\textwidth}@{}}{\textbf{Identify the new investment approach proposed by Zang for managing the Fund. (circle one)}}\tabularnewline
+Norway Model & \textbf{Endowment Model} & Canadian Model & LDI Model\tabularnewline
+\bottomrule
+\end{longtable}
+\textbf{Justify your response.} The new investment approach proposed by Zang is the endowment model. This model is characterized by significant active management, a high allocation to alternative investments, and externally managed assets (which distinguishes it from the Canadian model, an approach that relies more on internally managed assets).
+
+\hypertarget{question-5-4}{%
+\subsection{Question 5}\label{question-5-4}}
+
+\textbf{5.} After a thorough internal review, Zang concludes that the current investment
+
+approach will result in a deterioration of the purchasing power of the Fund over time. He proposes a new, active management approach that will substantially decrease the allocation to publicly traded equities and fixed income in order to pursue a higher allocation to private investments. The management of the new investments will be outsourced. \textbf{Discuss} the advantages and the disadvantages of the new investment approach proposed by Zang.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the advantages and the disadvantages of the new} \textbf{investment approach proposed by Zang.}\tabularnewline
+Advantages &\tabularnewline
+Disadvantages &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 5}
+
+5.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the advantages and the disadvantages of the new} \textbf{investment approach proposed by Zang.}\tabularnewline
+Advantages & The primary advantage of using the endowment model is a higher potential for value-added, above-market returns.\tabularnewline
+Disadvantages & The endowment model can be difficult to implement for small institutional investors because they might not be able to access high-quality managers. The endowment model may also be difficult to implement for a very large institutional investor because of the institutional investor's very large footprint. Furthermore, relative to the Norway model, the endowment model is more expensive in terms of costs/fees.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{the-following-information-relates-to-questions-6-12}{%
+\subsubsection{The following information relates to questions 6-12}\label{the-following-information-relates-to-questions-6-12}}
+
+William Azarov is a portfolio manager for Westcome Investments, an asset management firm. Azarov is preparing for meetings with two of Westcome's clients and obtains the help of Jason Boulder, a junior analyst. The first meeting is with Maglav Inc., a rapidly growing US-based technology firm with a young workforce and high employee turnover. Azarov directs Boulder to review the details of Maglav's defined benefit (DB) pension plan. The plan is overfunded and
+
+has assets under management of \$25 million. Boulder makes the following two observations:
+
+Observation 1 Maglav's shareholders benefit from the plan's overfunded
+
+status.
+
+Observation 2 The funded ratio of Maglav's plan will decrease if employee
+
+turnover decreases.
+
+Maglav outsources the management of the pension plan entirely to Westcome Investments. The fee structure requires Maglav to compensate Westcome with a high base fee regardless of performance. Boulder tells Azarov that outsourcing offers small institutional investors, such as Maglav's pension plan, the following three benefits:
+
+\textbf{Benefit 1:} Regulatory requirements are reduced.
+
+\textbf{Benefit 2:} Conflicts of interest are eliminated from principal--agent issues.
+
+\textbf{Benefit 3:} Investors have access to a wider range of investment strategies through scale benefits.
+
+In the meeting with Maglav, Azarov describes the investment approach used by Westcome in managing the pension plan. The approach is characterized by a high allocation to alternative investments, significant active management, and a reliance on outsourcing assets to other external asset managers. Azarov also explains that Maglav's operating results have a low correlation with pension asset returns and that the investment strategy is affected by the fact that the pension fund assets are a small portion of Maglav's market capitalization. Azarov states that the plan is subject to the Employee Retirement Income Security Act of 1974 (ERISA) and follows generally accepted accounting principles, including Accounting Standards Codification (ASC) 715, \emph{Compensation---Retirement Benefits}. Azarov's second meeting is with John Spintop, chief investment officer of the Wolf University Endowment Fund (the Fund). Spintop hired Westcome to assist in developing a new investment policy to present to the Fund's board of directors. The Fund, which has assets under management of \$200 million, has an overall objective of maintaining long-term purchasing power while providing needed financial support to Wolf University. During the meeting, Spintop states that the Fund has an annual spending policy of paying out 4\% of the Fund's three-year rolling asset value to Wolf University, and the Fund's risk tolerance should consider the following three liability characteristics:
+
+Characteristic 1 The Fund has easy access to debt markets.
+
+Characteristic 2 The Fund supports 10\% of Wolf University's annual budget.
+
+Characteristic 3 The Fund receives significant annual inflows from gifts and
+
+donations.
+
+The Fund has a small investment staff with limited experience in managing alternative assets and currently uses the Norway model for its investment approach. Azarov suggests a change in investment approach by making an allocation to externally managed alternative assets---namely, hedge funds and private equity. Ten-year nominal expected return assumptions for various asset classes, as well as three proposed allocations that include some allocation to alternative assets, are presented in Exhibit 1.
+
+\textbf{Exhibit 1: 10-Year Nominal Expected Return Assumptions and Proposed Allocations}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Expected Return} & \textbf{Allocation 1} & \textbf{Allocation 2} & \textbf{Allocation 3}\tabularnewline
+US Treasuries & 4.1\% & 45\% & 10\% & 13\%\tabularnewline
+US Equities & 6.3\% & 40\% & 15\% & 32\%\tabularnewline
+Non-US Equities & 7.5\% & 10\% & 15\% & 40\%\tabularnewline
+Hedge Funds & 5.0\% & 0\% & 30\% & 5\%\tabularnewline
+Private Equity & 9.1\% & 5\% & 30\% & 10\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+Expected inflation for the next 10 years is 2.5\% annually.
+
+\hypertarget{question-6-4}{%
+\subsection{Question 6}\label{question-6-4}}
+
+\textbf{6.} Which of Boulder's observations regarding Maglav's pension plan is correct?
+
+\textbf{A.} Only Observation 1
+
+\textbf{B.} Only Observation 2
+
+\textbf{C.} Both Observation 1 and Observation 2
+
+\textbf{Solution 6}
+
+6. C is correct. Both observations are correct. For a corporate defined benefit plan,
+
+Maglav's shareholders are stakeholders. These stakeholders are interested in the sustainability of the pension plan, and the overfunded status is an asset on the balance sheet, potentially increasing the value of Maglav's stock. The overfunded status also allows management to potentially lower employer contributions to the plan and increase net income. It also lowers financial risk, which may reduce volatility in the stock price. In addition, decreasing employee turnover will increase plan liabilities and worsen the funded ratio. With high turnover, fewer workers will be vested and entitled to defined benefit payments. Conversely, if employee turnover decreases, expected vesting will increase, leading to higher plan liabilities and a lower funded ratio.
+
+\hypertarget{question-7-4}{%
+\subsection{Question 7}\label{question-7-4}}
+
+\textbf{7.} Which of the benefits of outsourcing the management of the pension plan suggested by Boulder is correct?
+
+\textbf{A.} Benefit 1
+
+\textbf{B.} Benefit 2
+
+\textbf{C.} Benefit 3
+
+\textbf{Solution 7}
+
+7. C is correct. Scale (asset size) is a defining characteristic for institutional investors since it affects key aspects of the investment process. Maglav's pension plan is small, with \$25 million in assets under management. Smaller institutions may be unable to access certain investments that have a high minimum investment, such as private equity and real estate assets. These smaller institutions may also have difficulty in hiring skilled investment professionals. As a result, small institutional investors, such as Maglav's pension plan, are more likely to outsource all or most of the investment operations to external asset managers or investment consultants.
+
+\hypertarget{question-8-4}{%
+\subsection{Question 8}\label{question-8-4}}
+
+\textbf{8.} Westcome's investment approach for Maglav's pension plan can be \emph{best} characterized as the:
+
+\textbf{A.} Norway model.
+
+\textbf{B.} Canadian model.
+
+\textbf{C.} endowment model.
+
+\textbf{Solution 8}
+
+8. C is correct. The endowment model operates in an asset-only context and is
+
+characterized by a high allocation to alternative investments, including private investments and hedge funds; significant active management; and outsourcing to external managers. These characteristics describe the investment approach used by Westcome. The skill in sourcing alternative investments is critically important given the large variation in performance among asset managers, especially for alternative investments.
+
+\hypertarget{question-9-4}{%
+\subsection{Question 9}\label{question-9-4}}
+
+\textbf{9.} The risk tolerance of Maglav's pension plan can be \emph{best} characterized as being:
+
+\textbf{A.} below average.
+
+\textbf{B.} average.
+
+\textbf{C.} above average.
+
+\textbf{Solution 9}
+
+9. C is correct. The risk tolerance for Maglav's defined benefit plan is high and thus
+
+above average. Several factors influence the plan sponsor's ability to assume risk. For Maglav, the overfunded status of the pension fund allows the plan to withstand more volatility, and its small size relative to the company size implies greater risk tolerance. The low correlation of Maglav's operating results with pension asset returns also results in greater risk tolerance. Finally, the workforce characteristics imply greater risk tolerance. The younger workforce increases the duration of the plan liabilities and enables the sponsor to take on more liquidity risk. The high turnover of the workforce means fewer employees may be vested, reducing the number of employees entitled to receive defined benefit payments. All these factors contribute to an above average risk tolerance for Maglav's defined benefit plan.
+
+\hypertarget{question-10-4}{%
+\subsection{Question 10}\label{question-10-4}}
+
+\textbf{10.} Based on Azarov's statement concerning ERISA and ASC 715, which of the following statements is correct?
+
+\textbf{A.} Maglav is not allowed to terminate the plan.
+
+\textbf{B.} Maglav can exclude the plan's service costs from net income.
+
+\textbf{C.} Maglav's plan must appear as an asset on Maglav's balance sheet.
+
+\textbf{Solution 10}
+
+10. C is correct. ASC 715, \emph{Compensation---Retirement Benefits} requires that an
+
+overfunded (underfunded) plan appear as an asset (liability) on the balance sheet of the corporate sponsor. Maglav's plan is overfunded, so it appears as an asset on Maglav's balance sheet.
+
+\hypertarget{question-11-4}{%
+\subsection{Question 11}\label{question-11-4}}
+
+\textbf{11.} The risk tolerance of the Wolf University Endowment Fund can be \emph{best} characterized as:
+
+\textbf{A.} below average.
+
+\textbf{B.} average.
+
+\textbf{C.} above average.
+
+\textbf{Solution 11}
+
+11. C is correct. The risk tolerance of the Wolf University Endowment Fund is above
+
+average since endowments that support a small percentage of the university's operating budget (10\% in this case) should be able to tolerate more market, credit, and liquidity risk. In addition, the Fund's ability to access debt markets, especially during periods of market stress, increases the level of risk the endowment can accept in its investments. Finally, because of the significant inflows from gifts and donations, the effective spending rate will be lower than the annual spending policy of paying out 4\% of the Fund's three-year rolling asset value. Thus, the Fund can rely less on investment returns to generate the income stream needed to support the university and can accept higher-risk investments.
+
+\hypertarget{question-12-3}{%
+\subsection{Question 12}\label{question-12-3}}
+
+\textbf{12.} Which proposed allocation in Exhibit 1 would be \emph{most appropriate} for the Fund
+
+given its characteristics?
+
+\textbf{A.} Allocation 1
+
+\textbf{B.} Allocation 2
+
+\textbf{C.} Allocation 3
+
+\textbf{Solution 12}
+
+12. C is correct. Allocation 3 is the most appropriate allocation for the Fund. The
+
+annual expected returns for the three allocations are as follows:
+
+Allocation 1 exp. return = (0.45 × 4.1\%) + (0.40 × 6.3\%) + (0.10 × 7.5\%) + (0.05
+
+× 9.1\%)
+
+= 5.57\%.
+
+Allocation 2 exp. return = (0.10 × 4.1\%) + (0.15 × 6.3\%) + (0.15 × 7.5\%) + (0.30
+
+× 5.0\%) + (0.30 × 9.1\%)
+
+= 6.71\%.
+
+Allocation 3 exp. return = (0.13 × 4.1\%) + (0.32 × 6.3\%) + (0.40 × 7.5\%) + (0.05
+
+× 5.0\%) + (0.10 × 9.1\%)
+
+= 6.71\%.
+
+The real return for Allocation 1 is 3.07\% (= 5.57\% -- 2.50\%), and the real return for Allocation 2 and Allocation 3 is 4.21\% (= 6.71\% -- 2.50\%). Therefore, Allocation 1 is not appropriate because the expected real rate of return is less than the annual spending rate of 4\%. With expected spending at 4\%, the purchasing power of the Fund would be expected to decline over time with Allocation 1. Allocations 2 and 3 both offer an expected real rate of return greater than the annual spending rate of 4\%. Thus, the purchasing power of the Fund would be expected to grow over time with either allocation. However, Allocation 3 is more appropriate than Allocation 2 because of its lower allocation to alternative assets (hedge funds and private equity). The total 60\% allocation to alternative assets
+
+in Allocation 2 is well above the 15\% allocation in Allocation 3 and is likely too high considering the Fund's small investment staff and its limited experience with managing alternative investments. Also, given the Fund's relatively small size of assets under management (\$200 million), access to top hedge funds and private equity managers is likely to be limited.
+
+\hypertarget{the-following-information-relates-to-questions-13-15}{%
+\subsubsection{The following information relates to questions 13-15}\label{the-following-information-relates-to-questions-13-15}}
+
+The Prometheo University Scholarship Endowment (the Endowment) was established in 1950 and supports scholarships for students attending Prometheo University. The Endowment's assets under management are relatively small, and it has an annual spending policy of 6\% of the five-year rolling asset value.
+
+\hypertarget{question-13-2}{%
+\subsection{Question 13}\label{question-13-2}}
+
+\textbf{13. Formulate} the investment objectives section of the investment policy statement
+
+for the Endowment.
+
+\textbf{Solution 13}
+
+13. The mission of the Prometheo University Scholarship Endowment is to provide scholarships for students attending the university. In order to achieve this mission, the Endowment must maintain the purchasing power of the assets in perpetuity while achieving investment returns sufficient to sustain the level of spending necessary to support the scholarship budget. Therefore, the investment objective of the endowment should be to achieve a total real rate of return (after inflation) of at least 6\% with a reasonable level of risk.
+
+\hypertarget{question-14-2}{%
+\subsection{Question 14}\label{question-14-2}}
+
+\textbf{14.} Prometheo University recently hired a new chief investment officer (CIO). The
+
+CIO directs her small staff of four people to implement an investment policy review. Historically, the endowment has invested 60\% of the portfolio in US equities and 40\% in US Treasuries. The CIO's expectation of annual inflation for the next 10 years is 2.5\%. The CIO develops nominal 10-year return assumptions for US Treasuries and US equities, which are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Asset Class Return Assumptions}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{10-Year Return Assumptions}\tabularnewline
+\textbf{Asset Class} & \textbf{(Nominal)}\tabularnewline
+US Treasuries & 4.0\%\tabularnewline
+US Equities & 7.4\%\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Discuss} whether the current investment policy is appropriate given the Endowment's annual spending policy.
+
+\textbf{Solution 14}
+
+14. GUIDELINE ANSWER:
+
+■ The policy is not appropriate.
+
+■ The expected real return of 3.54\% is less than the spending policy rate of 6\%.
+
+■ Therefore, the current allocation and investment objectives are not sustainable.
+
+The nominal expected return on the current portfolio, according to the nominal return assumptions in Exhibit 1, is 6.04\% per year (0.6 × 7.4\% + 0.4 × 4.0\% = 6.04\%). The expected real return is approximately 3.54\% (6.04\% -- 2.5\% = 3.54\%), which is below the 6\% spending rate and the stated objective of a 6\% real return. Therefore, this real return is not sufficient to meeting the spending policy, which makes the Endowment's goals unsustainable. The Endowment will need to change its asset allocation to earn higher returns and/or lower its spending policy rate.
+
+\hypertarget{question-15-2}{%
+\subsection{Question 15}\label{question-15-2}}
+
+\textbf{15.} Upon completion of the investment policy review by her four-person staff, the
+
+CIO makes some recommendations to the Endowment's board regarding the investment objectives and asset allocation. One of her recommendations is to adopt the endowment model as an investment approach. She recommends investing 20\% in private equity, 40\% in hedge funds, 25\% in public equities, and 15\% in fixed income. \textbf{Determine} whether the board should accept the CIO's recommendation. \textbf{Justify} your response.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Determine whether the} \textbf{board should accept the} \textbf{CIO's recommendation.} \textbf{(circle one)} & \textbf{Justify your response.}\tabularnewline
+Accept &\tabularnewline
+Reject &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 15}
+
+15.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Determine whether} \textbf{the board should} \textbf{accept the CIO's} \textbf{recommendation.} \textbf{(circle one)} & \textbf{Justify your response.}\tabularnewline
+Accept Reject & The board should reject the CIO's recommendation. This recommendation is a significant departure from current practice and entails a much higher level of risk. The size of the investment team is small, with only four people, and it may not have adequate access to or experience in alternative investments. Given the relatively small size of the Endowment, it is unlikely that it has access to top managers in the hedge fund and private equity spaces.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-16-2}{%
+\subsection{Question 16}\label{question-16-2}}
+
+\textbf{16.} Fiona Heselwith is a 40-year-old US citizen who has accepted a job with Lyricul,
+
+LLC, a UK-based company. Her benefits package includes a retirement savings plan. The company offers both a defined benefit (DB) plan and a defined contribution (DC) plan but stipulates that employees must choose one plan and remain with that plan throughout their term of employment. The DB plan is fully funded and provides full vesting after five years. The benefit formula for monthly payments upon retirement is calculated as follows:
+
+■ Final monthly salary × Benefit percentage of 2\% × Number of years of service
+
+■ The final monthly salary is equal to average monthly earnings for the last five financial years immediately prior to the retirement date.
+
+The DC plan contributes 12\% of annual salary into the plan each year and is also fully vested after five years. Lyricul offers its DC plan participants a series of life-cycle funds as investment choices. Heselwith could choose a fund with a target date matching her planned retirement date. She would be able to make additional contributions from her salary if she chooses. \textbf{Discuss} the features that Heselwith should consider in evaluating the two plans with respect to the following:
+
+i. Benefit payments
+
+ii. Contributions
+
+iii. Shortfall risk
+
+iv. Mortality/longevity risks
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the features that Heselwith should consider in evaluating the two plans with respect to the following:}\tabularnewline
+Benefit Payments &\tabularnewline
+Contributions &\tabularnewline
+Shortfall Risk &\tabularnewline
+Mortality/ Longevity Risks &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 16}
+
+16.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Discuss the features that Heselwith should consider in evaluating the two plans with respect to the following:}\tabularnewline
+Benefit Payments & Heselwith notes that the vesting schedule with regard to the company's contributions is the same in both plans, although her contributions in the DC plan are vested immediately. The DB plan provides a defined payment linked to final salary and years of service, whereas the DC plan provides an uncertain benefit based on Lyricul's and Heselwith's contributions as well as the investment performance of the plan assets.\tabularnewline
+Contributions & Lyricul's contribution rate to the DB plan is not known, but the plan is fully funded. However, there is no guarantee that it will remain fully funded or that Lyricul is committed to maintaining the DB plan's fully funded status. The rate for the DC plan is stated to be 12\% of annual salary.\tabularnewline
+Shortfall Risk & Heselwith notes that the shortfall risk of plan assets being insufficient to meet her retirement benefit payments falls to her employer, Lyricul, with the DB plan. However, for the DC plan, the shortfall risk falls to her and depends on the 12\% contribution rate from the company, plus any additional contributions she chooses to make, as well as the performance of the chosen investments.\tabularnewline
+Mortality/ Longevity Risks & The DB plan pools mortality risk such that those in the pool who die prematurely leave assets that help fund benefit payments for those who live longer than expected. Heselwith bears the risk of outliving her savings with the DC plan.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-17-2}{%
+\subsection{Question 17}\label{question-17-2}}
+
+\textbf{17.} Dianna Mark is the chief financial officer of Antiliaro, a relatively mature textile production company headquartered in Italy. All of its revenues come from Europe, but the company is losing sales to its Asian competitors. Earnings have been steady but not growing, and the balance sheet has taken on more debt in the past few years in order to maintain liquidity. Mark reviews the following facts concerning the company's defined benefit (DB) pension plan:
+
+■ The DB plan currently has €1 billion in assets and is underfunded by €100 million in relation to the projected benefit obligation (PBO) because of investment losses.
+
+■ The company to date has made regular contributions.
+
+■ The average employee age is 50 years, and the company has many retirees owing to its longevity.
+
+■ The duration of the plan's liabilities (which are all Europe based) is 10 years.
+
+■ The discount rate applied to these liabilities is 6\%.
+
+■ There is a high correlation between the operating results of Antiliaro and pension asset returns.
+
+\textbf{Determine} whether the risk tolerance of the DB plan is below average or above average. \textbf{Justify} your response with \emph{two} reasons.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Determine whether the} \textbf{risk tolerance of the DB} \textbf{plan is below average or} \textbf{above average. (circle} \textbf{one)} & \textbf{Justify your response with \emph{two} reasons.}\tabularnewline
+Below Average & 1.\tabularnewline
+Above Average & 2.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 17}
+
+17.
+
+\textbf{Answer: Below Average.} Justifications:
+\begin{enumerate}
+\item The plan is underfunded, and the discount rate being used is fairly aggressive. The DB plan already has a deficit, despite regular contributions, and is suffering from investment losses. The discount rate is already aggressive and should not be increased to lower the contribution.
+\item The uncertain financial condition of the company. The uncertain condition of Antiliaro may constrain its ability to make contributions to the DB plan. Lack of earnings growth and increasing debt on the balance sheet over the last few years imply below-average risk tolerance.
+\item The plan suffers from investment losses. Often, investment losses can lead a DB plan to take on more investment risk to achieve higher returns, but the other constraints, such as the plan's underfunded status and the company's financial condition, prevent this approach.
+\item The older age of employees necessitates liquidity. The average employee age is 50 years, and the company has many retirees because of its longevity. These characteristics generate a need for liquidity, which lowers the amount of risk the plan can assume.
+\item The high correlation between the operating results of Antiliaro and pension asset returns lowers the risk tolerance of the pension plan. The high correlation between the operating results of Antiliaro and the pension asset returns suggests a low risk tolerance. If Antiliaro is performing poorly as a company, this will constrain its ability to make additional contributions that may be necessary to address the shortfall in the pension's funding.
+\end{enumerate}
+
+\hypertarget{question-18-2}{%
+\subsection{Question 18}\label{question-18-2}}
+
+\textbf{18.} Meura Bancorp, a US bank, has an equity capital ratio for financial assets of 12\%.
+
+Meura's strategic plans include the incorporation of additional debt in order to leverage earnings since the current capital structure is relatively conservative. The bank plans to restructure the balance sheet so that the equity capitalization ratio drops to 10\% and the modified duration of liabilities is 1.90. The bank also plans to rebalance its investment portfolio to achieve a modified duration of assets of 2.10. Given small changes in interest rates, the yield on liabilities is expected to move by 65 bps for every 100 bps of yield change in the asset portfolio. \textbf{Calculate} the modified duration of the bank's equity capital after restructuring. \textbf{Show} your calculations.
+
+\textbf{Solution 18}
+
+18. The modified duration of the bank's equity capital after restructuring is 9.89
+
+years:
+
+\[
+\begin{aligned}
+D_E^*&=\left(\frac{A}{E}\right)D_A^*-
+\left(\frac{A}{E}-1\right)D_L^*\left(\frac{\Delta i}{\Delta y}\right)\\
+&=\left(\frac{1}{0.10}\right)(2.10)-
+\left(\frac{1}{0.10}-1\right)(1.90)(0.65)\\
+&=9.89\text{ years}.
+\end{aligned}
+\]
+
+= 9.89 years
+
+\hypertarget{learning-module-6-trading-costs-and-electronic-markets}{%
+\section{11 \textbar{} Learning Module 6 --- Trading Costs and Electronic Markets}\label{learning-module-6-trading-costs-and-electronic-markets}}
+
+Source PDF pp. 119--127 • 16 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-10}{%
+\subsubsection{The following information relates to questions 1-10}\label{the-following-information-relates-to-questions-1-10}}
+
+Brian Johnson is a senior manager at Star Asset Management (SAMN), a large asset management firm in the United States. Tim Martin has just earned his advanced degree in statistics and was hired to support the trading team at SAMN. Martin meets with Johnson to undergo a training relating to SAMN's trading activities. Johnson begins the training with a review of the limit order book for Light Systems, Inc., which is presented in Exhibit 1. Three dealers make market for the shares of Light Systems. Based on these prices, SAMN's trading desk executes a market sell order for 1,100 shares of Light Systems.
+
+\textbf{Exhibit 1: Limit Order Book for Light Systems, Inc.}
+
+\begin{longtable}[]{@{}*{9}{>{\raggedright\arraybackslash}p{0.09778\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Bid} & & & & & \textbf{Ask} & &\tabularnewline
+\textbf{Dealer} & \textbf{Time} \textbf{Entered} & \textbf{Price} & \textbf{Size} & & \textbf{Dealer} & \textbf{Time} \textbf{Entered} & \textbf{Price} & \textbf{Size}\tabularnewline
+B & 10.10 a.m. & \$17.15 & 900 & & C & 10.11 a.m. & \$17.19 & 1,200\tabularnewline
+C & 10.11 a.m. & \$17.14 & 1,500 & & B & 10.10 a.m. & \$17.20 & 800\tabularnewline
+A & 10.11 a.m. & \$17.12 & 1,100 & & A & 10.12 a.m. & \$17.22 & 1,100\tabularnewline
+\bottomrule
+\end{longtable}
+
+Johnson then discusses a market buy order for 5,000 shares of an illiquid stock. The order was filled in three trades, and details about the three trades are presented in Exhibit 2.
+
+\textbf{Exhibit 2: Buy Trade Order Details}
+
+\begin{longtable}[]{@{}*{6}{>{\raggedright\arraybackslash}p{0.14667\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Trade \#} & \textbf{Time} & \textbf{Trade Price} & \textbf{Trade Size} & \textbf{Bid Price} & \textbf{Ask Price}\tabularnewline
+1 & 9.45 a.m. & \$25.20 & 1,200 & \$25.17 & \$25.20\tabularnewline
+2 & 9.55 a.m. & \$25.22 & 1,300 & \$25.19 & \$25.22\tabularnewline
+3 & 11.30 a.m. & \$25.27 & 2,500 & \$25.22 & \$25.26\tabularnewline
+\bottomrule
+\end{longtable}
+
+Johnson explains to Martin that the number of venues trading the same instruments has proliferated in recent years, and trading in any given instrument has now been distributed across these multiple venues. As a result, the available liquidity on any one of those exchanges represents just a small portion of the aggregate liquidity for that security. As a result, SAMN has had to adapt its trading strategies, particularly for large trades. Johnson asks Martin about his views on how the introduction of electronic trading might have impacted SAMN. Martin tells Johnson:
+
+Statement 1 Once built, electronic trading systems are more efficient and
+
+cheaper to operate than floor-based trading systems.
+
+Statement 2 Electronic trading systems have attracted a lot of new buy-side
+
+traders, and the increased competition has resulted in narrower bid--ask spreads.
+
+Statement 3 The introduction of electronic markets has had a much greater
+
+impact on the trading of corporate and municipal bonds than on the trading of equities.
+
+Johnson tells Martin that communication speed is SAMN's current highest priority. All of SAMN's competitors have increased their communication speeds in recent months, and Johnson says management wants SAMN to be faster than its competitors. SAMN's trading desk is located in a residential area far from downtown where the exchanges it works with are located. SAMN's trading team is relatively large with experienced investment professionals, and the firm recently invested in fast computers with the latest algorithms. At the end of the training, Johnson gives Martin his first assignment. The assignment is for Martin to use the vast amount of data that SAMN has collected to design a machine learning (ML) model using advanced statistical methods to characterize data structures and relations. Then he has to build a trading algorithm based on the same model. Since electronic trading has added systemic risk to the market, Johnson asks Martin to suggest ways to minimize the systemic risk introduced by his algorithm. Martin offers two suggestions:
+
+Suggestion 1 Perform extensive testing of the algorithm before its launch.
+
+Suggestion 2 Impose mandatory trading halts if prices change outside a
+
+threshold range.
+
+A month into the job, Johnson sends Martin to an investment conference focused on abusive trading practices. Based on what he learned at the conference, Martin recommends to Johnson that SAMN incorporate a new rule that news be validated before a trade triggered by news is executed.
+
+\hypertarget{question-1-5}{%
+\subsection{Question 1}\label{question-1-5}}
+
+\textbf{1.} Based on Exhibit 1, the inside bid--ask spread for the limit order book for Light
+
+Systems is \emph{closest} to:
+
+\textbf{A.} \$0.04.
+
+\textbf{B.} \$0.07.
+
+\textbf{C.} \$0.10.
+
+\textbf{Solution 1}
+
+1. A is correct. The inside bid--ask spread, or market bid--ask spread, is the difference between the highest bid price and the lowest ask price. The highest bid price for Light Systems is \$17.15, and the lowest ask price is \$17.19. Therefore, the inside bid--ask spread = \$17.19 − \$17.15 = \$0.04.
+
+\hypertarget{question-2-5}{%
+\subsection{Question 2}\label{question-2-5}}
+
+\textbf{2.} Based on Exhibit 1, the total amount that SAMN will receive, on a per share
+
+basis, for executing the market sell order is \emph{closest} to:
+
+\textbf{A.} \$17.14.
+
+\textbf{B.} \$17.15.
+
+\textbf{C.} \$17.22.
+
+\textbf{Solution 2}
+
+2. B is correct. SAMN's trading desk executes a market sell order for 1,100 shares.
+
+Based on the limit order book, the trader would first sell 900 shares at \$17.15 (highest bid, Dealer B) and then sell the remaining 200 shares at \$17.14 (second highest bid, Dealer C). Therefore, the approximate price per share received by SAMN for selling the 1,100 shares is equal to {[}(900 × \$17.15) + (200 × \$17.14){]} / 1,100 = \$17.1482 per share (\$17.15 rounded).
+
+\hypertarget{question-3-5}{%
+\subsection{Question 3}\label{question-3-5}}
+
+\textbf{3.} Based on Exhibit 2, the market impact relating to Trade 2, on a per share basis, is
+
+\emph{closest} to:
+
+\textbf{A.} \$0.02.
+
+\textbf{B.} \$0.03.
+
+\textbf{C.} \$0.07.
+
+\textbf{Solution 3}
+
+3. A is correct. Market impact, or price impact, is the effect of a trade on transaction prices. After the first trade (Trade 1) was executed at \$25.20, Trade 2 was executed at \$25.22, which is \$0.02 per share higher than the trade price of Trade 1. So, the execution of Trade 1 led to a price impact of \$0.02 per share on Trade 2.
+
+\hypertarget{question-4-5}{%
+\subsection{Question 4}\label{question-4-5}}
+
+\textbf{4.} Based on Exhibit 2, the average effective spread of the three trades is \emph{closest to}:
+
+\textbf{A.} \$0.0333.
+
+\textbf{B.} \$0.0367.
+
+\textbf{C.} \$0.0400.
+
+\textbf{Solution 4}
+
+4. C is correct. The effective bid--ask spread for buy orders is calculated as:
+
+Effective bid--ask spread (buy order) = 2 × \{Trade price − {[}(Ask price + Bid
+
+price) / 2){]}\} or
+
+= 2 × (Trade price − Midpoint of the market
+
+at the time an order is entered).
+
+So, the effective bid--ask spreads for the three buy trades are calculated as:
+
+Effective spread of Trade 1 = 2 × \{\$25.20 − {[}(\$25.20 + \$25.17)/2{]}\} = \$0.0300.
+
+Effective spread of Trade 2 = 2 × \{\$25.22 − {[}(\$25.22 + 25.19)/2{]}\} = \$0.0300.
+
+Effective spread of Trade 3 = 2 × \{\$25.27 − {[}(\$25.26 + \$25.22)/2{]}\} = \$0.0600.
+
+The resulting average effective spread is then calculated as:
+
+Average effective spread
+
+= (Effective spread of Trade 1 + Effective spread of Trade 2 + Effective spread of Trade 3)/3.
+
+Average effective spread = (\$0.0300 + \$0.0300 + \$0.0600)/3 = \$0.0400.
+
+\hypertarget{question-5-5}{%
+\subsection{Question 5}\label{question-5-5}}
+
+\textbf{5.} The reason for SAMN having to adapt its trading strategies is a result of:
+
+\textbf{A.} latency.
+
+\textbf{B.} market fragmentation.
+
+\textbf{C.} high frequency trading.
+
+\textbf{Solution 5}
+
+5. B is correct. According to Johnson, markets have become increasingly fragmented as the number of venues trading the same instruments has proliferated and trading in any given instrument has been split (or fragmented) across these multiple venues. As a result, the available liquidity on any one exchange represents just a small portion of the aggregate liquidity for that instrument. This phenomenon is known as market fragmentation and creates the potential for price and liquidity disparities across venues. As a result, SAMN has had to adapt its trading strategies to this fragmented liquidity to avoid intensifying the market impact of a large trade.
+
+\hypertarget{question-6-5}{%
+\subsection{Question 6}\label{question-6-5}}
+
+\textbf{6.} Which of Martin's statements relating to the introduction of electronic markets is
+
+correct?
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 6}
+
+6. A is correct. Once built, electronic systems are indeed cheaper to operate than
+
+floor-based trading systems. They require less physical space than do trading floors, and in contrast to floor-based trading systems, they do not require exchange officials to record and report prices. Furthermore, the widespread use
+
+of electronic trading systems significantly decreased trading costs for buy-side traders. Costs fell as exchanges obtained greater cost efficiencies from using electronic matching systems instead of floor-based manual trading systems. These technologies also decreased costs and increased efficiencies for the dealers and arbitrageurs who provide much of the liquidity offered at exchanges. Competition forced them to pass along much of the benefits of their new technologies to buy-side traders in the form of narrower spreads quoted for larger sizes. New electronic buy-side order management systems also decreased buy-side trading costs by allowing a smaller number of buy-side traders to process more orders and to process them more efficiently than manual traders. While electronic trading has had a significant effect on equity markets, it has not had as much of an effect on the markets for corporate and municipal bonds. The market structures of corporate and municipal bond markets have hardly changed since the late 19th century. Despite the efforts of many creative developers of electronic bond trading systems, most public investors in these markets still trade largely over the counter with dealers.
+
+\hypertarget{question-7-5}{%
+\subsection{Question 7}\label{question-7-5}}
+
+\textbf{7.} Which of the following changes should SAMN make to address its key priority?
+
+\textbf{A.} Hire more investment professionals
+
+\textbf{B.} Upgrade to more complex operating systems
+
+\textbf{C.} Move the trading desk physically closer to the exchanges it works with
+
+\textbf{Solution 7}
+
+7. C is correct. The speed required by electronic traders is affected by fast communication and fast computations. The shorter the distance between the trader and the exchange, the faster the communication. Many exchanges allow electronic traders to place their servers in the rooms where the exchange servers operate, a practice called collocation.
+
+\hypertarget{question-8-5}{%
+\subsection{Question 8}\label{question-8-5}}
+
+\textbf{8.} The model that Martin is tasked with designing will likely be \emph{most} effective:
+
+\textbf{A.} for testing new markets.
+
+\textbf{B.} in a well-understood market environment.
+
+\textbf{C.} during periods of higher than normal market volatility.
+
+\textbf{Solution 8}
+
+8. B is correct. Many trading problems are ideally suited for machine learning
+
+analyses because the problems repeat regularly and often. For such problems, machine-based learning systems can be extraordinarily powerful. However, these systems are often useless---or worse---when trading becomes extraordinary, as when volatilities shoot up. Machine learning systems frequently do not produce useful information during volatility episodes because they have few precedents from which the machines can learn. Thus, traders often instruct their electronic trading systems to stop trading---and sometimes to close out their positions--- whenever they recognize that they are entering uncharted territory. Many traders shut down when volatility spikes---both because high-volatility episodes are uncommon and thus not well understood and because even if such episodes were well understood, they represent periods of exceptionally high risk.
+
+\hypertarget{question-9-5}{%
+\subsection{Question 9}\label{question-9-5}}
+
+\textbf{9.} Which of Martin's suggestions will \emph{most likely} be effective in limiting the systemic
+
+risk introduced by his algorithm?
+
+\textbf{A.} Only Suggestion 1
+
+\textbf{B.} Only Suggestion 2
+
+\textbf{C.} Both Suggestion 1 and Suggestion 2
+
+\textbf{Solution 9}
+
+9. C is correct. Both suggestions will likely be effective in minimizing the systemic
+
+risk introduced by electronic trading. First, exhaustive testing of the algorithm prior to its launch can minimize risk relating to programming errors, which could result in an extreme market reaction that could trigger an even more extreme market reaction. Second, imposing mandatory trade halts in case of large price changes (outside a given threshold) would limit potential undesired results and help minimize systemic risk.
+
+\hypertarget{question-10-5}{%
+\subsection{Question 10}\label{question-10-5}}
+
+\textbf{10.} Which market manipulation strategy is \emph{most likely} the target of the new rule
+
+suggested by Martin?
+
+\textbf{A.} Rumormongering
+
+\textbf{B.} Gunning the market
+
+\textbf{C.} Trading for market impact
+
+\textbf{Solution 10}
+
+10. A is correct. Rumormongering is the dissemination of false information about
+
+fundamental values or about other traders' trading intentions in an attempt to alter investors' value assessments. Martin's suggested news validation rule would reduce the likelihood that SAMN would be adversely affected by this market manipulation strategy.
+
+\hypertarget{the-following-information-relates-to-questions-11-16}{%
+\subsubsection{The following information relates to questions 11-16}\label{the-following-information-relates-to-questions-11-16}}
+
+Michael Bloomfield is a trader at 2Fast Trading, a proprietary trading company that uses machine learning and algorithms to execute trades. He works with Amy Riley, a junior trader at the company. Bloomfield and Riley meet to review the company's trading systems and several trades in Bloomfield's trading account. They discuss the increasing impact of market fragmentation on available liquidity for the company's trading strategies. Riley makes the following comments regarding market fragmentation:
+
+Comment 1 Liquidity aggregation and smart order routing help traders manage the challenges and opportunities presented by fragmentation.
+
+Comment 2 With increasing market fragmentation, traders who fill large
+
+orders now search for liquidity across multiple venues and across time to control market impact.
+
+Bloomfield tells Riley that he noticed trades of 500 shares of BYYP stock were executed every 20 minutes for an hour. Bloomfield saw the same pattern of trading in the stock during the previous trading day. He instructs Riley to submit an order to purchase BYYP shares on the assumption that a trader seeks liquidity and is executing a large buy order by breaking it into pieces. The prices of these trades and the best bids and offers in the market when the BYYP trades occurred are presented in Exhibit 1.
+
+\textbf{Exhibit 1: BYYP Trade Details}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Trade} & \textbf{Trade Price} & \textbf{Prevailing Bid} & \textbf{Prevailing Offer}\tabularnewline
+1 & 41.50 & 41.45 & 41.50\tabularnewline
+2 & 41.75 & 41.73 & 41.75\tabularnewline
+\bottomrule
+\end{longtable}
+
+Bloomfield shifts the conversation to AXZ Corp. Bloomfield notes that AXZ's bid--ask spread is narrow, even though AXZ's share price has been experiencing a period of high volatility. After extensive research, Bloomfield will purchase AXZ shares using a trading strategy that does not include standing orders. Bloomfield then assesses the risks that 2Fast's electronic trading strategies introduce into the market. He is concerned that these risks may bring on more regulation. Bloomfield claims that the risks can be reduced by changing the structure of the market, and those structural changes can maintain 2Fast's primary competitive advantage, which is trading faster than competitors. Bloomfield mentions that a regulatory body is investigating a competitor's trading practices. The investigation involves a tip that the competitor is manipulating markets by submitting orders and arranging trades to influence other traders' perceptions of value. Specifically, regulators were informed that the competitor has been buying stock to raise its price, thereby encouraging momentum traders to buy, and then selling the stock to them at higher prices. The regulator confirmed that the competitor did not use standing limit orders or commonly controlled accounts for the trades under investigation.
+
+\hypertarget{question-11-5}{%
+\subsection{Question 11}\label{question-11-5}}
+
+\textbf{11.} Which of Riley's comments related to market fragmentation is accurate?
+
+\textbf{A.} Only Comment 1
+
+\textbf{B.} Only Comment 2
+
+\textbf{C.} Both Comment 1 and Comment 2
+
+\textbf{Solution 11}
+
+11. C is correct. Both of Riley's comments are correct. Electronic algorithmic trading
+
+techniques, such as liquidity aggregation and smart order routing, help traders manage the challenges and opportunities presented by fragmentation. Liquidity aggregators create ``super books'' that present liquidity across markets for a given instrument. These tools offer global views of market depth (available liquidity) for each instrument regardless of the trading venue that offers the liquidity. Smart
+
+order-routing algorithms send orders to the markets that display the best quoted prices and sizes. Additionally, with increasing market fragmentation, traders filling large orders adapt their trading strategies to search for liquidity across multiple venues and across time to control the market impacts of their trades.
+
+\hypertarget{question-12-4}{%
+\subsection{Question 12}\label{question-12-4}}
+
+\textbf{12.} Bloomfield's strategy to purchase BYYP shares is \emph{best} classified as electronic:
+
+\textbf{A.} arbitrage.
+
+\textbf{B.} front running.
+
+\textbf{C.} quote matching.
+
+\textbf{Solution 12}
+
+12. B is correct. Bloomfield noticed a pattern of trading in BYYP and decided to front
+
+run shares on the assumption that a trader is in the market filling a large buy order by breaking it into pieces. Electronic front runners trade in front of traders who demand liquidity. They identify when large traders or many small traders are trying to fill orders on the same side of the market. The order anticipation strategies of electronic front runners try to identify predictable patterns in order submission. They may search for patterns in order submissions, trades, or the relations between trades and other events. A is incorrect because electronic arbitrageurs look across markets for arbitrage opportunities in which they can buy an undervalued instrument and sell a similar overvalued one. His decision to purchase BYYP shares is based on the pattern of trading that Bloomfield observed. C is incorrect because quote matchers trade in front of traders who supply (not demand) liquidity. Bloomfield decides to purchase BYYP shares on the assumption that a trader is in the market seeking (not supplying) liquidity, which is consistent with front running (not quote matching). Quote matchers trade in front of traders who supply liquidity and try to exploit the option values of standing orders. Quote matchers buy when they believe they can rely on standing buy orders to get out of their positions, and they sell when they can do the same with standing sell orders.
+
+\hypertarget{question-13-3}{%
+\subsection{Question 13}\label{question-13-3}}
+
+\textbf{13.} Based on Exhibit 1, the average effective spread of the BYYP trades is \emph{closest} to:
+
+\textbf{A.} \$0.018.
+
+\textbf{B.} \$0.035.
+
+\textbf{C.} \$0.070.
+
+\textbf{Solution 13}
+
+13. B is correct. The effective spread is calculated as follows:
+
+\[
+\begin{aligned}
+\text{Effective spread}
+&=2(\text{trade price}-\text{midpoint of market at time of order entry}),\\
+\text{Effective spread of Trade 1}&=2(\$41.50-\$41.475)=\$0.05,\\
+\text{Effective spread of Trade 2}&=2(\$41.75-\$41.74)=\$0.02,\\
+\text{Average effective spread}&=\frac{\$0.05+\$0.02}{2}=\$0.035.
+\end{aligned}
+\]
+
+\hypertarget{question-14-3}{%
+\subsection{Question 14}\label{question-14-3}}
+
+\textbf{14.} Bloomfield's trading strategy for the purchase of AXZ shares \emph{most likely} includes
+
+the use of:
+
+\textbf{A.} flickering quotes.
+
+\textbf{B.} machine learning.
+
+\textbf{C.} leapfrogging quotes.
+
+\textbf{Solution 14}
+
+14. A is correct. Flickering quotes are exposed limit orders that electronic traders
+
+submit and then cancel shortly thereafter, often within a second. Electronic dealers and algorithmic buy-side traders submit and repeatedly cancel and resubmit their orders when they do not want their orders to stand in the market; rather, they want other traders to see that they are willing to trade at the displayed price. Bloomfield does not want his orders to stand in the market; using flickering quotes to purchase AXZ shares would satisfy that objective. B is incorrect because AXZ shares are currently in a period of high volatility, so Bloomfield would not likely use machine learning to execute his trades. Machine-learning systems frequently do not produce useful information during volatility episodes because these episodes have few precedents from which the machines can learn. Machine-learning methods produce models based on observed empirical regularities rather than on theoretical principles identified by analysts. Many traders shut down when volatility spikes, both because high-volatility episodes are uncommon and thus not well understood and because even if such episodes were well understood, they represent periods of exceptionally high risk. C is incorrect because market participants use leapfrogging quotes when spreads are wide (not narrow), and Bloomfield noted that the bid--ask spread for AXZ shares is narrow. When bid--ask spreads are wide, dealers often are willing to
+
+trade at better prices than they quote. They quote wide spreads because they hope to trade at more favorable prices. When another trader quotes a better price, dealers often immediately quote an even better price. If the spread is sufficiently wide, a game of leapfrog may ensue as the dealer jumps ahead again.
+
+\hypertarget{question-15-3}{%
+\subsection{Question 15}\label{question-15-3}}
+
+\textbf{15.} Which structural change for the market associated with electronic trading systems is \emph{most} consistent with Bloomfield's claim?
+
+\textbf{A.} Delaying order processing by random intervals
+
+\textbf{B.} Exchanges using trade halts when prices move too quickly
+
+\textbf{C.} Slowing markets by running call markets once a second or more often instead of trading continuously
+
+\textbf{Solution 15}
+
+15. B is correct. To reduce the systemic risks associated with fast trading, some exchanges have adopted trade halts when prices move too quickly. These rules stop trading when excess demand for liquidity occurs. They also prevent the extreme price changes that can occur in electronic markets when market orders arrive and no liquidity is present. 2Fast Trading's competitive advantage will be maintained despite exchange trading halts because the company will be free to trade faster than its competitors once trading resumes. Therefore, exchanges using trade halts to stop trading is the risk reduction strategy that most likely maintains 2Fast Trading's competitive advantage and is consistent with Bloomfield's claim that risks can be reduced by changing the structure of the market. A is incorrect because delaying order processing by random intervals reduces the benefits of high-frequency traders being faster than their competitors and investing in speed. Therefore, delaying order processing by random order intervals does not maintain 2Fast Trading's primary competitive advantage, which is trading faster than competitors, because that advantage will be reduced. C is incorrect because slowing markets by running call markets once a second or more often instead of trading continuously diminishes the benefits of high-frequency traders being faster than their competitors and investing with speed. Therefore, slowing markets once a second or more often instead of trading continuously does not maintain 2Fast Trading's primary competitive advantage, which is trading faster than competitors, because that advantage will be reduced.
+
+\hypertarget{question-16-3}{%
+\subsection{Question 16}\label{question-16-3}}
+
+\textbf{16.} The competitor company's trading is \emph{best} described as:
+
+\textbf{A.} bluffing.
+
+\textbf{B.} spoofing.
+
+\textbf{C.} wash trading.
+
+\textbf{Solution 16}
+
+16. A is correct. Bluffing involves submitting orders and arranging trades to influence
+
+other traders' perceptions of value. Bluffers often prey on momentum traders, who buy when prices are rising and sell when prices are falling. Similarly, Bloomfield mentioned that regulators were informed that 2Fast's competitor has been submitting orders and arranging trades to influence other traders' perceptions of value; regulators were informed the competitor has been buying stock to raise its price, thereby encouraging momentum traders to buy, and then selling the stock to them at higher prices. B is incorrect because the competitor did not use standing limit orders---those orders that are used in a spoofing strategy---for the trades the regulator is investigating. Spoofing is a trading practice in which traders place exposed standing limit orders to convey an impression to other traders that the market is more liquid than it is or to suggest to other traders that the security is under- or overvalued. C is incorrect because the competitor did not use commonly controlled accounts---those accounts that are used in a wash trading strategy---for the trades that regulators are investigating. Wash trading consists of trades arranged among commonly controlled accounts to create the impression of market activity at a particular price. The purpose of wash trading is to fool investors into believing that a market is more liquid than it truly is and to thereby increase investors' confidence both in their ability to exit positions without substantial cost and in their assessments of security values.
+
+\end{document}

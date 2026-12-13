@@ -1,0 +1,2049 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=0.8in]{geometry}
+\usepackage{longtable,booktabs,array}
+\setlength{\tabcolsep}{3pt}
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{learning-module-1-options-strategies}{%
+\section{15 \textbar{} Learning Module 1 --- Options Strategies}\label{learning-module-1-options-strategies}}
+
+Source PDF pp. 166--177 • 23 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-10}{%
+\subsubsection{The following information relates to questions 1-10}\label{the-following-information-relates-to-questions-1-10}}
+
+Aline Nuñes, a junior analyst, works in the derivatives research division of an international securities firm. Nuñes's supervisor, Cátia Pereira, asks her to conduct an analysis of various option trading strategies relating to shares of three companies: IZD, QWY, and XDF. On 1 February, Nuñes gathers selected option premium data on the companies, presented in Exhibit 1.
+
+\textbf{Exhibit 1: Share Price and Option Premiums as of 1 February (share prices and option premiums in €)}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Company} & \textbf{Share Price} & \textbf{Call Premium} & \textbf{Option Date/Strike} & \textbf{Put Premium}\tabularnewline
+& & 9.45 & April/87.50 & 1.67\tabularnewline
+IZD & 93.93 & 2.67 & April/95.00 & 4.49\tabularnewline
+& & 1.68 & April/97.50 & 5.78\tabularnewline
+& & 4.77 & April/24.00 & 0.35\tabularnewline
+QWY & 28.49 & 3.96 & April/25.00 & 0.50\tabularnewline
+& & 0.32 & April/31.00 & 3.00\tabularnewline
+& & 0.23 & February/80.00 & 5.52\tabularnewline
+XDF & 74.98 & 2.54 & April/75.00 & 3.22\tabularnewline
+& & 2.47 & December/80.00 & 9.73\tabularnewline
+\bottomrule
+\end{longtable}
+
+Nuñes considers the following option strategies relating to IZD:
+
+\textbf{Strategy 1:} Constructing a synthetic long put position in IZD
+
+\textbf{Strategy 2:} Buying 100 shares of IZD and writing the April €95.00 strike call option on IZD
+
+\textbf{Strategy 3:} Implementing a covered call position in IZD using the April €97.50 strike option
+
+Nuñes next reviews the following option strategies relating to QWY:
+
+\textbf{Strategy 4:} Implementing a protective put position in QWY using the April €25.00 strike option
+
+\textbf{Strategy 5:} Buying 100 shares of QWY, buying the April €24.00 strike put option, and writing the April €31.00 strike call option
+
+\textbf{Strategy 6:} Implementing a bear spread in QWY using the April €25.00 and April €31.00 strike options
+
+Finally, Nuñes considers two option strategies relating to XDF:
+
+\textbf{Strategy 7:} Writing both the April €75.00 strike call option and the April €75.00 strike put option on XDF
+
+\textbf{Strategy 8:} Writing the February €80.00 strike call option and buying the December €80.00 strike call option on XDF
+
+\hypertarget{question-1}{%
+\subsection{Question 1}\label{question-1}}
+
+\textbf{1.} Strategy 1 would require Nuñes to buy:
+
+\textbf{A.} shares of IZD.
+
+\textbf{B.} a put option on IZD.
+
+\textbf{C.} a call option on IZD.
+
+\textbf{Solution 1}
+
+1. C is correct. To construct a synthetic long put position, Nuñes would buy a call option on IZD. Of course, she would also need to sell (short) IZD shares to complete the synthetic long put position.
+
+\hypertarget{question-2}{%
+\subsection{Question 2}\label{question-2}}
+
+\textbf{2.} Based on Exhibit 1, Nuñes should expect Strategy 2 to be \emph{least} profitable if the share price of IZD at option expiration is:
+
+\textbf{A.} less than €91.26.
+
+\textbf{B.} between €91.26 and €95.00.
+
+\textbf{C.} more than €95.00.
+
+\textbf{Solution 2}
+
+2. A is correct. Strategy 2 is a covered call, which is a combination of a long position in shares and a short call option. The breakeven point of Strategy 2 is €91.26, which representsthe price per share of €93.93 minus the call premium received of €2.67 per share (\emph{S}\textsubscript{0} -- \emph{c}\textsubscript{0}). So, at any share price less than €91.26 at option expiration, Strategy 2 incurs a loss. If the share price of IZD at option expiration is greater than €91.26, Strategy 2 generates a gain.
+
+\hypertarget{question-3}{%
+\subsection{Question 3}\label{question-3}}
+
+\textbf{3.} Based on Exhibit 1, the breakeven share price of Strategy 3 is \emph{closest} to:
+
+\textbf{A.} €92.25.
+
+\textbf{B.} €95.61.
+
+\textbf{C.} €95.82.
+
+\textbf{Solution 3}
+
+3. A is correct. Strategy 3 is a covered call strategy, which is a combination of a long position in shares and a short call option. The breakeven share price for a covered call is the share price minus the call premium received, or \emph{S}\textsubscript{0} -- \emph{c}\textsubscript{0}. The current share price of IZD is €93.93, and the IZD April €97.50 call premium is €1.68. Thus, the breakeven underlying share price for Strategy 3 is \emph{S}\textsubscript{0} -- \emph{c}\textsubscript{0} = €93.93 -- €1.68 = €92.25.
+
+\hypertarget{question-4}{%
+\subsection{Question 4}\label{question-4}}
+
+\textbf{4.} Based on Exhibit 1, the maximum loss per share that would be incurred by implementing Strategy 4 is:
+
+\textbf{A.} €2.99.
+
+\textbf{B.} €3.99.
+
+\textbf{C.} unlimited.
+
+\textbf{Solution 4}
+
+4. B is correct. Strategy 4 is a protective put position, which is a combination of a long position in shares and a long put option. By purchasing the €25.00 strike put option, Nuñes would be protected from losses at QWY share prices of €25.00 or lower. Thus, the maximum loss per share from Strategy 4 would be the loss of share value from €28.49 to €25.00 (or €3.49) plus the put premium paid for the put option of €0.50: \emph{S}\textsubscript{0} -- \emph{X} + \emph{p}\textsubscript{0} = €28.49 -- €25.00 + €0.50 = €3.99.
+
+\hypertarget{question-5}{%
+\subsection{Question 5}\label{question-5}}
+
+\textbf{5.} Strategy 5 is \emph{best} described as a:
+
+\textbf{A.} collar.
+
+\textbf{B.} straddle.
+
+\textbf{C.} bear spread.
+
+\textbf{Solution 5}
+
+5. A is correct. Strategy 5 describes a collar, which is a combination of a long position in shares, a long put option with an exercise price below the current stock price, and a short call option with an exercise price above the current stock price.
+
+\hypertarget{question-6}{%
+\subsection{Question 6}\label{question-6}}
+
+\textbf{6.} Based on Exhibit 1, Strategy 5 offers:
+
+\textbf{A.} unlimited upside.
+
+\textbf{B.} a maximum profit of €2.48 per share.
+
+\textbf{C.} protection against losses if QWY's share price falls below €28.14.
+
+\textbf{Solution 6}
+
+6. B is correct. Strategy 5 describes a collar, which is a combination of a long position in shares, a long put option, and a short call option. Strategy 5 would require Nuñes to buy 100 QWY shares at the current market price of €28.49 per share. In addition, she would purchase a QWY April €24.00 strike put option contract for €0.35 per share and collect €0.32 per share from writing a QWY April €31.00 strike call option. The collar offers protection against losses on the shares below the put strike price of €24.00 per share, but it also limits upside to the call strike price of €31.00 per share. Thus, the maximum gain on the trade, which occurs at prices of €31.00 per share or higher, is calculated as (\emph{X}\textsubscript{2} -- \emph{S}\textsubscript{0}) -- \emph{p}\textsubscript{0} + \emph{c}\textsubscript{0}, or (€31.00 -- €28.49) -- €0.35 + €0.32 = €2.48 per share.
+
+\hypertarget{question-7}{%
+\subsection{Question 7}\label{question-7}}
+
+\textbf{7.} Based on Exhibit 1, the breakeven share price for Strategy 6 is \emph{closest} to:
+
+\textbf{A.} €22.50.
+
+\textbf{B.} €28.50.
+
+\textbf{C.} €33.50.
+
+\textbf{Solution 7}
+
+7. B is correct. Strategy 6 is a bear spread, which is a combination of a long put option and a short put option on the same underlying, where the long put has a higher strike price than the short put. In the case of Strategy 6, the April €31.00 put option would be purchased and the April €25.00 put option would be sold. The long put premium is €3.00 and the short put premium is €0.50, for a net cost of €2.50. The breakeven share price is €28.50, calculated as \emph{X\textsubscript{H}} -- (\emph{p\textsubscript{H}} -- \emph{p\textsubscript{L}}) = €31.00 -- (€3.00 -- €0.50) = €28.50.
+
+\hypertarget{question-8}{%
+\subsection{Question 8}\label{question-8}}
+
+\textbf{8.} Based on Exhibit 1, the maximum gain per share that could be earned if Strategy 7 is implemented is:
+
+\textbf{A.} €5.74.
+
+\textbf{B.} €5.76.
+
+\textbf{C.} unlimited.
+
+\textbf{Solution 8}
+
+8. B is correct. Strategy 7 describes a short straddle, which is a combination of a short put option and a short call option, both with the same strike price. The maximum gain is €5.76 per share, which represents the sum of the two option premiums, or \emph{c}\textsubscript{0} + \emph{p}\textsubscript{0} = €2.54 + €3.22 = €5.76. The maximum gain per share is realized if both options expire worthless, which would happen if the share price
+
+of XDF at expiration is €75.00.
+
+\hypertarget{question-9}{%
+\subsection{Question 9}\label{question-9}}
+
+\textbf{9.} Based on Exhibit 1, the \emph{best} explanation for Nuñes to implement Strategy 8 would be that, between the February and December expiration dates, she expects the share price of XDF to:
+
+\textbf{A.} decrease.
+
+\textbf{B.} remain unchanged.
+
+\textbf{C.} increase.
+
+\textbf{Solution 9}
+
+9. C is correct. Nuñes would implement Strategy 8, which is a long calendar spread, if she expects the XDF share price to increase between the February and December expiration dates. This strategy provides a benefit from the February short call premium to partially offset the cost of the December long call option. Nuñes likely expects the XDF share price to remain relatively flat between the current price €74.98 and €80 until the February call option expires, after which time she expects the share price to increase above €80. If such expectations come to fruition, the February call would expire worthless and Nuñes would realize gains on the December call option.
+
+\hypertarget{question-10}{%
+\subsection{Question 10}\label{question-10}}
+
+\textbf{10.} Over the past few months, Nuñes and Pereira have followed news reports on a proposed merger between XDF and one of its competitors. A government antitrust committee is currently reviewing the potential merger. Pereira expects the share price to move sharply upward or downward depending on whether the committee decides to approve or reject the merger next week. Pereira asks Nuñes to recommend an option trade that might allow the firm to benefit from a significant move in the XDF share price regardless of the direction of the move. The option trade that Nuñes should recommend relating to the government committee's decision is a:
+
+\textbf{A.} collar.
+
+\textbf{B.} bull spread.
+
+\textbf{C.} long straddle.
+
+\textbf{Solution 10}
+
+10. C is correct. Nuñes should recommend a long straddle, which is a combination of a long call option and a long put option, both with the same strike price. The committee's announcement is expected to cause a significant move in XDF's share price. A long straddle is appropriate because the share price is expected to move sharply up or down depending on the committee's decision. If the merger is approved, the share price will likely increase, leading to a gain in the long call option. If the merger is rejected, then the share price will likely decrease, leading to a gain in the long put option.
+
+\hypertarget{the-following-information-relates-to-questions-11-16}{%
+\subsubsection{The following information relates to questions 11-16}\label{the-following-information-relates-to-questions-11-16}}
+
+Stanley Kumar Singh, CFA, is the risk manager at SKS Asset Management. He works with individual clients to manage their investment portfolios. One client, Sherman Hopewell, is worried about how short-term market fluctuations over the next three months might impact his equity position in Walnut Corporation. Although Hopewell is concerned about short-term downside price movements, he wants to remain invested in Walnut shares because he remains positive about its long-term performance. Hopewell has asked Singh to recommend an option strategy that will keep him invested in Walnut shares while protecting against a short-term price decline. Singh gathers the information in Exhibit 1 to explore various strategies to address Hopewell's concerns. Another client, Nigel French, is a trader who does not currently own shares of Walnut Corporation. French has told Singh that he believes that Walnut shares will experience a large move in price after the upcoming quarterly earnings release in two weeks. French also tells Singh, however, that he is unsure which direction the stock will move. French asks Singh to recommend an option strategy that would allow him to profit should the share price move in either direction. A third client, Wanda Tills, does not currently own Walnut shares and has asked
+
+Singh to explain the profit potential of three strategies using options in Walnut: a long straddle, a bull call spread, and a bear put spread. In addition, Tills asks Singh to explain the gamma of a call option. In response, Singh prepares a memo to be shared with Tills that provides a discussion of gamma and presents his analysis on three option strategies:
+
+\textbf{Strategy 1:} A long straddle position at the \$67.50 strike option
+
+\textbf{Strategy 2:} A bull call spread using the \$65 and \$70 strike options
+
+\textbf{Strategy 3:} A bear put spread using the \$65 and \$70 strike options
+
+\textbf{Exhibit 1: Walnut Corporation Current Stock Price: \$67.79 Walnut Corporation European Options}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.17600\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Exercise Price} & \textbf{Market Call Price} & \textbf{Call Delta} & \textbf{Market Put} \textbf{Price} & \textbf{Put Delta}\tabularnewline
+\$55.00 & \$12.83 & 1.00 & \$0.24 & --0.05\tabularnewline
+\$65.00 & \$3.65 & 0.91 & \$1.34 & --0.29\tabularnewline
+\$67.50 & \$1.99 & 0.63 & \$2.26 & --0.42\tabularnewline
+\$70.00 & \$0.91 & 0.37 & \$3.70 & --0.55\tabularnewline
+\$80.00 & \$0.03 & 0.02 & \$12.95 & --0.76\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{Note:} Each option has 106 days remaining until expiration.
+
+\hypertarget{question-11}{%
+\subsection{Question 11}\label{question-11}}
+
+\textbf{11.} The option strategy Singh is \emph{most likely} to recommend to Hopewell is a:
+
+\textbf{A.} collar.
+
+\textbf{B.} covered call.
+
+\textbf{C.} protective put.
+
+\textbf{Solution 11}
+
+11. C is correct. A protective put accomplishes Hopewell's goal of short-term price protection. A protective put provides downside protection while retaining the upside potential. Although Hopewell is concerned about the downside in the short term, he wants to remain invested in Walnut shares because he is positive on the stock in the long term.
+
+\hypertarget{question-12}{%
+\subsection{Question 12}\label{question-12}}
+
+\textbf{12.} The option strategy that Singh is \emph{most likely} to recommend to French is a:
+
+\textbf{A.} straddle.
+
+\textbf{B.} bull spread.
+
+\textbf{C.} collar.
+
+\textbf{Solution 12}
+
+12. A is correct. The long straddle strategy is based on expectations of volatility in the underlying stock being higher than the market consensus. The straddle strategy consists of simultaneously buying a call option and a put option at the same strike price. Singh could recommend that French buy a straddle using near at-the-money options (\$67.50 strike). This allows French to profit should the Walnut stock price experience a large move in either direction after the earnings release.
+
+\hypertarget{question-13}{%
+\subsection{Question 13}\label{question-13}}
+
+\textbf{13.} Based on Exhibit 1, Strategy 1 is profitable when the share price at expiration is \emph{closest} to:
+
+\textbf{A.} \$63.00.
+
+\textbf{B.} \$65.24.
+
+\textbf{C.} \$69.49.
+
+\textbf{Solution 13}
+
+13. A is correct. The straddle strategy consists of simultaneously buying a call option and buying a put option at the same strike price. The market price for the \$67.50 call option is \$1.99, and the market price for the \$67.50 put option is \$2.26, for an initial net cost of \$4.25 per share. Thus, this straddle position requires a move greater than \$4.25 in either direction from the strike price of \$67.50 to become profitable. So, the straddle becomes profitable at \$67.50 -- \$4.26 = \$63.24 or lower, or \$67.50 + \$4.26 = \$71.76 or higher. At \$63.00, the profit on the straddle is positive.
+
+\hypertarget{question-14}{%
+\subsection{Question 14}\label{question-14}}
+
+\textbf{14.} Based on Exhibit 1, the maximum profit, on a per share basis, from investing in Strategy 2, is \emph{closest} to:
+
+\textbf{A.} \$2.26.
+
+\textbf{B.} \$2.74.
+
+\textbf{C.} \$5.00.
+
+\textbf{Solution 14}
+
+14. A is correct. The bull call strategy consists of buying the lower-strike option and selling the higher-strike option. The purchase of the \$65 strike call option costs \$3.65 per share, and selling the \$70 strike call option generates an inflow of \$0.91 per share, for an initial net cost of \$2.74 per share. At expiration, the maximum profit occurs when the stock price is \$70 or higher, which yields a \$5.00 per share payoff (\$70 -- \$65) on the long call position. After deduction of the \$2.74 per share cost required to initiate the bull call spread, the profit is \$2.26 (\$5.00 -- \$2.74).
+
+\hypertarget{question-15}{%
+\subsection{Question 15}\label{question-15}}
+
+\textbf{15.} Based on Exhibit 1, and assuming the market price of Walnut's shares at expiration is \$66, the profit or loss, on a per share basis, from investing in Strategy 3, is \emph{closest} to:
+
+\textbf{A.} \$2.36.
+
+\textbf{B.} \$1.64.
+
+\textbf{C.} \$2.64.
+
+\textbf{Solution 15}
+
+15. B is correct. The bear put spread consists of buying a put option with a high strike price (\$70) and selling another put option with a lower strike price (\$65). The market price for the \$70 strike put option is \$3.70, and the market price for the \$65 strike put option is \$1.34 per share. Thus, the initial net cost of the bear
+
+spread position is \$3.70 -- \$1.34 = \$2.36 per share. If Walnut shares are \$66 at expiration, the \$70 strike put option is in the money by \$4.00, and the short position in the \$65 strike put expires worthless. After deducting the cost of \$2.36 to initiate the bear spread position, the net profit is \$1.64 per contract.
+
+\hypertarget{question-16}{%
+\subsection{Question 16}\label{question-16}}
+
+\textbf{16.} Based on the data in Exhibit 1, Singh would advise Tills that the call option with the \emph{largest} gamma would have a strike price \emph{closest} to:
+
+\textbf{A.} \$ 55.00.
+
+\textbf{B.} \$ 67.50.
+
+\textbf{C.} \$ 80.00.
+
+\textbf{Solution 16}
+
+16. B is correct. The \$67.50 call option is approximately at the money because the Walnut share price is currently \$67.79. Gamma measures the sensitivity of an option's delta to a change in the underlying. The largest gamma occurs when options are trading at the money or near expiration, when the deltas of such options move quickly toward 1.0 or 0.0. Under these conditions, the gammas tend to be largest and delta hedges are hardest to maintain.
+
+\hypertarget{the-following-information-relates-to-questions-17-23}{%
+\subsubsection{The following information relates to questions 17-23}\label{the-following-information-relates-to-questions-17-23}}
+
+Anneke Ngoc is an analyst who works for an international bank, where she advises high-net-worth clients on option strategies. Ngoc prepares for a meeting with a US-based client, Mani Ahlim. Ngoc notes that Ahlim recently inherited an account containing a large Brazilian real (BRL) cash balance. Ahlim intends to use the inherited funds to purchase a vacation home in the United States with an expected purchase price of US\$750,000 in six months. Ahlim is concerned that the Brazilian real will weaken against the US dollar over the next six months. Ngoc considers potential hedge strategies to reduce the risk of a possible adverse currency movement over this time period. Ahlim holds shares of Pselftarô Ltd. (PSÔL), which has a current share price of \$37.41. Ahlim is bullish on PSÔL in the long term. He would like to add to his long position but is concerned about a moderate price decline after the quarterly earnings announcement next month, in April. Ngoc recommends a protective put position with a strike price of \$35 using May options and a \$40/\$50 bull call spread using December options. Ngoc gathers selected PSÔL option prices for May and December, which are presented in Exhibit 1.
+
+\textbf{Exhibit 1: Selected PSÔL Option Prices (all prices in US dollars)}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Exercise Price} & \textbf{Expiration Month} & \textbf{Call Price} & \textbf{Put Price}\tabularnewline
+35 & May & 3.00 & 1.81\tabularnewline
+40 & December & 6.50 & 10.25\tabularnewline
+50 & December & 4.25 & 20.50\tabularnewline
+\bottomrule
+\end{longtable}
+
+Ahlim also expresses interest in trading options on India's NIFTY 50 (National Stock Exchange Fifty) Index. Ngoc gathers selected one-month option prices and implied volatility data, which are presented in Exhibit 2. India's NIFTY 50 Index
+
+is currently trading at a level of 11,610.
+
+\textbf{Exhibit 2: Selected One-Month Option Prices and Implied Volatility Data: NIFTY 50 Index (all prices in Indian rupees)}
+
+\begin{longtable}[]{@{}*{5}{>{\raggedright\arraybackslash}p{0.176\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Exercise Price} & \textbf{Market Call Price} & \textbf{Market Put Price} & \textbf{Implied Call Volatility} & \textbf{Implied Put Volatility}\tabularnewline
+11,200 & 526.00 & 61.90 & 5.87 & 17.72\tabularnewline
+11,400 & 365.45 & 102.60 & 10.80 & 17.01\tabularnewline
+11,600 & 240.00 & 165.80 & 12.26 & 16.44\tabularnewline
+11,800 & 135.00 & 213.00 & 12.14 & 16.39\tabularnewline
+12,000 & 65.80 & 370.00 & 11.98 & 16.56\tabularnewline
+\bottomrule
+\end{longtable}
+
+Ngoc reviews a research report that includes a one-month forecast of the NIFTY 50 Index. The report's conclusions are presented in Exhibit 3.
+
+\textbf{Exhibit 3: Research Report Conclusions: NIFTY 50 Index}
+
+\textbf{One-month forecast:}
+
+■ We have a neutral view on the direction of the index's move over the next month.
+
+■ The rate of the change in underlying prices (vega) is expected to increase.
+
+■ The implied volatility of index options is expected to be above the consensus forecast.
+
+Based on these conclusions, Ngoc considers various NIFTY 50 Index option strategies for Ahlim.
+
+\hypertarget{question-17}{%
+\subsection{Question 17}\label{question-17}}
+
+\textbf{17.} Which of the following positions would best mitigate Ahlim's concern regarding the purchase of his vacation home in six months?
+
+\textbf{A.} Sell an at-the-money six-month BRL/USD call option.
+
+\textbf{B.} Purchase an at-the-money six-month USD/BRL put option.
+
+\textbf{C.} Take a short position in a six-month BRL/USD futures contract.
+
+\textbf{Solution 17}
+
+17. B is correct. Ahlim could mitigate the risk of the Brazilian real weakening against the US dollar over the next six months by (1) purchasing an at-the-money six-month BRL/USD call option (to buy US dollars), (2) purchasing an at-the-money six-month USD/BRL put option (to sell Brazilian reals), or (3) taking a long position in a six-month BRL/USD futures contract (to buy US dollars). Purchasing an at-the-money six-month USD/BRL put option (to sell Brazilian reals) would mitigate the risk of a weakening Brazilian real. If the Brazilian real should weaken against the US dollar over the next six months, Ahlim could exercise the put option and sell his Brazilian reals at the contract's strike rate (which would have been the prevailing market exchange rate at the time of purchase, since the option is at the money). A is incorrect because purchasing (not selling) an at-the-money six-month BRL/ USD call option (to buy US dollars) would mitigate the risk of the Brazilian real weakening against the US dollar over the next six months. The long call position would give Ahlim the right to buy US dollars (and sell Brazilian reals). A call on US dollars is similar to a put on Brazilian reals. So, a put to sell Brazilian reals at a given strike rate can be viewed as a call to buy US dollars. C is incorrect because going long (not short) a six-month BRL/USD futures contract (to buy US dollars) would mitigate the risk of the Brazilian real weakening against the US dollar over the next six months. A long futures position would obligate Ahlim to buy US dollars (and sell Brazilian reals) at the futures contract rate.
+
+\hypertarget{question-18}{%
+\subsection{Question 18}\label{question-18}}
+
+\textbf{18.} Based on Exhibit 1, the maximum loss per share of Ngoc's recommended PSÔL protective put position is:
+
+\textbf{A.} \$0.60.
+
+\textbf{B.} \$2.41.
+
+\textbf{C.} \$4.22.
+
+\textbf{Solution 18}
+
+18. C is correct. Ngoc recommends a protective put position with a strike price of \$35 using May options. The maximum loss per share on the protective put is calculated as
+
+Maximum loss per share of protective put = \emph{S}\textsubscript{0} − \emph{X} + \emph{p}\textsubscript{0}.
+
+Maximum loss per share of protective put = \$37.41 − \$35.00 + \$1.81 = \$4.22.
+
+In summary, with the protective put in place, Ahlim is protected against losses below \$35.00. Thus, taking into account the put option purchase price of \$1.81, Ahlim's maximum loss occurs at the share price of \$33.19, resulting in a maximum loss of \$4.22 per share (= \$37.41 -- \$33.19). A is incorrect because \$0.60 reflects incorrectly subtracting (rather than adding) the put premium in the calculation of the maximum loss of protective put (i.e., \$37.41 − \$35.00 − \$1.81 = \$0.60). B is incorrect because \$2.41 does not include the put premium in the calculation but only reflects the difference between the current share price (\$37.41) and the put exercise price (\$35.00).
+
+\hypertarget{question-19}{%
+\subsection{Question 19}\label{question-19}}
+
+\textbf{19.} Based on Exhibit 1, the breakeven price per share of Ngoc's recommended PSÔL protective put position is:
+
+\textbf{A.} \$35.60.
+
+\textbf{B.} \$36.81.
+
+\textbf{C.} \$39.22.
+
+\textbf{Solution 19}
+
+19. C is correct. Ngoc recommends a protective put position with a strike price of \$35 using May options. The breakeven price per share on the protective put is
+
+calculated as
+
+Breakeven price per share of protective put = \emph{S}\textsubscript{0} + \emph{p}\textsubscript{0}.
+
+Breakeven price per share of protective put = \$37.41 + \$1.81 = \$39.22.
+
+In summary, Ahlim would need PSÔL's share price to rise by the price of the put option (\$1.81) from the current price of \$37.41 to reach the breakeven share price---the price at which the gain from the increase in the value of the stock offsets the purchase price of the put option. A is incorrect because \$35.60 represents incorrectly subtracting (rather than adding) the put premium in the calculation of the protective put breakeven price: \$37.41 − \$1.81 = \$35.60. B is incorrect because \$36.81 represents incorrectly adding the put premium to the strike price (not the current share price): \$35.00 + \$1.81 = \$36.81.
+
+\hypertarget{question-20}{%
+\subsection{Question 20}\label{question-20}}
+
+\textbf{20.} Based on Exhibit 1, the maximum profit per share of Ngoc's recommended PSÔL bull call spread is:
+
+\textbf{A.} \$2.25.
+
+\textbf{B.} \$7.75.
+
+\textbf{C.} \$12.25.
+
+\textbf{Solution 20}
+
+20. B is correct. Ngoc recommends a \$40/\$50 bull call spread using December options. To construct this spread, Ahlim would buy the \$40 call, paying the \$6.50 premium, and simultaneously sell the \$50 call, receiving a premium of \$4.25. The maximum gain or profit of a bull call spread occurs when the stock price reaches the high exercise price (\$50) or higher at expiration. Thus, the maximum profit per share of a bull call spread is the spread difference between the strike prices less the net premium paid, calculated as
+
+Maximum profit per share of bull call spread = (\emph{X\textsubscript{H}} -- \emph{X\textsubscript{L}}) -- (\emph{c\textsubscript{L}} -- \emph{c\textsubscript{H}}).
+
+Maximum profit per share of bull call spread = (\$50 -- \$40) -- (\$6.50 -- \$4.25).
+
+Maximum profit per share of bull call spread = \$7.75.
+
+A is incorrect because \$2.25 represents only the net premium and does not include the spread difference. C is incorrect because \$12.25 represents the net premium being incorrectly added (rather than subtracted) from the spread difference.
+
+\hypertarget{question-21}{%
+\subsection{Question 21}\label{question-21}}
+
+\textbf{21.} Based on Exhibit 1, the breakeven price per share of Ngoc's recommended PSÔL bull call spread is:
+
+\textbf{A.} \$42.25.
+
+\textbf{B.} \$47.75.
+
+\textbf{C.} \$52.25.
+
+\textbf{Solution 21}
+
+21. A is correct. Ngoc recommends a \$40/\$50 bull call spread using December options. To construct this spread, Ahlim would buy the \$40 call, paying a \$6.50 premium, and simultaneously sell the \$50 call, receiving a \$4.25 premium. The breakeven price per share of a bull call spread is calculated as
+
+Breakeven price per share of bull call spread = \emph{X\textsubscript{L}} + (\emph{c\textsubscript{L}} -- \emph{c\textsubscript{H}}).
+
+Breakeven price per share of bull call spread = \$40 + (\$6.50 -- \$4.25).
+
+Breakeven price per share of bull call spread = \$42.25.
+
+In summary, in order to break even, the PSÔL stock price must rise above \$40 by the amount of the net premium paid of \$2.25 to enter into the bull call spread. At the price of \$42.25, the lower \$40 call option would have an exercise value of \$2.25, exactly offsetting the \$2.25 cost of entering the trade. B is incorrect because \$47.75 represents the net premium being incorrectly subtracted from the high exercise price (rather than being added to the low exercise price): \$50 -- (\$6.50 -- \$4.25) = \$47.75. C is incorrect because \$52.25 represents the net premium being added to the high exercise price (rather than the low exercise price): \$50 + (\$6.50 -- \$4.25) = \$52.25.
+
+\hypertarget{question-22}{%
+\subsection{Question 22}\label{question-22}}
+
+\textbf{22.} Based on Exhibit 2, the NIFTY 50 Index implied volatility data \emph{most likely} indicate a:
+
+\textbf{A.} risk reversal.
+
+\textbf{B.} volatility skew.
+
+\textbf{C.} volatility smile.
+
+\textbf{Solution 22}
+
+22. B is correct. When the implied volatility decreases for OTM (out-of-the-money) calls relative to ATM (at-the-money) calls and increases for OTM puts relative
+
+to ATM puts, a volatility skew exists. Put volatility is higher, rising from 16.44 ATM to 17.72 OTM, likely because of the higher demand for puts to hedge positions in the index against downside risk. Call volatility decreases from 12.26 for ATM calls to 11.98 for OTM calls since calls do not offer this valuable portfolio insurance. A is incorrect because a risk reversal is a delta-hedged trading strategy seeking to profit from a change in the relative volatility of calls and puts. C is incorrect because a volatility smile exists when both call and put volatilities, not just put volatilities, are higher OTM than ATM.
+
+\hypertarget{question-23}{%
+\subsection{Question 23}\label{question-23}}
+
+\textbf{23.} Based on Exhibit 3, which of the following NIFTY 50 Index option strategies should Ngoc recommend to Ahlim?
+
+\textbf{A.} Buy a straddle.
+
+\textbf{B.} Buy a call option.
+
+\textbf{C.} Buy a calendar spread.
+
+\textbf{Solution 23}
+
+23. A is correct. The research report concludes that the consensus forecast of the implied volatility of index options is too low and anticipates greater-than-expected volatility over the next month. Given the neutral market direction forecast, Ngoc should recommend a long straddle, which entails buying a one-month 11,600 call and buying a one-month put with the same exercise price. If the future NIFTY 50 Index level rises above its current level plus the combined cost of the call and put premiums, Ahlim would exercise the call option and realize a profit. Similarly, if the index level falls below the current index level minus the combined cost of the call and put premiums, Ahlim would exercise the put option and realize a profit. Thus, Ahlim profits if the index moves either up or down enough to pay for the call and put premiums. B is incorrect because the strategy to buy a call option would be reasonable given an increase in expected implied volatility with a bullish NIFTY 50 Index forecast, not a neutral trading range. C is incorrect because a long calendar spread is based on the expectation that implied volatility will remain unchanged, not increase, until the expiry of the shorter-term option.
+
+\hypertarget{learning-module-2-swaps-forwards-and-futures-strategies}{%
+\section{16 \textbar{} Learning Module 2 --- Swaps, Forwards, and Futures Strategies}\label{learning-module-2-swaps-forwards-and-futures-strategies}}
+
+Source PDF pp. 178--193 • 24 questions
+
+\hypertarget{question-1-1}{%
+\subsection{Question 1}\label{question-1-1}}
+
+\textbf{1.} A European bond portfolio manager wants to increase the modified duration of his €30 million portfolio from 3 to 5. She would \emph{most likely} enter a receive-fixed interest rate swap that has principal notional of €20 million and:
+
+\textbf{A.} a modified duration of 2.
+
+\textbf{B.} a modified duration of 3.
+
+\textbf{C.} a modified duration of 4.
+
+\textbf{Solution 1}
+
+1. B is correct. The portfolio manager's goal is to use the receive-fixed, pay-floating swap such that the €30 million of bonds, with modified duration of 3, and the €20 million swap will combine to make up a portfolio with a market value of €30 million and modified duration of 5. This relationship can be expressed as follows:
+
+€30,000,000(3) + (\emph{N\textsubscript{S}} × \emph{MDUR\textsubscript{S}}) = €30,000,000(5).
+
+Given the swap's notional (\emph{N\textsubscript{S}}) of €20,000,000, its required modified duration can be obtained as:
+
+\emph{MDUR\textsubscript{S}} = {[}(5 -- 3)€30,000,000{]}/€20,000,000 = 3.
+
+\hypertarget{the-following-information-relates-to-questions-2-8}{%
+\subsubsection{The following information relates to questions 2-8}\label{the-following-information-relates-to-questions-2-8}}
+
+Global Mega (Global) is a diversified financial services firm. Yasuko Regan, senior trader, and Marcus Whitacre, junior trader, both work on the firm's derivatives desk. Regan and Whitacre assist in structuring and implementing trades for clients in the financial services industry that have limited derivatives expertise. Regan and Whitacre are currently assisting one of Global's clients---Monatize, an asset management firm---with two of its portfolios: Portfolio A and Portfolio B. Portfolio A is a bond portfolio composed solely of US Treasury bonds. Monatize has asked Global to quote the number of Treasury futures contracts necessary to fully hedge this bond portfolio against a rise in interest rates. Exhibit 1 presents selected data on Portfolio A, the relevant Treasury futures contract, and the cheapest-to-deliver (CTD) bond.
+
+\textbf{Exhibit 1: Selected Data on Portfolio A, the Treasury Futures Contract, and the CTD Bond}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Portfolio A} & & & \textbf{Futures Contract and CTD Bond}\tabularnewline
+Market value & \$143,234,000 & Price & 145.20\tabularnewline
+Modified duration & 9.10 & Modified duration & 8.75\tabularnewline
+Basis point value & \$130,342.94 & Basis point value & \$127.05\tabularnewline
+& & Conversion factor & 0.72382\tabularnewline
+& & Contract size & \$100,000\tabularnewline
+\bottomrule
+\end{longtable}
+
+After an internal discussion, Monatize elects to not hedge Portfolio A but rather decrease the portfolio's modified duration to 3.10. Regan asks Whitacre to compute the number of Treasury futures contracts to sell in order to achieve this objective. Regan tells Whitacre to assume the yield curve is flat. Portfolio B is a \$100,000,000 equity portfolio indexed to the S\&P 500 Index, with excess cash of \$4,800,000. Monatize is required to equitize its excess cash to be fully invested, and the firm directs Global to purchase futures contracts to do so. To replicate the return of Portfolio B's target index, Whitacre purchases S\&P 500 futures contracts, at a price of 3,300 per contract, that have a multiplier of \$250 per index point and a beta of 1.00. Monatize's CFO and Regan discuss two potential hedging strategies for Portfolio B to protect against a hypothetical extreme sell-off in equities. Regan first suggests that Monatize could enter into a total return equity swap, whereby Monatize agrees to pay the return on the S\&P 500 and receive a fixed interest rate at pre-specified dates in exchange for a fee. Regan next suggests that Monatize could alternatively hedge Portfolio B using variance swaps. Monatize's CFO asks Regan to calculate what the gain would be in five months on a purchase of \$1,000,000 vega notional of a one-year variance swap on the S\&P 500 at a strike of 15\% (quoted as annual volatility), assuming the following:
+
+■ Over the next five months, the S\&P 500 experiences a realized volatility of 20\%;
+
+■ At the end of the five-month period, the fair strike of a new seven-month variance swap on the S\&P 500 will be 18\%; and
+
+■ The annual interest rate is 1.50\%.
+
+Regan and Whitacre discuss the use of federal funds futures contracts to infer probabilities of future monetary policy changes. Whitacre makes the following three statements about fed funds futures contracts:
+
+Statement 1 Typical end-of-month activity by large financial and banking institutions often induces ``dips'' in the effective fed funds rate.
+
+Statement 2 Especially for the longer-term horizon, the probabilities inferred from the pricing of fed funds futures usually have strong predictive power.
+
+Statement 3 To derive probabilities of Federal Reserve interest rate actions, market participants look at the pricing of fed funds futures, which are tied to the Federal Reserve's target fed funds rate.
+
+Whitacre then proposes to Regan that Global explore opportunities in bond futures arbitrage. Whitacre makes the following two statements:
+
+Statement 1 If the basis is positive, a trader would make a profit by ``selling the basis.''
+
+Statement 2 If the basis is negative, a trader would make a profit by selling the bond and buying the futures.
+
+\hypertarget{question-2-1}{%
+\subsection{Question 2}\label{question-2-1}}
+
+\textbf{2.} Based on Exhibit 1, the number of Treasury futures contracts Whitacre should sell to fully hedge Portfolio A is \emph{closest} to:
+
+\textbf{A.} 650.
+
+\textbf{B.} 743.
+
+\textbf{C.} 1,026.
+
+\textbf{Solution 2}
+
+2. B is correct. The basis point value of Portfolio A (\emph{BPV\textsubscript{P}}) is \$130,342.94, and the basis point value of the cheapest-to-deliver bond (\emph{BPV\textsubscript{CTD}}) is \$127.05 with a conversion factor of 0.72382. The basis point value hedge ratio (\emph{BPVHR}), in the special case of complete hedging, provides the number of futures contracts needed, calculated as follows:
+
+\[\mathrm{BPVHR}=\frac{-\mathrm{BPV}_{P}}{\mathrm{BPV}_{CTD}}\,CF=\frac{-\$130{,}342.94}{\$127.05}(0.72382)=-742.58\]
+
+Therefore, Whitacre should sell 743 Treasury bond futures to fully hedge Portfolio A. A is incorrect because it incorrectly uses the price of the cheapest-to-deliver bond (rather than its basis point value, \emph{BPV\textsubscript{CTD}}) in the denominator of the \emph{BPVHR} calculation:
+
+\[\mathrm{BPVHR}=\frac{-\mathrm{BPV}_{P}}{\text{CTD bond price}}\,CF=\frac{-\$130{,}342.94}{\$145.20}(0.72382)=-649.76\]
+
+C is incorrect because it does not include the conversion factor for the cheapest-to-deliver bond when calculating \emph{BPVHR}:
+
+\[\mathrm{BPVHR}=\frac{-\mathrm{BPV}_{P}}{\mathrm{BPV}_{CTD}}=\frac{-\$130{,}342.94}{\$127.05}=-1{,}025.92\]
+
+\hypertarget{question-3-1}{%
+\subsection{Question 3}\label{question-3-1}}
+
+\textbf{3.} Based on Exhibit 1, the number of Treasury futures contracts Whitacre should sell to achieve Monetize's objective with respect to Portfolio A is \emph{closest} to:
+
+\textbf{A.} 490.
+
+\textbf{B.} 518.
+
+\textbf{C.} 676.
+
+\textbf{Solution 3}
+
+3. A is correct. Monetize wants to reduce Portfolio A's modified duration to a target of 3.10. \emph{BPV\textsubscript{T}} is calculated as follows:
+
+\[\mathrm{BPV}_{T}=\mathrm{MDUR}_{T}\times0.01\%\times\mathrm{MV}_{P}\]
+
+\[\mathrm{BPV}_{T}=3.10(0.0001)(\$143{,}234{,}000)=\$44{,}402.54\]
+
+The basis point value of Portfolio A (\emph{BPV\textsubscript{P}}) is \$130,342.94, and the basis point value of the cheapest-to-deliver bond (\emph{BPV\textsubscript{CTD}}) is \$127.05 with a conversion factor of 0.72382. The basis point value hedge ratio (\emph{BPVHR}), which provides the number of futures contracts needed, is then calculated as follows:
+
+\[\mathrm{BPVHR}=\frac{\mathrm{BPV}_{T}-\mathrm{BPV}_{P}}{\mathrm{BPV}_{CTD}}\,CF\]
+
+\[\mathrm{BPVHR}=\frac{\$44{,}402.54-\$130{,}342.94}{\$127.05}(0.72382)=-489.6134\]
+
+Thus, to decrease the modified duration of Portfolio A to 3.10, Whitacre should sell 490 Treasury bond futures contracts. B is incorrect because it incorrectly subtracts 6.00 from the modified duration (equal to 9.10 -- 3.10, or the change in the modified duration for Portfolio A) of the cheapest-to-deliver bond, rather than from the modified duration of the bond
+
+portfolio, in computing \emph{BPV\textsubscript{T}}.
+
+\[\mathrm{BPV}_{T}=(8.75-6.00)(0.0001)(\$143{,}234{,}000)=\$39{,}389.35\]
+
+This error results in an incorrect calculation of \emph{BPVHR}:
+
+\[\mathrm{BPVHR}=\frac{\$39{,}389.35-\$130{,}342.94}{\$127.05}(0.72382)=-518.1741\]
+
+C is incorrect because it does not include the conversion factor for the cheapest-to-deliver bond when calculating \emph{BPVHR}:
+
+\[\mathrm{BPVHR}=\frac{\$44{,}402.54-\$130{,}342.94}{\$127.05}=-676.4298\]
+
+\hypertarget{question-4-1}{%
+\subsection{Question 4}\label{question-4-1}}
+
+\textbf{4.} The number of S\&P 500 futures contracts that Whitacre should buy to equitize Portfolio B's excess cash position is \emph{closest} to:
+
+\textbf{A.} 6.
+
+\textbf{B.} 121.
+
+\textbf{C.} 1,455.
+
+\textbf{Solution 4}
+
+4. A is correct. The number of equity index futures contracts to purchase in order to equitize Monatize's excess cash position is calculated as follows:
+
+\[N_f=\left(\frac{\beta_T}{\beta_f}\right)\left(\frac{S}{F}\right)=\left(\frac{1.00}{1.00}\right)\left(\frac{\$4{,}800{,}000}{\$825{,}000}\right)=5.82\approx6\text{ contracts}\]
+
+The actual futures contract purchase value of \$825,000 is the product of the quoted S\&P 500 futures price of 3,300 and the designated multiplier of \$250 per index point. B is incorrect because \$100,000,000, the total value of Portfolio B, is incorrectly used as the market value of the stock portfolio to equitize (\emph{S}), instead of Portfolio B's excess cash position:
+
+\[N_f=\left(\frac{\beta_T}{\beta_f}\right)\left(\frac{S}{F}\right)=\left(\frac{1.00}{1.00}\right)\left(\frac{\$100{,}000{,}000}{\$825{,}000}\right)=121.21\approx121\text{ contracts}\]
+
+C is incorrect because 3,300, the quoted S\&P 500 futures price, is incorrectly used as the actual futures contract price, instead of calculating the actual futures contract price of \$825,000:
+
+\[N_f=\left(\frac{\beta_T}{\beta_f}\right)\left(\frac{S}{F}\right)=\left(\frac{1.00}{1.00}\right)\left(\frac{\$4{,}800{,}000}{\$3{,}300}\right)=1{,}454.54\approx1{,}455\text{ contracts}\]
+
+\hypertarget{question-5-1}{%
+\subsection{Question 5}\label{question-5-1}}
+
+\textbf{5.} The derivative product first suggested by Regan as a potential hedge strategy for Portfolio B:
+
+\textbf{A.} is a relatively liquid contract.
+
+\textbf{B.} eliminates counterparty credit risk.
+
+\textbf{C.} allows Monatize to keep voting rights on its equity portfolio.
+
+\textbf{Solution 5}
+
+5. C is correct. The first hedging strategy suggested by Regan is entering into a total return equity swap in exchange for a fee. Equity swaps, which are relatively illiquid contracts and are OTC derivative instruments in which each party bears counterparty risk, do not confer voting rights to the counterparty receiving the performance of the underlying. Under the terms of the total return equity swap, at pre-specified dates, the counterparties will net the index total return (increase/ decrease plus dividends) against the fixed interest payment. If the index total return exceeds the fixed interest payment, Monatize will pay the counterparty the net payment. If the index total return is less than the fixed interest payment, then Monatize will receive the net payment from the counterparty. A is incorrect because equity swaps are relatively illiquid contracts. B is incorrect because equity swaps are OTC derivative instruments, and each counterparty in the equity swap bears the risk exposure to the other counterparty. For this reason, equity swaps are usually collateralized in order to reduce credit risk exposure.
+
+\hypertarget{question-6-1}{%
+\subsection{Question 6}\label{question-6-1}}
+
+\textbf{6.} Based on the CFO's set of assumptions, the gain on the purchase of the variance swap on the S\&P 500 in five months would be \emph{closest} to:
+
+\textbf{A.} \$4,317,775.
+
+\textbf{B.} \$4,355,556.
+
+\textbf{C.} \$4,736,334.
+
+\textbf{Solution 6}
+
+6. A is correct. The gain on the variance swap is calculated as:
+
+\[\mathrm{VarSwap}_t=\text{Variance Notional}\times PV_t(T)\left\{\frac{t}{T}[\mathrm{RealizedVol}(0,t)]^2+\frac{T-t}{T}[\mathrm{ImpliedVol}(t,T)]^2-\mathrm{Strike}^2\right\}\]
+
+Values for the inputs are as follows: Volatility strike on existing swap = 15
+
+Variance strike on existing swap = 15\textsuperscript{2} = 225
+
+\[\text{Variance Notional}=\frac{\text{Vega Notional}}{2\times\mathrm{Strike}}=\frac{\$1{,}000{,}000}{2\times15}=\$33{,}333.33\]
+
+RealizedVol(0,\emph{t})\textsuperscript{2} = 20\textsuperscript{2} = 400
+
+ImpliedVol(\emph{t},\emph{T})\textsuperscript{2}= 18\textsuperscript{2} = 324
+
+\emph{t} = 5
+
+\emph{T} = 12
+
+\[PV_t(T)=\frac{1}{1+1.50\%\left(\frac{7}{12}\right)}=0.991326\]
+
+which is the present value interest factor after five months (i.e., discounting for seven remaining months, from \emph{t} to \emph{T}), where the annual interest rate is 1.50\%. Thus, the value of the swap in five months is calculated as follows:
+
+\[\mathrm{VarSwap}_t=\$33{,}333.33(0.991326)\left\{\frac{5}{12}(400)+\frac{12-5}{12}(324)-225\right\}=\$4{,}317{,}774.59\]
+
+Given that Monatize would be long the swap, the mark-to-market value would be positive (i.e., a gain) for Monatize, equal to \$4,317,775. B is incorrect because the value of the variance swap in five months incorrectly omits the present value interest factor of 0.991326. The value of the swap in five months, incorrectly omitting the present value interest factor, is calculated as follows:
+
+\[\mathrm{VarSwap}_t=\$33{,}333.33\left\{\frac{5}{12}(400)+\frac{12-5}{12}(324)-225\right\}=\$4{,}355{,}555.56\]
+
+C is incorrect because the values of {[}\emph{RealizedVol}(0,\emph{t}){]}\textsuperscript{2} and {[}\emph{ImpliedVol}(\emph{t},\emph{T}){]}\textsuperscript{2} are incorrectly switched. The value of the swap in five months, incorrectly switching the values of {[}\emph{RealizedVo}l(0,\emph{t}){]}\textsuperscript{2} and {[}\emph{ImpliedVol}(\emph{t},\emph{T}){]}\textsuperscript{2}, is calculated as follows:
+
+\[\mathrm{VarSwap}_t=\$33{,}333.33(0.991326)\left\{\frac{5}{12}(324)+\frac{12-5}{12}(400)-225\right\}=\$4{,}736{,}334.37\]
+
+\hypertarget{question-7-1}{%
+\subsection{Question 7}\label{question-7-1}}
+
+\textbf{7.} Which of Whitacre's three statements about fed funds futures is correct?
+
+\textbf{A.} Statement 1
+
+\textbf{B.} Statement 2
+
+\textbf{C.} Statement 3
+
+\textbf{Solution 7}
+
+7. A is correct. Typical end-of-month (EOM) activity by large financial and banking institutions often induces ``dips'' in the effective federal funds (FFE) rate that create bias issues when using the rate as the basis for probability calculations of potential Federal Open Market Committee rate moves. If EOM activity increases the price for the relevant fed funds contract, the FFE rate would decline. A decline in the FFE rate would decrease the probability of a change in the fed funds rate. To overcome this EOM bias, data providers have implemented various methods of ``smoothing'' EOM dips. Statement 2 is incorrect because the probabilities inferred from the pricing of fed funds futures usually do not have strong predictive power, especially for the longer-term horizon. Statement 3 is incorrect because, to derive probabilities of Fed interest rate actions, market participants look at the pricing of fed funds futures, which are tied to the FFE rate---that is, the rate used in actual transactions between depository institutions, not the Fed's target fed funds rate. B is incorrect because the probabilities inferred from the pricing of fed funds futures usually do not have strong predictive power, especially for the longer-term horizon. C is incorrect because, to derive probabilities of Fed interest rate actions, market participants look at the pricing of fed funds futures, which are tied to the FFE rate---that is, the rate that depository institutions actually use for lending to each other, not the Fed's target federal funds rate. The underlying assumption is that the implied futures market rates are predicting the value of the monthly average FFE rate.
+
+\hypertarget{question-8-1}{%
+\subsection{Question 8}\label{question-8-1}}
+
+\textbf{8.} Which of Whitacre's two statements regarding bond futures arbitrage is correct?
+
+\textbf{A.} Only Statement 4
+
+\textbf{B.} Only Statement 5
+
+\textbf{C.} Both Statement 4 and Statement 5
+
+\textbf{Solution 8}
+
+8. A is correct. If the basis is positive, a trader would make a profit by ``selling the basis''---that is, selling the bond and buying the futures. In contrast, when the basis is negative, the trader would make a profit by ``buying the basis,'' in which the trader would purchase the bond and short the futures. B is incorrect because Statement 5 is incorrect. If the basis is negative, a trader would make a profit by ``buying the basis''---that is, purchasing (not selling) the bond and shorting (not buying) the futures. C is incorrect because Statement 5 is incorrect. If the basis is negative, a trader would make a profit by ``buying the basis''---that is, purchasing (not selling) the bond and shorting (not buying) the futures.
+
+\hypertarget{question-9-1}{%
+\subsection{Question 9}\label{question-9-1}}
+
+\textbf{9.} A US bond portfolio manager wants to hedge a long position in a 10-year Treasury bond against a potential rise in domestic interest rates. He would \emph{most likely:}
+
+\textbf{A.} sell fixed-income (bond) futures.
+
+\textbf{B.} enter a receive-fixed 10-year interest rate swap.
+
+\textbf{C.} sell a strip of 90-day Eurodollar futures contracts.
+
+\textbf{Solution 9}
+
+9. A is correct. The portfolio manager would \emph{most likely} use a longer-dated fixed-income (bond) futures contract to hedge his interest rate risk exposure. The choice of the hedging instrument, in fact, will depend on the maturity of the bond being hedged. Interest rate futures, like 90-day Eurodollar futures, have a limited number of maturities and can be used to hedge short-term bonds. The mark-to-market value of a receive-fixed 10-year interest rate swap will become negative if interest rates rises, and thus the swap cannot be used as a hedge in this case.
+
+\hypertarget{question-10-1}{%
+\subsection{Question 10}\label{question-10-1}}
+
+\textbf{10.} The CIO of a Canadian private equity company wants to lock in the interest on a three-month ``bridge'' loan his firm will take out in six months to complete an LBO deal. He sells the relevant interest rate futures contracts at 98.05. In six-months' time, he initiates the loan at 2.70\% and unwinds the hedge at 97.30. The effective interest rate on the loan is:
+
+\textbf{A.} 0.75\%.
+
+\textbf{B.} 1.95\%.
+
+\textbf{C.} 2.70\%.
+
+\textbf{Solution 10}
+
+10. B is correct. The CIO sells the relevant interest rate future contracts at 98.05. After six months, the CIO initiates the bridge loan at a rate of 2.70\%, but he unwinds the hedge at the lower futures price of 97.30, thus gaining 75 bps (= 98.05 -- 97.30). The effective interest rate on the loan is 1.95\% (= 2.70\% -- 0.75\%).
+
+\hypertarget{the-following-information-relates-to-questions-11-13}{%
+\subsubsection{The following information relates to questions 11-13}\label{the-following-information-relates-to-questions-11-13}}
+
+Nisqually Uff is the portfolio manager for the Chehalis Fund (the Fund), which holds equities and bonds in its portfolio. Uff focuses on tactical portfolio strategies and uses derivatives to implement his strategies. Uff has a positive short-term outlook for equities relative to bonds and decides to temporarily increase the beta of the portfolio's equity allocation from 0.9 to 1.2. He will use three-month equity index futures contracts to adjust the beta. Exhibit 1 displays selected data for the Fund's current equity allocation and the relevant futures contract.
+
+\textbf{Exhibit 1: Selected Data for the Fund's Current Equity Allocation and Futures Contract}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Current value of the Fund's equity allocation} & \textbf{€168,300,000}\tabularnewline
+Current portfolio beta & 0.9\tabularnewline
+Target portfolio beta & 1.2\tabularnewline
+Index futures contract value & €45,000\tabularnewline
+Beta of futures contract & 1.0\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-11-1}{%
+\subsection{Question 11}\label{question-11-1}}
+
+\textbf{11.} Determine the appropriate number of equity index futures contracts that Uff should use to achieve the target portfolio beta. Identify whether the equity index futures contracts should be bought or sold.
+
+\textbf{Solution 11}
+
+11. The number of equity index futures contracts required to achieve the target portfolio beta of 1.2 is calculated as follows:
+
+\[N_f=\left(\frac{\beta_T-\beta_S}{\beta_f}\right)\left(\frac{S}{F}\right)=\left(\frac{1.2-0.9}{1.0}\right)\left(\frac{\text{€}168{,}300{,}000}{\text{€}45{,}000}\right)=1{,}122\]
+
+Because the number of futures contracts (\emph{N\textsubscript{f}}) is positive, Uff should buy 1,122 equity index futures contracts.
+
+\hypertarget{question-12-1}{%
+\subsection{Question 12}\label{question-12-1}}
+
+\textbf{12.} One month later, Uff expects interest rates to rise. He decides to reduce the modified duration of the bond allocation of the Fund's portfolio without selling any of its existing bonds. To do so, Uff adds a negative-duration position by entering into an interest rate swap in which he pays the fixed rate and receives the floating rate. Exhibit 2 presents selected data for the Fund's bond allocation and the relevant swap contract.
+
+\textbf{Exhibit 2: Selected Data for the Fund's Bond Allocation and Swap Contract}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Current value of the Fund's bond allocation} & \textbf{€90,100,000}\tabularnewline
+Current portfolio average modified duration & 7.8000\tabularnewline
+Target portfolio modified duration & 5.0000\tabularnewline
+Swap modified duration for fixed-rate payer & --2.4848\tabularnewline
+\bottomrule
+\end{longtable}
+
+Determine the required notional principal for the interest rate swap in order to achieve the target modified duration for the portfolio.
+
+\textbf{Solution 12}
+
+12. The swap notional principal required to achieve the target portfolio modified duration is calculated as follows:
+
+\[N_S=\left(\frac{\mathrm{MDUR}_T-\mathrm{MDUR}_P}{\mathrm{MDUR}_S}\right)\mathrm{MV}_P=\left(\frac{5.0000-7.8000}{-2.4848}\right)(\text{€}90{,}100{,}000)=\text{€}101{,}529{,}298.13\]
+
+Therefore, Uff should enter into the selected three-year par pay-fixed, receive-floating interest rate swap with a notional principal of approximately €101,529,298.
+
+\hypertarget{question-13-1}{%
+\subsection{Question 13}\label{question-13-1}}
+
+\textbf{13.} Six months later, Uff has since closed out both the equity index futures contract
+
+position and the interest rate swap position. In response to market movements, he now wants to implement a tactical rebalancing of the Fund's portfolio. Exhibit 3 presents the current and target asset allocations for the Fund's portfolio.
+
+\textbf{Exhibit 3: Current and Target Asset Allocations for the Fund's Portfolio}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Asset Class} & \textbf{Current} & \textbf{Target}\tabularnewline
+Equities & €201,384,000 (69.56\%) & €188,181,500 (65.0\%)\tabularnewline
+Bonds & €88,126,000 (30.44\%) & €101,328,500 (35.0\%)\tabularnewline
+\textbf{Total} & \textbf{€289,510,000} & \textbf{€289,510,000}\tabularnewline
+\bottomrule
+\end{longtable}
+
+Uff decides to use equity index and bond futures contracts to rebalance the portfolio. Exhibit 4 shows selected data on the Fund's portfolio and the relevant futures contracts.
+
+\textbf{Exhibit 4: Selected Data on Fund's Portfolio and Relevant Futures Contracts}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Beta of the Fund's equities relative to index & 1.28\tabularnewline
+Modified duration of the Fund's bonds & 4.59\tabularnewline
+Equity index futures contract value & €35,000\tabularnewline
+Beta of equity index futures contract & 1.00\tabularnewline
+Basis point value of cheapest-to-deliver (CTD) bond & €91.26\tabularnewline
+Conversion factor (CF) for CTD bond & 0.733194\tabularnewline
+\bottomrule
+\end{longtable}
+
+Determine how many equity index and bond futures contracts Uff should use to rebalance the Fund's portfolio to the target allocation. Identify whether the futures contracts should be bought or sold.
+
+\textbf{Solution 13}
+
+13. Uff needs to reduce the equity allocation by €13,202,500 (= €201,384,000 -- €188,181,500). The number of equity index futures contracts required to rebalance the Fund's portfolio to the target allocation is calculated as follows:
+
+\[N_f=\left(\frac{\beta_T-\beta_S}{\beta_f}\right)\left(\frac{S}{F}\right)\]
+
+Uff needs to move to a notional ``cash'' position (β\emph{\textsubscript{T}} = 0) to reduce equity exposure, and the portfolio beta is β\emph{\textsubscript{S}} = 1.28. The beta of the equity index futures contract (β\emph{\textsubscript{f}}) is 1.00, so the number of equity index futures contracts required is calculated as follows:
+
+\[N_f=\left(\frac{0.00-1.28}{1.00}\right)\left(\frac{\text{€}13{,}202{,}500}{\text{€}35{,}000}\right)=-482.83\]
+
+Because the number of futures contracts (\emph{N\textsubscript{f}}) is negative, Uff should sell 483 equity index futures contracts (after rounding). Uff needs to increase the bond allocation by €13,202,500 (= €101,328,500 -- €88,126,000). The number of bond futures contracts required to rebalance the Fund's portfolio to the target allocation is calculated as follows:
+
+\[\mathrm{BPVHR}=\left(\frac{\mathrm{BPV}_{T}-\mathrm{BPV}_{P}}{\mathrm{BPV}_{CTD}}\right)CF\]
+
+where
+
+\[\mathrm{BPV}_{T}=\mathrm{MDUR}_{T}\times0.01\%\times\mathrm{MV}_{P}\]
+
+\[\mathrm{BPV}_{T}=4.59(0.0001)(\text{€}13{,}202{,}500)=\text{€}6{,}059.95\]
+
+Now, starting with a notional ``cash'' position (\emph{BPV\textsubscript{P}} = 0) provided by the reduction in equity exposure above, and noting that \emph{BPV\textsubscript{CTD}} = €91.26 and \emph{CF} = 0.733194, the number of bond futures contracts is calculated as follows:
+
+\[\mathrm{BPVHR}=\frac{\text{€}6{,}059.95-\text{€}0.00}{\text{€}91.26}(0.733194)=48.69\]
+
+Because the BPVHR is positive, Uff should buy 49 bond futures contracts (after rounding).
+
+\hypertarget{the-following-information-relates-to-questions-14-15}{%
+\subsubsection{The following information relates to questions 14-15}\label{the-following-information-relates-to-questions-14-15}}
+
+Canawacta Tioga is the CFO for Wyalusing Corporation, a multinational manufacturing company based in Canada. One year ago, Wyalusing issued fixed-rate coupon bonds in Canada. Tioga now expects Canadian interest rates to fall and remain low for three years. During this three-year period, Tioga wants to use a par interest rate swap to effectively convert the fixed-rate bond coupon payments into floating-rate payments.
+
+\hypertarget{question-14-1}{%
+\subsection{Question 14}\label{question-14-1}}
+
+\textbf{14.} Explain how to construct the swap that Tioga wants to use with regard to the swap:
+
+i. tenor
+
+ii. cash flows
+
+iii. notional value
+
+iv. settlement dates
+
+\textbf{Solution 14}
+
+14. Explain how to construct the swap that Tioga wants to use with regard to the swap:
+
+i. The swap tenor will be three years, consistent with the length of time for which Tioga expects interest rates to remain low.
+
+ii. Tioga will establish an interest rate swap in which Wyalusing will make payments based on a floating reference rate and will receive payments based on a fixed rate. The source of the reference rate and the value of the fixed rate will be set at the time of the swap's inception. The net effect for Wyalusing of the combination of making fixed payments on its coupon bond, receiving fixed payments on the swap, and making floating payments on the swap is to convert the fixed obligations of its bond coupon payments into floating-rate-based obligations. This scenario will allow Wyalusing to benefit if Tioga's expectation of low interest rates is realized.
+
+iii. The notional value of the swap should be set such that the fixed payments that Wyalusing receives will equal the fixed coupon payments that Wyalusing must make on its fixed-rate bond obligations.
+
+iv. Swap settlement dates should be set on the same days as the fixed-rate bond's coupon payment dates.
+
+\hypertarget{question-15-1}{%
+\subsection{Question 15}\label{question-15-1}}
+
+\textbf{15.} Wyalusing will soon be building a new manufacturing plant in the United States. To fund construction of the plant, the company will borrow in its home currency of CAD because of favorable interest rates. Tioga plans to use a cross-currency basis swap so that Wyalusing will borrow in CAD but make interest payments in USD. Describe how the swap will function, from the perspective of Wyalusing, in terms of the:
+
+i. cash flows at inception.
+
+ii. periodic cash flows.
+
+iii. cash flows at maturity.
+
+\textbf{Solution 15}
+
+15. Describe how the swap will function, from the perspective of Wyalusing, in terms of the:
+
+i. At inception, Wyalusing will pay the notional principal of CAD and will receive an amount of USD according to the USD/CAD exchange rate, agreed to at inception.
+
+ii. At each swap payment date, Wyalusing will receive interest in CAD and will pay interest in USD. Both payments are based on floating reference rates for their respective currencies. The CAD rate will also include a basis rate that is quoted separately. On each settlement date, Wyalusing will receive an amount of CAD based on the CAD floating rate minus the basis rate applied to the swap notional value, and it will pay an amount of USD based on the USD floating rate and the USD/CAD exchange rate that was set at inception.
+
+iii. At maturity, Wyalusing will receive the notional principal of CAD and will pay an amount of USD according to the USD/CAD exchange rate that was set at inception, applied to the CAD notional principal. The cash flows at maturity are the inverses of the cash flows at inception.
+
+\hypertarget{question-16-1}{%
+\subsection{Question 16}\label{question-16-1}}
+
+\textbf{16.} A US institutional investor in search of yield decides to buy Italian government bonds for her portfolio but wants to hedge against the risk of exchange rate fluctuations. She enters a cross-currency basis swap, with the same payment dates as the bonds, where at inception she delivers US dollars in exchange for euros for use in purchasing the Italian bonds. The notional principals on the swap are \emph{most} \emph{likely} exchanged:
+
+\textbf{A.} at inception only.
+
+\textbf{B.} at maturity only.
+
+\textbf{C.} both at inception and at maturity.
+
+\textbf{Solution 16}
+
+16. C is correct. In a cross-currency basis swap, the goals of the transaction are to achieve favorable funding and exchange rates and to swap the foreign currency amounts back to the currency of choice---in this case, the US dollar---at maturity. There is one exchange rate specified in the swap that is used to determine the notional principals in the two currencies, exchanged at inception and at maturity.
+
+\hypertarget{question-17-1}{%
+\subsection{Question 17}\label{question-17-1}}
+
+\textbf{17.} Continuing from the previous question, assume demand for US dollars is strong relative to demand for euros, so there is a positive basis for ``lending'' US dollars. By hedging the position in Italian government bonds with the currency basis swap, the US investor will \emph{most likely} increase the periodic net interest payments received from the swap counterparty in:
+
+\textbf{A.} euros only.
+
+\textbf{B.} US dollars only.
+
+\textbf{C.} both euros and US dollars.
+
+\textbf{Solution 17}
+
+17. B is correct. By hedging the position in Italian government bonds with the cross-currency basis swap, the US investor will most likely increase the periodic net interest she receives in US dollars. The reason is that the periodic net interest payments made by the swap counterparty to the investor will include the positive basis resulting from the relatively strong demand for US dollars versus euros.
+
+\hypertarget{the-following-information-relates-to-questions-18-19}{%
+\subsubsection{The following information relates to questions 18-19}\label{the-following-information-relates-to-questions-18-19}}
+
+Southern Sloth Sanctuary (Sanctuary) is a charitable organization that cares for orphaned and injured sloths from the rain forest in the country of Lushland. The organization is supported by both domestic and international contributions. The Sanctuary's CFO typically invests any funds that are not immediately needed for short-term operational expenses into a domestic index fund that tracks the Lushland 100 stock index, which is denominated in Lushland dollars (LLD). The Sanctuary just received a large contribution from a local benefactor in the amount of LLD1,000,000. These funds are not needed for short-term operational expenses. The CFO intends to equitize this excess cash position using futures contracts to replicate the return on the Lushland 100 stock index. Exhibit 1 shows selected data for the Lushland 100 Index futures contract.
+
+\textbf{Exhibit 1: Selected Data for Lushland 100 Index Futures Contract}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+Quoted price of futures contract & 1,247\tabularnewline
+Contract multiplier & LLD 200\tabularnewline
+Contract beta & 1.00\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-18-1}{%
+\subsection{Question 18}\label{question-18-1}}
+
+\textbf{18.} Determine the appropriate number of futures contracts that the CFO should buy to equitize the excess cash position.
+
+\textbf{Solution 18}
+
+18. The Lushland 100 Index futures contract value is calculated as the quoted futures price multiplied by the designated contract multiplier:
+
+\[F=1{,}247(\mathrm{LLD}200)=\mathrm{LLD}249{,}400\]
+
+The target beta is the index beta, which equals 1.00. The number of Lushland 100 Index futures contracts that the Sanctuary must buy to equitize its excess cash position is calculated as follows:
+
+\[N_f=\left(\frac{\beta_T}{\beta_f}\right)\left(\frac{S}{F}\right)=\left(\frac{1}{1}\right)\left(\frac{\mathrm{LLD}1{,}000{,}000}{\mathrm{LLD}249{,}400}\right)=4.01\approx4\]
+
+Therefore, the CFO should buy four Lushland 100 Index futures contracts to equitize the excess cash position.
+
+\hypertarget{question-19-1}{%
+\subsection{Question 19}\label{question-19-1}}
+
+\textbf{19.} A Japanese benefactor recently donated a plot of land in Japan to the Sanctuary. Ownership of the land has been transferred to the Sanctuary, which has a binding contract to sell the property for JPY500,000,000. The property sale will be completed in 30 days. The Sanctuary's CFO wants to hedge the risk of JPY depreciation using futures contracts. The CFO assumes a hedge ratio of 1. Describe a strategy to implement the CFO's desired hedge.
+
+\textbf{Solution 19}
+
+19. The Sanctuary's CFO can use currency futures contracts to lock in the current
+
+LLD/JPY exchange rate. The CFO can hedge the Sanctuary's exchange rate risk by selling JPY futures contracts with the closest expiry to the expected future JPY inflow. When the futures contracts expire, the Sanctuary will receive (pay) any depreciation (appreciation) in JPY relative to LLD (when compared with the original LLD/JPY futures contract price). The CFO can determine the number of contracts needed by dividing the property's sale price of JPY500,000,000 by the JPY futures contract value. Because the hedge ratio is assumed to equal 1, the changes in futures and spot prices will be equal during the life of the futures contract, and so the hedge will be fully effective.
+
+\hypertarget{question-20-1}{%
+\subsection{Question 20}\label{question-20-1}}
+
+\textbf{20.} An equity portfolio manager is invested 100\% in US large-cap stocks, but he wants to reduce the current allocation by 20\%, to 80\%, and allocate 20\% to US small caps. He decides not to sell the stocks because of the high transaction costs. Rather, he will use S\&P 500 Index futures and Russell 2000 Index futures for achieving the desired exposure in, respectively, US large caps and small caps. To achieve the new allocation, he will for an equivalent of 20\% of the portfolio value:
+
+\textbf{A.} purchase Russell 2000 futures only.
+
+\textbf{B.} purchase Russell 2000 futures and sell S\&P 500 futures.
+
+\textbf{C.} sell Russell 2000 futures and purchase S\&P 500 futures.
+
+\textbf{Solution 20}
+
+20. B is correct. To reduce the current allocation by 20\%, to 80\%, in US large-cap stocks, the portfolio manager will sell S\&P 500 futures. At the same time, to allocate this 20\% to US small caps, he will purchase Russell 2000 futures for the same notional amount.
+
+\hypertarget{question-21-1}{%
+\subsection{Question 21}\label{question-21-1}}
+
+\textbf{21.} A volatility trader observes that the VIX term structure is upward sloping. In particular, the VIX is at 13.50, the front-month futures contract trades at 14.10, and the second-month futures contract trades at 15.40. Assuming the shape of the VIX term structure will remain constant over the next three-month period, the trader decides to implement a trade that would profit from the VIX carry roll down. She will \emph{most likely} purchase the:
+
+\textbf{A.} VIX and sell the VIX second-month futures.
+
+\textbf{B.} VIX and sell the VIX front-month futures.
+
+\textbf{C.} VIX front-month futures and sell the VIX second-month futures.
+
+\textbf{Solution 21}
+
+21. C is correct. VIX futures converge to the spot VIX as expiration approaches, and the two must be equal at expiration. When the VIX futures curve is in contango and assuming volatility remains stable, the VIX futures will get ``pulled'' closer to the spot VIX, and they will decrease in price as they approach expiration. Traders calculate the difference between the front-month VIX futures price and the VIX as 0.60, and the spread between the front-month and the second-month futures is 1.30. Assuming that the spread declines linearly until settlement, the trader would realize roll-down gains as the spread decreases from 1.30 to 0.60 as the front-month futures approaches its expiration. At expiration, VIX futures are equal to the VIX, and the spread with the old second-month (and now the front-month) futures contract will be 0.60. Finally, since one cannot directly invest in the VIX, trades focusing on the VIX term structure must be implemented using either VIX futures or VIX options, so Answers A and B are not feasible.
+
+\hypertarget{question-22-1}{%
+\subsection{Question 22}\label{question-22-1}}
+
+\textbf{22.} The CEO of a corporation owns 100 million shares of his company's stock, which is currently priced at €30 a share. Given the huge exposure of his personal wealth to this one company, he has decided to sell 10\% of his position and invest the funds in a floating interest rate instrument. A derivatives dealer suggests that he do so using an equity swap. Explain how to structure such a swap.
+
+\textbf{Solution 22}
+
+22. The swap is structured such that the executive pays the return on 10 million shares of the company's stock, which is 10\% of his holdings, and he receives the return based on a floating interest rate, such as the market reference rate, on a notional principal of €300 million (= €30/share × 10 million shares).
+
+\hypertarget{question-23-1}{%
+\subsection{Question 23}\label{question-23-1}}
+
+\textbf{23.} A \$30 million investment account of a bank trust fund is allocated one-third to stocks and two-thirds to bonds. The portfolio manager wants to change the overall allocation to 50\% stock and 50\% bonds and the allocation within the stock fund from 70\% domestic stock and 30\% foreign stock to 60\% domestic and 40\% foreign. The bond allocation will remain entirely invested in domestic corporate
+
+issues. Explain how swaps can be used to implement this adjustment. The market reference rate is assumed to be flat for all swaps, and you do not need to refer to specific stock and bond indexes.
+
+\textbf{Solution 23}
+
+23. Currently the allocation is \$10 million in stocks and \$20 million in bonds. Within the stock category, the current allocation is \$7 million domestic and \$3 million foreign. The desired allocation is \$15 million in stocks and \$15 million in bonds. Thus, the allocation must change by moving \$5 million into stocks and out of bonds. The desired stock allocation is \$9 million domestic and \$6 million foreign. The desired bond allocation is \$15 million, all domestic corporate. To make the changes with swaps, the manager must enter into swaps against the market reference rate, which is assumed to be flat for all swaps in this example. Using the swaps, the bank trust fund portfolio manager needs to (1) receive the returns on \$2 million based on a domestic equity index and on \$3 million based on a foreign equity index and (2) pay the return on \$5 million based on a domestic corporate bond index. The market reference rate outflows from the swaps in (1) and the inflows from the swap in (2) will cancel out through summation.
+
+\hypertarget{question-24}{%
+\subsection{Question 24}\label{question-24}}
+
+\textbf{24.} Sarah Ko, a private wealth adviser in Singapore, is developing a short-term interest rate forecast for her private wealth clients who have holdings in the US fixed-income markets. Ko needs to understand current market expectations for possible upcoming central bank (i.e., US Federal Reserve Board) rate actions. The current price for the fed funds futures contract expiring after the next FOMC meeting is 97.175. The current federal funds rate target range is set between 2.50\% and 2.75\%. Explain how Ko can use this information to understand potential movements in the current federal funds rate.
+
+\textbf{Solution 24}
+
+24. First, Ko knows that the FFE rate implied by the futures contract price of 97.175 is 2.825\% (= 100 -- 97.175). This is the rate that market participants expect to be the average federal funds rate for that month. Second, Ko should determine the probability of a rate change. She knows the 2.825\% FFE rate implied by the futures signals a fairly high chance that the FOMC will increase rates by 25 bps from its current target range of 2.50\%--2.75\% to the new target range of 2.75\%--3.00\%. She calculates the probability of a rate hike as follows:
+
+\[\frac{2.825\%-2.625\%}{2.875\%-2.625\%}=0.80=80\%\]
+
+Ko can now incorporate this probability of a Fed rate hike into her forecast of short-term US interest rates.
+
+\hypertarget{learning-module-3-currency-management-an-introduction}{%
+\section{17 \textbar{} Learning Module 3 --- Currency Management: An Introduction}\label{learning-module-3-currency-management-an-introduction}}
+
+Source PDF pp. 194--218 • 35 questions
+
+\hypertarget{the-following-information-relates-to-questions-1-6}{%
+\subsubsection{The following information relates to questions 1-6}\label{the-following-information-relates-to-questions-1-6}}
+
+Kamala Gupta, a currency management consultant, is hired to evaluate the performance of two portfolios. Portfolio A and Portfolio B are managed in the United States and performance is measured in terms of the US dollar (USD). Portfolio A consists of British pound (GBP) denominated bonds and Portfolio B holds euro (EUR) denominated bonds. Gupta calculates a 19.5\% domestic-currency return for Portfolio A and 0\% domestic-currency return for Portfolio B.
+
+\hypertarget{question-1-2}{%
+\subsection{Question 1}\label{question-1-2}}
+
+\textbf{1. Analyze} the movement of the USD against the foreign currency for Portfolio A.
+
+\textbf{Justify} your choice.
+
+\textbf{Template for Question 1}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Foreign-Currency} & \textbf{USD Relative to} \textbf{Foreign-Currency}\tabularnewline
+\textbf{Asset} & \textbf{Portfolio Return} & \textbf{(circle one)}\tabularnewline
+Portfolio A & 15\% & appreciated depreciated\tabularnewline
+\textbf{Justification} & &\tabularnewline
+& &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 1}
+
+1.
+
+\textbf{Template for Question 1}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Foreign-Currency} & \textbf{USD Relative to} \textbf{Foreign-Currency}\tabularnewline
+\textbf{Asset} & \textbf{Portfolio Return} & \textbf{(circle one)}\tabularnewline
+Portfolio A & \textbf{15\%} & appreciated depreciated\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Justification} The 19.5\% domestic-currency return for Portfolio A is higher than the 15\% foreign-currency portfolio return in GBP; therefore, the USD necessarily depreciated relative to the GBP. The domestic-currency return on a foreign portfolio will reflect both the foreign-currency return on the portfolio and the percentage movements in the spot exchange rate between the domestic and foreign currency. The domestic-currency return is multiplicative with respect to these two factors:
+
+\emph{R\textsubscript{DC}} = (1 + \emph{R\textsubscript{FC}})(1 + \emph{R\textsubscript{FX}}) -- 1
+
+where \emph{R\textsubscript{DC}} is the domestic-currency return (in percent), \emph{R\textsubscript{FC}} is the foreign-currency return of the asset (portfolio), and \emph{R\textsubscript{FX}} is the percentage change of the foreign currency against the domestic currency. (Note that in the \emph{R\textsubscript{FX}} expression the domestic currency---the USD in this case---is the price currency.)
+
+Solving for \emph{R\textsubscript{FX}}: (1 + 15\%)(1 + \emph{R\textsubscript{FX}}) -- 1 = 19.50\%; \emph{R\textsubscript{FX}} = 3.91\%
+
+Thus, the USD depreciated relative to the GBP. That is, the GBP appreciated against the USD because \emph{R\textsubscript{FX}} is quoted in terms of USD/GBP, with the USD as the price currency and GBP as the base currency, and in this example \emph{R\textsubscript{FX}} is a positive number (3.91\%).
+
+\hypertarget{question-2-2}{%
+\subsection{Question 2}\label{question-2-2}}
+
+\textbf{2. Analyze} the foreign-currency return for Portfolio B. \textbf{Justify} your choice.
+
+\textbf{Template for Question 2}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{Foreign-Currency}\tabularnewline
+& \textbf{Percentage Movement in the} & \textbf{Portfolio Return}\tabularnewline
+\textbf{Asset} & \textbf{Spot Exchange Rate} & \textbf{(circle one)}\tabularnewline
+Portfolio B & EUR appreciated 5\% against the USD & positive negative\tabularnewline
+\textbf{Justification} & &\tabularnewline
+& &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 2}
+
+2.
+
+\textbf{Template for Question 2}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& & \textbf{Foreign-Currency}\tabularnewline
+& \textbf{Percentage Movement in the} & \textbf{Portfolio Return}\tabularnewline
+\textbf{Asset} & \textbf{Spot Exchange Rate} & \textbf{(circle one)}\tabularnewline
+Portfolio B & EUR appreciated 5\% against the USD & positive negative\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Justification} The domestic-currency return for Portfolio B is 0\%, and the EUR appreciated 5\% against the USD; therefore, the foreign-currency return for Portfolio B is necessarily negative. The domestic-currency return on a foreign portfolio will reflect both the
+
+foreign-currency return on the portfolio and the percentage movements in the spot exchange rate between the domestic and foreign currency. The domestic-currency return is multiplicative with respect to these two factors:
+
+\emph{R\textsubscript{DC}} = (1 + \emph{R\textsubscript{FC}})(1 + \emph{R\textsubscript{FX}}) -- 1
+
+where \emph{R\textsubscript{DC}} is the domestic-currency return (in percent), \emph{R\textsubscript{FC}} is the foreign-currency return of the asset (portfolio), and \emph{R\textsubscript{FX}} is the percentage change of the foreign currency against the domestic currency. (Note that once again, the domestic currency---the USD---is the price currency in the USD/EUR quote for \emph{R\textsubscript{FX}}.)
+
+Solving for \emph{R\textsubscript{FC}}: (1 + \emph{R\textsubscript{FC}})(1 + 5\%) -- 1 = 0\%; \emph{R\textsubscript{FC}} = --4.76\%
+
+\hypertarget{question-3-2}{%
+\subsection{Question 3}\label{question-3-2}}
+
+\textbf{3.} The fund manager of Portfolio B is evaluating an internally-managed 100\%
+
+foreign-currency hedged strategy. \textbf{Discuss} \emph{two} forms of trading costs associated with this currency management strategy.
+
+\textbf{Solution 3}
+
+3. Any \emph{two} of the following four points is acceptable:
+
+■ Trading requires dealing on the bid/offer spread offered by dealers. Dealer profit margin is based on these spreads. Maintaining a 100\% hedge will require frequent rebalancing of minor changes in currency movements and could prove to be expensive. ``Churning'' the hedge portfolio would progressively add to hedging costs and reduce the hedge's benefits.
+
+■ A long position in currency options involves an upfront payment. If the options expire out-of-the-money, this is an unrecoverable cost.
+
+■ Forward contracts have a maturity date and need to be ``rolled'' forward with an FX swap transaction to maintain the hedge. Rolling hedges typically generate cash inflows and outflows, based on movements in the spot rate as well as roll yield. Cash may have to be raised to settle the hedging transactions (increases the volatility in the organization's cash accounts). The management of these cash flow costs can accumulate and become a large portion of the portfolio's value, and they become more expensive for cash outflows as interest rates increase.
+
+■ Hedging requires maintaining the necessary administrative infrastructure for trading (personnel and technology systems). These overhead costs can become a significant portion of the overall costs of currency trading.
+
+\hypertarget{question-4-2}{%
+\subsection{Question 4}\label{question-4-2}}
+
+\textbf{4.} Gupta tells the fund manager of Portfolio B:
+
+``We need to seriously consider the potential costs associated with favorable currency rate movements, given that a 100\% hedge-ratio strategy is being applied to this portfolio.''
+
+\textbf{Explain} Gupta's statement in light of the strategic choices in currency management available to the portfolio manager.
+
+\textbf{Solution 4}
+
+4. Optimal hedging decisions require balancing the benefits of hedging against the
+
+costs of hedging. Hedging costs come mainly in two forms: trading costs and opportunity costs. Gupta is referring to the opportunity cost of the 100\% hedge strategy. The opportunity cost of the 100\% hedge strategy for Portfolio B is the forgone opportunity of benefiting from favorable currency rate movements. Gupta is implying that accepting some currency risk has the potential to enhance portfolio return. A complete hedge eliminates this possibility.
+
+\hypertarget{question-5-2}{%
+\subsection{Question 5}\label{question-5-2}}
+
+\textbf{5.} The investment policy statement (IPS) for Portfolio A provides the manager with
+
+discretionary authority to take directional views on future currency movements. The fund manager believes the foreign currency assets of the portfolio could be fully hedged internally. However, the manager also believes existing firm personnel lack the expertise to actively manage foreign-currency movements to generate currency alpha. \textbf{Recommend} a solution that will provide the fund manager the opportunity to earn currency alpha through active foreign exchange management.
+
+\textbf{Solution 5}
+
+5. A solution is to put in place a currency overlay program for active currency
+
+management. Because internal resources for active management are lacking, the fund manager would outsource currency exposure management to a sub-advisor that specializes in foreign exchange management. This approach would allow the fund manager of Portfolio A to separate the currency hedging function (currency beta), which can be done effectively internally, and the active currency management function (currency alpha) which can be managed externally by a foreign currency specialist.
+
+\hypertarget{question-6-2}{%
+\subsection{Question 6}\label{question-6-2}}
+
+\textbf{6.} Gupta and the fund manager of Portfolio A discuss the differences among several
+
+active currency management methods. \textbf{Evaluate} each statement independently and select the active currency approach it \emph{best} describes. \textbf{Justify} each choice.
+
+\textbf{Template for Question 6}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Active Currency} &\tabularnewline
+\textbf{Gupta's Statements} & \textbf{Approach} \textbf{(circle one)} & \textbf{Justification}\tabularnewline
+``Many traders believe that it is not necessary to examine factors like the current account deficit, inflation, and interest rates because current exchange rates already reflect the market view on how these factors will affect future exchange rates.'' & carry trade technical analysis economic fundamental &\tabularnewline
+& carry trade &\tabularnewline
+``The six-month interest rate in India is 8\% compared to 1\% in the United States. This presents a yield pick-up opportunity.'' & technical analysis economic fundamental &\tabularnewline
+& \textbf{Active Currency} &\tabularnewline
+\textbf{Gupta's Statements} & \textbf{Approach} \textbf{(circle one)} & \textbf{Justification}\tabularnewline
+& carry trade &\tabularnewline
+``The currency overlay manager will estimate the fair value of the currencies with the expectation that observed spot rates will converge to long-run equilibrium values described by parity conditions.'' & technical analysis economic fundamental &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 6}
+
+6.
+
+\textbf{Template for Question 6}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Active Currency} &\tabularnewline
+\textbf{Gupta's Statements} & \textbf{Approach} \textbf{(circle one)} & \textbf{Justification}\tabularnewline
+``Many traders believe that it is not necessary to examine factors like the current account deficit, inflation, and interest rates because current exchange rates already reflect the market view on how these factors will affect future exchange rates.'' & carry trade technical analysis economic fundamentals & Gupta is describing active currency management based on market technicals. Market technicians believe that in a liquid, freely-traded market the historical price data already incorporates all relevant information on future price movements. Technicians believe that it is not necessary to look outside the market at data like the current account deficit, inflation and interest rates because current exchange rates already reflect the market consensus view on how these factors will affect future exchange rates.\tabularnewline
+``The six-month interest rate in India is 8\% compared to 1\% in the United States. This presents a yield pick-up opportunity.'' & carry trade technical analysis economic fundamentals & Gupta is describing active currency management based on the carry trade. This strategy is implemented by borrowing in low-yield currencies (USD at 1\%) and investing in high-yield currencies (INR at 8\%).\tabularnewline
+``The currency overlay manager will estimate the fair value of the currencies with the expectation that observed spot rates will converge to long-run equilibrium values described by parity conditions.'' & carry trade technical analysis economic fundamentals & Gupta is describing active currency management based on economic fundamentals. This approach assumes that, in free markets, exchange rates are determined by logical economic relationships that can be modeled. A fundamentals-based approach estimates the ``fair value'' of the currency, with the expectation that observed spot rates will converge to long-run equilibrium values described by parity conditions.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{the-following-information-relates-to-questions-7-12}{%
+\subsubsection{The following information relates to questions 7-12}\label{the-following-information-relates-to-questions-7-12}}
+
+Guten Investments GmbH, based in Germany and using the EUR as its reporting currency, is an asset management firm providing investment services for local high net worth and institutional investors seeking international exposures. The firm invests in the Swiss, UK, and US markets, after conducting fundamental research in order to select individual investments. Exhibit 1 presents recent information for exchange rates in these foreign markets.
+
+\textbf{Exhibit 1: Exchange Rate Data}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{One Year Ago} & \textbf{Today}\tabularnewline
+Euro-dollar (USD/EUR)* & 1.1330 & 1.1550\tabularnewline
+Euro-sterling (GBP/EUR) & 0.8445 & 0.8550\tabularnewline
+Euro-Swiss (CHF/EUR) & 1.0875 & 1.0780\tabularnewline
+\bottomrule
+\end{longtable}
+
+\emph{* The amount of USD required to buy one EUR}
+
+In prior years, the correlation between movements in the foreign-currency asset returns for the USD-denominated assets and movements in the exchange rate was estimated to be +0.50. After analyzing global financial markets, Konstanze Ostermann, a portfolio manager at Guten Investments, now expects that this correlation will increase to +0.80, although her forecast for foreign-currency asset returns is unchanged. Ostermann believes that currency markets are efficient and hence that long-run gains cannot be achieved from active currency management, especially after netting out management and transaction costs. She uses this philosophy to guide hedging decisions for her discretionary accounts, unless instructed otherwise by the client. Ostermann is aware, however, that some investors hold an alternative view on the merits of active currency management. Accordingly, their portfolios have different investment guidelines. For these accounts, Guten Investments employs a currency specialist firm, Umlauf Management, to provide currency overlay programs specific to each client's investment objectives. For most hedging strategies, Umlauf Management develops a market view based on underlying fundamentals in exchange rates. However, when directed by clients, Umlauf Management uses options and a variety of trading strategies to unbundle all of the various risk factors (the ``Greeks'') and trade them separately. Ostermann conducts an annual review for three of her clients and gathers the summary information presented in Exhibit 2.
+
+\textbf{Exhibit 2: Select Clients at Guten Investments}
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Client} & \textbf{Currency Management Objectives}\tabularnewline
+\textbf{Adele Kastner} -- A high net worth individual with a low risk tolerance. & Keep the portfolio's currency exposures close, if not equal to, the benchmark so that the domestic-currency return is equal to the foreign-currency return.\tabularnewline
+\textbf{Braunt Pensionskasse} -- A large private-company pension fund with a moderate risk tolerance. & Limited discretion which allows the actual portfolio currency risk exposures to vary plus-or-minus 5\% from the neutral position.\tabularnewline
+\textbf{Franz Trading GmbH} -- An exporting company with a high risk tolerance. & Discretion with respect to currency exposure is allowed in order to add alpha to the portfolio.\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-7-2}{%
+\subsection{Question 7}\label{question-7-2}}
+
+\textbf{7.} Based on Exhibit 1, the domestic-currency return over the last year (measured in
+
+EUR terms) was \emph{higher} than the foreign-currency return for:
+
+\textbf{A.} USD-denominated assets.
+
+\textbf{B.} GBP-denominated assets.
+
+\textbf{C.} CHF-denominated assets.
+
+\textbf{Solution 7}
+
+7. C is correct. The domestic-currency return is a function of the foreign-currency
+
+return and the percentage change of the foreign currency against the domestic currency. Mathematically, the domestic-currency return is expressed as:
+
+\emph{R\textsubscript{DC}} = (1 + \emph{R\textsubscript{FC}})(1 + \emph{R\textsubscript{FX}}) -- 1
+
+where \emph{R\textsubscript{DC}} is the domestic-currency return (in percent), \emph{R\textsubscript{FC}} is the foreign-currency return, and \emph{R\textsubscript{FX}} is the percentage change of the foreign currency against the domestic currency. Note that this \emph{R\textsubscript{FX}} expression is calculated using the investor's domestic currency (the EUR in this case) as the \emph{price} currency in the P/B quote. This is different than the market-standard currency quotes in Exhibit 1, where the EUR is the \emph{base} currency in each of these quotes. Therefore, for the foreign currency (USD, GBP, or CHF) to \emph{appreciate} against the EUR, the market-standard quote (USD/EUR, GBP/EUR, or CHF/EUR, respectively) must \emph{decrease}; i.e. the EUR must depreciate. The Euro-Swiss (CHF/EUR) is the only spot rate with a negative change (from 1.0875 to 1.0780), meaning the EUR depreciated against the CHF (the CHF/ EUR rate decreased). Or put differently, the CHF appreciated against the EUR, adding to the EUR-denominated return for the German investor holding CHF-denominated assets. This would result in a higher domestic-currency return (\emph{R\textsubscript{DC}}), for the German investor, relative to the foreign-currency return (\emph{R\textsubscript{FC}}) for the CHF-denominated assets. Both the Euro-dollar (USD/EUR) and Euro-sterling (GBP/EUR) experienced a positive change in the spot rate, meaning the EUR appreciated against these two currencies (the USD/EUR rate and the GBP/EUR rate both increased). This would result in a lower domestic-currency return (\emph{R\textsubscript{DC}}) for the German investor relative to the foreign-currency return (\emph{R\textsubscript{FC}}) for the USD- and GBP-denominated assets.
+
+A is incorrect because the Euro-dollar (USD/EUR) experienced a positive change in the spot rate, meaning the EUR appreciated against the USD (the USD/EUR rate increased). This would result in a lower domestic-currency (i.e. EUR-denominated) return relative to the foreign-currency return for the USD-denominated assets, since the USD has depreciated against the EUR. B is incorrect because the Euro-sterling (GBP/EUR) experienced a positive change in the spot rate, meaning the EUR appreciated against the GPB (the GBP/EUR rate increased). This would result in a lower domestic-currency (i.e. EUR-denominated) return relative to the foreign-currency return for the GBP-denominated assets, since the GBP has depreciated against the EUR.
+
+\hypertarget{question-8-2}{%
+\subsection{Question 8}\label{question-8-2}}
+
+\textbf{8.} Based on Ostermann's correlation forecast, the expected domestic-currency
+
+return (measured in EUR terms) on USD-denominated assets will \emph{most} likely:
+
+\textbf{A.} increase.
+
+\textbf{B.} decrease.
+
+\textbf{C.} remain unchanged.
+
+\textbf{Solution 8}
+
+8. C is correct. An increase in the expected correlation between movements in the
+
+foreign-currency asset returns and movements in the spot exchange rates from 0.50 to 0.80 would increase the domestic-currency return \emph{risk} but would not change the \emph{level} of expected domestic-currency return. The domestic-currency return risk is a function of the foreign-currency return risk {[}σ(\emph{R\textsubscript{FC}}){]} the exchange rate risk {[}σ(\emph{R\textsubscript{FX}}){]} and the correlation between the foreign-currency returns and exchange rate movements. Mathematically, this is expressed as:
+
+σ\textsuperscript{2}(\emph{R\textsubscript{DC}}) ≈ σ\textsuperscript{2}(\emph{R\textsubscript{FC}}) + σ\textsuperscript{2}(\emph{R\textsubscript{FX}}) + 2σ(\emph{R\textsubscript{FC}})σ(\emph{R\textsubscript{FX}})ρ(\emph{R\textsubscript{FC}R\textsubscript{FX}})
+
+If the correlation increases from +0.50 to +0.80, then the \emph{variance} of the expected domestic-currency return will increase---but this will not affect the \emph{level} of the expected domestic-currency return (\emph{R\textsubscript{DC}}). Refer to the equation shown for the answer in Question 1 and note that Ostermann's expected \emph{R\textsubscript{FC}} has not changed. (Once again, note as well that \emph{R\textsubscript{FX}} is defined with the domestic currency as the price currency.) A and B are incorrect. An increase in the expected correlation between movements in the foreign-currency asset returns and movements in the spot rates from 0.50 to 0.80 would increase the domestic-currency return risk but would not impact the expected domestic-currency return.
+
+\hypertarget{question-9-2}{%
+\subsection{Question 9}\label{question-9-2}}
+
+\textbf{9.} Based on Ostermann's views regarding active currency management, the percentage of currency exposure in her discretionary accounts that is hedged is \emph{most} \emph{likely:}
+
+\textbf{A.} 0\%.
+
+\textbf{B.} 50\%.
+
+\textbf{C.} 100\%.
+
+\textbf{Solution 9}
+
+9. A is correct. Guten believes that, due to efficient currency markets, there should
+
+not be any long-run gains for speculating (or active management) in currencies, especially after netting out management and transaction costs. Therefore, both currency hedging and actively trading currencies represent a cost to the portfolio with little prospect of consistently positive active returns. Given a long investment horizon and few immediate liquidity needs, Guten is most likely to choose to forgo currency hedging and its associated costs. B and C are incorrect because given a long investment horizon and little immediate liquidity needs, Guten is most likely to choose to forgo currency hedging and its associated costs. Guten believes that due to efficient currency markets there should not be any long-run gains when speculating in currencies, especially after netting out management and transaction costs.
+
+\hypertarget{question-10-2}{%
+\subsection{Question 10}\label{question-10-2}}
+
+\textbf{10.} The active currency management approach that Umlauf Management is \emph{least}
+
+likely to employ is based on:
+
+\textbf{A.} volatility trading.
+
+\textbf{B.} technical analysis.
+
+\textbf{C.} economic fundamentals.
+
+\textbf{Solution 10}
+
+10. B is correct. Umlauf develops a market view based on underlying fundamentals
+
+in exchange rates (an economic fundamental approach). When directed by clients, Umlauf uses options and a variety of trading strategies to \emph{unbundle} all of the various risk factors and trades them separately (a volatility trading approach). A market technical approach would entail forming a market view based on technical analysis (i.e., a belief that historical prices incorporate all relevant information on future price movements and that such movements have a tendency to repeat). A is incorrect because, in using options and a variety of trading strategies to \emph{unbundle} all of the various risk factors and trade them separately, Umlauf is likely to periodically employ volatility trading-based currency strategies. C is incorrect because, in developing a market view based on underlying fundamentals in exchange rates, Umlauf does utilize an economic fundamentals approach.
+
+\hypertarget{question-11-2}{%
+\subsection{Question 11}\label{question-11-2}}
+
+\textbf{11.} Based on Exhibit 2, the currency overlay program \emph{most} appropriate for Braunt
+
+Pensionskasse would:
+
+\textbf{A.} be fully passive.
+
+\textbf{B.} allow limited directional views.
+
+\textbf{C.} actively manage foreign exchange as an asset class.
+
+\textbf{Solution 11}
+
+11. B is correct. Braunt Pensionskasse provides the manager with limited discretion
+
+in managing the portfolio's currency risk exposures. This would be most consistent with allowing the currency overlay manager to take directional views on future currency movements (within predefined bounds) where the currency overlay is limited to the currency exposures already in the foreign asset portfolio. It would not be appropriate to use a fully-passive hedging approach since it would eliminate any alpha from currency movements. Further, a currency overlay program, which considers ``foreign exchange as an asset class'', would likely expose Braunt's portfolio to more currency risk than desired given the given primary performance objectives. A is incorrect because a directional view currency overlay program is most appropriate given the limited discretion Braunt Pensionskasse has given the manager. A fully passive currency overlay program is more likely to be used when a client seeks to hedge all the currency risk. C is incorrect because a directional view currency overlay program is most appropriate given the limited discretion Braunt Pensionskasse has given the manager. In contrast, the concept of ``foreign exchange as an asset class'' allows the currency overlay manager to take currency exposure positions in any currency pair where there is value-added to be harvested.
+
+\hypertarget{question-12-2}{%
+\subsection{Question 12}\label{question-12-2}}
+
+\textbf{12.} Based on Exhibit 2, the client \emph{most likely} to benefit from the introduction of an
+
+additional overlay manager is:
+
+\textbf{A.} Adele Kastner.
+
+\textbf{B.} Braunt Pensionskasse.
+
+\textbf{C.} Franz Trading GmbH.
+
+\textbf{Solution 12}
+
+12. C is correct. The primary performance objective of Franz Trading GmbH is to
+
+add alpha to the portfolio, and thus has given the manager discretion in trading currencies. This is essentially a ``foreign exchange as an asset class'' approach. Braunt Pensionskasse and Kastner have more conservative currency strategies, and thus are less likely to benefit from the different strategies that a new overlay manager might employ. A is incorrect because Franz Trading GmbH is more likely to benefit from the introduction of an additional overlay manager. Kastner is more likely to have a fully passive currency overlay program. B is incorrect because Franz Trading GmbH is more likely to benefit from the introduction of an additional overlay manager. Braunt is more likely to have a currency overlay program where the manager takes a directional view on future currency movements.
+
+\hypertarget{the-following-information-relates-to-questions-13-15}{%
+\subsubsection{The following information relates to questions 13-15}\label{the-following-information-relates-to-questions-13-15}}
+
+Mason Darden is an adviser at Colgate \& McIntire (C\&M), managing large-cap global equity separate accounts. C\&M's investment process restricts portfolio positions to companies based in the United States, Japan, and the eurozone. All C\&M clients are US-domiciled, with client reporting in US dollars. Darden manages Ravi Bhatt's account, which had a total (US dollar) return of 7.0\% last year. Darden must assess the contribution of foreign currency to the account's total return. Exhibit 1 summarizes the account's geographic portfolio weights, asset returns, and currency returns for last year.
+
+\textbf{Exhibit 1: Performance Data for Bhatt's Portfolio Last Year}
+
+\begin{longtable}[]{@{}*{4}{>{\raggedright\arraybackslash}p{0.22000\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{Portfolio} & &\tabularnewline
+\textbf{Geography} & \textbf{Weight} & \textbf{Asset Return} & \textbf{Currency Return}\tabularnewline
+United States & 50\% & 10.0\% & NA\tabularnewline
+Eurozone & 25\% & 5.0\% & 2.0\%\tabularnewline
+Japan & 25\% & --3.0\% & 4.0\%\tabularnewline
+Total & 100\% & &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{question-13-2}{%
+\subsection{Question 13}\label{question-13-2}}
+
+\textbf{13. Calculate} the contribution of foreign currency to the Bhatt account's total return.
+
+\textbf{Show} your calculations.
+
+\textbf{Solution 13}
+
+13. Currency movements contributed 1.5\% to the account's 7.0\% total (US dollar)
+
+return, calculated as follows: The domestic-currency return (\emph{R\textsubscript{DC}}) on a portfolio of multiple foreign assets is
+
+\[R_{DC}=\sum_{i=1}^{n}\omega_i(1+R_{FC,i})(1+R_{FX,i})-1\]
+
+Where \emph{R\textsubscript{FC,i}}is the foreign-currency return on the \emph{i}th foreign asset, \emph{R\textsubscript{FX,i}}is the appreciation of the \emph{i}th foreign currency against the domestic currency, andω \emph{\textsubscript{i}} is the weight of the asset as a percentage of the aggregate domestic-currency value of the portfolio. This equation can be rearranged as
+
+\[R_{DC}=\sum_{i=1}^{n}\omega_i\left[R_{FC,i}+R_{FX,i}+R_{FC,i}R_{FX,i}\right]\]
+
+Therefore, the domestic-currency return is equal to the sum of the weighted asset return, the weighted currency return, and the weighted cross-product of the asset return and the currency return. The latter two terms explain the effects of foreign-currency movements on the Bhatt account's total (US dollar) return of 7.0\%.
+
+The weighted asset return is equal to 5.5\%, calculated as follows:
+
+(0.50 × 10.0\%) + (0.25 × 5.0\%) + {[}0.25 × (--3.0\%){]} = 5.5\%.
+
+The weighted currency return is equal to 1.5\% calculated as follows:
+
+(0.50 × 0.0\%) + (0.25 × 2.0\%) + (0.25 × 4.0\%) = 1.5\%.
+
+The weighted cross-product is equal to --0.005\%, calculated as follows:
+
+{[}0.50 × (10.0\% × 0.0\%){]} + {[}0.25 × (5.0\% × 2.0\%){]} + {[}0.25 × (--3.0\% × 4.0\%){]}
+
+= --0.005\%.
+
+Therefore, the contribution of foreign currency equals 1.5\%, calculated as the 7.0\% total (US dollar) return less the 5.5\% weighted asset return. Alternatively, the contribution of foreign currency to the total return can be calculated as the sum of the weighted currency return of 1.5\% and the weighted cross-product of --0.005\%:
+
+1.5\% + (--0.005\%) = 1.495\%, which rounds to 1.5\%.
+
+\hypertarget{question-14-2}{%
+\subsection{Question 14}\label{question-14-2}}
+
+\textbf{14.} Darden meets with Bhatt and learns that Bhatt will be moving back to his home
+
+country of India next month to resume working as a commodity trader. Bhatt is concerned about a possible US recession. His investment policy statement (IPS) allows for flexibility in managing currency risk. Overall returns can be enhanced by capturing opportunities between the US dollar and the Indian rupee (INR) within a range of plus or minus 25\% from the neutral position consisting of 100\% of the portfolio as valued in USD. C\&M has a currency overlay team that can
+
+appropriately manage currency risk for Bhatt's portfolio. \textbf{Determine} the \emph{most appropriate} currency management strategy for Bhatt. \textbf{Justify} your response.
+
+\textbf{Choices:} Passive hedging; discretionary hedging; active currency management.
+
+\textbf{Solution 14}
+
+14.
+
+\textbf{Answer: Active currency management.} Active currency management is the most appropriate currency management strategy because with this approach, the portfolio manager is supposed to take currency risks and manage them for profit with the primary goal of adding alpha to the portfolio through successful trading. This primary goal differs from the discretionary hedging approach in which the manager's primary duty is to protect the portfolio from currency risk and secondarily seek alpha within limited bounds. While the difference between active currency management and discretionary hedging is one of emphasis more than degree, the bounded discretion that Bhatt has granted Darden (plus or minus 25\% from the neutral position) strongly suggests that Darden is expected to take currency risk and seek alpha with priority over portfolio protection from currency risk.
+
+Passive hedging is not appropriate because with this approach, the goal is to keep the portfolio's currency exposures close, if not equal to, those of a benchmark portfolio used to evaluate performance. Passive hedging is a rules-based approach that removes all discretion from the portfolio manager, regardless of the manager's market opinion on future movements in exchange rates. In this case, Bhatt has granted Darden the discretion to manage currency exposures within a range of plus or minus 25\% from the neutral benchmark position. A discretionary hedging approach is not appropriate because Bhatt has granted Darden more than limited discretion (plus or minus 25\% from the neutral position), indicative of an active currency management approach. The discretion granted suggests that Darden's primary goal is to take currency risks and manage them for profit with a secondary goal of protecting the portfolio from currency risk. The primary goal of a discretionary hedging approach is to protect the portfolio from currency risk while secondarily seeking alpha within limited bounds.
+
+\hypertarget{question-15-2}{%
+\subsection{Question 15}\label{question-15-2}}
+
+\textbf{15.} Following analysis of Indian economic fundamentals, C\&M's currency team
+
+expects continued stability in interest rate and inflation rate differentials between the United States and India. C\&M's currency team strongly believes the US dollar will appreciate relative to the Indian rupee. C\&M would like to exploit the perceived alpha opportunity using forward contracts on the USD10,000,000 Bhatt portfolio. \textbf{Recommend} the trading strategy C\&M should implement. \textbf{Justify} your response.
+
+\textbf{Solution 15}
+
+15. Given C\&M's research conclusion and the IPS constraints, the currency team
+
+should under-hedge Bhatt's portfolio by selling the US dollar forward against the Indian rupee in a forward contract (or contracts) at no less than a 75\% hedge ratio of the portfolio's USD10,000,000 market value. By under-hedging the portfolio relative to the ``neutral'' (100\% hedge ratio) benchmark, the team seeks to add incremental value on the basis of its view that the US dollar will appreciate against
+
+the Indian rupee while maintaining compliance with the IPS. Since the Indian rupee is assumed to depreciate against the US dollar, a 100\% hedge ratio would largely eliminate any alpha opportunity. However, a hedge ratio greater than 75\% but less than 100\% (as dictated by the plus or minus 25\% versus neutral IPS constraint) provides the opportunity to capture currency return in the expected US dollar appreciation against the Indian rupee.
+
+\hypertarget{the-following-information-relates-to-questions-16-17}{%
+\subsubsection{The following information relates to questions 16-17}\label{the-following-information-relates-to-questions-16-17}}
+
+Wilson Manufacturing (Wilson) is an Australian institutional client of Ethan Lee, who manages a variety of portfolios across asset classes. Wilson prefers a neutral benchmark over a rules-based approach, with its investment policy statement (IPS) requiring a currency hedge ratio between 97\% and 103\% to protect against currency risk. Lee has assessed various currency management strategies for Wilson's US dollar-denominated fixed-income portfolio to optimally locate it along the currency risk spectrum. The portfolio is currently in its flat natural neutral position because of Lee's lack of market conviction.
+
+\hypertarget{question-16-2}{%
+\subsection{Question 16}\label{question-16-2}}
+
+\textbf{16. Identify} the \emph{most likely} approach for Lee to optimally locate Wilson's portfolio on
+
+the currency risk spectrum, consistent with the IPS. \textbf{Justify} your response with \emph{two} reasons supporting the approach.
+
+\textbf{Choices:} Passive hedging; discretionary hedging; active currency management; currency overlay.
+
+\textbf{Solution 16}
+
+16.
+
+\textbf{Answer: Discretionary hedging.}
+\begin{enumerate}
+\item The portfolio is said to be in its flat natural neutral position because Lee does not have market conviction, which is consistent with a discretionary hedging approach.
+\item The currency hedge ratio requirement reflects some discretion with actual portfolio currency risk exposures allowed to vary from the neutral position within a 3\% band.
+\end{enumerate}
+
+Passive hedging is not likely because the IPS allows the 3\% band around the neutral position. In addition, passive hedging is a rules-based approach, which is contrary to Wilson's preference. Active currency management is not likely because the 3\% band around the neutral position is too limited for that approach. In many cases, the difference between discretionary hedging and active currency management is more of emphasis than degree. The primary duty of the discretionary hedger is to protect the portfolio from currency risk. Active currency management is supposed to take currency risks and manage them for profit. Leaving actual portfolio exposures near zero for extended periods is typically not a viable option. Currency overlay is not likely because the 3\% band is too small to indicate active currency management in a currency overlay program. In addition, currency overlay programs are often conducted by external, FX-specialized sub-advisers to a portfolio, whereas Lee is a generalist managing a variety of portfolios across asset classes. Finally, currency overlay allows for taking directional views on future currency movements, and a lack of market conviction is noted here.
+
+\hypertarget{question-17-2}{%
+\subsection{Question 17}\label{question-17-2}}
+
+\textbf{17.} Lee and Wilson recently completed the annual portfolio review and determined
+
+the IPS is too short-term focused and excessively risk averse. Accordingly, the IPS is revised and foreign currency is introduced as a separate asset class. Lee hires an external foreign exchange sub-adviser to implement a currency overlay program, emphasizing that it is important to structure the program so that the currency overlay is allowed in terms of strategic portfolio positioning. \textbf{Discuss} a key attribute of the currency overlay that would \emph{increase} the likelihood it would be allowed in terms of strategic portfolio positioning.
+
+\textbf{Solution 17}
+
+17. The IPS revision allows for a more proactive currency risk approach in the
+
+portfolio because it was determined Wilson was too short-term focused and risk averse. Lee should structure the currency overlay so that it is as uncorrelated as possible with other asset or alpha-generation programs in the portfolio. By introducing foreign currencies as a separate asset class, the more currency overlay is expected to generate alpha that is uncorrelated with the other programs in the portfolio, the more likely it is to be allowed in terms of strategic portfolio positioning.
+
+\hypertarget{question-18-2}{%
+\subsection{Question 18}\label{question-18-2}}
+
+\textbf{18.} Kalila Al-Khalili has been hired as a consultant to a Middle Eastern sovereign
+
+wealth fund. The fund's oversight committee has asked her to examine the fund's financial characteristics and recommend an appropriate currency management strategy given the fund's Investment Policy Statement. After a thorough study of the fund and its finances, Al-Khalili reaches the following conclusions:
+
+■ The fund's mandate is focused on the long-term development of the country, and the royal family (who are very influential on the fund's oversight committee) are prepared to take a long-term perspective on the fund's investments.
+
+■ The fund's strategic asset allocation is tilted towards equity rather than fixed-income assets.
+
+■ Both its fixed-income and equity portfolios have a sizeable exposure to emerging market assets.
+
+■ Currently, about 90\% of exchange rate exposures are hedged although the IPS allows a range of hedge ratios.
+
+■ Liquidity needs of the fund are minimal, since the government is running a balanced budget and is unlikely to need to dip into the fund in the near term to cover fiscal deficits. Indeed, the expected lifetime of country's large oil reserves has been greatly extended by recent discoveries, and substantial oil royalties are expected to persist into the future.
+
+Based on her investigation, Al-Khalili would \emph{most} likely recommend:
+
+\textbf{A.} active currency management.
+
+\textbf{B.} a hedging ratio closer to 100\%.
+
+\textbf{C.} a narrow discretionary band for currency exposures.
+
+\textbf{Solution 18}
+
+18. A is correct. The fund has a long-term perspective, few immediate liquidity
+
+needs, and a lower weight in fixed income that in equities (bond portfolios are typically associated with hedge ratios closer to 100\% than equity portfolios). The emerging market exposure would also support active management, given these countries' typically higher yields (carry trade) and often volatile exchange rates. B is incorrect because the characteristics of the fund and the beneficial investor (in this case, the royal family) do not argue for a conservative currency strategy. C is incorrect because a more active currency management strategy would be
+
+more suitable for this fund.
+
+\hypertarget{the-following-information-relates-to-questions-19-22}{%
+\subsubsection{The following information relates to questions 19-22}\label{the-following-information-relates-to-questions-19-22}}
+
+Li Jiang is an international economist operating a subscription website through which she offers financial advice on currency issues to retail investors. One morning she receives four subscriber e-mails seeking guidance.
+
+Subscriber 1 ``As a French national now working in the United States, I hold
+
+US dollar-denominated assets currently valued at USD 700,000. The USD/EUR exchange rate has been quite volatile and now appears oversold based on historical price trends. With my American job ending soon, I will return to Europe. I want to protect the value of my USD holdings, measured in EUR terms, before I repatriate these funds back to France. To reduce my
+
+currency exposure I am going to use currency futures contracts. Can you explain the factors most relevant to implementing this strategy?''
+
+Subscriber 2 ``I have observed that many of the overseas markets for Korean
+
+export goods are slowing, while the United States is experiencing a rise in exports. Both trends can combine to possibly affect the value of the won (KRW) relative to the US dollar. As a result, I am considering a speculative currency trade on the KRW/USD exchange rate. I also expect the volatility in this exchange rate to increase.''
+
+Subscriber 3 ``India has relatively high interest rates compared to the United
+
+States and my market view is that this situation is likely to persist. As a retail investor actively trading currencies, I am considering borrowing in USD and converting to the Indian rupee (INR). I then intend to invest these funds in INR-denominated bonds, but without using a currency hedge.''
+
+Subscriber 4 ``I was wondering if trading in emerging market currencies provides the more opportunities for superior returns through active management than trading in Developed Market currencies.''
+
+\hypertarget{question-19-2}{%
+\subsection{Question 19}\label{question-19-2}}
+
+\textbf{19.} For Subscriber 1, the \emph{most} significant factor to consider would be:
+
+\textbf{A.} margin requirements.
+
+\textbf{B.} transaction costs of using futures contracts.
+
+\textbf{C.} different quoting conventions for future contracts.
+
+\textbf{Solution 19}
+
+19. A is correct. Exchange-traded futures contract not only have initial margin requirements, they also have daily mark-to-market and, as a result, can be subject to daily margin calls. Market participants must have sufficient liquidity to meet margin calls, or have their positions involuntarily liquidated by their brokers. Note that the risk of daily margin calls is not a feature of most forwards contracts; nor is initial margin. (However, this is changing among the largest institutional players in FX markets as many forward contracts now come with what are known as Collateral Support Annexes---CSAs---in which margin can be posted. Posting additional margin would typically not be a daily event, however, except in the case of extreme market moves.) B is incorrect because futures contracts have low transactions costs. C is incorrect because whether the EUR is the price or the base currency in the quote will not affect the hedging process. In fact, on the CME the quote would be the market-standard USD/EUR quote, with the EUR as the base currency.
+
+\hypertarget{question-20-2}{%
+\subsection{Question 20}\label{question-20-2}}
+
+\textbf{20.} For Subscriber 2, and assuming all of the choices relate to the KRW/USD exchange rate, the \emph{best} way to implement the trading strategy would be to:
+
+\textbf{A.} write a straddle.
+
+\textbf{B.} buy a put option.
+
+\textbf{C.} use a long NDF position.
+
+\textbf{Solution 20}
+
+20. C is correct. Based on predicted export trends, Subscriber 2 most likely expects
+
+the KRW/USD rate to increase (i.e., the won---the price currency---to depreciate relative to the USD). This would require a long forward position in a forward contract, but as a country with capital controls, a NDF would be used instead. (Note: While forward contracts offered by banks are generally an institutional product, not retail, the retail version of a non-deliverable forward contract is known as a ``contract for differences'' (CFD) and is available at several retail FX brokers.) A is incorrect because Subscriber 2 expects the KRW/USD rate to increase. A short straddle position would be used when the direction of exchange rate movement is unknown and volatility is expected to remain low. B is incorrect because a put option would profit from a decrease of the KRW/ USD rate, not an increase (as expected). Higher volatility would also make buying a put option more expensive.
+
+\hypertarget{question-21-2}{%
+\subsection{Question 21}\label{question-21-2}}
+
+\textbf{21.} Which of the following market developments would be \emph{most} favorable for Subscriber 3's trading plan?
+
+\textbf{A.} A narrower interest rate differential.
+
+\textbf{B.} A higher forward premium for INR/USD.
+
+\textbf{C.} Higher volatility in INR/USD spot rate movements.
+
+\textbf{Solution 21}
+
+21. B is correct. Subscriber 3's carry trade strategy is equivalent to trading the forward rate bias, based on the historical evidence that the forward rate is not the center of the distribution for the spot rate. Applying this bias involves buying currencies trading at a forward discount and selling currencies trading at a forward premium. So a higher forward premium on the lower yielding currency---the USD, the base currency in the INR/USD quote---would effectively reflect a more profitable trading opportunity. That is, a higher premium for buying or selling the USD forward is associated with a lower US interest rate compared to India. This would mean a wider interest rate differential in favor of Indian instruments, and hence potentially more carry trade profits. A is incorrect because Subscriber 3's carry trade strategy depends on a wide interest rate differential between the high-yield country (India) and the low-yield country (the United States). The differential should be wide enough to compensate for the unhedged currency risk exposure. C is incorrect because a guide to the carry trade's riskiness is the volatility of spot rates on the involved currencies, with rapid movements in exchange rates often associated with a panicked unwinding of carry trades. All things being equal, higher volatility is worse for carry trades.
+
+\hypertarget{question-22-2}{%
+\subsection{Question 22}\label{question-22-2}}
+
+\textbf{22.} Jiang's \emph{best} response to Subscriber 4 would be that active trading in trading in
+
+emerging market currencies:
+
+\textbf{A.} typically leads to return distributions that are positively skewed.
+
+\textbf{B.} should not lead to higher returns because FX markets are efficient.
+
+\textbf{C.} often leads to higher returns through carry trades, but comes with higher risks and trading costs.
+
+\textbf{Solution 22}
+
+22. C is correct. Emerging market currencies are often the investment currencies in
+
+the carry trade. This reflects the higher yields often available in their money markets compared to Developed Market economies (funding currencies are typically low-yield currencies such as the JPY). This can lead to higher holding returns, but these higher returns can also come with higher risks: carry trades are occasionally subject to panicked unwinds in stressed market conditions. When this occurs, position exit can be made more difficult by market illiquidity and higher trading costs (wider bid/offer spreads). The leverage involved in the carry trade can magnify trading losses under these circumstances. A is incorrect because return distributions are often \emph{negatively} skewed, reflecting the higher event risk (panicked carry trade unwinds, currency pegs being re-set, etc.) associated with the carry trade. B is incorrect because although FX markets are typically efficient (or very close thereto) this does not mean that higher returns are not available. The key question is whether these are abnormally high \emph{risk-adjusted} returns. Higher return in an efficient market comes with higher risk. The higher (short-term) return in the carry trade reflects the risk premia for holding unhedged currency risk, in the context of a favorable interest rate differential.
+
+\hypertarget{question-23-2}{%
+\subsection{Question 23}\label{question-23-2}}
+
+\textbf{23.} Gupta interviews a currency overlay manager on behalf of Portfolio A. The
+
+foreign currency overlay manager describes volatility-based trading, compares volatility-based trading strategies and explains how the firm uses currency options to establish positions in the foreign exchange market. The overlay manager states:
+
+Statement 1 ``Given the current stability in financial markets, several traders
+
+at our firm take advantage of the fact that most options expire out-of-the money and therefore are net-short volatility.''
+
+Statement 2 ``Traders that want to minimize the impact of unanticipated
+
+price volatility are net-long volatility.''
+
+\textbf{Compare} Statement 1 and Statement 2 and \textbf{identify} which \emph{best} explains the view of a speculative volatility trader and which best explains the view of a hedger of volatility. \textbf{Justify} your response.
+
+\textbf{Solution 23}
+
+23. Statements 1 and 2 compare differences between speculative volatility traders
+
+and hedgers of volatility. Statement 1 best explains the view of a speculative volatility trader. Speculative volatility traders often want to be net-short volatility, if they believe that market conditions will remains stable. The reason for this is that most options expire out-of-the money, and the option writer can then keep the option premium as a payment earned for accepting volatility risk. (Speculative volatility traders would want to be long volatility if they thought volatility was likely to increase.) Statement 2 best describes the view of a hedger of volatility. Most hedgers are net-long volatility since they want to buy protection from unanticipated price volatility. Buying currency risk protection generally means a long option position. This can be thought of as paying an insurance premium for protection against exchange rate volatility.
+
+\hypertarget{the-following-information-relates-to-questions-24-25}{%
+\subsubsection{The following information relates to questions 24-25}\label{the-following-information-relates-to-questions-24-25}}
+
+Renita Murimi is a currency overlay manager and market technician who serves institutional investors seeking to address currency-specific risks associated with investing in international assets. Her firm also provides volatility overlay programs. She is developing a volatility-based strategy for Emil Konev, a hedge fund manager focused on option trading. Konev seeks to implement an ``FX as an asset class'' approach distinct to his portfolio to realize speculative gains and believes the long-term strength of the US dollar is peaking.
+
+\hypertarget{question-24-1}{%
+\subsection{Question 24}\label{question-24-1}}
+
+\textbf{24. Describe} how a volatility-based strategy for Konev would \emph{most likely} contrast
+
+with Murimi's other institutional investors. \textbf{Justify} your response.
+
+\textbf{Solution 24}
+
+24. In currency markets, volatility is not constant, nor are its movements completely
+
+random. Instead, volatility is determined by a wide variety of underlying factors, both fundamental and technical, for which a trader can express an opinion. Movements in volatility are cyclical and typically subject to long periods of relative stability punctuated by sharp upward spikes in volatility as markets come under stress. Speculative volatility traders among overlay managers often want to be net short volatility because most options expire out of the money and the option writer then gets to keep the premium without delivery of the underlying currency pair. Ideally these traders would want to flip their position and be long volatility ahead of the volatility spikes, but these episodes can be notoriously difficult to time. Most hedgers, in contrast, typically run option positions that are net long volatility because they are buying protection from the unanticipated price volatility. In this case, Konev would most likely be interested in speculative gains on US dollar weakness, while the other institutional clients would be hedgers seeking to minimize trading risks. The concept of foreign exchange as an asset class for Konev will most likely permit Murimi to take foreign exchange exposure in any currency pair where there is additional value to capture. A volatility-based strategy for Konev would typically be net short, as opposed to net long, volatility to earn the related risk premium for absorbing volatility risk. In contrast, the institutional investors, as hedgers in managing net long volatility positions, would be exposed to the time decay of an option's time value.
+
+\hypertarget{question-25}{%
+\subsection{Question 25}\label{question-25}}
+
+\textbf{25. Discuss} how Murimi can use her technical skills to devise the strategy.
+
+\textbf{Solution 25}
+
+25. In forming a market view on such turning points in future exchange rate movements (e.g., peaking in the US dollar) or timing-related position entry and exit points, market technicians follow three principles: (1) Historical price data can be helpful in projecting future movements, (2) historical price patterns have a tendency to repeat and identify profitable trade opportunities, and (3) technical analysis attempts to determine not where market prices \emph{should} trade but where
+
+they \emph{will} trade. Thus, when devising a volatility strategy, Murimi can use her technical skills to time entry and exit points of positions. She can identify patterns in the historical price data on the US dollar, such as when it was overbought or oversold, meaning it has trended too far in one direction and is vulnerable to a trend reversal. She would appropriately position US dollar trades to maximize potential returns from volatility shifts that could be associated with US dollar exchange rate movements.
+
+\hypertarget{the-following-information-relates-to-questions-26-27}{%
+\subsubsection{The following information relates to questions 26-27}\label{the-following-information-relates-to-questions-26-27}}
+
+The fund manager of Portfolio B believes that setting up a full currency hedge requires a simple matching of the \emph{current} market value of the foreign-currency exposure in the portfolio with an equal and offsetting position in a forward contract.
+
+\hypertarget{question-26}{%
+\subsection{Question 26}\label{question-26}}
+
+\textbf{26. Explain} how the hedge, as described by the fund manager, will eventually expose
+
+the portfolio to currency risk.
+
+\textbf{Solution 26}
+
+26. In practice, matching the \emph{current} market value of the foreign-currency exposure
+
+in the portfolio with an equal and offsetting position in a forward contract is likely to be ineffective over time because the market value of foreign-currency assets will change with market conditions. A static hedge (i.e., an unchanging hedge) will tend to accumulate unwanted currency exposures as the value of the foreign-currency assets change. This will result in a mismatch between the market value of the foreign-currency asset portfolio and the nominal size of the forward contract used for the currency hedge (resulting in currency risk). For this reason, the portfolio manager will generally need to implement a dynamic hedge by rebalancing the portfolio periodically.
+
+\hypertarget{question-27}{%
+\subsection{Question 27}\label{question-27}}
+
+\textbf{27. Recommend} an alternative hedging strategy that will keep the hedge ratio close
+
+to the target hedge ratio. \textbf{Identify} the main disadvantage of implementing such a strategy.
+
+\textbf{Solution 27}
+
+27. The fund manager should implement a dynamic hedging approach. Dynamic
+
+hedging requires rebalancing the portfolio periodically. The rebalancing would require adjusting some combination of the size, number, and maturities of the foreign-currency contracts. Although rebalancing a dynamic hedge will keep the actual hedge ratio close to the target hedge ratio, it has the disadvantage of increased transaction costs compared to a static hedge.
+
+\hypertarget{the-following-information-relates-to-questions-28-31}{%
+\subsubsection{The following information relates to questions 28-31}\label{the-following-information-relates-to-questions-28-31}}
+
+Rika Björk runs the currency overlay program at a large Scandinavian investment fund, which uses the Swedish krona (SEK) as its reporting currency. She is managing the fund's exposure to GBP-denominated assets, which are currently hedged with a GBP 100,000,000 forward contract (on the SEK/GBP cross rate, which is currently at 10.6875 spot). The maturity for the forward contract is December 1, which is still several months away. However, since the contract was initiated the value of the fund's assets has declined by GBP 7,000,000. As a result, Björk wants to rebalance the hedge immediately. Next Björk turns her attention to the fund's Swiss franc (CHF) exposures. In order to maintain some profit potential Björk wants to hedge the exposure using a currency option, but at the same time, she wants to reduce hedging costs. She believes that there is limited upside for the SEK/CHF cross rate. Björk then examines the fund's EUR-denominated exposures. Due to recent monetary tightening by the Riksbank (the Swedish central bank) forward points for the SEK/EUR rate have swung to a premium. The fund's EUR-denominated exposures are hedged with forward contracts. Finally Björk turns her attention to the fund's currency exposures in several emerging markets. The fund has large positions in several Latin American bond markets, but Björk does not feel that there is sufficient liquidity in the related foreign exchange derivatives to easily hedge the fund's Latin American bond markets exposures. However, the exchange rates for these countries, measured against the SEK, are correlated with the MXN/SEK exchange rate. (The MXN is the Mexican peso, which is considered to be among the most liquid Latin American currencies). Björk considers using forward positions in the MXN to cross-hedge the fund's Latin American currency exposures.
+
+\hypertarget{question-28}{%
+\subsection{Question 28}\label{question-28}}
+
+\textbf{28.} To rebalance the SEK/GBP hedge, and assuming all instruments are based on
+
+SEK/GBP, Björk would buy:
+
+\textbf{A.} GBP 7,000,000 spot.
+
+\textbf{B.} GBP 7,000,000 forward to December 1.
+
+\textbf{C.} SEK 74,812,500 forward to December 1.
+
+\textbf{Solution 28}
+
+28. B is correct. The GBP value of the assets has declined, and hence the hedge needs
+
+to be \emph{reduced} by GBP 7,000,000. This would require buying the GBP forward to net the outstanding (short) forward contract to an amount less than GBP 100,000,000. A is incorrect because to rebalance the hedge (reduce the net size of the short forward position) the GBP must be bought \emph{forward}, not with a spot transaction. C is incorrect because the GBP must be bought, not sold. Buying SEK against the GBP is equivalent to selling GBP. Moreover, the amount of SEK that would be sold forward (to buy GBP 7,000,000 forward) would be determined by the \emph{forward} rate, not the spot rate (7,000,000 × 10.6875 = 74,812,500).
+
+\hypertarget{question-29}{%
+\subsection{Question 29}\label{question-29}}
+
+\textbf{29.} Given her investment goals and market view, and assuming all options are based
+
+on SEK/CHF, the \emph{best} strategy for Björk to manage the fund's CHF exposure would be to buy an:
+
+\textbf{A.} ATM call option.
+
+\textbf{B.} ITM call option and write an OTM call option.
+
+\textbf{C.} OTM put option and write an OTM call option.
+
+\textbf{Solution 29}
+
+29. C is correct. The fund holds CHF-denominated assets and hence Björk wants
+
+to protect against a depreciation of the CHF against the SEK, which would be a down-move in the SEK/CHF cross rate. An OTM put option provides some downside protection against such a move, while writing an OTM call option helps reduce the cost of this option structure. Note that Björk does not expect that the SEK/CHF rate will increase, so this option (in her view) will likely expire OTM and allow her to keep the premia. This hedging structure is known as a short risk reversal (or a collar) and is a popular hedging strategy. A is incorrect because the ATM call option will not protect against a decrease in the SEK/CHF rate. An ATM option is also expensive (compared to an OTM option). Note that Björk does not expect the SEK/CHF rate to increase, so would not want a long call option position for this rate. B is incorrect because this structure is expensive (via the long ITM call option) and does not protect against a decrease in the SEK/CHF rate.
+
+\hypertarget{question-30}{%
+\subsection{Question 30}\label{question-30}}
+
+\textbf{30.} Given the recent movement in the forward premium for the SEK/EUR rate, Björk
+
+can expect that the hedge will experience higher:
+
+\textbf{A.} basis risk.
+
+\textbf{B.} roll yield.
+
+\textbf{C.} premia income.
+
+\textbf{Solution 30}
+
+30. B is correct. To hedge the EUR-denominated assets Björk will be selling forward
+
+contracts on the SEK/EUR cross rate. A higher forward premium will result in higher roll return as Björk is selling the EUR forward at a higher all-in forward
+
+rate, and closing out the contract at a lower rate (all else equal), given that the forward curve is in contango. A is incorrect because Björk is hedging EUR-denominated assets with a EUR-denominated forward contract. While it is true that the gap between spot and forward rates will be higher the higher the interest rate differential between countries, this gap (basis) converges to zero near maturity date, when the forward contracts would be rolled. C is incorrect because forward contracts do not generate premia income; writing options does.
+
+\hypertarget{question-31}{%
+\subsection{Question 31}\label{question-31}}
+
+\textbf{31.} The \emph{most} important risk to Björk's Latin American currency hedge would be
+
+changes in:
+
+\textbf{A.} forward points.
+
+\textbf{B.} exchange rate volatility.
+
+\textbf{C.} cross-currency correlations.
+
+\textbf{Solution 31}
+
+31. C is correct. A cross hedge exposes the fund to basis risk; that is, the risk that the
+
+hedge fails to protect against adverse currency movements because the correlations between the value of the assets being hedged and the hedging instrument change. A is incorrect because movements in forward points (and hence roll yield) would be of secondary importance compared to the basis risk of a cross hedge. B is incorrect because exchange rate volatility would not necessarily affect a hedge based on forward contracts, as long as the correlations between the underlying assets and the hedge remained stable. Although relevant, volatility in itself is not the ``most'' important risk to consider for a cross-hedge. (However, movements in volatility would affect hedges based on currency options.)
+
+\hypertarget{the-following-information-relates-to-questions-32-34}{%
+\subsubsection{The following information relates to questions 32-34}\label{the-following-information-relates-to-questions-32-34}}
+
+Rosario Delgado is an investment manager in Spain. Delgado's client, Max Rivera, seeks assistance with his well-diversified investment portfolio denominated in US dollars. Rivera's reporting currency is the euro, and he is concerned about his US dollar exposure. His portfolio IPS requires monthly rebalancing, at a minimum. The portfolio's market value is USD2.5 million. Given Rivera's risk aversion, Delgado is considering a monthly hedge using either a one-month forward contract or one-month futures contract.
+
+\hypertarget{question-32}{%
+\subsection{Question 32}\label{question-32}}
+
+\textbf{32. Determine} which type of hedge instrument combination is \emph{most} appropriate for
+
+Rivera's situation. \textbf{Justify} your selection.
+
+\textbf{Choices:} Static forward; static futures; dynamic forward; dynamic futures.
+
+\textbf{Solution 32}
+
+32.
+
+\textbf{Answer: Dynamic Forward.}
+
+\textbf{Static vs. Dynamic Justifications:}
+\begin{enumerate}
+\item Both Rivera and Delgado are risk averse.
+\item The portfolio's IPS requires monthly rebalancing.
+\end{enumerate}
+
+\textbf{Forward vs. Futures Justifications:}
+\begin{enumerate}
+\item A forward contract is less expensive.
+\item A forward contract has greater liquidity.
+\end{enumerate}
+
+The hedge instrument combination most appropriate for Rivera's portfolio is a dynamic forward hedge for the reasons noted below. First, a dynamic hedge is most appropriate here. A static hedge (i.e., unchanging hedge) will avoid transaction costs but will also tend to accumulate unwanted currency exposures as the value of the foreign-currency assets change. This characteristic will cause a mismatch between the market value of the foreign-currency asset portfolio and the nominal size of the forward contract used for the currency hedge; this is pure currency risk. Given this potential mismatch and because both Rivera and Delgado are risk averse, Delgado should implement a dynamic hedge by rebalancing the portfolio at least on a monthly basis. Delgado must assess the cost--benefit trade-offs of how frequently to dynamically rebalance the hedge. This depends on a variety of factors (manager risk aversion, market view, IPS guidelines). The higher the degree of risk aversion, the more frequently the hedge is likely to be rebalanced back to the ``neutral'' hedge ratio. A forward contract is more suitable because in comparison to a futures contract, a forward contract is more flexible in terms of currency pair, settlement date, and transaction amount. Forward contracts are also simpler than futures contracts from an administrative standpoint owing to the absence of margin requirements, reducing portfolio management expense. Finally, forward contracts are more liquid than futures for trading in large sizes because the daily trade volume for OTC currency forward contracts dwarfs those for exchange-traded futures contracts.
+
+\hypertarget{question-33}{%
+\subsection{Question 33}\label{question-33}}
+
+\textbf{33.} Assume Rivera's portfolio was perfectly hedged. It is now time to rebalance the
+
+portfolio and roll the currency hedge forward one month. The relevant data for rebalancing are provided in Exhibit 1.
+
+\textbf{Exhibit 1: Portfolio and Relevant Market Data}
+
+\begin{longtable}[]{@{}*{3}{>{\raggedright\arraybackslash}p{0.29333\textwidth}}@{}}
+\toprule
+\endhead
+& \textbf{One Month Ago} & \textbf{Today}\tabularnewline
+Portfolio value of assets (USD) & 2,500,000 & 2,650,000\tabularnewline
+USD/EUR spot rate (bid--offer) & 1.1713/1.1714 & 1.1575/1.1576\tabularnewline
+One-month forward points (bid--offer) & 9/10 & 6/7\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Calculate} the net cash flow (in euros) as of today to maintain the desired hedge. \textbf{Show} your calculations.
+
+\textbf{Solution 33}
+
+33. When hedging one month ago, Delgado would have sold USD2,500,000 one
+
+month forward against the euro. To calculate the net cash flow (in euros) today, the following steps are necessary:
+
+\textbf{1.} Sell USD2,500,000 at the one-month forward rate stated in the forward contract. Selling US dollars against the euro means buying euros, which is the base currency in the USD/EUR forward rate. Therefore, the offer side of the market must be used to calculate the inflow in euros.
+
+All-in forward rate = 0.8914 + (30/10,000) = 0.8944
+
+USD2,500,000 / 0.8944 = EUR2,795,169.95.
+
+\textbf{2.} Buy USD2,500,000 at the spot rate to offset the USD sold in Step 1 above. Buying the US dollar against the euro means selling euros, which is the base currency in the USD/EUR spot rate. Therefore, the bid side of the market must be used to calculate the inflow in euros.
+
+USD2,500,000 / 0.8875 = EUR2,816,901.41.
+
+\textbf{3.} Therefore, the net cash flow is equal to EUR2,795,169.95 -- EUR2,816,901.41, which is equal to a net outflow of EUR21,731.46.
+
+To maintain the desired hedge, Delgado will then enter into a new forward contract to sell the USD2,650,000. There will be no additional cash flow today arising from the new forward contract.
+
+\hypertarget{question-34}{%
+\subsection{Question 34}\label{question-34}}
+
+\textbf{34.} With the US dollar currently trading at a forward premium and US interest rates
+
+lower than Spanish rates, Delgado recommends trading against the forward rate bias to earn additional return from a positive roll yield. \textbf{Identify} \emph{two} strategies Delgado should use to earn a positive roll yield. \textbf{Describe} the specific steps needed to execute each strategy.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Identify} \emph{two} strategies Delgado should use to earn a positive roll yield. & \textbf{Describe} the specific steps needed to execute \emph{each} strategy.\tabularnewline
+1. &\tabularnewline
+2. &\tabularnewline
+\bottomrule
+\end{longtable}
+
+\textbf{Solution 34}
+
+34.
+
+\begin{longtable}[]{@{}*{2}{>{\raggedright\arraybackslash}p{0.44000\textwidth}}@{}}
+\toprule
+\endhead
+\textbf{Identify} \emph{two} strategies Delgado should use to earn a positive roll yield. & \textbf{Describe} the specific steps needed to execute \emph{each} strategy.\tabularnewline
+1. Implement the carry trade. & Buy (invest in) the high-yield currency and sell (borrow) the low-yield currency.\tabularnewline
+2. Trade the forward rate bias. & Buy (invest in) the forward discount currency and sell (borrow) the forward premium currency.\tabularnewline
+\bottomrule
+\end{longtable}
+
+Given that the base currency (the US dollar) is trading at a forward premium, the hedge requires the sale of US dollar forward, resulting in a positive roll yield. The concept of roll yield is very similar to forward rate bias and the carry trade. Here, Delgado is suggesting a strategy to pursue when there is a negative roll yield, because a hedger trading against the forward bias would be buying US dollars at a forward premium instead of selling them. The carry trade strategy of borrowing in low-yield currencies and investing in high-yield currencies is equivalent to trading the forward rate bias, not against it.
+
+\hypertarget{question-35}{%
+\subsection{Question 35}\label{question-35}}
+
+\textbf{35.} Carnoustie Capital Management, Ltd. (CCM), a UK-based global investment
+
+advisory firm, is considering adding an emerging market currency product to its offerings. CCM has for the past three years managed a ``model'' portfolio of emerging market currencies using the same investment approach as its developed economy currency products. The risk and return measures of the ``model'' portfolio compare favorably with the one- and three-year emerging market benchmark performance net of CCM's customary advisory fee and estimated trading costs. Mindful of the higher volatility of emerging market currencies, CCM management is particularly pleased with the ``model'' portfolio's standard deviation, Sharpe ratio, and value at risk (VAR) in comparison to those of its developed economy products. Recognizing that market conditions have been stable since the ``model'' portfolio's inception, CCM management is sensitive to the consequences of extreme market events for emerging market risk and return. \textbf{Evaluate} the application of emerging market and developed market investment return probability distributions for CCM's potential new product.
+
+\textbf{Solution 35}
+
+35. Emerging market currency trades are subject to relatively frequent extreme
+
+events and market stresses. Thus, return probability distributions for emerging market investments exhibit fatter tails than the normal distributions that are customarily used to evaluate developed market investment performance. Additionally, emerging market return probability distributions also have a pronounced negative skew when compared with developed market (normal) distributions. Given these differences, risk management and control tools (such as VAR) that depend on normal distributions can be misleading under extreme market conditions and greatly understate the risks to which the portfolio is exposed. Likewise, many investment performance measures used to evaluate performance are also based on the normal distribution. As a result, historical performance evaluated by such measures as the Sharpe ratio can look very attractive when market conditions are stable, but this apparent outperformance can disappear into deep losses faster than most investors can react. Short-term stability in emerging markets can give investors a false sense of overconfidence and thereby encourage over-positioning based on the illusion of normally distributed returns. Thus, CCM should not assume a normal distribution for its ``model'' emerging market portfolio. CCM should assume a fatter-tailed, negatively skewed return probability distribution better reflecting the risk exposure to extreme events.
+
+\end{document}
