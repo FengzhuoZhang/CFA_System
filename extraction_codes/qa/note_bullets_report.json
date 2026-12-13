@@ -1,0 +1,95 @@
+{
+  "core-1": {
+    "source_pages": 48,
+    "source_bullets": 727,
+    "matched_bullets": 727,
+    "unmatched_bullets": 0,
+    "matched_by_depth": {
+      "0": 5,
+      "1": 24,
+      "2": 89,
+      "3": 267,
+      "4": 272,
+      "5": 58,
+      "6": 12
+    },
+    "unmatched": []
+  },
+  "core-2": {
+    "source_pages": 111,
+    "source_bullets": 1379,
+    "matched_bullets": 1379,
+    "unmatched_bullets": 0,
+    "matched_by_depth": {
+      "0": 7,
+      "1": 42,
+      "2": 125,
+      "3": 322,
+      "4": 501,
+      "5": 310,
+      "6": 70,
+      "7": 2
+    },
+    "unmatched": [],
+    "manual_matches": [
+      {
+        "page": 70,
+        "depth": 2,
+        "line_index": 13,
+        "reason": "Rendered PDF shows the vector bullet beside the second table header."
+      }
+    ]
+  },
+  "core-3": {
+    "source_pages": 50,
+    "source_bullets": 684,
+    "matched_bullets": 684,
+    "unmatched_bullets": 0,
+    "matched_by_depth": {
+      "0": 3,
+      "1": 14,
+      "2": 60,
+      "3": 207,
+      "4": 259,
+      "5": 105,
+      "6": 24,
+      "7": 12
+    },
+    "unmatched": []
+  },
+  "core-4": {
+    "source_pages": 61,
+    "source_bullets": 752,
+    "matched_bullets": 752,
+    "unmatched_bullets": 0,
+    "matched_by_depth": {
+      "0": 3,
+      "1": 15,
+      "2": 52,
+      "3": 158,
+      "4": 279,
+      "5": 214,
+      "6": 29,
+      "7": 2
+    },
+    "unmatched": []
+  },
+  "pathway": {
+    "source_pages": 172,
+    "source_bullets": 1829,
+    "matched_bullets": 1829,
+    "unmatched_bullets": 0,
+    "matched_by_depth": {
+      "0": 8,
+      "1": 31,
+      "2": 114,
+      "3": 363,
+      "4": 559,
+      "5": 482,
+      "6": 223,
+      "7": 44,
+      "8": 5
+    },
+    "unmatched": []
+  }
+}

@@ -14,8 +14,9 @@ computer only by default. To use another port, pass `--port 8080`.
 
 The site has three work areas:
 
-- **Notes:** all five note books, organized by chapter and original PDF page;
-  the left contents panel jumps to a selected page. Tables, formulas, and
+- **Notes:** all five note books, with the source PDFs' bullet nesting restored
+  in the reader. The left contents panel lists the first-level topic titles
+  and jumps to the matching source page and heading. Tables, formulas, and
   diagrams are rendered in the browser.
 - **Tests:** six question banks, retaining their learning-module sections and
   shared case material. A multiple-choice answer with a reliable source key is
@@ -33,7 +34,15 @@ Both files are excluded from Git. Keep a backup of the SQLite file if you want
 to move your progress to another computer.
 
 The website content is generated from the proofread LaTeX files in
-`extracted_files`. To regenerate it after editing those files, run:
+`extracted_files`. The PDF bullet geometry is saved in
+`website/data/note_bullets.json`, because most original bullets are vector
+circles rather than LaTeX `\item` commands. To rebuild the bullet map after
+changing the source PDFs or LaTeX, use the Python environment from
+`extraction_codes/requirements.txt` and run
+`python3 extraction_codes/pdf/extract_note_bullets.py`. Its coverage report is
+`extraction_codes/qa/note_bullets_report.json`.
+
+To regenerate the website content, run:
 
 ```sh
 python3 website/build_notes.py
@@ -43,6 +52,8 @@ python3 website/build_questions.py
 Those commands require Pandoc. Serving the already generated site requires
 only Python 3.12 or newer. The generated content uses native browser MathML
 and does not depend on a CDN.
+
+The note hierarchy validation is recorded in `website/note_hierarchy_qa.md`.
 
 Run `python3 website/qa_questions.py` after rebuilding to check question order,
 sections, vignettes, answer keys, and tables. The results and coverage counts

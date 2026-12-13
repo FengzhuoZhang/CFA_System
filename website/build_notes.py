@@ -13,6 +13,11 @@ import json
 import re
 import subprocess
 
+if __package__:
+    from .note_hierarchy import annotate_native_lines, load_bullets, structure_page
+else:
+    from note_hierarchy import annotate_native_lines, load_bullets, structure_page
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "extracted_files"
@@ -325,9 +330,11 @@ def rewrite_images(html: str) -> str:
     return IMAGE.sub(replace, html)
 
 
-def build_one(note_id: str, title: str, filename: str, expected_pages: int) -> dict:
+def build_one(note_id: str, title: str, filename: str, expected_pages: int,
+              bullet_pages: dict) -> dict:
     tex = (SOURCES / filename).read_text(encoding="utf-8")
-    html = rewrite_images(convert(tex))
+    annotated, native_lines = annotate_native_lines(tex, note_id)
+    html = rewrite_images(convert(annotated))
     source_images = len(re.findall(r"\\includegraphics(?:\[[^]]*\])?\{[^}]+\}", tex))
     rendered_images = len(IMAGE.findall(html))
     if rendered_images != source_images:
@@ -340,6 +347,8 @@ def build_one(note_id: str, title: str, filename: str, expected_pages: int) -> d
 
     sections = []
     section = None
+    outline = []
+    current_topic = None
     for number, body in page_chunks(html, expected_pages):
         chapter = chapter_on_page(body)
         if section is None or (chapter and chapter != section["title"]):
@@ -349,19 +358,39 @@ def build_one(note_id: str, title: str, filename: str, expected_pages: int) -> d
                 "pages": [],
             }
             sections.append(section)
+            current_topic = None
+        structured, topics = structure_page(
+            body, number, native_lines.get(number, {}),
+            bullet_pages.get(str(number), []),
+        )
+        if plain_html(structured) != plain_html(body):
+            raise ValueError(f"{filename} page {number}: list reconstruction changed text")
+        if structured.count("<ul") != structured.count("</ul>") or \
+           structured.count("<li") != structured.count("</li>"):
+            raise ValueError(f"{filename} page {number}: unbalanced reconstructed list")
+        outline.extend(topics)
+        title_for_page = (topics[0]["title"] if topics else
+                          chapter or current_topic or page_title(body, number, chapter))
         section["pages"].append({
             "number": number,
-            "title": page_title(body, number, chapter),
-            "html": body,
+            "title": title_for_page,
+            "html": structured,
         })
+        if topics:
+            current_topic = topics[-1]["title"]
+
+    if not outline:
+        raise ValueError(f"{filename}: no first-level topics found in PDF bullet map")
 
     print(f"{title}: {expected_pages} pages, {len(sections)} sections, "
-          f"{source_tables} tables, {source_images} pictures")
-    return {"id": note_id, "title": title, "sections": sections}
+          f"{len(outline)} topics, {source_tables} tables, {source_images} pictures")
+    return {"id": note_id, "title": title, "sections": sections,
+            "outline": outline}
 
 
 def main() -> None:
-    notes = [build_one(*spec) for spec in NOTES]
+    bullets = load_bullets()
+    notes = [build_one(*spec, bullets.get(spec[0], {})) for spec in NOTES]
     pictures = {
         Path(src).name
         for note in notes

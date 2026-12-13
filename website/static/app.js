@@ -51,8 +51,8 @@
     return text.length > length ? `${text.slice(0, length).trimEnd()}…` : text;
   }
 
-  function noteHash(doc, page) {
-    return `#notes?doc=${encodeURIComponent(doc)}${page != null ? `&page=${encodeURIComponent(page)}` : ''}`;
+  function noteHash(doc, page, item = '') {
+    return `#notes?doc=${encodeURIComponent(doc)}${page != null ? `&page=${encodeURIComponent(page)}` : ''}${item ? `&item=${encodeURIComponent(item)}` : ''}`;
   }
 
   function testHash(bank, section, question) {
@@ -207,14 +207,27 @@
     const entry = entries[index];
     if (!entry) return setMain('<div class="empty-state"><h2>This note is empty</h2></div>', seq);
     const noteSelect = `<select class="select-input" aria-label="Choose note" data-select="note">${summaries.map(item => `<option value="${esc(item.id)}" ${item.id === docId ? 'selected' : ''}>${esc(item.title)}</option>`).join('')}</select>`;
-    const outline = sections.map(section => {
-      const open = (section.pages || []).some(page => String(page.number) === String(entry.page.number));
-      const links = (section.pages || []).map(page => `<a class="outline-link${String(page.number) === String(entry.page.number) ? ' active' : ''}" href="${noteHash(docId, page.number)}" ${String(page.number) === String(entry.page.number) ? 'aria-current="page"' : ''}><span class="outline-number">${esc(page.number)}</span><span>${esc(page.title || `Page ${page.number}`)}</span></a>`).join('');
-      return `<details class="outline-section" ${open ? 'open' : ''}><summary>${esc(section.title)}</summary><div class="outline-items">${links}</div></details>`;
-    }).join('');
+    const noteTopics = Array.isArray(doc.outline)
+      ? doc.outline.filter(item => item && item.title && entries.some(entry => String(entry.page.number) === String(item.page)))
+      : [];
+    const requestedItem = params.get('item');
+    const exactTopic = requestedItem ? noteTopics.findIndex(item => String(item.page) === String(entry.page.number) && item.anchor === requestedItem) : -1;
+    const firstTopicOnPage = noteTopics.findIndex(item => String(item.page) === String(entry.page.number));
+    const previousTopic = noteTopics.reduce((found, item, position) => Number(item.page) < Number(entry.page.number) ? position : found, -1);
+    const activeTopic = exactTopic >= 0 ? exactTopic : firstTopicOnPage >= 0 ? firstTopicOnPage : previousTopic;
+    const outline = noteTopics.length
+      ? `<nav class="note-topic-list" aria-label="Top-level note topics">${noteTopics.map((item, position) => {
+        const active = position === activeTopic;
+        return `<a class="outline-link note-topic-link${active ? ' active' : ''}" href="${noteHash(docId, item.page, item.anchor)}" ${active ? 'aria-current="location"' : ''}>${esc(item.title)}</a>`;
+      }).join('')}</nav>`
+      : sections.map(section => {
+        const open = (section.pages || []).some(page => String(page.number) === String(entry.page.number));
+        const links = (section.pages || []).map(page => `<a class="outline-link${String(page.number) === String(entry.page.number) ? ' active' : ''}" href="${noteHash(docId, page.number)}" ${String(page.number) === String(entry.page.number) ? 'aria-current="page"' : ''}><span class="outline-number">${esc(page.number)}</span><span>${esc(page.title || `Page ${page.number}`)}</span></a>`).join('');
+        return `<details class="outline-section" ${open ? 'open' : ''}><summary>${esc(section.title)}</summary><div class="outline-items">${links}</div></details>`;
+      }).join('');
     const previous = entries[index - 1];
     const next = entries[index + 1];
-    const header = pageHeader('Notes / Reading', doc.title, `${entries.length} source pages · ${sections.length} sections`, `<span class="pill accent">Page ${esc(entry.page.number)} of ${entries.length}</span>`);
+    const header = pageHeader('Notes / Reading', doc.title, `${entries.length} source pages · ${noteTopics.length ? `${noteTopics.length} topics` : `${sections.length} sections`}`, `<span class="pill accent">Page ${esc(entry.page.number)} of ${entries.length}</span>`);
     setMain(`${header}<div class="study-layout">
       <aside class="outline-card" aria-label="Notes contents"><div class="outline-top"><p class="outline-heading">Choose a note</p>${noteSelect}</div><div class="outline-list">${outline}</div></aside>
       <article class="reader-card"><div class="reader-head"><div><p class="eyebrow" style="margin:0">${esc(entry.section.title)}</p><h2>${esc(entry.page.title || `Source page ${entry.page.number}`)}</h2></div><span class="pill">Source page ${esc(entry.page.number)}</span></div>
@@ -222,6 +235,12 @@
         <div class="reader-footer"><a class="secondary-button" href="${previous ? noteHash(docId, previous.page.number) : '#'}" ${previous ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>${icon('back', 'button-icon')} Previous</a><a class="secondary-button" href="${next ? noteHash(docId, next.page.number) : '#'}" ${next ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>Next ${icon('arrow', 'button-icon')}</a></div>
       </article>
     </div>`, seq);
+    if (exactTopic >= 0) requestAnimationFrame(() => {
+      if (seq !== state.routeSeq) return;
+      const reader = document.querySelector('.reader-body');
+      const target = document.getElementById(requestedItem);
+      if (target && reader?.contains(target)) target.scrollIntoView({ block: 'start', behavior: 'instant' });
+    });
   }
 
   function questionOutline(bank, section, questions, activeId) {
