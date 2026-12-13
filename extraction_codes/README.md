@@ -62,6 +62,26 @@ Pathway base extraction, it runs `fix_core4.py`, `fix_core4_fx.py`,
 and the visual review of embedded screenshots. The Core 4 page 19 payoff
 diagram is reinserted by `fix_core4.py` after the bull-spread table.
 
+The final PDF pass restores source emphasis with `style_core12.py`,
+`style_core34.py`, `style_core3_screenshot_tables.py`,
+`style_core3_bond_table.py`, `style_core3_late_screenshots.py`,
+`style_core34_screenshot_gaps.py`,
+`style_pathway.py`,
+`style_pathway_screenshots.py`, `style_pathway_screenshots_more.py`,
+`style_pathway_screenshots_late.py`, `style_pathway_screenshots_finishing.py`,
+`style_pathway_early_screenshots.py`, and
+`style_pathway_equation_screenshots.py`, followed by
+`style_pathway_layout.py`, `style_pathway_screenshots_tail.py`,
+`style_pathway_remaining_early.py`, and `style_pathway_late_gaps.py`.
+`restore_core4_equity_swap_diagram.py` also retains the source page 31
+cash-flow arrows alongside their text transcription.
+These postprocessors map PDF text color, yellow fill, and bold glyphs to
+`\textcolor`, `\colorbox`, and `\textbf` in the LaTeX. The source emphasis is
+drawn into the PDF pages rather than stored as PDF Highlight annotations.
+Text transcribed from screenshots is kept as editable text and is styled where
+the source image shows corresponding emphasis. `rebuild.py --pdf` runs these
+passes after the earlier proofreading corrections.
+
 ## Dependencies
 
 - Python 3 with `pypdf`, `pdfplumber`, and `Pillow` (see `requirements.txt`).
@@ -97,3 +117,12 @@ text audit scripts are `qa/check_core12_native.py`,
 `qa/pathway_early_structured.md` records the second pass over its early
 tables. Run `python3 extraction_codes/qa/audit_outputs.py` to verify that every
 source has a LaTeX file and every picture is referenced.
+
+`qa/check_note_style_text.py` compares the five styled notes with the saved
+pre-styling Git revision, stripping presentation commands first. It checks
+that restoring emphasis did not change the proofread text. The native-text
+audits also strip these commands before comparing PDF text to LaTeX.
+The visual style reviews are in `qa/style_core12.md`,
+`qa/style_core3_screenshot_tables.md`, `qa/style_core34.md`,
+`qa/style_pathway.md`, `qa/style_pathway_remaining_early.md`,
+`qa/style_pathway_late_gaps.md`, and `qa/style_additional_screenshots.md`.

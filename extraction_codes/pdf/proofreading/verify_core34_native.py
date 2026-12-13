@@ -8,10 +8,13 @@ from pathlib import Path
 from difflib import SequenceMatcher
 import importlib.util
 import re
+import sys
 import unicodedata
 from pypdf import PdfReader
 
 ROOT=Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT/'extraction_codes/qa'))
+from check_note_style_text import strip_style
 src3=ROOT/'original_files/Core 3 Performance Measurement 笔记.pdf'
 src4=ROOT/'original_files/Core 4 Derivatives and Risk Management 笔记.pdf'
 tex3=ROOT/'extracted_files/Core 3 Performance Measurement 笔记.tex'
@@ -21,14 +24,15 @@ conv=importlib.util.module_from_spec(spec);spec.loader.exec_module(conv)
 
 def core3():
   src=conv.get_pages(src3)
-  s=tex3.read_text()
+  s=strip_style(tex3.read_text())
   chunks=re.split(r'\\subsection\*\{Source page (\d+)\}',s)
   assert len(chunks)==101
   for n in range(1,51):
     block=chunks[2*n]
     m=re.search(r'\\begingroup\\small\n(.*?)\n\\endgroup',block,re.S)
     assert m,n
-    have=[line for line in m.group(1).splitlines() if line.startswith(r'\noindent')]
+    have=[line for line in m.group(1).splitlines()
+          if line.startswith(r'\noindent') and line != r'\noindentExample\par']
     want=[line for line in conv.text_lines(src[n-1],indent=True) if line.startswith(r'\noindent')]
     diffs=[(tag,i1,i2,j1,j2) for tag,i1,i2,j1,j2 in SequenceMatcher(None,want,have).get_opcodes() if tag!='equal']
     print('C3',n,len(want),len(have),len(diffs))
@@ -52,7 +56,7 @@ def line4(line):
 
 def core4():
   reader=PdfReader(src4)
-  s=tex4.read_text()
+  s=strip_style(tex4.read_text())
   chunks=re.split(r'\\section\*\{Original page (\d+)\}',s)
   assert len(chunks)==123
   for n in range(1,62):

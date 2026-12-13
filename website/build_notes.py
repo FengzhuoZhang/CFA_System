@@ -34,6 +34,30 @@ HTML_TAG = re.compile(r"<[^>]+>")
 CHAPTER = re.compile(r"^第[一二三四五六七八九十百0-9]+章\s*.+")
 PARAGRAPH = re.compile(r"<(?:p|h[2-5])\b[^>]*>(.*?)</(?:p|h[2-5])>", re.DOTALL | re.IGNORECASE)
 IMAGE = re.compile(r'<img\b[^>]*\bsrc="([^"]+)"[^>]*>', re.IGNORECASE)
+INLINE_COLOR = re.compile(r'(?P<property>background-color|color):\s*(?P<value>[A-Za-z][A-Za-z0-9!]*)(?=[;"\s])')
+CELL_COLOR = re.compile(r'\\cellcolor\{(?P<color>[A-Za-z][A-Za-z0-9!]*)\}')
+COLORED_TABLE_CELL = re.compile(
+    r'<(?P<tag>td|th)(?P<attrs>[^>]*)>\s*'
+    r'<span style="background-color: (?P<color>#[0-9a-f]{6})">'
+    r'(?P<body>.*?)</span>\s*</(?P=tag)>',
+    re.DOTALL | re.IGNORECASE,
+)
+MATH_REGION = re.compile(
+    r'\\begin\{(?P<env>align\*?|equation\*?|gather\*?)\}.*?'
+    r'\\end\{(?P=env)\}|'
+    r'\\\[.*?\\\]|\\\(.*?\\\)|(?<!\\)\$(?:\\.|[^$])*\$',
+    re.DOTALL,
+)
+
+SOURCE_COLORS = {
+    "red": (220, 45, 30),
+    "orange": (255, 175, 56),
+    "blue": (61, 168, 245),
+    "green": (117, 201, 64),
+    "yellow": (255, 255, 0),
+    "white": (255, 255, 255),
+    "black": (0, 0, 0),
+}
 
 
 def plain_html(fragment: str) -> str:
@@ -42,6 +66,10 @@ def plain_html(fragment: str) -> str:
 
 def normalize_for_html(source: str) -> str:
     """Undo print-only sizing macros which Pandoc otherwise silently drops."""
+    source = preserve_fcolorbox_content(source)
+    source = inline_table_cell_colors(source)
+    source = strip_unsupported_math_colors(source)
+    source = normalize_math_bold_text(source)
     table_box = re.compile(
         r"\\resizebox\{\\linewidth\}\{!\}\{(\\begin\{tabular\}.*?\\end\{tabular\})\}",
         re.DOTALL,
@@ -66,6 +94,48 @@ def normalize_for_html(source: str) -> str:
     return source
 
 
+def preserve_fcolorbox_content(source: str) -> str:
+    """Pandoc drops framed color boxes, including their text and formulas."""
+    command = r"\fcolorbox"
+
+    def argument(start: int) -> tuple[str, int]:
+        if start >= len(source) or source[start] != "{":
+            raise ValueError("Expected a braced fcolorbox argument")
+        depth = 1
+        index = start + 1
+        while index < len(source):
+            if source[index:index + 2] in (r"\{", r"\}"):
+                index += 2
+                continue
+            if source[index] == "{":
+                depth += 1
+            elif source[index] == "}":
+                depth -= 1
+                if depth == 0:
+                    return source[start + 1:index], index + 1
+            index += 1
+        raise ValueError("Unclosed fcolorbox argument")
+
+    result = []
+    position = 0
+    while True:
+        start = source.find(command + "{", position)
+        if start < 0:
+            result.append(source[position:])
+            break
+        result.append(source[position:start])
+        index = start + len(command)
+        border, index = argument(index)
+        background, index = argument(index)
+        content, index = argument(index)
+        colored = r"\textcolor{" + border + "}{" + content + "}"
+        if background.lower() != "white":
+            colored = r"\colorbox{" + background + "}{" + colored + "}"
+        result.append(colored)
+        position = index
+    return "".join(result)
+
+
 def convert(source: str) -> str:
     result = subprocess.run(
         ["pandoc", "-f", "latex", "-t", "html5", "--mathml"],
@@ -76,7 +146,138 @@ def convert(source: str) -> str:
     )
     if result.stderr.strip():
         raise RuntimeError("Pandoc warnings indicate math or content loss:\n" + result.stderr)
-    return result.stdout
+    return color_table_cells(normalize_inline_colors(result.stdout))
+
+
+def inline_table_cell_colors(source: str) -> str:
+    """Turn LaTeX cell fills into spans Pandoc can carry into HTML."""
+    result = []
+    position = 0
+    for match in CELL_COLOR.finditer(source):
+        if match.start() < position:
+            continue
+        result.append(source[position:match.start()])
+        index = match.end()
+        depth = 0
+        while index < len(source):
+            if depth == 0 and (source[index] == '&' or
+                               source.startswith(r'\\', index) or
+                               source.startswith(r'\tabularnewline', index)):
+                break
+            if source[index:index + 2] in (r'\&', r'\{', r'\}'):
+                index += 2
+                continue
+            if source[index] == '{':
+                depth += 1
+            elif source[index] == '}':
+                depth -= 1
+            index += 1
+        result.append(r'\colorbox{' + match.group('color') + '}{' +
+                      source[match.end():index].strip() + '}')
+        position = index
+    result.append(source[position:])
+    return ''.join(result)
+
+
+def strip_unsupported_math_colors(source: str) -> str:
+    """Keep colored formula content when Pandoc renders MathML."""
+    commands = {'textcolor': 2, 'colorbox': 2, 'fcolorbox': 3}
+
+    def braced(text: str, start: int) -> tuple[str, int]:
+        if start >= len(text) or text[start] != '{':
+            raise ValueError('Expected a braced LaTeX color argument')
+        depth = 1
+        index = start + 1
+        while index < len(text):
+            if text[index:index + 2] in (r'\{', r'\}'):
+                index += 2
+                continue
+            if text[index] == '{':
+                depth += 1
+            elif text[index] == '}':
+                depth -= 1
+                if depth == 0:
+                    return text[start + 1:index], index + 1
+            index += 1
+        raise ValueError('Unclosed LaTeX color argument')
+
+    def uncolor(text: str) -> str:
+        result = []
+        index = 0
+        while index < len(text):
+            name = next((name for name in commands
+                         if text.startswith('\\' + name + '{', index)), None)
+            if name is None:
+                result.append(text[index])
+                index += 1
+                continue
+            cursor = index + len(name) + 1
+            args = []
+            for _ in range(commands[name]):
+                value, cursor = braced(text, cursor)
+                args.append(value)
+            result.append(uncolor(args[-1]))
+            index = cursor
+        return ''.join(result)
+
+    return MATH_REGION.sub(lambda match: uncolor(match.group(0)), source)
+
+
+def normalize_math_bold_text(source: str) -> str:
+    """Pandoc accepts math textbf, but not textbf nested inside math text."""
+    nested = re.compile(r"\\text\{\\textbf\{([^{}]*)\}\}")
+
+    def replace(match: re.Match[str]) -> str:
+        region = nested.sub(lambda part: r"\textbf{" + part.group(1) + "}",
+                            match.group(0))
+        if r"\text{\textbf{" in region:
+            raise ValueError("Unconverted nested bold math text")
+        return region
+
+    return MATH_REGION.sub(replace, source)
+
+
+def color_table_cells(html: str) -> str:
+    """Expand an all-cell color span to the HTML table cell background."""
+    def replace(match: re.Match[str]) -> str:
+        tag, attrs = match.group('tag'), match.group('attrs')
+        color = match.group('color')
+        if 'style="' in attrs:
+            attrs = attrs.replace('style="', f'style="background-color: {color}; ', 1)
+        else:
+            attrs += f' style="background-color: {color}"'
+        return f'<{tag}{attrs}>' + match.group('body') + f'</{tag}>'
+
+    return COLORED_TABLE_CELL.sub(replace, html)
+
+
+def normalize_inline_colors(html: str) -> str:
+    """Convert Pandoc's xcolor names/mixes into valid source-like CSS colors."""
+    def replace(match: re.Match[str]) -> str:
+        value = match.group("value")
+        parts = value.split("!")
+        color = SOURCE_COLORS.get(parts[0].lower())
+        if color is None:
+            return match.group(0)
+        index = 1
+        while index < len(parts):
+            try:
+                weight = int(parts[index]) / 100
+            except ValueError:
+                return match.group(0)
+            other_name = parts[index + 1].lower() if index + 1 < len(parts) else "white"
+            other = SOURCE_COLORS.get(other_name)
+            if other is None:
+                return match.group(0)
+            color = tuple(round(weight * first + (1 - weight) * second)
+                          for first, second in zip(color, other))
+            index += 2
+        # The source PDF's yellow fill is RGB (1, 1, 0.4902).
+        if value.lower() == "yellow!50":
+            color = (255, 255, 125)
+        return f'{match.group("property")}: #{color[0]:02x}{color[1]:02x}{color[2]:02x}'
+
+    return INLINE_COLOR.sub(replace, html)
 
 
 def page_chunks(html: str, expected_pages: int) -> list[tuple[int, str]]:

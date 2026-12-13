@@ -6,7 +6,7 @@ Sources: `original_files/Core 3 Performance Measurement 笔记.pdf` (50 pages) a
 
 - Compared every page’s native PDF text lines, in order, against its corresponding LaTeX page block. The comparison uses the same extraction and escaping logic as the conversion, so exact matches establish coverage of the extractable lines, including source typos. It does not by itself validate embedded screenshots.
 - The reproducible native-line check is `extraction_codes/pdf/proofreading/verify_core34_native.py` (run with the project Python runtime containing `pypdf`).
-- Visually reviewed all 50 embedded Core 3 images and all 86 Core 4 images. Text-only images were transcribed to LaTeX; 24 Core 4 images containing graphs, arrows, or diagrams remain as pictures. Numeric tables, formulas, and annotations were checked against the source image.
+- Visually reviewed all 50 embedded Core 3 images and all 86 Core 4 images. Text-only images were transcribed to LaTeX; 25 Core 4 images containing graphs, arrows, or diagrams remain as pictures, including the page 31 equity-swap cash-flow arrows restored in the later style pass. Numeric tables, formulas, and annotations were checked against the source image.
 - Rebuilt both targets with XeLaTeX and reran the native-line audit after corrections. The audit found zero missing, added, or reordered native lines on all 111 pages.
 - Scoped, idempotent corrections are in `extraction_codes/pdf/proofreading/proofread_core3_lines.py` and `proofread_core4_lines.py`. Run Core 3 after `proofread_core123_tables.py`; run Core 4 after `fix_core4_fx.py`.
 

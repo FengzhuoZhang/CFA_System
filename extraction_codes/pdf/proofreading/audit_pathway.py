@@ -12,6 +12,7 @@ import difflib
 import json
 import logging
 import re
+import sys
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -20,6 +21,8 @@ import pdfplumber
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / 'extraction_codes' / 'qa'))
+from check_note_style_text import strip_style
 PDF = ROOT / 'original_files/Pathway-Portfolio Management 笔记.pdf'
 TEX = ROOT / 'extracted_files/Pathway-Portfolio Management 笔记.tex'
 INVENTORY = ROOT / 'extraction_codes/pdf/ocr_data/pw_inventory.json'
@@ -71,7 +74,7 @@ def main():
     first = ocr_records(FIRST_OCR)
     second = ocr_records(args.second_ocr) if args.second_ocr else {}
     source = PdfReader(PDF)
-    parts = re.split(r'\\section\*\{Original page (\d+)\}\n', TEX.read_text())
+    parts = re.split(r'\\section\*\{Original page (\d+)\}\n', strip_style(TEX.read_text()))
     tex_pages = {int(parts[i]): parts[i + 1] for i in range(1, len(parts) - 1, 2)}
     report = []
     with pdfplumber.open(PDF) as geometry:

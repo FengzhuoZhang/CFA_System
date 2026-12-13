@@ -102,6 +102,27 @@ def rebuild_pdf(dry_run: bool) -> None:
         'fix_pathway_layout.py',
     ):
         run([python, str(PDF_PROOF / script)], dry_run)
+    for script in (
+        'style_core12.py',
+        'style_core34.py',
+        'restore_core4_equity_swap_diagram.py',
+        'style_core3_screenshot_tables.py',
+        'style_core3_bond_table.py',
+        'style_core3_late_screenshots.py',
+        'style_core34_screenshot_gaps.py',
+        'style_pathway.py',
+        'style_pathway_screenshots.py',
+        'style_pathway_screenshots_more.py',
+        'style_pathway_screenshots_late.py',
+        'style_pathway_screenshots_finishing.py',
+        'style_pathway_early_screenshots.py',
+        'style_pathway_equation_screenshots.py',
+        'style_pathway_layout.py',
+        'style_pathway_screenshots_tail.py',
+        'style_pathway_remaining_early.py',
+        'style_pathway_late_gaps.py',
+    ):
+        run([python, str(PDF_PROOF / script)], dry_run)
 
 
 def rebuild_docx(dry_run: bool) -> None:

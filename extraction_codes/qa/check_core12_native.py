@@ -13,7 +13,9 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 POPPLER = Path('/Users/fengzz/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/poppler/bin')
 sys.path.insert(0, str(ROOT / 'extraction_codes' / 'pdf'))
+sys.path.insert(0, str(ROOT / 'extraction_codes' / 'qa'))
 from cfa_convert_pdfs import text_lines  # noqa: E402
+from check_note_style_text import strip_style
 
 STEMS = ('Core 1 Asset Allocation 笔记', 'Core 2 Portfolio Construction 笔记')
 
@@ -46,7 +48,7 @@ def main() -> int:
                 print(f'  Page {p}: missing native text group')
                 errors += 1
                 continue
-            actual = m.group(1).splitlines()
+            actual = strip_style(m.group(1)).splitlines()
             if actual != expected:
                 print(f'  Page {p}: native text mismatch')
                 print('\n'.join(difflib.unified_diff(expected, actual, fromfile='PDF text', tofile='LaTeX', lineterm=''))[:2500])
