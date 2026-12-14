@@ -1130,76 +1130,87 @@ Tenor & Index & Portfolio 1 & Portfolio 2 \\ \hline
 \noindent When expecting a volatile yield curve or the volatility will increase, investors could long volatility using options. B and C are long options to get long volatility exposures, which is appropriate under Rucker's rising interest rate volatility expectation.\par
 \noindent Short a payer swaption in A is short option strategy to short volatility, which is appropriate for expectations of decreasing volatility or relatively stable volatility.\par
 % Source PDF page 40
-\par\smallskip\noindent\textbf{1.} Divergent rate level view: expectation of a parallel shift in the yield curve *** 4ii\par
-\par\smallskip\begingroup\scriptsize
-\setlength{\tabcolsep}{2pt}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}@{}}
-\hline
- & Strategy & Expected Excess Return &  &  & Downside Risks \\ \hline
- & Buy longer-dated & Price appreciation as YTM &  &  &  \\ \hline
- & bonds &  & declines &  & Higher yield levels \\ \hline
-Expects lower yield &  & Swap MTM gain plus "swap &  & Higher swap yield levels and/or &  \\ \hline
-levels: increase & Receive fixed swap & carry" (fixed minus floating &  &  & higher floating rates \\ \hline
-duration &  &  & rate) &  &  \\ \hline
- & Long futures & Futures MTM gain - Margin &  & Higher bond yields and/or higher &  \\ \hline
- &  &  & cost &  & margin cost \\ \hline
- & Reduce duration by & Smaller price decline as YTM &  &  &  \\ \hline
- & short sale/switch to &  & increases &  & Lower yield levels \\ \hline
-\end{longtable}
-\endgroup\smallskip
-\noindent shorter-dated bonds\par
-\noindent Expects higher yield\par
-\par\smallskip\begingroup\scriptsize
-\setlength{\tabcolsep}{2pt}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}@{}}
-\hline
-levels: reduce &  & Swap MTM gain plus "swap &  & Swap MTM loss amid lower swap \\ \hline
-duration & Pay-fixed swap & carry" (MRR - Fixed swap rate) &  & yield levels and/or lower floating rates \\ \hline
- & Short futures & Futures MTM gain - Margin &  & Futures MTM loss amid lower bond \\ \hline
- &  &  & cost & yields and/or higher margin cost \\ \hline
-\end{longtable}
-\endgroup\smallskip
-\par\smallskip\noindent\textbf{2.} Divergent Yield Curve Slope View *** Sik\par
-\noindent Yield Curve Steepening\par
-\noindent Two Basic Variations\par
+\par\smallskip\noindent\textbf{1.} Divergent rate level view: expectation of a parallel shift in the yield curve \textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}} 结论\par
+% Visually verified full table region
 \par\smallskip\begingroup\scriptsize
 \setlength{\tabcolsep}{2pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}@{}}
 \hline
-Bull steepening & • both short-term and long-term rates decline, and the short-term rates decrease more. • to boost the economy during a recession, the central bank reduces the benchmark rates. • both short-term and long-term rates increase, and the long-term rates increase more. &  &  \\ \hline
-Bear steepening & • due to higher growth and inflation expectations, the long-term rates could increase more, whereas the short-term rates remain constant. Yield Curve Steepener Strategies &  &  \\ \hline
+ & Strategy & Expected Excess Return & Downside Risks \\ \hline
+Expects lower yield levels: increase duration & Buy longer-dated bonds & Price appreciation as YTM declines & Higher yield levels \\ \hline
+ & Receive fixed swap & Swap MTM gain plus “swap carry” (fixed minus floating rate) & Higher swap yield levels and/or higher floating rates \\ \hline
+ & Long futures & Futures MTM gain – Margin cost & Higher bond yields and/or higher margin cost \\ \hline
+Expects higher yield levels: reduce duration & Reduce duration by short sale/switch to shorter-dated bonds & Smaller price decline as YTM increases & Lower yield levels \\ \hline
+ & Pay-fixed swap & Swap MTM gain plus “swap carry” (MRR – Fixed swap rate) & Swap MTM loss amid lower swap yield levels and/or lower floating rates \\ \hline
+ & Short futures & Futures MTM gain – Margin cost & Futures MTM loss amid lower bond yields and/or higher margin cost \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{2.} Divergent Yield Curve Slope View \textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}} 结论\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Yield Curve Steepening & Two Basic Variations \\ \hline
+Bull steepening & • Both short-term and long-term rates decline, and the short-term rates decrease more. \\ \hline
+ & • To boost the economy during a recession, the central bank reduces the benchmark rates. \\ \hline
+Bear steepening & • Both short-term and long-term rates increase, and the long-term rates increase more. \\ \hline
+ & • Due to higher growth and inflation expectations, the long-term rates could increase more, whereas the short-term rates remain constant. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Visually verified full table region
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}@{}}
+\hline
+Yield Curve Steepener Strategies &  &  &  \\ \hline
 Strategy & Description & Expected Excess Return & Downside Risks \\ \hline
-Duration neutral & Net zero duration (short long- & Portfolio gain from yield & Yield curve flattening \\ \hline
- & term and long short-term) & curve slope increase &  \\ \hline
-Bear steepener & Net negative ("short") & Portfolio gain from slope & Yield curve flattening and/ or \\ \hline
- & duration & increase and/or rising yields & lower yields \\ \hline
-Bull steepener & Net positive ("long") duration & Portfolio gain from slope & Yield curve flattening and/ or \\ \hline
- &  Yield Curve Flattening • short-term rates rise faster than long-term rates, resulting in a smaller yield spread. & increase and/or lower yields Two Basic Variations & higher yields \\ \hline
-Bear flattening & Wreathe inhal expections by increasing hor him polin term ates) due to • When the central bank responds to bear steepening (higher long-term rates) due to increasing inflation expectations by increasing short-term policy rates. &  &  \\ \hline
-Bull flattening & • long-term rates decrease faster than short-term rates, resulting in a smaller yield spread. • When the market is in stress → flight to quality Yield Curve flattener Strategies &  &  \\ \hline
+Duration neutral & Net zero duration (short long-term and long short-term) & Portfolio gain from yield curve slope increase & Yield curve flattening \\ \hline
+Bear steepener & Net negative (“short”) duration & Portfolio gain from slope increase and/or rising yields & Yield curve flattening and/or lower yields \\ \hline
+Bull steepener & Net positive (“long”) duration & Portfolio gain from slope increase and/or lower yields & Yield curve flattening and/or higher yields \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Yield Curve Flattening & Two Basic Variations \\ \hline
+Bear flattening & • Short-term rates rise faster than long-term rates, resulting in a smaller yield spread. \\ \hline
+ & • When the central bank responds to bear steepening (higher long-term rates) due to increasing inflation expectations by increasing short-term policy rates. \\ \hline
+Bull flattening & • Long-term rates decrease faster than short-term rates, resulting in a smaller yield spread. \\ \hline
+ & • When the market is in stress → flight to quality. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Visually verified full table region
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}@{}}
+\hline
+Yield Curve Flattener Strategies &  &  &  \\ \hline
 Strategy & Description & Expected Excess Return & Downside Risks \\ \hline
-Duration neutral Net zero duration position &  & Portfolio gain from yield curve slope decrease & Yield curve steepening \\ \hline
-Bear flattener & Net negative duration & Portfolio gain from slope & Yield curve steepening and/or \\ \hline
- & position & decrease and/or rising yields & lower yields \\ \hline
-Bull flattener & Net positive duration & Portfolio gain from slope & Yield curve steepening and/or \\ \hline
- & position & decrease and/or lower yields & higher yields \\ \hline
+Duration neutral & Net zero duration position & Portfolio gain from yield curve slope decrease & Yield curve steepening \\ \hline
+Bear flattener & Net negative duration position & Portfolio gain from slope decrease and/or rising yields & Yield curve steepening and/or lower yields \\ \hline
+Bull flattener & Net positive duration position & Portfolio gain from slope decrease and/or lower yields & Yield curve steepening and/or higher yields \\ \hline
 \end{longtable}
 \endgroup\smallskip
 % Source PDF page 41
-\par\smallskip\noindent\textbf{3.} Divergent Curve Shape View\par
-\noindent • Combine a long bullet (body) with a short barbell (wings) (or Vice Versa)\par
-\noindent • Negative butterfly: Lower short- and long-term yields, Higher medium-term yields\par
+% Visually verified full table region
 \par\smallskip\begingroup\footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.420\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
 \hline
-Butterfly &  & • Short bullet, Long barbell (long positions in short- and long-term bonds) • E.g., Long 2y, Short 5y, Long 10y (Portfolio duration-neutral) \\ \hline
-Strategy & • Positive butterfly: Higher short- and long-term yields, Lower medium-term yields &  \\ \hline
-*** &  & • Long bullet, Short barbell (short positions in short- and long-term bonds) \\ \hline
+3. Divergent Curve Shape View &  \\ \hline
+Butterfly Strategy \textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}} & • Combine a long bullet (body) with a short barbell (wings), or vice versa. \\ \hline
+ & • Negative butterfly: Lower short- and long-term yields, higher medium-term yields. \\ \hline
+ & • Short bullet, long barbell (long positions in short- and long-term bonds). \\ \hline
+ & • E.g., long 2y, short 5y, long 10y (portfolio duration-neutral). \\ \hline
+ & • Positive butterfly: Higher short- and long-term yields, lower medium-term yields. \\ \hline
+ & • Long bullet, short barbell (short positions in short- and long-term bonds). \\ \hline
+Conclusion (结论) & • The strategy is unaffected by parallel shift, but it gains when curvature changes. \\ \hline
 \end{longtable}
 \endgroup\smallskip
-\noindent 结论  • The strategy is unaffected by parallel shift, but it gains when curvature changes. 结讼  结论\par
-\par\smallskip\noindent\textbf{4.} Volatility Strategy * **\par
+\par\smallskip\noindent\textbf{4.} Volatility Strategy \textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}}\par
 \par\smallskip\begingroup\footnotesize
 \setlength{\tabcolsep}{2pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
@@ -1458,54 +1469,48 @@ Incorporate ESG factors into portfolio strategies: &  &  &  & ESG and ratings sh
 \noindent 1.50 bps yield volatility over 21 trading days equals 16 bps = (1.50 bps × 2.33 standard deviations × 21\textasciicircum{}(1/2)). We can quantify the bond's market value change by multiplying the familiar (−ModDur ×\par
 \noindent ΔYield) expression by bond price to get \$1,234,105 = (\$75 million × 1.040175 × (−9.887 × 0.0016)).\par
 \noindent Liquidity and Tail Risk\par
-\noindent Managing the liquidity risk of bond portfolios\par
-\noindent • For short-term tactical position, choose liquid, on-the-run, most recently issued\par
+% Visually verified full table region
 \par\smallskip\begingroup\footnotesize
 \setlength{\tabcolsep}{2pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
 \hline
-Liquidity & government/corporate bonds. \\ \hline
-Risk & • For strategic position, purchase relatively illiquid bonds for a buy-and-hold strategy. • Use liquid instruments, like CDS and bond ETFs to close portfolio gaps or alter exposures quickly for \\ \hline
+Liquidity Risk & Managing the liquidity risk of bond portfolios \\ \hline
+ & • For short-term tactical position, choose liquid, on-the-run, most recently issued government/corporate bonds. \\ \hline
+ & • For strategic position, purchase relatively illiquid bonds for a buy-and-hold strategy. \\ \hline
+ & • Use liquid instruments, like CDS and bond ETFs to close portfolio gaps or alter exposures quickly for the fast-changing markets. \\ \hline
+ & • Use hedging strategies like asset swap to reduce illiquid position relative to the benchmark. \\ \hline
+Tail Risk & Assessing tail risk \\ \hline
+ & • VaR: simple and transparent, but it underestimates the frequency and severity of extreme adverse events, does not consider the downside correlation and liquidity risks in stress, and cannot tell the average or expected loss in stress. \\ \hline
+ & • Conditional VaR (CVaR): average loss for a certain period when the loss is higher than VaR. \\ \hline
+ & • Incremental VaR (or partial VaR): the impact on the portfolio by adding or removing a certain position. \\ \hline
+ & • Relative VaR: measure the portfolio's expected tracking error against the benchmark. \\ \hline
+ & Ways to Manage Tail Risk \\ \hline
+ & • Include: Establish position limits, risk budget, reduce portfolio concentration, establish the maximum exposure to certain issuers, credit ratings or regions. \\ \hline
+ & • Derivatives can be used to protect against downside portfolio risk. \\ \hline
 \end{longtable}
 \endgroup\smallskip
-\noindent *  the fast-changing markets.\par
-\noindent 结论  • Use hedging strategies like asset swap to reduce illiquid position relative to the benchmark.\par
-\noindent Assessingtailrisk 大大结论\par
-\noindent • VaR: simple and transparent, but it underestimates the frequency and severity of extreme adverse events, does not consider the downside correlation and liquidity risks in stress, and cannot tell the average or expected loss in stress.\par
-\noindent • Conditional VaR (CVaR): average loss for a certain period when the loss is higher than VaR.\par
-\noindent Tail Risk  • Incremental VaR (or partial VaR): the impact on the portfolio by adding or removing a certain position.\par
-\noindent • Relative VaR: measure the portfolio's expected tracking error against the benchmark Ways to Manage Tail Risk\par
-\noindent • Include: Establish position limits, risk budget, reduce portfolio concentration, establish the maximum exposure to certain issuers, credit ratings or regions.\par
-\noindent • Derivatives can be used to protect against downside portfolio risk.\par
+% Visually verified full table region
 \par\smallskip\begingroup\scriptsize
 \setlength{\tabcolsep}{2pt}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}>{\raggedright\arraybackslash}p{0.153\linewidth}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}@{}}
 \hline
- &  & Three Methods to Assess Tail Risk * \#it &  &  & 结论 \\ \hline
-Method & Description &  &  & Advantages & Disadvantages \\ \hline
- & Normal distribution &  &  &  & Not well suited for non- \\ \hline
-Parametric & assumption &  & Simple to calculate and &  & normally distributed returns \\ \hline
-Method & Inputs include expected &  &  & transparent &  \\ \hline
- & value and standard deviation &  &  &  & or option-based portfolios \\ \hline
- & Portfolio performance based &  & No distribution assumption; &  & Too much reliance on \\ \hline
-Historical & on historical parameters and &  & based on actual historical data. &  & hit the daur surepton historical data. Assumption \\ \hline
-Simulation & ranking results &  & accommodates options &  & that the future will repeat historical trends. \\ \hline
- & Formulate random outcomes &  & accommodates options &  &  \\ \hline
-Monte Carlo & with inputs based on &  & The results are generated &  & Less transparent \\ \hline
-Analysis & portfolio measures and &  & randomly with a probability &  & Too much reliance on \\ \hline
- & sensitivities. &  &  & distribution. & assumptions. \\ \hline
+Three Methods to Assess Tail Risk &  &  &  \\ \hline
+Method & Description & Advantages & Disadvantages \\ \hline
+Parametric Method & Normal distribution assumption. Inputs include expected value and standard deviation. & Simple to calculate and transparent. & Not well suited for non-normally distributed returns or option-based portfolios. \\ \hline
+Historical Simulation & Portfolio performance based on historical parameters and ranking results. & No distribution assumption; based on actual historical data; accommodates options. & Too much reliance on historical data. Assumption that the future will repeat historical trends. \\ \hline
+Monte Carlo Analysis & Formulate random outcomes with inputs based on portfolio measures and sensitivities. & Accommodates options. The results are generated randomly with a probability distribution. & Less transparent. Too much reliance on assumptions. \\ \hline
 \end{longtable}
 \endgroup\smallskip
 \noindent Hypothetical scenario analyses (supplement the 3 methods): change specific portfolio parameters over time to test the portfolio vulnerabilities.\par
+% Visually verified full table region
 \par\smallskip\begingroup\footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.420\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
 \hline
-Calculate Fixed-Rate Bond VaR: under 99\% confidence, expected change in YTM = 2.33 × σ &  & Under 99\% confidence interval, the expected change in YTM is = 2.33 X o \\ \hline
- & ** & Approximate change in bond position = −duration × (2.33 × σ) × MV \\ \hline
+Calculate Fixed-Rate Bond VaR \textcolor{red}{\ensuremath{\bigstar}}\textcolor{red}{\ensuremath{\bigstar}} 计算 & Under a 99\% confidence interval, the expected change in YTM is 2.33 × \ensuremath{\sigma}. \\ \hline
+ & The approximate change in bond position is −duration × (2.33 × \ensuremath{\sigma}) × MV. \\ \hline
 \end{longtable}
 \endgroup\smallskip
-\noindent 计算  it s\par
 \noindent Synthetic Credit Strategies\par
 % Source PDF page 50
 \noindent 5.1 Which of the following statements best describes how a single-name CDS contract is priced at inception?\par

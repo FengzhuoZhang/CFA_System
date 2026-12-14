@@ -1,0 +1,157 @@
+{
+  "purpose": "Source-checked exam table regions that need complete editable rows for the website",
+  "reviewed_pages": [
+    {"file_contains": "Fixed Income-Pathway", "pages": [40, 41, 49]},
+    {"file_contains": "Alternative-Core", "pages": [8, 9]}
+  ],
+  "tables": [],
+  "regions": [
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "top_y": 0.882,
+      "bottom_y": 0.668,
+      "rows": [
+        ["", "Strategy", "Expected Excess Return", "Downside Risks"],
+        ["Expects lower yield levels: increase duration", "Buy longer-dated bonds", "Price appreciation as YTM declines", "Higher yield levels"],
+        ["", "Receive fixed swap", "Swap MTM gain plus “swap carry” (fixed minus floating rate)", "Higher swap yield levels and/or higher floating rates"],
+        ["", "Long futures", "Futures MTM gain – Margin cost", "Higher bond yields and/or higher margin cost"],
+        ["Expects higher yield levels: reduce duration", "Reduce duration by short sale/switch to shorter-dated bonds", "Smaller price decline as YTM increases", "Lower yield levels"],
+        ["", "Pay-fixed swap", "Swap MTM gain plus “swap carry” (MRR – Fixed swap rate)", "Swap MTM loss amid lower swap yield levels and/or lower floating rates"],
+        ["", "Short futures", "Futures MTM gain – Margin cost", "Futures MTM loss amid lower bond yields and/or higher margin cost"]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "top_y": 0.628,
+      "bottom_y": 0.535,
+      "rows": [
+        ["Yield Curve Steepening", "Two Basic Variations"],
+        ["Bull steepening", "• Both short-term and long-term rates decline, and the short-term rates decrease more."],
+        ["", "• To boost the economy during a recession, the central bank reduces the benchmark rates."],
+        ["Bear steepening", "• Both short-term and long-term rates increase, and the long-term rates increase more."],
+        ["", "• Due to higher growth and inflation expectations, the long-term rates could increase more, whereas the short-term rates remain constant."]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "top_y": 0.520,
+      "bottom_y": 0.408,
+      "rows": [
+        ["Yield Curve Steepener Strategies", "", "", ""],
+        ["Strategy", "Description", "Expected Excess Return", "Downside Risks"],
+        ["Duration neutral", "Net zero duration (short long-term and long short-term)", "Portfolio gain from yield curve slope increase", "Yield curve flattening"],
+        ["Bear steepener", "Net negative (“short”) duration", "Portfolio gain from slope increase and/or rising yields", "Yield curve flattening and/or lower yields"],
+        ["Bull steepener", "Net positive (“long”) duration", "Portfolio gain from slope increase and/or lower yields", "Yield curve flattening and/or higher yields"]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "top_y": 0.386,
+      "bottom_y": 0.292,
+      "rows": [
+        ["Yield Curve Flattening", "Two Basic Variations"],
+        ["Bear flattening", "• Short-term rates rise faster than long-term rates, resulting in a smaller yield spread."],
+        ["", "• When the central bank responds to bear steepening (higher long-term rates) due to increasing inflation expectations by increasing short-term policy rates."],
+        ["Bull flattening", "• Long-term rates decrease faster than short-term rates, resulting in a smaller yield spread."],
+        ["", "• When the market is in stress → flight to quality."]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "top_y": 0.275,
+      "bottom_y": 0.168,
+      "rows": [
+        ["Yield Curve Flattener Strategies", "", "", ""],
+        ["Strategy", "Description", "Expected Excess Return", "Downside Risks"],
+        ["Duration neutral", "Net zero duration position", "Portfolio gain from yield curve slope decrease", "Yield curve steepening"],
+        ["Bear flattener", "Net negative duration position", "Portfolio gain from slope decrease and/or rising yields", "Yield curve steepening and/or lower yields"],
+        ["Bull flattener", "Net positive duration position", "Portfolio gain from slope decrease and/or lower yields", "Yield curve steepening and/or higher yields"]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 41,
+      "top_y": 0.899,
+      "bottom_y": 0.789,
+      "rows": [
+        ["3. Divergent Curve Shape View", ""],
+        ["Butterfly Strategy ★★★", "• Combine a long bullet (body) with a short barbell (wings), or vice versa."],
+        ["", "• Negative butterfly: Lower short- and long-term yields, higher medium-term yields."],
+        ["", "• Short bullet, long barbell (long positions in short- and long-term bonds)."],
+        ["", "• E.g., long 2y, short 5y, long 10y (portfolio duration-neutral)."],
+        ["", "• Positive butterfly: Higher short- and long-term yields, lower medium-term yields."],
+        ["", "• Long bullet, short barbell (short positions in short- and long-term bonds)."],
+        ["Conclusion (结论)", "• The strategy is unaffected by parallel shift, but it gains when curvature changes."]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 49,
+      "top_y": 0.612,
+      "bottom_y": 0.395,
+      "rows": [
+        ["Liquidity Risk", "Managing the liquidity risk of bond portfolios"],
+        ["", "• For short-term tactical position, choose liquid, on-the-run, most recently issued government/corporate bonds."],
+        ["", "• For strategic position, purchase relatively illiquid bonds for a buy-and-hold strategy."],
+        ["", "• Use liquid instruments, like CDS and bond ETFs to close portfolio gaps or alter exposures quickly for the fast-changing markets."],
+        ["", "• Use hedging strategies like asset swap to reduce illiquid position relative to the benchmark."],
+        ["Tail Risk", "Assessing tail risk"],
+        ["", "• VaR: simple and transparent, but it underestimates the frequency and severity of extreme adverse events, does not consider the downside correlation and liquidity risks in stress, and cannot tell the average or expected loss in stress."],
+        ["", "• Conditional VaR (CVaR): average loss for a certain period when the loss is higher than VaR."],
+        ["", "• Incremental VaR (or partial VaR): the impact on the portfolio by adding or removing a certain position."],
+        ["", "• Relative VaR: measure the portfolio's expected tracking error against the benchmark."],
+        ["", "Ways to Manage Tail Risk"],
+        ["", "• Include: Establish position limits, risk budget, reduce portfolio concentration, establish the maximum exposure to certain issuers, credit ratings or regions."],
+        ["", "• Derivatives can be used to protect against downside portfolio risk."]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 49,
+      "top_y": 0.382,
+      "bottom_y": 0.199,
+      "rows": [
+        ["Three Methods to Assess Tail Risk", "", "", ""],
+        ["Method", "Description", "Advantages", "Disadvantages"],
+        ["Parametric Method", "Normal distribution assumption. Inputs include expected value and standard deviation.", "Simple to calculate and transparent.", "Not well suited for non-normally distributed returns or option-based portfolios."],
+        ["Historical Simulation", "Portfolio performance based on historical parameters and ranking results.", "No distribution assumption; based on actual historical data; accommodates options.", "Too much reliance on historical data. Assumption that the future will repeat historical trends."],
+        ["Monte Carlo Analysis", "Formulate random outcomes with inputs based on portfolio measures and sensitivities.", "Accommodates options. The results are generated randomly with a probability distribution.", "Less transparent. Too much reliance on assumptions."]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 49,
+      "top_y": 0.157,
+      "bottom_y": 0.115,
+      "rows": [
+        ["Calculate Fixed-Rate Bond VaR ★★ 计算", "Under a 99% confidence interval, the expected change in YTM is 2.33 × σ."],
+        ["", "The approximate change in bond position is −duration × (2.33 × σ) × MV."]
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 8,
+      "top_y": 0.246,
+      "bottom_y": 0.090,
+      "rows": [
+        ["Determine which approach to determine the asset allocation is most appropriate for Elfheah. (Circle one.)", "Justify your response."],
+        ["Traditional", "• The traditional approach is more appropriate since describing the roles of various asset classes is intuitive."],
+        ["Risk based", "• This approach will be easier for Ng to explain to the IC, whose members have only a basic understanding of the investment process."],
+        ["", "• This approach will make it easier to identify relevant mandates for the portfolio's alternative investments."],
+        ["", "• Since Elfheah seeks to maintain low overhead costs, the risk-based approach would not be appropriate."]
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 9,
+      "top_y": 0.895,
+      "bottom_y": 0.815,
+      "rows": []
+    }
+  ]
+}

@@ -158,6 +158,13 @@ a { color: inherit; }
 .rich-content blockquote { border-left: 3px solid #9bcfb5; padding: 2px 16px; margin-left: 0; color: #536e70; background: #f7faf7; }
 .rich-content code { background: #edf2f0; border-radius: 4px; padding: 2px 4px; font-size: .9em; }
 .rich-content .exam-transcript { white-space: pre-wrap; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .87em; line-height: 1.55; margin: 0 0 .9em; }
+.rich-content .exam-table-scroll { max-width: 100%; min-width: 0; overflow-x: auto; margin: 1em 0; border: 1px solid #d9e3df; border-radius: 10px; background: #fff; scrollbar-width: thin; }
+.rich-content .exam-table-scroll:focus-visible { outline: 3px solid #80cbb5; outline-offset: 2px; }
+.rich-content .exam-table { display: table; width: 100%; min-width: max(100%, 520px); max-width: none; overflow: visible; border-collapse: collapse; margin: 0; font-size: 12px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.rich-content .exam-table th, .rich-content .exam-table td { min-width: 86px; padding: 8px 10px; overflow-wrap: normal; word-break: normal; white-space: normal; }
+.rich-content .exam-table tr:nth-child(even) { background: #f8fbf9; }
+.rich-content .exam-table th { background: #eaf2ee; }
+.rich-content .exam-transcript.exam-table-text { width: max-content; max-width: none; min-width: 100%; margin: 0; padding: 10px 12px; white-space: pre; overflow-wrap: normal; word-break: normal; font-variant-numeric: tabular-nums; }
 .rich-content math[display="block"], .rich-content .math.display { display: block; overflow-x: auto; max-width: 100%; margin: 18px 0; }
 .rich-content .figure, .rich-content figure { margin: 18px 0; }
 .rich-content ul, .rich-content ol { padding-left: 1.5em; }

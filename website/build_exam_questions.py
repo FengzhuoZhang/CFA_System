@@ -29,6 +29,8 @@ SOURCES = (
     ("pz-exams", ROOT / "extraction_codes" / "qa" / "pz_exam_items.json"),
 )
 IMAGE_MATH_NOTE = re.compile(r"\n*\[Image-only source equation transcribed as LaTeX: .*?\]\s*$", re.S)
+FIXED_WIDTH_ROW = re.compile(r"\S {3,}\S")
+PERCENT_PAIR_ROW = re.compile(r"^(.+?)\s+([+-]?\d+(?:\.\d+)?%)\s+([+-]?\d+(?:\.\d+)?%)$")
 FIGURE_ALTS = {
     "fixed-income-pathway-p18-ldi-flow.jpg": "Liability driven investing: asset BPV plus hedge BPV equals liability BPV",
     "fixed-income-pathway-p28-total-return-swap.jpg": "Total return swap cash flows between receiver and payer",
@@ -36,9 +38,157 @@ FIGURE_ALTS = {
 }
 
 
+def table_html(rows: list[list[str]], header_rows: int = 0) -> str:
+    """Make a keyboard-scrollable table without changing the source cell text."""
+    markup = []
+    for index, row in enumerate(rows):
+        tag = "th" if index < header_rows else "td"
+        cells = "\n".join(f"<{tag}>{escape(cell.strip())}</{tag}>" for cell in row)
+        markup.append(f"<tr>{cells}</tr>")
+    return ('<div class="exam-table-scroll" tabindex="0" role="region" '
+            'aria-label="Exam table"><table class="exam-table"><tbody>'
+            + "\n".join(markup) + "</tbody></table></div>")
+
+
+def pipe_table_html(lines: list[str]) -> str | None:
+    """Render only consistent, multirow pipe tables; OCR also puts pipes in prose."""
+    if len(lines) < 2:
+        return None
+    separators = lines[0].count("|")
+    if not separators or any(line.count("|") != separators for line in lines):
+        return None
+    # Duplicated OCR prose can contain a pipe on successive lines. Table row
+    # labels are generally short; leave long, ambiguous runs as source text.
+    short_labels = sum(len(line.split("|", 1)[0].strip()) <= 80 for line in lines)
+    required_fraction = 0.5 if len(lines) >= 4 else 0.75
+    if short_labels / len(lines) < required_fraction:
+        return None
+    return table_html([line.split("|") for line in lines])
+
+
+def unmarked_table_html(lines: list[str], index: int) -> tuple[str, int] | None:
+    """Recover source-checked 2026 exhibits whose OCR lost column marks."""
+    line = lines[index]
+    if lines[index:index + 2] == ["Current CDS Effective", "CDS Spread Spread Duration"]:
+        rows = [["", "Current", "CDS Effective"],
+                ["", "CDS Spread", "Spread Duration"]]
+        end = index + 2
+        while end < len(lines):
+            match = re.fullmatch(r"(.+? years)\s+(\d+ bps)\s+(\d+(?:\.\d+)?)", lines[end])
+            if not match:
+                break
+            rows.append(list(match.groups()))
+            end += 1
+        if len(rows) >= 4:
+            return table_html(rows, header_rows=2), end
+    if (line == "Current Composition Expected Composition"
+            and lines[index:index + 3] == [
+                "Current Composition Expected Composition",
+                "Product （% of Total （% of Total",
+                "Product Revenue） Product Revenue）",
+            ]):
+        rows = [
+            ["", "Current Composition", "Expected Composition"],
+            ["Product", "（% of Total", "（% of Total"],
+            ["", "Product Revenue）", "Product Revenue）"],
+        ]
+        end = index + 3
+        while end < len(lines) and (match := PERCENT_PAIR_ROW.fullmatch(lines[end])):
+            rows.append(list(match.groups()))
+            end += 1
+        if len(rows) >= 5:
+            return table_html(rows, header_rows=3), end
+    if line == "Fund 1 Fund 2":
+        rows = [["", "Fund 1", "Fund 2"]]
+        end = index + 1
+        while end < len(lines) and (match := PERCENT_PAIR_ROW.fullmatch(lines[end])):
+            rows.append(list(match.groups()))
+            end += 1
+        if len(rows) >= 3:
+            return table_html(rows, header_rows=1), end
+    if line == ("Call Call Implied Call Exercise Put Put Implied Put Premium Delta "
+                "Volatility Price Premium Delta Volatility"):
+        rows = [
+            ["Call", "Call", "Implied Call", "Exercise", "Put", "Put", "Implied Put"],
+            ["Premium", "Delta", "Volatility", "Price", "Premium", "Delta", "Volatility"],
+        ]
+        end = index + 1
+        while end < len(lines):
+            cells = lines[end].split()
+            if len(cells) != 7 or not (cells[0].startswith("$") and cells[3].startswith("$")):
+                break
+            rows.append(cells)
+            end += 1
+        if len(rows) >= 5:
+            return table_html(rows, header_rows=2), end
+    return None
+
+
+def is_fixed_width_row(line: str) -> bool:
+    if "|" in line or not FIXED_WIDTH_ROW.search(line):
+        return False
+    # A filled-in response blank, such as "Justify your response    .", is prose.
+    return any(character.isalnum() for character in re.split(r" {3,}", line.strip())[-1])
+
+
+def is_indented_table_continuation(line: str) -> bool:
+    indent = len(line) - len(line.lstrip(" "))
+    return (indent >= 8 and bool(line.strip()) and "|" not in line
+            and not re.match(r"\s*Exhibit\s+\d+\b", line, re.I))
+
+
 def source_html(value: str) -> str:
-    """Keep scanned tables and source line breaks as selectable text."""
-    return f'<pre class="exam-transcript">{escape(value.strip())}</pre>' if value.strip() else ""
+    """Keep prose, aligned data, and clear tables as selectable source text."""
+    if not value.strip():
+        return ""
+    lines = value.strip().splitlines()
+    parts: list[str] = []
+    plain: list[str] = []
+
+    def flush_plain() -> None:
+        if plain:
+            content = "\n".join(plain).strip("\n")
+            if content:
+                parts.append(f'<pre class="exam-transcript">{escape(content)}</pre>')
+            plain.clear()
+
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        unmarked = unmarked_table_html(lines, index)
+        if unmarked:
+            flush_plain()
+            html, end = unmarked
+            parts.append(html)
+            index = end
+            continue
+        if "|" in line:
+            count = line.count("|")
+            end = index
+            while end < len(lines) and lines[end].count("|") == count:
+                end += 1
+            table = pipe_table_html(lines[index:end])
+            if table:
+                flush_plain()
+                parts.append(table)
+                index = end
+                continue
+        if is_fixed_width_row(line):
+            end = index + 1
+            while (end < len(lines) and (is_fixed_width_row(lines[end])
+                   or is_indented_table_continuation(lines[end]))):
+                end += 1
+            flush_plain()
+            fixed_text = escape("\n".join(lines[index:end]))
+            parts.append('<div class="exam-table-scroll" tabindex="0" role="region" '
+                         'aria-label="Exam table"><pre class="exam-transcript '
+                         f'exam-table-text">{fixed_text}</pre></div>')
+            index = end
+            continue
+        plain.append(line)
+        index += 1
+    flush_plain()
+    return "\n".join(parts)
 
 
 def formula_html(latex: str) -> str:

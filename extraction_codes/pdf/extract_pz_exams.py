@@ -52,7 +52,7 @@ ADDITIONAL_TABLE_AUDITS = [ROOT / "extraction_codes" / "qa" / name for name in (
     "pz_remaining_performance_agent2.json", "pz_remaining_two_col_2026.json",
     "pz_remaining_two_col_agent2.json", "pz_remaining_two_col_asset_agent2.json",
     "pz_remaining_alternative_root2.json", "pz_remaining_small_root2.json",
-    "pz_reflow_table_fixes.json")]
+    "pz_reflow_table_fixes.json", "pz_website_table_fixes.json")]
 PICTURES = ROOT / "extracted_files" / "pictures" / "PZ_exam"
 SWIFT = Path(__file__).with_name("pz_vision_jsonl.swift")
 
@@ -381,7 +381,9 @@ def latex_escape(value: str) -> str:
     value = unescape(value)
     mapping = {"\\": r"\textbackslash{}", "{": r"\{", "}": r"\}",
                "$": r"\$", "&": r"\&", "%": r"\%", "#": r"\#",
-               "_": r"\_", "^": r"\textasciicircum{}", "~": r"\textasciitilde{}"}
+               "_": r"\_", "^": r"\textasciicircum{}", "~": r"\textasciitilde{}",
+               "★": r"\textcolor{red}{\ensuremath{\bigstar}}",
+               "σ": r"\ensuremath{\sigma}"}
     return "".join(mapping.get(char, char) for char in value)
 
 
@@ -710,13 +712,17 @@ def render_page(record: dict, verified: dict[int, list[list[str]]] | None = None
         region = next((item for item in pending_regions
                        if item["bottom_y"] <= rows[index][0]["y"] <= item["top_y"]), None)
         if region:
-            result.append("% Visually verified full table region")
-            result.append(render_table_cells(region["rows"]))
+            if region["rows"]:
+                result.append("% Visually verified full table region")
+                result.append(render_table_cells(region["rows"]))
+            else:
+                result.append("% Source-checked continuation already included in the preceding table")
             verified_overrides_applied += 1
             start = index
             while index < len(rows) and rows[index][0]["y"] >= region["bottom_y"]:
                 index += 1
-            table_count += max(1, table_run_count(rows, start, index))
+            if region["rows"]:
+                table_count += max(1, table_run_count(rows, start, index))
             table_rows += len(region["rows"])
             pending_regions.remove(region)
             continue
@@ -847,6 +853,18 @@ def add_verified_ocr_lines(pdf: Path, records: list[dict]) -> None:
                     "Using the expression E(Rre) = CapRate + NOI growth rate "
                     "− %ΔCapRate = 5.7% + (1% + 1.5%) − (−3.5%) = 11.7%.")
     if "Fixed Income-Pathway" in pdf.stem:
+        # The red emphasis stars and adjacent purple conclusion label on the
+        # source strategy sheets were read as ASCII fragments by OCR.
+        for line in records[39]["lines"]:
+            if line["text"].startswith("1. Divergent rate level view:"):
+                line["text"] = (
+                    "1. Divergent rate level view: expectation of a parallel "
+                    "shift in the yield curve ★★★ 结论")
+            elif line["text"].startswith("2. Divergent Yield Curve Slope View"):
+                line["text"] = "2. Divergent Yield Curve Slope View ★★★ 结论"
+        for line in records[40]["lines"]:
+            if line["text"].startswith("4. Volatility Strategy"):
+                line["text"] = "4. Volatility Strategy ★★★"
         for line in records[47]["lines"]:
             if line["text"].startswith("Parametric methods use expected value"):
                 line["text"] = "A. " + line["text"]
@@ -953,7 +971,8 @@ def structured_items(pdf: Path, records: list[dict], figures: list[dict],
                 start = index
                 while index < len(source_rows) and source_rows[index][0]["y"] >= region["bottom_y"]:
                     index += 1
-                table_index += max(1, table_run_count(source_rows, start, index))
+                if region["rows"]:
+                    table_index += max(1, table_run_count(source_rows, start, index))
                 for offset, cells in enumerate(region["rows"]):
                     fraction = offset / max(1, len(region["rows"]) - 1)
                     rows.append({"page": record["page"],
