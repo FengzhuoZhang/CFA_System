@@ -31,6 +31,44 @@ SOURCES = (
 IMAGE_MATH_NOTE = re.compile(r"\n*\[Image-only source equation transcribed as LaTeX: .*?\]\s*$", re.S)
 FIXED_WIDTH_ROW = re.compile(r"\S {3,}\S")
 PERCENT_PAIR_ROW = re.compile(r"^(.+?)\s+([+-]?\d+(?:\.\d+)?%)\s+([+-]?\d+(?:\.\d+)?%)$")
+PZ_SENTENCE_BREAK = re.compile(r"(?<=[.!?。！？])\s+(?=[A-Z“\"‘])")
+# These OCR records begin with case facts or an exhibit, then contain the
+# actual question on a later line. Keep the case facts with the vignette.
+PZ_LATER_QUESTION = {
+    "pz-76b76e0427-q016": "B. Discuss, with two reasons,",
+    "pz-76b76e0427-q027": "D. Support,",
+    "pz-76b76e0427-q051": "C. Construct",
+    "pz-76b76e0427-q061": "Discuss two reasons why the proposed asset allocation is inappropriate for Titan.",
+    "pz-76b76e0427-q062": "Discuss two reasons why the proposed asset allocation is inappropriate for Fordhart.",
+    "pz-0c92fe67a0-q014": "Which of Testa's reasons",
+    "pz-0c92fe67a0-q025": "C. Determine the trade",
+    "pz-0c92fe67a0-q028": "Which of Weismann's recommendations",
+    "pz-0c92fe67a0-q030": "Which of Fournier's 2014 comments",
+    "pz-0c92fe67a0-q045": "Based on Exhibit 2, the NIFTY 50 Index",
+    "pz-d00e666920-q026": "Discuss how interest rate and exchange rate linkages",
+    "pz-d00e666920-q028": "Discuss the statement made.",
+    "pz-d00e666920-q040": "Estimate the expected return",
+    "pz-a73767883c-q023": "Which of Adams's three principles",
+    "pz-b06a93770f-q019": "The risk tolerance of the Wolf University Endowment Fund",
+    "pz-2cb3121200-q050": "Identify which manager's fee structure",
+    "pz-f31a717dc3-q008": "Determine which algorithm Minchow is likely to use",
+}
+PZ_INLINE_LATER_QUESTION = {
+    "pz-0c92fe67a0-q047": "To achieve the new allocation,",
+}
+# Capitalized names, numbers, and a currency amount can also continue a
+# sentence that the extraction put at the end of the vignette.
+PZ_CAPITALIZED_CONTINUATION = {
+    "pz-76b76e0427-q016", "pz-76b76e0427-q019", "pz-76b76e0427-q036",
+    "pz-0c92fe67a0-q011", "pz-6a1c5f6676-q010",
+    "pz-d00e666920-q002", "pz-d00e666920-q005", "pz-d00e666920-q036",
+    "pz-57d795d869-q075", "pz-2cb3121200-q014", "pz-2cb3121200-q022",
+    "pz-f31a717dc3-q008",
+}
+PZ_SOURCE_LOWERCASE_OPENING = {"pz-76b76e0427-q048"}
+PZ_KEEP_TWO_QUESTION_SENTENCES = {
+    "pz-d00e666920-q044", "pz-b7b65486fc-q041",
+}
 FIGURE_ALTS = {
     "fixed-income-pathway-p18-ldi-flow.jpg": "Liability driven investing: asset BPV plus hedge BPV equals liability BPV",
     "fixed-income-pathway-p28-total-return-swap.jpg": "Total return swap cash flows between receiver and payer",
@@ -191,6 +229,64 @@ def source_html(value: str) -> str:
     return "\n".join(parts)
 
 
+def repair_pz_prompt_boundary(item: dict, context: str, prompt: str) -> tuple[str, str]:
+    """Place source question openings in the question card, not the vignette.
+
+    The PZ OCR extractor can select the last line of a wrapped question as its
+    prompt start. The text is present, but the first words then appear above
+    the question card. Move only the boundary; retain every source character.
+    """
+    item_id = str(item["id"])
+    if not context.strip() or not prompt.strip():
+        return context, prompt
+
+    inline_cue = PZ_INLINE_LATER_QUESTION.get(item_id)
+    if inline_cue:
+        position = prompt.find(inline_cue)
+        if position <= 0:
+            raise ValueError(f"Missing audited inline PZ question cue: {item_id}")
+        return context.rstrip() + " " + prompt[:position].rstrip(), prompt[position:]
+
+    later_cue = PZ_LATER_QUESTION.get(item_id)
+    if later_cue:
+        lines = prompt.splitlines()
+        position = next((i for i, line in enumerate(lines)
+                         if line.lstrip().startswith(later_cue)), None)
+        if position is None or position == 0:
+            raise ValueError(f"Missing audited PZ question cue: {item_id}")
+        preface = lines[:position]
+        context = context.rstrip() + " " + preface[0].lstrip()
+        if len(preface) > 1:
+            context += "\n" + "\n".join(preface[1:])
+        return context, "\n".join(lines[position:])
+
+    if item_id in PZ_SOURCE_LOWERCASE_OPENING:
+        return context, prompt
+    first_word = re.match(r"[A-Za-z]+", prompt.lstrip())
+    lower_continuation = bool(first_word and first_word.group()[0].islower())
+    if not lower_continuation and item_id not in PZ_CAPITALIZED_CONTINUATION:
+        return context, prompt
+
+    context = context.rstrip()
+    if not re.search(r"[A-Za-z0-9']$", context):
+        raise ValueError(f"PZ prompt boundary no longer matches source: {item_id}")
+    before, separator, last_line = context.rpartition("\n")
+    if item_id not in PZ_KEEP_TWO_QUESTION_SENTENCES:
+        sentence_breaks = [match for match in PZ_SENTENCE_BREAK.finditer(last_line)
+                           if not re.search(
+                               r"(?:^|\s)(?:[A-D]|\d+)\.$", last_line[:match.start()])]
+    else:
+        sentence_breaks = []
+    cut = sentence_breaks[-1].end() if sentence_breaks else 0
+    prefix = last_line[:cut].rstrip()
+    opening = last_line[cut:].lstrip()
+    remaining = before + (separator + prefix if prefix else "")
+    if not opening or not remaining.strip():
+        # A question may be the only source line before its OCR continuation.
+        remaining = remaining.rstrip("\n")
+    return remaining, opening + " " + prompt.lstrip()
+
+
 def formula_html(latex: str) -> str:
     if not latex:
         return ""
@@ -243,6 +339,9 @@ def normalize_item(item: dict, collection: str) -> dict:
         raise ValueError(f"{collection}: invalid source key for {item['id']}")
     graded = bool(clean_options and correct_key)
     prompt_text = str(item["prompt_text"])
+    context = str(item.get("context_text") or "")
+    if collection == "pz-exams":
+        context, prompt_text = repair_pz_prompt_boundary(item, context, prompt_text)
     if clean_options:
         prompt_text = re.sub(r"(?m)^\s*[ABC][.):]\s*[^\n]*\n?", "", prompt_text)
     solution_text = IMAGE_MATH_NOTE.sub("", str(item["solution_text"]))
@@ -253,7 +352,6 @@ def normalize_item(item: dict, collection: str) -> dict:
         solution += figure_html(item["figures"])
     if not solution:
         raise ValueError(f"{collection}: empty answer for {item['id']}")
-    context = str(item.get("context_text") or "")
     group_title = str(item.get("group_title") or item["section_title"])
     section_id = f"{collection}-{item['section_id']}"
     source_title = Path(str(item["source_question_pdf"])).stem
