@@ -1,0 +1,100 @@
+{
+  "purpose": "Targeted source-aware OCR correction across 10 scanned 2026 mock and practice-pack PDFs",
+  "source_pages": 584,
+  "visual_source_spot_checks": [
+    "2026mock_pm_pp11 answer PDF pages 2–4 (bps, option B, Correct/Incorrect, by)",
+    "2026 practice-pack 6 pages 64, 84, 106 (formula exponents, answer labels, basis-point calculation)"
+  ],
+  "scope_limit": "Recurring unambiguous OCR confusions and choice labels; not a full prose proofread of every page",
+  "by_bank": {
+    "2026_mock_pp11": {
+      "answer_pdf_ocr_lines": 1311,
+      "corrected_lines": 37
+    },
+    "2026_mock_pp12": {
+      "answer_pdf_ocr_lines": 1148,
+      "corrected_lines": 33
+    },
+    "2026_mock_pp21": {
+      "answer_pdf_ocr_lines": 1229,
+      "corrected_lines": 24
+    },
+    "2026_mock_pp22": {
+      "answer_pdf_ocr_lines": 1357,
+      "corrected_lines": 33
+    },
+    "2026_pp_01": {
+      "answer_pdf_ocr_lines": 1108,
+      "corrected_lines": 153
+    },
+    "2026_pp_02": {
+      "answer_pdf_ocr_lines": 1067,
+      "corrected_lines": 153
+    },
+    "2026_pp_03": {
+      "answer_pdf_ocr_lines": 752,
+      "corrected_lines": 102
+    },
+    "2026_pp_04": {
+      "answer_pdf_ocr_lines": 747,
+      "corrected_lines": 106
+    },
+    "2026_pp_05": {
+      "answer_pdf_ocr_lines": 947,
+      "corrected_lines": 114
+    },
+    "2026_pp_06": {
+      "answer_pdf_ocr_lines": 2337,
+      "corrected_lines": 154
+    }
+  },
+  "manual_exact_line_corrections": 27,
+  "recurring_word_hits": {
+    "yleld": 16,
+    "expectea": 8,
+    "ot": 8,
+    "oy": 7,
+    "wil": 5,
+    "ong": 5,
+    "strategles": 4,
+    "likelinood": 4,
+    "tor": 4,
+    "basea": 3,
+    "ouy": 3,
+    "porttollo": 3,
+    "dps": 2,
+    "smal": 2,
+    "stil": 2,
+    "dlient": 2,
+    "volatiity": 2,
+    "adjustea": 2,
+    "anallyst": 2,
+    "milion": 2,
+    "definea": 2,
+    "cllent": 2,
+    "tlow": 2,
+    "theretore": 2,
+    "unheaged": 2,
+    "ylelds": 2,
+    "portfollo": 2,
+    "ratea": 2,
+    "barbel": 1,
+    "surrent": 1,
+    "funa": 1,
+    "beliets": 1,
+    "atter": 1,
+    "proporton": 1,
+    "nedge": 1,
+    "policles": 1,
+    "maintaning": 1,
+    "pald": 1,
+    "tund": 1,
+    "identitying": 1,
+    "ofter": 1
+  },
+  "explanation_labels_normalized": 780,
+  "paired_items": 459,
+  "graded_mcqs": 388,
+  "explicit_tex_option_labels": 1164,
+  "issues": []
+}

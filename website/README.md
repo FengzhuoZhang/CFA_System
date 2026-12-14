@@ -12,7 +12,7 @@ file is ignored by Git so a public source repository does not reveal it.
 Open `http://127.0.0.1:8000` after starting the server. It listens on this
 computer only by default. To use another port, pass `--port 8080`.
 
-The site has three work areas:
+The site has these work areas:
 
 - **Notes:** each of the five note books reads as one continuous page, with the
   source PDFs' bullet nesting restored. The left contents panel lists the
@@ -23,9 +23,15 @@ The site has three work areas:
   graded as soon as it is submitted, then the correct answer and solution are
   shown. Written responses and uncertain-key questions are saved and can show
   the source solution without automatic grading.
-- **Wrong questions:** every incorrectly answered graded question remains in
-  the set until you remove it. The exam mode retakes the full set with answers
-  hidden until each submission. Answer history is available in the site.
+- **2022-2025 mock, 2026 mock, and PZ exams:** separate pages retain each
+  source's exam and section structure. Questions show their paired source answer
+  after a response. A/B/C questions with an explicit source key are graded
+  automatically; written responses can be marked correct or incorrect after
+  reviewing the answer.
+- **Wrong questions:** incorrect answers from every question bank appear in one
+  set until you remove them. Exam mode retakes the full set with answers hidden
+  until each submission. Written responses must be self graded before moving to
+  the next question. Answer history is available in the site.
 
 Answers and the wrong-question set are saved in
 `website/data/progress.sqlite3`. The browser login uses a server-side session
@@ -47,11 +53,19 @@ To regenerate the website content, run:
 ```sh
 python3 website/build_notes.py
 python3 website/build_questions.py
+python3 website/build_exam_questions.py
 ```
 
 Those commands require Pandoc. Serving the already generated site requires
 only Python 3.12 or newer. The generated content uses native browser MathML
 and does not depend on a CDN.
+
+`build_exam_questions.py` reads the paired per-question records in
+`extraction_codes/qa/*_items.json`. Exam titles in the website use the
+original question PDF filenames, without the `.pdf` extension. Run the matching
+scripts in `extraction_codes/pdf` after changing the mock or PZ source PDFs.
+Then rebuild the exam website data and restart the server. Source scans and
+proofreading records remain in `original_files` and `extraction_codes`.
 
 The note hierarchy validation is recorded in `website/note_hierarchy_qa.md`.
 

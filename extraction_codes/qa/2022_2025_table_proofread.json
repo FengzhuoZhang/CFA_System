@@ -1,0 +1,1660 @@
+{
+  "source_pdf_count": 36,
+  "source_pdf_pages": 1152,
+  "paired_tex_count": 24,
+  "source_nonblank_lines_in_question_answer_sets": 28773,
+  "paired_tex_nonblank_source_lines": 28773,
+  "missing_or_extra_tex_lines": [],
+  "dense_numeric_rows_in_question_answer_sets": 1413,
+  "dense_numeric_rows_missing_from_structured_items": [],
+  "heuristic_dense_candidate_pages": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 4,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 11,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 15,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 17,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 21,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 23,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 9,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 24,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 27,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 36,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 1,
+      "numeric_rows": 22
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 3,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 8,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 11,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 13,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 18,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 20,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 22,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 23,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 5,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 8,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 10,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 12,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 14,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 16,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 18,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 21,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 14,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 16,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 17,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 24,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 35,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 1,
+      "numeric_rows": 22
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 11,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 13,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 14,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 17,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 21,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 23,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 2,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 3,
+      "numeric_rows": 12
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 4,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 6,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 7,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 9,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 14,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 16,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 17,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 19,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 27,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 29,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 30,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 34,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 37,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 45,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 2,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 3,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 5,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 9,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 13,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 17,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 20,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 22,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 2,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 4,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 5,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 7,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 9,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 15,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 17,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 19,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 20,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 13,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 20,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 26,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 28,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 34,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 43,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 2,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 3,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 5,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 9,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 11,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 12,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 14,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 20,
+      "numeric_rows": 14
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 23,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 24,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 26,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 28,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 13,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 28,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 38,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 41,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 7,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 14,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 20,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 21,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 1.pdf",
+      "page": 22,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 2,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 4,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 14,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 15,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock A Session 2.pdf",
+      "page": 20,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 6,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 7,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 10,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 11,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 17,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 1.pdf",
+      "page": 19,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 2,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 11,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 13,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2024 Level III - Mock B Session 2.pdf",
+      "page": 22,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 26,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 27,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 33,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 34,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 35,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 36,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 48,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 49,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 51,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Guideline Answers.pdf",
+      "page": 52,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 8,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 16,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 18,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 1.pdf",
+      "page": 20,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 2,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 6,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 8,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 11,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 18,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Portfolio Management Session 2.pdf",
+      "page": 22,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 26,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 27,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 34,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 35,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 36,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 37,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 47,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 51,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Guideline Answers.pdf",
+      "page": 52,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 2,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 15,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 19,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 2.pdf",
+      "page": 2,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 2.pdf",
+      "page": 8,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 2.pdf",
+      "page": 19,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 28,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 29,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 35,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 36,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 37,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 38,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 47,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 50,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Guideline Answers.pdf",
+      "page": 51,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 1.pdf",
+      "page": 15,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 1.pdf",
+      "page": 19,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 2,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 6,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 8,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 11,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 12,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 19,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 6,
+      "numeric_rows": 13
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 12,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 18,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 33,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 36,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 41,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 2,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 6,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 7,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 8,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 10,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 15,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 17,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 21,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 1.pdf",
+      "page": 23,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 7,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 9,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 10,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 12,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 15,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 16,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 18,
+      "numeric_rows": 8
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Session 2.pdf",
+      "page": 20,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 6,
+      "numeric_rows": 13
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 13,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 19,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 33,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 36,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 41,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 44,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 45,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 2,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 5,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 10,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 15,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 16,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 17,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 1.pdf",
+      "page": 23,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 7,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 9,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 11,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 13,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 15,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 18,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Session 2.pdf",
+      "page": 22,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 6,
+      "numeric_rows": 13
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 12,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 18,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 23,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 32,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 40,
+      "numeric_rows": 7
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 2,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 5,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 7,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 9,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 11,
+      "numeric_rows": 10
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 18,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 22,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 1.pdf",
+      "page": 24,
+      "numeric_rows": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 1,
+      "numeric_rows": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 7,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 11,
+      "numeric_rows": 4
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 13,
+      "numeric_rows": 9
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 15,
+      "numeric_rows": 3
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 17,
+      "numeric_rows": 5
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Session 2.pdf",
+      "page": 21,
+      "numeric_rows": 4
+    }
+  ],
+  "raw_layout_numeric_token_mismatches": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 9,
+      "layout_only": {},
+      "raw_only": {
+        "2": 3
+      }
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 24,
+      "layout_only": {},
+      "raw_only": {
+        "2": 1
+      }
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 8,
+      "layout_only": {},
+      "raw_only": {
+        "2": 1
+      }
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 6,
+      "layout_only": {
+        "2": 1
+      },
+      "raw_only": {}
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 2,
+      "layout_only": {},
+      "raw_only": {
+        "2": 3
+      }
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 34,
+      "layout_only": {},
+      "raw_only": {
+        "2": 2
+      }
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 34,
+      "layout_only": {},
+      "raw_only": {
+        "2": 2
+      }
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Wealth Guideline Answers.pdf",
+      "page": 33,
+      "layout_only": {},
+      "raw_only": {
+        "2": 2
+      }
+    }
+  ],
+  "image_objects": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 5,
+      "width": 722,
+      "height": 116
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 232,
+      "height": 35
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 33,
+      "height": 27
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 388,
+      "height": 47
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 14,
+      "width": 278,
+      "height": 66
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-PM.pdf",
+      "page": 2,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-AM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExamB-PM.pdf",
+      "page": 2,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-Answer Key.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-PM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-AM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 43,
+      "width": 523,
+      "height": 112
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-PM.pdf",
+      "page": 1,
+      "width": 784,
+      "height": 224
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 16,
+      "width": 722,
+      "height": 116
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 232,
+      "height": 35
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 33,
+      "height": 27
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 388,
+      "height": 47
+    }
+  ],
+  "noncover_image_objects": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 5,
+      "width": 722,
+      "height": 116
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 232,
+      "height": 35
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 33,
+      "height": 27
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11,
+      "width": 388,
+      "height": 47
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 14,
+      "width": 278,
+      "height": 66
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 43,
+      "width": 523,
+      "height": 112
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 16,
+      "width": 722,
+      "height": 116
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 232,
+      "height": 35
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 33,
+      "height": 27
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16,
+      "width": 388,
+      "height": 47
+    }
+  ],
+  "noncover_image_objects_not_visually_reviewed": [],
+  "visually_reviewed_dense_table_pages": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-AM.pdf",
+      "page": 11
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 9
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamA-AM.pdf",
+      "page": 3
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 20
+    },
+    {
+      "pdf": "2024 Level III - Answer Key A.pdf",
+      "page": 20
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 6
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Markets Session 1.pdf",
+      "page": 2
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 1 Private Wealth Session 2.pdf",
+      "page": 11
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Private Markets Guideline Answers.pdf",
+      "page": 45
+    }
+  ],
+  "visually_reviewed_noncover_image_pages": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 5
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 11
+    },
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 14
+    },
+    {
+      "pdf": "2023_CFA_LIII_MockExamB-Answer Key.pdf",
+      "page": 43
+    },
+    {
+      "pdf": "2024 Level III - Answer Key B.pdf",
+      "page": 16
+    },
+    {
+      "pdf": "2025 CFA L3 Mock 2 Portfolio Management Guideline Answers.pdf",
+      "page": 16
+    }
+  ],
+  "corrections": [
+    {
+      "pdf": "2022_CFA_LIII_MockExam-Answer Key.pdf",
+      "page": 9,
+      "description": "Restored w_i and w_i^2 notation in the HHI formula and table header; PDF text layer flattened the index and exponent into wi2."
+    }
+  ],
+  "limitations": [
+    "The 262 heuristic candidate pages include contents pages and calculation text; nine high-density exhibit pages were independently viewed. Every native text line in the paired question/answer sets and every detected dense row was checked against generated artifacts.",
+    "The eight raw/layout numeric-token differences were manually inspected and are superscript 2 characters in formulas, not financial table cells."
+  ]
+}

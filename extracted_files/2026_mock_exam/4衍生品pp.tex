@@ -1,0 +1,501 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage{amsmath,amssymb,graphicx,geometry,array,tabularx,longtable}
+\geometry{margin=21mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\emergencystretch=3em
+\begin{document}
+
+\section*{4衍生品pp}
+% Answer source: original_files/2026_mock_exam/付费pp/4衍生品pp.pdf
+
+% Source PDF page 1
+
+\section*{【必修】Derivatives and Risk Management （2026PP） Module 1: Options Strategies}
+\subsection*{单项选择题}
+\subsection*{Question 1}
+\noindent A non-dividend-paying stock is currently trading at \$50 per share. Which of the following option combinations could be used to create a synthetic long forward position in the stock？\par
+\noindent \textbf{A.} Buy a \$50 strike call and sell a \$50 strike put with the same maturity\par
+\noindent \textbf{B.} Buy a \$50 strike put and sell a \$50 strike call with the same maturity\par
+\noindent \textbf{C.} Buy a \$50 strike call and buy a \$50 strike put with the same maturity\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the combination of a long call and a short put with identical strike price and expiration， traded at the same time on the same underlying, is equivalent to a synthetic long forward position.\par
+\noindent B.Incorrect because buying a put and selling a call with the same strike price and expiration creates a synthetic short forward position, not a long forward. The trader can create a synthetic short forward position by selling a call and buying a put at the same strike price and maturity.\par
+\noindent C.Incorrect because buying both a call and put with the same strike price and expiration does not replicate a long forward payoff. Instead it would profit from a large move in either direction.\par
+
+% Source PDF page 2
+
+\subsection*{Question 2}
+\noindent An investor has a short position in a non-dividend-paying stock and wants to temporarily limit her downside risk without closing the position. She could convert her position into a synthetic long put option by：\par
+\noindent \textbf{A.} buying put options on the stock.\par
+\noindent \textbf{B.} selling put options on the stock.\par
+\noindent \textbf{C.} buying call options on the stock.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because buying a put option on a stock you are short would increase the profits if the stock declines as expected, but would not reduce the losses if the stock increases.\par
+\noindent B.Incorrect because selling a put option against a shorted stock would offset gains on the short position if the stock declines, but retain unlimited potential losses should the stock price increase.\par
+\noindent C.Correct because the symmetric payoff of a short stock position can become asymmetrical if the investor transforms it into a synthetic long put position by buying a call.\par
+\subsection*{Question 3}
+
+% Source PDF page 3
+
+\noindent An investor has a long position in a stock that he intends to hold for the long term. He sells call options on the stock to enhance his yield. The risk exposure for this covered call position is most likely：\par
+\noindent \textbf{A.} the loss of upside exposure only.\par
+\noindent \textbf{B.} limited protection from downside moves only.\par
+\noindent \textbf{C.} both the loss of upside exposure and limited protection from downside moves.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because although it may be acceptable to think of the option premium as income, it is important to remember that the call writer has given up an important benefit of stock ownership: capital gains above the strike price.\par
+\noindent B.Incorrect because, although downside exposure remains, the intent was to hold shares for the long term. In this case, the limited protection offered by the call premium remains a net gain for the investor. Opportunity losses such as this are more concerning for investors who use covered call positions to realize a favorable or target sell price rather than for those seeking yield enhancement.\par
+\noindent C.Incorrect because although downside exposure remains the intent was to hold shares for the long term. In this case, the limitea protection offered by the call premium remains a net gain for the investor. Opportunity losses such as this are more concerning for investors who use covered call positions to realize a favorable or target sell price rather than for those seeking yield enhancement.\par
+\subsection*{Question 4}
+
+% Source PDF page 4
+
+\noindent The breakeven price for a covered call position is：\par
+\noindent \textbf{A.} lower than the share price at initiation.\par
+\noindent \textbf{B.} equal to the share price at initiation.\par
+\noindent \textbf{C.} higher than the share price at initiation.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the breakeven price for a covered call position is SO - cO, or the share price at initiation minus the option premium received. In a covered call strategy, a party that already owns shares sells a call option, giving another party the right to buy their shares at the exercise price.\par
+\noindent B.Incorrect because receiving the call option premium results in a breakeven price that is lower than the share price at initiation.\par
+\noindent C.Incorrect because receiving the call option premium results in a breakeven price that is lower than the Share price at initiation.\par
+\subsection*{Question 5}
+\noindent An investor buys a 6-month protective put with a strike price of \$75 on 100 shares of a stock trading at \$80 per share. The put premium is \$4 per share. The maximum loss on this position is：\par
+\noindent \textbf{A.} \$400.\par
+
+% Source PDF page 5
+
+\noindent \textbf{B.} \$500.\par
+\noindent \textbf{C.} \$900.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because it considers only the premium on the put, and ignores the differential between the share price and the strike price.\par
+\noindent B.Incorrect because it considers only the differential between the share price and the strike price, and ignores the premium on the put.\par
+\noindent C.Correct because when someone simultaneously holds a long position in an asset and a long position in a put option on that asset, the put is often called a protective put. With a protective put, the maximum loss is the depreciation to the exercise price plus the premium paid, or SO- X + po. In this case, the maximum loss on this position is （80 - 75 +4） x 100 shares = \$900.\par
+\subsection*{Question 6}
+\noindent An investor has a long position in a stock and wants to reduce his delta by creating either a covered call position or a protective put position using at-the-money options. Would the two strategies be expected to have similar deltas to each other？\par
+\noindent \textbf{A.} Yes\par
+\noindent \textbf{B.} No, the covered call position would have higher delta\par
+\noindent \textbf{C.} No, the protective put position would have higher delta\par
+
+% Source PDF page 6
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because wJhen the share price is close to the strike price, a rough approximation is that a long ATM option will have a delta that is approximately 0.5 （for a call） or -0.5 （for a put）. So, this covered call has a position delta （which is an overall or portfolio delta） of 50, consisting of + 100 points for the stock and -50 points for the short call. Compare this call with a protective put, in which someone buys 100 shares of stock and one contract of an ATM put. Its position delta would also be 50： +100 points for the stock and -50 points for the long put.\par
+\noindent B.Incorrect because both positions would be expected to have delta of about 0.5. Either could be slightly higher or lower than the other, but the difference would not be significant.\par
+\noindent C.Incorrect because both positions would be expected to have delta of about 0.5. Either could be slightly higher or lower than the other, but the difference would not be significant.\par
+\subsection*{Question 7}
+\noindent An investor holds a short stock position and is considering a temporary position adjustment using options on the same number of shares. Compared to buying a call option, writing a put option would cause the overall position to：\par
+\noindent \textbf{A.} be exposed to potentially unlimited gains.\par
+\noindent \textbf{B.} be exposed to potentially unlimited losses.\par
+\noindent \textbf{C.} benefit from an increase in implied volatility.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 7
+
+\noindent A.Incorrect because the potential gain from writing a put option is limited to the premium received and the potential gain from the short stock position is limited since the stock price can only go to zero.\par
+\noindent B.Correct because the short stock position can have potentially unlimitea losses. Losses from the short stock position will be cushioned only by the premium collected from writing the put.\par
+\noindent C.Incorrect because writing a put option adds a short exposure to implied volatility, so the overall position would benefit from a decrease in implied volatility, not an increase in implied volatility.\par
+\subsection*{Question 8}
+\noindent An investor establishes a bull call spread by buying an October 40 call for \$4.75 and writing an October 48 call for \$2.30.\par
+\noindent The maximum profit for this spread is：\par
+\noindent \textbf{A.} \$3.25.\par
+\noindent \textbf{B.} \$5.55.\par
+\noindent \textbf{C.} ＄8.00.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because this only subtracts the cost of the long 40 call （\$4.75） from the spread's value at expiration （\$8.00） and ignores the credit received for writing the 48 call. \$8.00 - \$4.75 = \$3.25.\par
+\noindent B.Correct because the maximum profit for a bull call spread occurs when the underlying price of the stock is at or above the higher strike price at expiration. If the price of the underlying stock at expiration is \$48 or above, then the spread will be worth its maximum value of \$48. But we must subtract the initial cost of the spread, which is \$4.75-\$2.30 = \$2.45.\par
+\noindent So, the maximum profit is \$8.00 -\$2.45 = \$5.55.\par
+\noindent The maximum profit would occur at or above the exercise price of the higher strike because all gains above this level belong to the owner of the higher strike call. At an underlying price of the higher strike or higher, from the trader's perspective, the position is worth the difference in strikes, which represents the price appreciation from the lower strike to the higher strike.\par
+
+% Source PDF page 8
+
+\noindent C.Incorrect because \$8.00 is the value at expiration, not the profit. The initial cost of \$2.45 is inappropriately ignored.\par
+\subsection*{Question 9}
+\noindent The maximum loss on a bear put spread occurs when the underlying asset price at expiration is：\par
+\noindent \textbf{A.} less than or equal to the lower strike price.\par
+\noindent \textbf{B.} between the two strike prices.\par
+\noindent \textbf{C.} greater than or equal to the higher strike price.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because at or below the lower strike price the spread will realize its maximum profit, rather than its maximum loss.\par
+\noindent B.Incorrect because between the two strike prices, the higher strike put is in the money and therefore the trade will either be profitable or will have a loss that is less than the net cost of the two options.\par
+\noindent C.Correct because a bear put spread writes the lower strike put and buys the higher strike put. When the underlying stock price is above the higher strike price both options expire worthless and the net cost of the two options represents the maximum loss. The maximum oss occurs at a stock price of the higher strike price or higher.\par
+
+% Source PDF page 9
+
+\subsection*{Question 10}
+\noindent A primary motivation behind a long calendar spread with equal notional amounts is to：\par
+\noindent \textbf{A.} take advantage of time decay.\par
+\noindent \textbf{B.} profit from a decrease in implied volatility.\par
+\noindent \textbf{C.} profit from a large move in either direction.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because taking advantage of time decay is a primary motivation behind a calendar spread. Time decay is more pronounced for a short-term option than for one with a long time until expiration. A long calendar spread trade seeks to exploit this characteristic by purchasing a longer-term option and writing a shorter-term option with the same strike price.\par
+\noindent B.Incorrect because a big move in the underlying market or a decrease in implied volatility will help a short calendar spread, whereas a stable market or an increase in implied volatility will help a long calendar spread.\par
+\noindent C.Incorrect because this is the motivation for a short calendar spread, rather than a long one. The writer of a calendar spread would typically be looking for a large move away from the strike price in either direction.\par
+
+% Source PDF page 10
+
+\subsection*{Question 11}
+\noindent An analyst observes increasing levels of implied volatility accompanied by sharp increases in the volatility skew of put options. Should this be interpreted as a change in market sentiment？\par
+\noindent \textbf{A.} No\par
+\noindent \textbf{B.} Yes, it indicates increased bullish sentiment\par
+\noindent \textbf{C.} Yes, it indicates increased bearish sentiment\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because it indicates an increase in bearish sentiment.\par
+\noindent B.Incorrect because bullish sentiment would be indicated by increased call option skew, not increased put Option skew.\par
+\noindent C.Correct because when investors are looking to hedge the underlying asset, the demand for put options exceeds that for call options. Option traders, who meet this excess demand by selling puts, increase the relative price of these options, thereby raising the implied volatility. A sharp increase in the level of the skew， accompanied with a surge in the absolute level of implied volatility, is an indicator that market sentiment is turning bearish.\par
+
+% Source PDF page 11
+
+\subsection*{Question 12}
+\noindent When equity markets experience large sell-offs, the term structure of implied volatility for equity index options typically：\par
+\noindent \textbf{A.} flattens.\par
+\noindent \textbf{B.} inverts.\par
+\noindent \textbf{C.} steepens.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because market stress often results in backwardation, not simply a flattening of the term structure of volatility.\par
+\noindent B.Correct because when markets are in stress and de-risking sentiment prevails market participants demand short-term options, pushing up their prices and causing the term structure of volatility to invert.\par
+\noindent C.Incorrect because in normal markets the implied volatilities for longer-term options are higher than for near-term ones. When markets are in stress and de-risking sentiment prevails, however, market participants demand short-term options, pushing up their prices and causing the term structure of volatility to invert, not steepen.\par
+\subsection*{Question 13}
+
+% Source PDF page 12
+
+\noindent An investor has a stock on his watchlist for purchase at a lower price. The stock's options currently trade with high levels of implied volatility. The most appropriate option strategy is to：\par
+\noindent \textbf{A.} buy a straddle.\par
+\noindent \textbf{B.} write put options.\par
+\noindent \textbf{C.} enter a long calendar spread.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a long straddle is more appropriate for an investor who believes the current consensus estimate of volatility implied in option prices is too low and the rate of the change in underlying prices will Increase—that Is, vega will increase. A long straddle is an option combination in which one buys both puts and calls, with the same exercise price and same expiration date, on the same underlying asset. A straddle is an example of a directional play on the underlying volatility, expressing the view that volatility will either increase, for a long straddle, or decrease, for a short straddle, from its current level. A profitable outcome from a long straddle, however, usually requires a significant price movement in the underlying asset.\par
+\noindent B.Correct because investors can also decide to sell puts when they want to buy a stock only if the price declines below a determined target price （the strike price of the puts will be the same as this target price）. In this case, by selling the put options when implied volatilities are elevated （and the puts are expensive）， the investor can realize an effective stock purchase price that is less than the target （strike） price by the size of the premium received.\par
+\noindent C.Incorrect because long calendar spreads profit from rising volatility, and thus are not likely to be appropriate in a market where volatility is already high. A long calendar spread-wherein the shorter-maturity option is sold and the longer-maturity option is purchased-is a long volatility trading strategy because the longer-term option has a higher vega than the shorter-term option.\par
+
+% Source PDF page 13
+
+\subsection*{Question 14}
+\noindent Which of the following long option strategies is most appropriate for an investor who is bullish and does not expect implied volatilities to change？\par
+\noindent \textbf{A.} Straddle\par
+\noindent \textbf{B.} Risk reversal\par
+\noindent \textbf{C.} Calendar spread\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a long straddle （buying both a put and a call） is costly and profits from a large move in either direction. A bullish investor would have no need to buy the put option. A long straddle is an option combination in which one buys both puts and calls, with the same exercise price and same expiration date， n the same underlying asset. A straddle is an example of a directional play on the underlying volatlity， expressing the view that volatility will either increase, for a long straddle, or decrease, for a short straddle， from its current level. A profitable outcome from a long straddle, however, usually requires a significant price movement in the underlying asset.\par
+\noindent B.Correct because the combined position in which the investor is long calls and short puts （i.e.， a long risk reversal） is used to implement a bullish view （the investor buys the calls） while lowering the cost （the investor IIs the puts） of the long position in the underlying asset that will be established upon exercising the options. It is most appropriate when volatilities are stable.\par
+\noindent C.Incorrect because a calendar spread, while appropriate when volatilities are stable, is more suited for an investor with a neutral view. A strategy in which one sells an option and buys the same type of option but with different expiration dates, on the same underlying asset and with the same strike, is commonly referred to as a calendar spread. When the investor buys the more distant call and sells the near-term call, it is a long calendar spread.\par
+
+% Source PDF page 14
+
+\subsection*{Question 15}
+\noindent An investor enters a short at-the-money spot straddle on a stock that is trading at \$100 using a put option priced at \$6 and a call option priced at \$8.\par
+\noindent The breakeven prices for this straddle are：\par
+\noindent \textbf{A.} \$86 and \$114.\par
+\noindent \textbf{B.} \$92 and \$106.\par
+\noindent \textbf{C.} \$94 and \$108.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because in a short straddle strategy the investor sells both the call and the put with the same strike price, receiving \$14 in total option premia. At expiration, any gains in the stock's price will be paid to the call buyer and any losses in the stock's price will be paid to the put buyer. The trade will be profitable as long as the gains or losses in the stock's price are less than \$14 per share.\par
+\noindent B.Incorrect because a straddle is short both options and receives \$14 in option premia. The breakeven point is thus \$14 on either side of the strike price, rather than the breakeven point being different depending on whether the stock goes up or down.\par
+\noindent C.Incorrect because a straddle is short both options and receives \$14 in option premia. The breakeven point is thus \$14 on either side of the strike price, rather than the breakeven point being different depending on whether the stock goes up or down.\par
+
+% Source PDF page 16
+
+\noindent 【必修】Derivatives and Risk Management Futures Strategies\par
+\subsection*{Question 16}
+\noindent 1 An investment firm has sold floating-rate notes paying a semiannual coupon equal to the 6-month reference rate plus 40 bps.\par
+\noindent The firm converts the interest rate risk to a fixed-rate obligation using an interest rate swap\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Notional amount & \$25 million\\
+Tenor & 5 years\\
+Payment frequency & Semiannual\\
+Fixed rate & 2.25\%\\
+6-month reference rate at first swap settlement date & 2.50\%\\
+\end{tabularx}
+\end{center}
+\noindent \textbf{A.} \$31,250 paid by the investment firm to the swap dealer.\par
+\noindent \textbf{B.} \$31,250 paid by the swap dealer to the investment firm.\par
+\noindent \textbf{C.} \$81,250 paid by the swap dealer to the investment firm.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the cash flows to the firm and the dealer have been reversed.\par
+
+% Source PDF page 17
+
+\noindent B.Correct because by converting floating-rate notes to a fixed obligation, the firm pays the fixed rate and receives the floating reference rate on the interest rate swap.\par
+\noindent The fixed rate paid by the firm to the swap dealer is： \$25,000,000 x 2.25\% × 180/360 = \$281,250.\par
+\noindent The floating rate paid by the swap dealer to the firm is： \$25,000,000 x 2.50\% × 180/360 = \$312,500.\par
+\noindent The net payment from the firm's perspective is therefore \$281,250 -\$312,500 = -\$31,250:so, the firm receives a net payment of \$31,250 from the swap dealer.\par
+\noindent C.Incorrect because the amount paid by the swap dealer to the firm is incorrectly calculated using the floating rate plus the interest rate adjustment.\par
+\noindent The fixed rate paid by the firm to the swap dealer is： \$25,000,000 x （2.25\%） × 180/360 = \$281,250.\par
+\noindent The floating rate paid by the swap dealer to the firm is： \$25,000,000 x （2.50\% + 0.40\%） × 180/360 = \$362,500.\par
+\noindent The net payment from the firm's perspective is therefore \$281,250 -\$362,500 = -\$81,250; so, in this case the firm receives a net payment of \$81,250 from the swap dealer.\par
+\subsection*{Question 17}
+\noindent 2 Six months ago, an asset manager entered into an interest rate swap to hedge a bond portfolio, agreeing to pay a fixed rate and receive the Secured Overnight Financing Rate. If today's swap market fixed rate is higher， the swap value is：\par
+\noindent \textbf{A.} negative.\par
+\noindent \textbf{B.} zero.\par
+\noindent \textbf{C.} positive.\par
+
+% Source PDF page 18
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because with the new swap market （pay） fixed rate having risen above the initial swap market （pay） fixed rate, the swap value is positive, not negative, for the fixed payer.\par
+\noindent B.Incorrect because a change in market interest rates will cause the swap's value to differ from zero, even though the contractual payments remain based on the original fixed rate.\par
+\noindent C.Correct because the swap's value has become positive for the fixed payer. The agreed-on fixed rate on the swap is based on the term structure of rates at the time the deal is initiated. If the term structure changes, the new fixed rate agreed on by the counterparties on a swap with the same residual time to maturity as the original one will be different from the original rate. This means that the market value of the swap will become positive or negative if rates rise, the swap can be unwound at a profit. The value of the swap becomes positive from the fixed-rate payer's view; fixed-rate payment paid is less than floating-rate payment received.\par
+\subsection*{Question 18}
+\noindent 3 A manufacturer is based in Germany. It acquires a US-based competitor for USD110,000,000, funded by a five-year loan. The firm borrows EUR100,000,000 at a semiannual reference rate of 1.05\% plus a spread of 25 bps. To hedge the exchange rate risk, the firm enters a semiannual 5-year cross-currency basis swap at +70 bps.\par
+\noindent The USD/EUR exchange rate is 1.10 （amount of USD per 1 EUR） on the first payment date. The first semiannual net cash flow from these transactions from the firm's perspective will be to：\par
+\noindent \textbf{A.} pay EUR125,000 and pay USD715,000.\par
+\noindent \textbf{B.} receive EUR225,000 and pay USD1,100,000.\par
+
+% Source PDF page 19
+
+\noindent \textbf{C.} receive EUR350,000 and pay USD1,375,000.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the basis has been applied to the USD reference floating rate rather than the EUR reference rate. The Euro rate on the swap is therefore 1.05\% （the semiannual reference floating rate of 1.05\%）， and US dollar rate on the swap used is 1.30\% （the semiannual reference floating rate of 2,00\%- 0.70\%）.\par
+\noindent Accordingly， 1.\par
+\noindent The interest rate payment on the firm's EUR loan is EUR100,000,000 x （1.05\% + 0.25\%） × （180/360） = EUR650,000\par
+\noindent 2. Interest received by the firm from the swap dealer: EUR100,000,000 x 1.05\% × 180/360 = EUR525,000\par
+\noindent 3. Interest paid by the firm to the swap dealer: EUR100,000,000 x 1.10 USD/EUR x （2.00\%-0.70\%） × 180/360 = USD715,000\par
+\noindent The firm will pay EUR125,000, being receiving swap leg （EUR525,000） - loan payment （EUR650,000）， while its USD payment to the swap dealer is USD715,000.\par
+\noindent B.Correct because at each swap payment date, the firm receives interest on the EUR notional （N） in exchange for paying interest on USD notional （N x SO）. Importantly, the "basis" component （of 70 bps） will be included along with the semiannual Euro reference floating rate. The Euro rate on the swap is therefore 1.75\% （the semiannual reference floating rate of 1.05\% plus basis of 70 bps）， and the US dollar rate on the swap is 2.0\% （the semiannual reference floating rate）.\par
+\noindent Therefore, the cash flows resulting from the loan and corresponding swap consists of three components： 1.\par
+\noindent The firm pays interest on its EUR loan: EUR100,000,000x （1.05\% + 0.25\%） × （180/360） = EUR650,000 2.The firm receives interest on EUR from the swap dealer: EUR100,000,000x （1.05\% + 0.70\%） × 180/360 = EUR875,000\par
+\noindent 3. Firm pays interest on USD to the swap dealer: EUR100,000,000x 1.10 USD/EUR × 2.00\% × 180/360 = USD1,100,000\par
+\noindent The firm will receive EUR225,000, being receiving swap leg （EUR875,000） - loan payment （EUR650,000）， while its USD payment to the swap dealer is USD1,100,000.\par
+\noindent C.Incorrect because the borrow spreads （i.e.， EUR loan spread of 25 bps and US loan spread of 50 bps） have been included in the swap payment calculation. Accordingly， 1.\par
+\noindent The interest rate payment on the firm's EUR loan is EUR100,000,000x （1.05\% + 0.25\%） × （180/360） = EUR650,000.\par
+
+% Source PDF page 20
+
+\noindent 2. Interest received by the firm from the swap dealer: EUR100,000,00x （1.05\% + 0.25\% + 0.70\%）× 180/360 = EUR1,000,000\par
+\noindent 3. Interest paid by the firm to the swap dealer: EUR100,000,000x 1.10 USD/EUR x （2.00\%+0.50\%） × 180/360 = USD1,375,000\par
+\noindent The firm will receive EUR350,000, being receiving swap leg （EUR1,000,000）- loan payment （EUR650,000）， while its USD payment to the swap dealer is USD1,375,000.\par
+\subsection*{Question 19}
+\noindent 4 An equity portfolio manager wants to increase the beta of a \$200 million technology fund from 0.9 to 1.1\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Price & \$20,400\\
+Contract multiplier & \$20\\
+Beta & 1.0\\
+\end{tabularx}
+\end{center}
+\noindent \textbf{A.} Yes\par
+\noindent \textbf{B.} No, the manager should have bought fewer contracts\par
+\noindent \textbf{C.} No, the manager should have bought more contracts\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 21
+
+\noindent A.Correct because the number of futures contracts to needed to adjust the beta to 1.1 = Nf= （（B- - Bs）/BF） （S/F）， where Br is the target beta, Bs is the current portfolio beta, and Bf is the futures beta. Therefore Nf = （（1.1- 0.9）/1.0） × （（\$200,000,000）/（\$20,400 × \$20）） = 0.2 × 490.196 = 98.039 \textasciitilde{} 98 contracts. Partial contracts cannot be traded. Note that if the investor wants to increase the portfolio s beta, Br will exceed Bs and the sign of Ne will be positive, which means that she must buy futures. If she wants to decrease the beta, B will be less than Bs, the sign of Ne will be negative, and she must sell futures.\par
+\noindent B.Incorrect because the number of futures contracts needed to adjust the fund's beta to 1.1 = Nf=（ （BT - Bs）/Br） （S/F） = （（1.1-0.9）/1.0） × （（\$200,000,000）（\$20,400 × \$20））= 0.2 × 490.196 = 98.039 ≥98 contracts. Buying fewer contracts would have resulted in a beta below the target beta.\par
+\noindent C.Incorrect because the number of futures contracts needed to adjust the fund's beta to 1.1 = Nf =（ （Br - Bs）/Bf）（S/F）=（（1.1-0.9）/1.0） ×（（\$200,000,000）/（\$20,400 × \$20））=0.2× 490.196 = 98.039 ≥ 98 contracts. Buying more futures contracts would have resulted in a beta higher than the target beta.\par
+\subsection*{Question 20}
+\noindent 5 An investor has a long position in a 6-month VIX futures contract. The VIX futures curve is currently in contango. If volatility expectations do not change, the investor's long VIX futures position will：\par
+\noindent \textbf{A.} decrease in value as the contract approaches expiration.\par
+\noindent \textbf{B.} not change in value as the contract approaches expiration.\par
+
+% Source PDF page 22
+
+\noindent \textbf{C.} increase in value as the contract approaches expiration.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because when the VIX futures curve is in contango and assuming volatility expectations remain unchanged, the VIX futures price will get 'pulled' closer to the VIX spot price, and they will decrease in price as they approach expiration.\par
+\noindent B.Incorrect because when the VIX futures curve is in contango and volatility expectations remain unchanged， a long VIX futures position will decrease in value as it approaches expiration.\par
+\noindent C.Incorrect because when the VIX futures curve is in contango and volatility expectations remain unchanged， a long VIX futures position will decrease in value as it approaches expiration.\par
+\subsection*{Question 21}
+\noindent 6 An investor owns 100,000 shares of a stock currently trading at €15 per share. The investor wants to protect the value of the position for the next six months using an equity swap. The swap pays the 6-month EURIBOR of 0.8\% （annualized rate）.\par
+\noindent If over the six months the stock pays a €0.12 dividend and the share price falls 4\%， the net payment the investor will receive from the swap counterparty is：\par
+\noindent \textbf{A.} €6,000.\par
+\noindent \textbf{B.} €54,000.\par
+\noindent \textbf{C.} €66,000.\par
+
+% Source PDF page 23
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because €6,000 is the interest the investor will pay on the €1,500,000 notional at the 6-month EURIBOR of 0.8\%， calculated as €1,500,000 x 0.8\% × （180/360） = €6,000.\par
+\noindent This does not consider the amount received based on the stock's negative total return.\par
+\noindent B.Correct because this investor can enter into a total return swap requiring her to transfer the total performance of the stock （i.e.， total return） to the counterparty of the swap, at prespecified dates for an agreed-on fee. Under the terms of the swap, she will pay to the counterparty the share price appreciation plus the dividends received over the life of the contract. If the stock price decreases, she will receive the share price depreciation but net of the dividends. At the same prespecified dates, the investor will receive in exchange from the counterparty an agreed-on floating-rate interest payment based on the swap notional. The total return on the shares is （（€15 × 0.96） - （€15 + €0.12））/€15 = -3.2\%.\par
+\noindent The investor receives this 3.2\% plus the 0.8\% EURIBOR for six months on the €1,500,000 notional, calculated as €1,500,000 x （3.2\%\par
+\noindent +（0.8\% ×180/360））=€54,000.\par
+\noindent C.Incorrect because it fails to account for the €0.12 per share dividend, which affects the total return.\par
+\noindent Accordingly, the total return on the shares is （€15 × 0.96）/€15 = -4.0\%.The investor receives this 4.0\% plus the 0.8\% EURIBOR for six months on the €1,500,000 notional, calculated as €1,500,000 x （4.0\% + （0.8\% x\par
+\noindent 180/360）） = €66,000.\par
+\subsection*{Question 22}
+\noindent 7 An equity portfolio manager decides to increase the fund's beta from 0.9 to 1.0 using FTSE 100 Index futures：\par
+
+% Source PDF page 24
+
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Total market value & £300,000,000\\
+Cash component & £25,000,000\\
+Current index level & £7,900\\
+Futures contract price & £8,100\\
+Futures beta & 1.0\\
+Contract multiplier (per index point) & £10\\
+\end{tabularx}
+\end{center}
+\noindent \textbf{A.} 309\par
+\noindent \textbf{B.} 370\par
+\noindent \textbf{C.} 380\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because this is the number of futures contracts needed to equitize the cash holdings, calculated as: N = （S/F） = （£25,000,000/£81,000） = 308.642 = 308.64 2 309 contracts.\par
+\noindent B.Correct because the number of stock index futures contracts, Nf, needed to increase the beta is given by the formula Ne = （（BT - Bs）/Bp） × （S/F）. where Br is the target beta, Bs is the portfolio's equity beta, Bf is the futures beta, S is the market value of the stocks involved in the transaction, and F is the value of the futures contract.\par
+\noindent In this case, the value of a futures contract Is £8,100 x £10 = £81,000, target beta and futures beta are both 1.0, and the portfolio beta is 0.9.\par
+\noindent Therefore, Nf = （（1.0-0.9）/1.0） ×（£300,000,000/£81,000）=0.1× 3,703.704 = 370.37 2 370.\par
+\noindent To increase the fund's beta, the manager should purchase 370 index futures contracts.\par
+\noindent C.Incorrect because 380 contracts would be the result if the current index price was mistakenly used as the contract value： £7,900 × £10 = £79,000.\par
+\noindent Using this, the number of contracts required is: Nf = （（BT - Bs）/Bp）\par
+\noindent （S/F）.N =（（1.0-0.9）/1.0） ×（ 300,000,000/ 79,000）=0.1×3,797.468= 379.75 \textasciitilde{}380.\par
+
+% Source PDF page 25
+
+\subsection*{Question 23}
+\noindent 8 An investment manager wants to rebalance a ¥100 billion portfolio by reducing the equity weight from 65\% to 60\%， while increasing the bond weight from 35\% to 40\%， using Nikkei and JGB bond futures. The equities\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Beta & Contract Multiplier & Price\\
+Nikkei 225 Index Futures & 1.0 & ¥1,000 & ¥40,000\\
+JGB Bond Futures & 1.0 & ¥100,000,000 & ¥144\\
+\end{tabularx}
+\end{center}
+\noindent the portfolio the manager should：\par
+\noindent \textbf{A.} sell 138 equity futures contracts and buy 27 bona futures contracts.\par
+\noindent \textbf{B.} sell 138 equity futures contracts and buy 38 bond futures contracts.\par
+\noindent \textbf{C.} sell 27 equity futures contracts and buy 138 bond futures contracts.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the current equity exposure in the portfolio is ¥100 billion × 65\% = ¥65 billon and the target weight is ¥60 billion, so a reduction of ¥5 billion in equity exposure is required.\par
+\noindent The number of stock index futures contracts needed to accomplish this, Nt, is given by the formula NF= （（B- - Bs）/Be） x （S/F）， where Br is the target beta, Bs is the portfolio's equity beta, Bf is the futures beta, S is the market value of the stocks involved in the transaction, and F is the value of the futures contract.\par
+
+% Source PDF page 26
+
+\noindent Therefore, Nf = （（B- - Bs//PBp） x （S/F） = （0.0-1.1/1.0） × （¥5 billion/¥40 million） =-1.1 × 125 = -137.5 2-138 contracts. The manager must therefore sell 138 Nikkei 225 futures contracts.\par
+\noindent Note that the target beta is equal to zero since the manager wants to eliminate this exposure fully.\par
+\noindent Additionally, the manager wants to add ¥5 billion in bond exposure. The number of bond futures contracts needed to accomplish this, BPVHR, is calculated as BPVHR = （（BPVT - BPVp）/BPVCTD） × CF, where BPVT is the target basis point value exposure, BPYp is the basis point value exposure of the portfolio, BPVcTD is the basis point value of the cheapest-to-deliver bond, and CF is the conversion factor.\par
+\noindent First, the BPVf is calculated using the following formula: BPV- = MDUR- × 0.01\% × MVp, where MDURr is the target modified duration and MYp is the market value of the bond portolio.\par
+\noindent Therefore: BPV- = MDURT × 0.01\% × MVp = 6.5 x 0,0001 × ¥5,000,000,000 = ¥3,250,000.Thus, BPVHR = （（BPVT- BPVp）/BPVCTD） xCF =［（¥3,250,000 - 0）/¥85,000］ × 0.7 = 38.235 × 0.7 = 26.765 2 27 contracts.\par
+\noindent The manager must therefore buy 27 JGB futures contracts.\par
+\noindent Note that the BPVP is set to zero which represents a conversion from cash.\par
+\noindent B.Incorrect because the bond futures are not adjusted by the conversion factor of 0.7. Accordingly， BPVHR =（（BPVT - BPVp）/BPVCTD）× CF = ［（¥3,250,000 - 0）/¥85,000］ = 38.235 \textasciitilde{} 38 contracts.\par
+\noindent The manager would therefore buy 38 JGB futures contracts. Note that the BPVp is set to zero which represents a conversion from notional cash.\par
+\noindent C.Incorrect because the number of futures contract required for bonds and equities have been reversed. To fully rebalance the portfolio the manager should sell 138 equity future contracts and buy 27 bond futures contracts.\par
+
+% Source PDF page 27
+
+\section*{【必修】Derivatives and Risk Management （2026PP）Module 3: Currency Management: An Introduction}
+\subsection*{Question 1}
+\noindent Country A has lower interest rates and market volatility than Country B, and exchange rate movements are positively correlated with foreign asset returns. Which of the following portfolios would have the highest return variance？\par
+\noindent \textbf{A.} A domestic portfolio of assets in Country A\par
+\noindent \textbf{B.} A domestic portfolio of assets in Country B\par
+\noindent \textbf{C.} A portfolio of assets in Country A denominated in the currency of Country B\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a portfolio of domestic assets in Country A will have less volatility than a portfolio exposed to local volatility as well as exchange rate volatility. The return on a domestic asset is not affected by exchange rate movements of the domestic currency.\par
+\noindent B.Incorrect because a portfolio of domestic assets in Country B will have less volatility than a portfolio exposed to local volatility as well as exchange rate volatility. The return on a domestic asset is not affected by exchange rate movements of the domestic currency.\par
+\noindent C.Correct because a foreign-asset portfolio denominated in a base currency is exposed to currency movements as well as asset price movements. Portfolios with domestic assets are only exposed to local return variance, but a portfolio denominated in another currency is subject to local return variance as well as currency exchange variance. Market volatility and exchange rate movements are positively correlated, so a portfolio denominated in another currency will have the highest return variance adding exchange rate risk exposure to the portfolio usually adds to domestic-currency return variance.\par
+
+% Source PDF page 28
+
+\subsection*{Question 2}
+\noindent Which of the following portfolios would be expected to have the lowest correlation between asset returns and currency returns？\par
+\noindent \textbf{A.} An international equity portfolio\par
+\noindent \textbf{B.} An international corporate bond portfolio\par
+\noindent \textbf{C.} An international government bond portfolio\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because equity investments and currency volatility have relatively low correlations, and fixed-income portfolios are more often considered to have asset returns correlated with currency returns.\par
+\noindent Diversification benefits of currency exposures are considered lower than the potential benefits to equity portfolios. It is often asserted that the correlation between foreign-currency returns and foreign-currency asset returns tends to be greater for fixed-income portfolios than for equity portfolios. This assertion makes intuitive sense: both bonds and currencies react strongly to movements in interest rates, whereas equities respond more to expected earnings. As a result, the implication is that currency exposures provide little diversification benefit to fixed-income portfolios and that the currency risk should be hedged. In contrast, a better argument can be made for carrying currency exposures in global equity portfolios.\par
+
+% Source PDF page 29
+
+\noindent B.Incorrect because fixed-income investments are more likely to have return variances positively correlated with currency returns, so there is less likely to be diversification benefits from maintaining unhedged currency exposures in fixed income portfolios. Corporate bonds are a subset of fixed-income investments.\par
+\noindent C.Incorrect because fixed-income investments are more likely to have return variances positively correlated with currency returns, so there is less likely to be diversification benefits from maintaining unhedged currency exposures in fixed income portfolios. Government bonds are a subset of fixed-income investments.\par
+\subsection*{Question 3}
+\noindent A long-term investor has significant near-term liquidity needs. The financial markets are in an extended period of low volatility. Which of the following conditions is the best reason to hedge the currency exposures for this investor？\par
+\noindent \textbf{A.} Long time horizon\par
+\noindent \textbf{B.} Low market volatility\par
+\noindent \textbf{C.} Significant liquidity needs\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a long time horizon would be a reason to consider leaving currency exposures unhedged to gain additional alpha. A long time horizon would not by itself be a reason to hedge currency exposure. Generally speaking, the strategic currency positioning of the portfolio, as encoded in the IPS， should be biased toward a more-fully heagea currency management program the more short term the investment objectives of the portfolio.\par
+
+% Source PDF page 30
+
+\noindent B.Incorrect because low market volatility would be a reason to consider leaving currency exposures unhedgea, and high market volatility would be a reason to consider hedging currency exposures. In this case， the market volatility is low so market volatility is not a reason to hedge currency exposures. Generally speaking, the strategic currency positioning of the portfolio, as encoded in the IPS, should be biased toward a more-fully hedged currency management program the more volatile （i.e.， risky） financial markets are.\par
+\noindent C.Correct because significant liquidity needs mean that the investor may not be able to accept unhedged currency risk. Generally speaking, the strategic currency positioning of the portfolio, as encoded in the IPS， should be biased toward a more-fully hedged currency management program the more immediate the income and/or liquidity needs of the portfolio.\par
+\subsection*{Question 4}
+\noindent Which of the following observations is most relevant to a currency trading strategy based on economic fundamentals？\par
+\noindent \textbf{A.} Changes in nominal interest rates\par
+\noindent \textbf{B.} Aviolation of one of the international parity conditions\par
+\noindent \textbf{C.} The spot rate is far away from the 200-day moving average of daily exchange rates\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 31
+
+\noindent A.Correct because the economic fundamental trading strategy for currency management relies on logical economic models. The movement in nominal interest rates in one currency is an economic indicator that affects purchasing power parity of the currencies between two countries. As a result, all else equal, the base currency' s real exchange rate should appreciate if there is an upward movement in either its real or nominal interest rates, which should attract foreign capital.\par
+\noindent B.Incorrect because the economic fundamental trading strategy relies on the assumption that international parity conditions accurately describe economic conditions. If the forward rate premium overstates the amount of currency appreciation, that is a violation of the uncovered interest rate parity condition. An observation about a violation of one of the international parity conditions enables the carry trade currency management trading strategy, not the economic fundamental currency trading strategy. The carry trade is based on exploiting a well-recognized violation of one of the international parity conditions often used to describe these economic fundamentals: uncovered interest rate parity. This persistent violation of uncovered interest rate parity described by the carry trade is often referred to as the forward rate bias.\par
+\noindent C.Incorrect because moving average of daily exchange rates is an example of a technical indicator that describes trading patterns of where exchange rates are, not where exchange rates should be. Economic fundamental analysis describes where exchange rates should be based on the relationships of interest rates and other economic indicators between two countries. Whereas classical exchange rate economics tends to view market participants as rational, markets as efficient, and exchange rates as driven by underlying economic factors, technical analysis ignores economic analysis. Some technical indicators are as simple as using moving averages of past price points. The 200-day moving average of daily exchange rates is often seen as an important indicator of likely support and resistance.\par
+\subsection*{Question 5}
+\noindent A portfolio uses the euro as the base currency and the US dollar as the price currency. According to economic fundamentals, if the risk premium on assets in US dollar decreases, the euro should：\par
+
+% Source PDF page 32
+
+\noindent \textbf{A.} appreciate relative to the US dollar.\par
+\noindent \textbf{B.} remain unchanged relative to the US dollar.\par
+\noindent \textbf{C.} depreciate relative to the US dollar.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a decrease in the risk premium on the US dollar assets should cause the euro （the base Currency） to depreciate, not appreciate, relative to the US dollar.\par
+\noindent B.Incorrect because a decrease in the risk premium on the US dollar assets should cause the euro （the base Currency） to depreciate, not remain unchanged, relative to the US dollar.\par
+\noindent C.Correct because a decrease in the risk premium on the US dollar assets should cause the euro （the base currency） to depreciate relative to the US dollar. All else equal, the base currency' s real exchange rate should appreciate if there is an upward movement in the foreign risk premium, which should make foreign assets less attractive compared with the base currency nation' s domestic assets. Since in this case the foreign risk premium is decreasing, the base currency's real exchange rate should depreciate.\par
+\subsection*{Question 6}
+\noindent Regarding currency hedging, a portfolio manager is more likely to maintain the actual hedge ratio close to the target hedge ratio when the manager has higher：\par
+\noindent \textbf{A.} risk aversion.\par
+
+% Source PDF page 33
+
+\noindent \textbf{B.} concern for transaction costs.\par
+\noindent \textbf{C.} commitment to a particular market view.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because market conditions will cause a hedge to drift from the target, so rebalancing is necessary to return to the neutral portfolio. The drift away from the target hedge creates currency exposure, so a high risk aversion will increase the frequency of rebalancing back to the target hedge. The higher the degree of risk aversion, the more frequently the hedge is likely to be rebalanced back to the “neutral"hedge ratio.\par
+\noindent B.Incorrect because more frequent rebalancing to maintain the actual hedge close to the target hedge will cause more transaction costs, sO a concern for transaction costs would tend to reduce the rebalancing frequency. Although rebalancing a dynamic hedge will keep the actual hedge ratio close to the target hedge ratio, it will also lead to increased transaction costs compared with a static hedge. The manager will have to assess the cost-benefit trade-offs of how frequently to dynamically rebalance the hedge. A static hedge （i.e.， unchanging hedge） will avoid transaction costs, but will also tend to accumulate unwanted currency exposures as the value of the foreign-currency assets change.\par
+\noindent C.Incorrect because the greater the commitment to a particular market view, the more likely a portfolio manager will seek to take an active position with unhedged currency exposure, which will allow the actual hedge to drift away from the target hedge. The greater the tolerance for active trading, and the stronger the commitment to a particular market view, the more likely it is that the actual hedge ratio will be allowed to "neutral” setting.\par
+\noindent vary from a\par
+\subsection*{Question 7}
+
+% Source PDF page 34
+
+\noindent A portfolio manager wants to use currency options to hedge a long GBP exposure. Which of the following would be the most expensive hedge? A long position in an：\par
+\noindent \textbf{A.} at-the-money GBP put option\par
+\noindent \textbf{B.} in-the-money GBP call option\par
+\noindent \textbf{C.} out-of-the-money GBP put option\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because buying an at-the-money put option will hedge all the currency exposure and is more expensive than buying an out-of-the-money option. One way to reduce the cost of using options is to accept some downside risk by using an OTM option, such as a 25- or 10-delta option. These options will be less costly, but also do not fully protect the portfolio from adverse currency movements.\par
+\noindent B.Incorrect because buying an in-the-money call option would increase the GBP currency exposure rather than hedging the exposure. Consider the case of a portfolio manager who is long the base currency in the P/B quote and needs to sell this currency to implement the hedge. One approach is to simply buy an at-the-money put option on the P/B currency pair. Matching a long position in the underlying with a put option is known as a protective put strategy.\par
+\noindent C.Incorrect because buying an out-of-the-money put option on the GBP would be less expensive than an at-the-money put option. A put option is an option to sell the GBP currency, so the trade would reduce some of the GBP currency risk, at a ower premium cost than an at-the-money put option.\par
+\subsection*{Question 8}
+
+% Source PDF page 35
+
+\noindent A hedge strategy is most likely considered a macro hedge when it：\par
+\noindent \textbf{A.} involves more than two currencies.\par
+\noindent \textbf{B.} focuses on a potential financial scenario affecting an entire portfolio.\par
+\noindent \textbf{C.} is larger than exchanges can typically handle so must be executed over-the-counter.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a hedge involving multiple currencles may be considered a cross hedge in cases where there is a natural correlation between assets, but simply involving more than two currencies does not make it a macro hedge. A cross hedge occurs when a position in one asset （or a derivative based on the asset） is used to hedge the risk exposures of a different asset （or a derivative based on it）. A macro hedge is a subset of cross hedges, focused on a scenario or set of risks affecting a whole portfolio. Some types of cross hedges are often referred to as macro hedges. The reason is because the hedge is more focused on the entire portfolio, particularly when individual asset price movements are highly correlated, rather than on individual assets or currency pairs.\par
+\noindent B.Correct because a macro hedge is focused on a scenario or set of risks affecting a whole portfolio. Some types of cross hedges are often referred to as macro hedges. The reason is because the hedge is more focused on the entire portfolio, particularly when individual asset price movements are highly correlated， ither than on individual assets or currency pairs. Often macro hedges are defined in terms of the financial scenario they are designed to protect the portfolio from.\par
+\noindent C.Incorrect because macro hedge refers to a hedge strategy modifying the risk of an overall portfolio, rather than the size of any individual trade. There are derivatives available on exchanges to support macro hedges， so there is no indication that macro hedges must be executed over-the-counter （OTC）. One macro hedge specific to foreign exchange markets uses derivatives based on fixed-weight baskets of currencies （such derivatives are available in both exchange-traded and OTC form）.\par
+
+% Source PDF page 36
+
+\subsection*{Question 9}
+\noindent How many bid-offer spreads are most likely required to complete a currency transaction between two thinly traded emerging market currencies？\par
+\noindent \textbf{A.} One\par
+\noindent \textbf{B.} Two\par
+\noindent \textbf{C.} Three\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because two bid-offer spreads are required to represent the two legs of the trade, rather than a ingle bid-offer spread for a currency pair that does not need to go through an intermediary currency.\par
+\noindent B.Correct because most likely a liquid intermediary currency will need to be used, meaning two bid-offer spreads are required to represent the two legs of the trade. Typically, any trade between these two emerging markets currencies would go through a major intermediary currency, usually the USD. Hence, the trade would be broken into two legs: a trade in the CLP/USD pair and another in the THB/USD pair. In any event, there are two bid-offer spreads—one for each leg of the trade—to be covered.\par
+\noindent C.Incorrect because two bid-offer spreads are requirea to represent the two legs of the trade, rather than three bid-offer spreads for the currency pair and an intermediary currency.\par
+\subsection*{Question 10}
+
+% Source PDF page 37
+
+\noindent How can currency Crises in emerging markets increase the cost of potential hedging strategies that use forward contracts to hedge long exposure in the emerging market currency？\par
+\noindent \textbf{A.} By reducing the roll yield\par
+\noindent \textbf{B.} By increasing the forward rate bias\par
+\noindent \textbf{C.} By causing a spike in implied volatility\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because having to sell the currency forward at increasingly deep discounts will cause losses through negative roll yield and undermine the cost effectiveness of the hedging program.\par
+\noindent B.Incorrect because currency crises result in deeper forward discounts, which is a decrease in the forward rate bias.\par
+\noindent C.Incorrect because although price volatility would increase the cost of options, the question is asking specifically about the impact on hedging strategies that use forward contracts, not options. Price volatility in inancial markets is very cyclical and implied volatility can be subject to sharp spikes. These volatility spikes can severely affect both option prices and hedging strategies based on options.\par
+\end{document}

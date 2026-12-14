@@ -1,0 +1,32 @@
+{
+  "source_pdfs": 14,
+  "source_pages": 442,
+  "pages_with_ocr": 442,
+  "dense_candidate_pages": 161,
+  "dense_candidate_blocks": 203,
+  "dense_candidate_pages_visually_reviewed": 161,
+  "missing_dense_candidate_pages": [],
+  "all_visually_reviewed_source_pages": 224,
+  "supplemental_reviewed_pages_outside_dense_inventory": 63,
+  "unique_indexed_table_overrides": 190,
+  "bounded_full_table_regions": 106,
+  "overlapping_bounded_regions": [],
+  "visually_verified_replacements_rendered": 289,
+  "false_positive_table_candidates": 4,
+  "substantive_verified_cells_checked_in_website": 1902,
+  "missing_verified_website_cells": [],
+  "paired_question_items": 515,
+  "graded_multiple_choice_items": 399,
+  "written_response_items": 116,
+  "empty_answer_ids": [],
+  "incomplete_graded_choice_ids": [],
+  "missing_compiled_pdfs": [],
+  "source_inconsistencies": [
+    {
+      "id": "pz-2cb3121200-q034",
+      "page": 22,
+      "note": "The printed PDF repeats option A on the continuation page, then labels the third choice B while giving Correct Answer C. The extracted labels are proofread to A/B/C in statement order; the source PDF retains the typo."
+    }
+  ],
+  "scope_note": "All 161 three-or-more-column dense candidate pages were visually reviewed line by line. The 61 supplemental pages include two-column, short numeric, cross-page, and diagram-adjacent tables discovered in additional scans. Automatically detected layout/contents blocks are not all financial tables."
+}

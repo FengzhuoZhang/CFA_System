@@ -48,6 +48,12 @@ class StudyData:
     def __init__(self, data_dir: Path = DATA_DIR):
         notes = read_json(data_dir / "notes.json")
         questions = read_json(data_dir / "questions.json")
+        exam_path = data_dir / "exam_questions.json"
+        if exam_path.exists():
+            exam_questions = read_json(exam_path)
+            if not isinstance(exam_questions, list):
+                raise ValueError("Exam question JSON must contain a list")
+            questions += exam_questions
         if not isinstance(notes, list) or not isinstance(questions, list):
             raise ValueError("Content JSON files must contain lists")
         self.notes = {note["id"]: note for note in notes}
@@ -86,10 +92,13 @@ class StudyData:
                 banks[bank_id] = {
                     "id": bank_id,
                     "title": question["bank_title"],
+                    "collection": question.get("collection", "tests"),
                     "sections": [],
                     "count": 0,
                 }
             bank = banks[bank_id]
+            if bank["collection"] != question.get("collection", "tests"):
+                raise ValueError(f"Question bank {bank_id} spans collections")
             if section_id not in section_maps[bank_id]:
                 section = {
                     "id": section_id,
@@ -206,6 +215,30 @@ class ProgressStore:
                 "SELECT question_id FROM wrong_questions ORDER BY last_wrong_at DESC, question_id"
             ).fetchall()
         return [row["question_id"] for row in rows]
+
+    def grade_latest_attempt(self, question_id: str, correct: bool) -> dict | None:
+        """Save the learner's review of an answer without changing older attempts."""
+        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        with self.connect() as db:
+            row = db.execute(
+                "SELECT * FROM attempts WHERE question_id=? ORDER BY id DESC LIMIT 1",
+                (question_id,),
+            ).fetchone()
+            if row is None:
+                return None
+            db.execute("UPDATE attempts SET correct=? WHERE id=?", (int(correct), row["id"]))
+            if not correct:
+                db.execute(
+                    """INSERT INTO wrong_questions
+                       (question_id, first_wrong_at, last_wrong_at)
+                       VALUES (?, ?, ?)
+                       ON CONFLICT(question_id) DO UPDATE SET
+                           last_wrong_at=excluded.last_wrong_at""",
+                    (question_id, now, now),
+                )
+            result = dict(row)
+            result["correct"] = int(correct)
+            return result
 
     def remove_wrong(self, question_id: str) -> None:
         with self.connect() as db:
@@ -353,7 +386,7 @@ class Handler(BaseHTTPRequestHandler):
     def public_question(self, question: dict, latest: dict[str, dict],
                         exam: bool = False) -> dict:
         fields = (
-            "id", "bank_id", "bank_title", "section_id", "section_title",
+            "id", "collection", "bank_id", "bank_title", "section_id", "section_title",
             "group_id", "group_title", "context_html", "number", "prompt_html",
             "options", "grading_status",
         )
@@ -460,6 +493,8 @@ class Handler(BaseHTTPRequestHandler):
             return
         if path == "/api/answers":
             self.submit_answer(body)
+        elif path == "/api/self-grade":
+            self.self_grade(body)
         elif path == "/api/reveal":
             question_id = body.get("question_id")
             question = self.server.data.questions.get(question_id) if isinstance(question_id, str) else None
@@ -560,6 +595,29 @@ class Handler(BaseHTTPRequestHandler):
             "wrong_count": self.server.store.counts()["wrong"],
         })
 
+    def self_grade(self, body: dict) -> None:
+        question_id = body.get("question_id")
+        correct = body.get("correct")
+        question = self.server.data.questions.get(question_id) if isinstance(question_id, str) else None
+        if question is None:
+            self.error_json("Unknown question", HTTPStatus.NOT_FOUND)
+            return
+        if question.get("grading_status") == "graded":
+            self.error_json("This question is graded automatically", HTTPStatus.CONFLICT)
+            return
+        if not isinstance(correct, bool):
+            self.error_json("Choose correct or incorrect", HTTPStatus.BAD_REQUEST)
+            return
+        attempt = self.server.store.grade_latest_attempt(question_id, correct)
+        if attempt is None:
+            self.error_json("Answer the question before reviewing it", HTTPStatus.CONFLICT)
+            return
+        self.send_json({
+            "correct": correct,
+            "attempt": self.attempt_for_client(attempt),
+            "wrong_count": self.server.store.counts()["wrong"],
+        })
+
     def serve_static(self, path: str) -> None:
         if path == "/":
             file = STATIC_DIR / "index.html"
@@ -579,10 +637,13 @@ class Handler(BaseHTTPRequestHandler):
 
     def serve_picture(self, path: str) -> None:
         name = path[len("/pictures/"):]
-        if not name or Path(name).name != name:
+        if not name:
             self.error_json("Not found", HTTPStatus.NOT_FOUND)
             return
-        file = PICTURES_DIR / name
+        file = (PICTURES_DIR / name).resolve()
+        if not file.is_relative_to(PICTURES_DIR.resolve()):
+            self.error_json("Not found", HTTPStatus.NOT_FOUND)
+            return
         if not file.is_file():
             self.error_json("Not found", HTTPStatus.NOT_FOUND)
             return

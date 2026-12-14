@@ -1,0 +1,3211 @@
+{
+  "reviewed_pages": [
+    {
+      "file_contains": "Fixed Income-Core",
+      "pages": [
+        2,
+        4,
+        6,
+        8,
+        11,
+        14,
+        16,
+        17,
+        22,
+        24
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "pages": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16,
+        22,
+        25,
+        26,
+        30,
+        35,
+        38,
+        44,
+        45,
+        51,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "pages": [
+        4,
+        10,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "pages": [
+        5,
+        7
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "pages": [
+        3,
+        7,
+        16,
+        19,
+        20
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "pages": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "pages": [
+        4,
+        5,
+        10,
+        11,
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "pages": [
+        11,
+        12,
+        19,
+        20
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "pages": [
+        7,
+        9,
+        19
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "pages": [
+        28,
+        57
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 2,
+      "top_y": 0.174,
+      "bottom_y": 0.101,
+      "rows": [
+        [
+          "Bond type",
+          "Aschel",
+          "Permot",
+          "Rosaiso"
+        ],
+        [
+          "Fixed-coupon bonds",
+          "95%",
+          "38%",
+          "62%"
+        ],
+        [
+          "Floating-coupon bonds",
+          "2%",
+          "34%",
+          "17%"
+        ],
+        [
+          "Inflation-linked bonds",
+          "3%",
+          "28%",
+          "21%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 4,
+      "top_y": 0.9,
+      "bottom_y": 0.72,
+      "rows": [
+        [
+          "Role",
+          "Explanation",
+          "Coupon",
+          "Principal"
+        ],
+        [
+          "Diversification benefits",
+          "Combining investment-grade, high-yield, and emerging-market bonds and equities can diversify a portfolio. Return correlations are not constant over time, and asset-class volatility affects risk.",
+          "",
+          ""
+        ],
+        [
+          "Regular cash flows",
+          "Cash flows help investors meet predictable, known future obligations (liabilities).",
+          "",
+          ""
+        ],
+        [
+          "Inflation hedging: fixed-coupon bonds",
+          "",
+          "Inflation unprotected",
+          "Inflation unprotected"
+        ],
+        [
+          "Inflation hedging: floating-coupon bonds",
+          "",
+          "Inflation protected",
+          "Inflation unprotected"
+        ],
+        [
+          "Inflation hedging: inflation-linked bonds",
+          "",
+          "Inflation protected",
+          "Inflation protected"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 6,
+      "top_y": 0.648,
+      "bottom_y": 0.559,
+      "rows": [
+        [
+          "Bond characteristics",
+          "Bond 1",
+          "Bond 2",
+          "Bond 3"
+        ],
+        [
+          "Credit quality",
+          "AA",
+          "AA",
+          "A"
+        ],
+        [
+          "Issue size ($ millions)",
+          "100",
+          "75",
+          "75"
+        ],
+        [
+          "Maturity (years)",
+          "5",
+          "7",
+          "7"
+        ],
+        [
+          "Total issuance outstanding ($ millions)",
+          "1,000",
+          "1,500",
+          "1,000"
+        ],
+        [
+          "Months since issuance",
+          "New issue",
+          "3",
+          "6"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 8,
+      "top_y": 0.506,
+      "bottom_y": 0.403,
+      "rows": [
+        [
+          "",
+          "Aschel",
+          "Permot",
+          "Rosaiso"
+        ],
+        [
+          "Current average bond price",
+          "$117.00",
+          "$91.50",
+          "$94.60"
+        ],
+        [
+          "Expected average bond price in one year (end of Year 1)",
+          "$114.00",
+          "$96.00",
+          "$97.00"
+        ],
+        [
+          "Average modified duration",
+          "7.07",
+          "7.38",
+          "6.99"
+        ],
+        [
+          "Average annual coupon payment",
+          "$3.63",
+          "$6.07",
+          "$6.36"
+        ],
+        [
+          "Present value of portfolio assets (millions)",
+          "$136.33",
+          "$68.50",
+          "$74.38"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 11,
+      "top_y": 0.35,
+      "bottom_y": 0.278,
+      "rows": [
+        [
+          "",
+          "Aschel",
+          "Permot",
+          "Rosaiso"
+        ],
+        [
+          "Value of portfolio equity (millions)",
+          "$94.33",
+          "",
+          ""
+        ],
+        [
+          "Value of borrowed funds (millions)",
+          "$42.00",
+          "",
+          ""
+        ],
+        [
+          "Borrowing rate",
+          "2.80%",
+          "",
+          ""
+        ],
+        [
+          "Return on invested funds",
+          "6.20%",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 14,
+      "top_y": 0.773,
+      "bottom_y": 0.653,
+      "rows": [
+        [
+          "",
+          "Bond 1",
+          "Bond 2"
+        ],
+        [
+          "Current market value",
+          "$5,000,000",
+          "$5,000,000"
+        ],
+        [
+          "Capital gain/loss",
+          "400,000",
+          "−400,000"
+        ],
+        [
+          "Coupon rate",
+          "2.05%",
+          "2.05%"
+        ],
+        [
+          "Remaining maturity",
+          "8 years",
+          "8 years"
+        ],
+        [
+          "Investment view",
+          "Overvalued",
+          "Undervalued"
+        ],
+        [
+          "Income tax rate",
+          "39%",
+          ""
+        ],
+        [
+          "Capital gains tax rate",
+          "30%",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 16,
+      "top_y": 0.876,
+      "bottom_y": 0.713,
+      "rows": [
+        [
+          "Key points for managing taxable fixed-income portfolios",
+          "Investment vehicles and taxes"
+        ],
+        [
+          "Tax-loss harvesting",
+          "Pooled investment vehicles: Interest income is treated as distributed in the year received."
+        ],
+        [
+          "If short-term capital-gains tax rates exceed long-term rates, be prudent when realizing short-term gains.",
+          "Capital gains receive pass-through treatment, and payment of capital-gains tax may be deferred."
+        ],
+        [
+          "Consider the trade-off between capital gains and income for tax purposes.",
+          "Separately managed accounts can use tax-loss harvesting."
+        ],
+        [
+          "Example: Capital gains and losses have minimal tax consequences for tax-exempt investors. Given the manager's views, Position A is slightly overvalued and would likely be liquidated instead of undervalued Position B.",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 22,
+      "top_y": 0.78,
+      "bottom_y": 0.6,
+      "rows": [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Bonds (term, coupon)",
+          "4.5 years, 2.63%; 7.0 years, 3.50%",
+          "3.0 years, 2.00%; 6.0 years, 3.25%; 8.5 years, 3.88%",
+          "1.5 years, 1.25%; 11.5 years, 4.38%"
+        ],
+        [
+          "Macaulay duration",
+          "5.35",
+          "5.34",
+          "5.36"
+        ],
+        [
+          "Cash flow yield",
+          "3.16%",
+          "3.33%",
+          "3.88%"
+        ],
+        [
+          "Convexity",
+          "31.98",
+          "34.51",
+          "50.21"
+        ],
+        [
+          "BPV",
+          "$10,524",
+          "$10,506",
+          "$10,516"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 3,
+      "top_y": 0.752,
+      "bottom_y": 0.638,
+      "rows": [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Bonds (term, coupon)",
+          "4.5 years, 2.63%; 7.0 years, 3.50%",
+          "3.0 years, 2.00%; 6.0 years, 3.25%; 8.5 years, 3.88%",
+          "1.5 years, 1.25%; 11.5 years, 4.38%"
+        ],
+        [
+          "Macaulay duration",
+          "5.35",
+          "5.34",
+          "5.36"
+        ],
+        [
+          "Cash flow yield",
+          "3.16%",
+          "3.33%",
+          "3.88%"
+        ],
+        [
+          "Convexity",
+          "31.98",
+          "34.51",
+          "50.21"
+        ],
+        [
+          "BPV",
+          "$10,524",
+          "$10,506",
+          "$10,516"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 11,
+      "top_y": 0.706,
+      "bottom_y": 0.592,
+      "rows": [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Bonds (term, coupon)",
+          "4.5 years, 2.63%; 7.0 years, 3.50%",
+          "3.0 years, 2.00%; 6.0 years, 3.25%; 8.5 years, 3.88%",
+          "1.5 years, 1.25%; 11.5 years, 4.38%"
+        ],
+        [
+          "Macaulay duration",
+          "5.35",
+          "5.34",
+          "5.36"
+        ],
+        [
+          "Cash flow yield",
+          "3.16%",
+          "3.33%",
+          "3.88%"
+        ],
+        [
+          "Convexity",
+          "31.98",
+          "34.51",
+          "50.21"
+        ],
+        [
+          "BPV",
+          "$10,524",
+          "$10,506",
+          "$10,516"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 15,
+      "top_y": 0.519,
+      "bottom_y": 0.245,
+      "rows": [
+        [
+          "Scenario / measure",
+          "Immunizing Portfolio",
+          "Outflow Portfolio",
+          "Difference"
+        ],
+        [
+          "Upward parallel shift",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Δ Market value",
+          "-6,410",
+          "-6,427",
+          "18"
+        ],
+        [
+          "Δ Cash flow yield",
+          "0.250%",
+          "0.250%",
+          "0.000%"
+        ],
+        [
+          "Δ Portfolio BPV",
+          "-9",
+          "-8",
+          "-1"
+        ],
+        [
+          "Downward parallel shift",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Δ Market value",
+          "6,626",
+          "6,622",
+          "4"
+        ],
+        [
+          "Δ Cash flow yield",
+          "-0.250%",
+          "-0.250%",
+          "0.000%"
+        ],
+        [
+          "Δ Portfolio BPV",
+          "9",
+          "8",
+          "1"
+        ],
+        [
+          "Steepening twist",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Δ Market value",
+          "-1,912",
+          "347",
+          "-2,259"
+        ],
+        [
+          "Δ Cash flow yield",
+          "0.074%",
+          "-0.013%",
+          "0.087%"
+        ],
+        [
+          "Δ Portfolio BPV",
+          "-3",
+          "0",
+          "-3"
+        ],
+        [
+          "Flattening twist",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Δ Market value",
+          "1,966",
+          "-343",
+          "2,309"
+        ],
+        [
+          "Δ Cash flow yield",
+          "-0.075%",
+          "0.013%",
+          "-0.088%"
+        ],
+        [
+          "Δ Portfolio BPV",
+          "3",
+          "0",
+          "3"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 16,
+      "top_y": 0.764,
+      "bottom_y": 0.619,
+      "rows": [
+        [
+          "Method",
+          "Key principle / calculation"
+        ],
+        [
+          "Cash flow matching",
+          "See Common Core."
+        ],
+        [
+          "Duration matching",
+          "(1) Market value of assets ≥ market value of liabilities; (2) asset basis point value (BPV) equals liability BPV; (3) asset cash flow dispersion and convexity exceed those of liabilities. Minimize asset convexity to reduce structural risk."
+        ],
+        [
+          "Derivatives overlay",
+          "Asset portfolio BPV + (N_f × Futures BPV) = Liability portfolio BPV. Futures BPV ≈ BPV_CTD / CF_CTD; CF is the conversion factor."
+        ],
+        [
+          "Contingent immunization",
+          "Combines immunization with active management."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 16,
+      "top_y": 0.581,
+      "bottom_y": 0.499,
+      "rows": [
+        [
+          "Contingent immunization",
+          "Hybrid approach: combine immunization with active management when asset portfolio value exceeds the present value of liabilities. Active management can over-hedge or under-hedge futures contracts. If actively managed portfolio value falls to the specified threshold, active management ceases and duration matching or cash flow matching begins."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 25,
+      "top_y": 0.738,
+      "bottom_y": 0.628,
+      "rows": [
+        [
+          "Index name",
+          "Effective duration",
+          "Index characteristics"
+        ],
+        [
+          "Global Aggregate",
+          "7.73",
+          "Market cap weighted; Treasuries, corporates, agency, securitized debt"
+        ],
+        [
+          "Global Aggregate GDP Weighted",
+          "7.71",
+          "Same as Global Aggregate, except GDP weighted"
+        ],
+        [
+          "Global High Yield",
+          "4.18",
+          "GDP weighted; sovereign, agency, corporate debt"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 26,
+      "top_y": 0.678,
+      "bottom_y": 0.549,
+      "rows": [
+        [
+          "Benchmark",
+          "Index",
+          "Composition",
+          "Duration"
+        ],
+        [
+          "1",
+          "Bloomberg Barclays US Bond Index",
+          "80% US government bonds; 20% US corporate bonds",
+          "8.7"
+        ],
+        [
+          "2 — Index blend",
+          "50% Bloomberg Barclays US Corporate Bond Index",
+          "100% US corporate bonds",
+          "7.5"
+        ],
+        [
+          "2 — Index blend",
+          "50% Bloomberg Barclays Short-Term Treasury Index",
+          "100% short-term US government debt",
+          "0.5"
+        ],
+        [
+          "3",
+          "Bloomberg Barclays Global Aggregate Bond Index",
+          "60% EUR-denominated corporate bonds; 40% US-denominated corporate debt",
+          "12.3"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 26,
+      "top_y": 0.213,
+      "bottom_y": 0.138,
+      "rows": [
+        [
+          "Benchmark selection",
+          "Select an appropriate index as a benchmark"
+        ],
+        [
+          "Factors",
+          "Selection is guided by specified investment goals and objectives, degree of risk aversion, and investment horizon. Fixed-income market dynamics can cause deviation from a stable benchmark because bonds have finite maturity and because of market dynamics and issuer preferences."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 30,
+      "top_y": 0.881,
+      "bottom_y": 0.74,
+      "rows": [
+        [
+          "Formula or principle",
+          "Details"
+        ],
+        [
+          "Full price sensitivity",
+          "%ΔPV^Full ≈ −(ModDur × ΔYield) + 1/2 × Convexity × (ΔYield)^2"
+        ],
+        [
+          "Market-value-weighted portfolio averages",
+          "AvgModDur = Σ_j ModDur_j × (MV_j / MV); AvgConvexity = Σ_j Convexity_j × (MV_j / MV)"
+        ],
+        [
+          "Positive convexity",
+          "For a given yield-curve change, a bond with higher convexity performs better than a bond with identical duration but lower convexity. Convexity is valuable when interest-rate volatility is expected to rise."
+        ],
+        [
+          "Duration and cash-flow dispersion",
+          "Longer-maturity bonds have higher convexity than shorter-maturity bonds. Greater cash-flow dispersion increases convexity. For portfolios with the same duration, barbell convexity exceeds bullet convexity."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 54,
+      "top_y": 0.393,
+      "bottom_y": 0.277,
+      "rows": [
+        [
+          "Early expansion",
+          "Late expansion",
+          "Peak",
+          "Recession / growth slows"
+        ],
+        [
+          "Default rates are still high; HY spread remains elevated; IG shows a flat to inverted spread curve. HY spread curve is higher than IG spread curve.",
+          "Both IG and HY spread curves become steeper as short-term spreads decrease owing to higher profits and lower default rates.",
+          "Credit curve becomes steeper amid higher leverage and inflation expectations.",
+          "Credit spreads increase and curve flattens. High-yield curve may invert as defaults rise."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 54,
+      "top_y": 0.258,
+      "bottom_y": 0.188,
+      "rows": [
+        [
+          "Strategy",
+          "Method",
+          "Key return or exposure"
+        ],
+        [
+          "Cash-based",
+          "Buy and hold",
+          "Buy bonds with higher duration than benchmark, without active trading."
+        ],
+        [
+          "Cash-based",
+          "Roll down credit curve",
+          "Incremental coupon income from higher spread and price appreciation from passage of time and lower credit-spread discount rate."
+        ],
+        [
+          "Derivatives-based",
+          "Sell CDS protection",
+          "Add spread duration or credit exposure by selling single-name or index CDS protection for longer maturities or lower credit quality."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 54,
+      "top_y": 0.177,
+      "bottom_y": 0.141,
+      "rows": [
+        [
+          "Dynamic credit spread curve strategy",
+          "Action"
+        ],
+        [
+          "Long-short CDS, steepening / flattening",
+          "Buy / sell protection on 10-year CDX HY (or IG) and sell / buy protection on 5-year CDX HY (or IG)."
+        ],
+        [
+          "Economic downturn",
+          "Buy protection on CDX HY and sell protection on CDX IG."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 4,
+      "top_y": 0.901,
+      "bottom_y": 0.639,
+      "rows": [
+        [
+          "Approach",
+          "Description"
+        ],
+        [
+          "Norway Model",
+          "Almost exclusive reliance on public equities and fixed income (traditional 60/40 equity/bond model); few alternatives; largely passive investments; tight tracking-error limits. Suitable for large scale, such as Norway Government Pension Fund Global. Pros: low cost, transparent, easy for board to understand. Cons: limited value-added potential."
+        ],
+        [
+          "Endowment Model",
+          "High alternatives exposure, active management and outsourcing. Suitable for institutional investors with long-term investment horizon, high risk tolerance, relatively small liquidity needs, and skill in sourcing alternative investments. Pros: high value-added potential. Cons: expensive and difficult to implement for most SWFs because of large asset sizes."
+        ],
+        [
+          "Canada Model",
+          "High alternatives exposure, active management and insourcing. Pros: high value-added potential and development of internal capabilities. Cons: potentially expensive and difficult to manage."
+        ],
+        [
+          "LDI Model",
+          "Hedges liabilities and interest-rate risk, including with duration-matched fixed-income exposure. A growth component is typical except for bank and insurance portfolios. Pros: explicitly recognizes liabilities in the investment process. Cons: longevity and inflation risks may remain unhedged."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 10,
+      "top_y": 0.884,
+      "bottom_y": 0.619,
+      "rows": [
+        [
+          "Plan characteristics",
+          "Defined benefit pension",
+          "Defined contribution"
+        ],
+        [
+          "R-Cubed contributions",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Employee contributions",
+          "No",
+          "Optional"
+        ],
+        [
+          "Current funding status",
+          "96%",
+          "NA"
+        ],
+        [
+          "Benefits available",
+          "Age 60",
+          "Age 65"
+        ],
+        [
+          "Benefit formula",
+          "Years of service and average final compensation",
+          "NA"
+        ],
+        [
+          "Early retirement option",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Lump-sum option",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Inflation-adjusted benefit",
+          "Yes",
+          "No"
+        ],
+        [
+          "New participants permitted",
+          "No",
+          "Yes"
+        ],
+        [
+          "Plan assets (USD equivalent)",
+          "220 million",
+          "180 million"
+        ],
+        [
+          "Currency hedging permitted",
+          "No",
+          "Yes"
+        ],
+        [
+          "Participant characteristics",
+          "",
+          ""
+        ],
+        [
+          "Primary enrollment",
+          "Japanese staff",
+          "American/Irish staff"
+        ],
+        [
+          "Number of participants",
+          "340",
+          "470"
+        ],
+        [
+          "Active lives",
+          "120",
+          "360"
+        ],
+        [
+          "Retired lives / beneficiaries",
+          "220",
+          "110"
+        ],
+        [
+          "Average service",
+          "24 years",
+          "13 years"
+        ],
+        [
+          "Average participant age",
+          "52 years",
+          "31 years"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 26,
+      "top_y": 0.164,
+      "bottom_y": 0.1,
+      "rows": [
+        [
+          "Asset class",
+          "Expected return",
+          "Allocation 1",
+          "Allocation 2",
+          "Allocation 3"
+        ],
+        [
+          "US Treasuries",
+          "4.1%",
+          "45%",
+          "10%",
+          "13%"
+        ],
+        [
+          "US Equities",
+          "6.3%",
+          "40%",
+          "15%",
+          "32%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 27,
+      "top_y": 0.898,
+      "bottom_y": 0.852,
+      "rows": [
+        [
+          "Asset class",
+          "Expected return",
+          "Allocation 1",
+          "Allocation 2",
+          "Allocation 3"
+        ],
+        [
+          "Non-US Equities",
+          "7.5%",
+          "10%",
+          "15%",
+          "40%"
+        ],
+        [
+          "Hedge Funds",
+          "5.0%",
+          "0%",
+          "30%",
+          "5%"
+        ],
+        [
+          "Private Equity",
+          "9.1%",
+          "5%",
+          "30%",
+          "10%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 28,
+      "top_y": 0.313,
+      "bottom_y": 0.132,
+      "rows": [
+        [
+          "Characteristic",
+          "US Foundation",
+          "US University Endowment"
+        ],
+        [
+          "Purpose",
+          "Grant-making for social, educational and charitable purposes; principal preservation focus.",
+          "General support of institution or restricted support; principal preservation focus."
+        ],
+        [
+          "Liabilities / spending",
+          "Legally mandated to spend 5% of assets plus investment expenses plus 100% of donations (flow-through).",
+          "Flexible spending rules; headline spending rate between 4% and 6% of assets."
+        ],
+        [
+          "Other liability considerations",
+          "Future gifts and donations, or only a one-time gift?",
+          "Gifts and donations, percentage of operating budget supported by endowment, and ability to issue debt."
+        ],
+        [
+          "Investment time horizon",
+          "Very long term or perpetual, except limited-life foundations.",
+          "Perpetual."
+        ],
+        [
+          "Risk",
+          "High risk tolerance with some short-term liquidity needs.",
+          "High risk tolerance with low liquidity needs."
+        ],
+        [
+          "Liquidity needs",
+          "Annual net spending at least 5% of assets.",
+          "Annual net spending typically 2%–4% of assets after alumni gifts and donations."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 26,
+      "top_y": 0.631,
+      "bottom_y": 0.438,
+      "rows": [
+        [
+          "Determine whether the board should accept the CIO recommendation",
+          "Justification"
+        ],
+        [
+          "Reject",
+          "The proposed portfolio departs significantly from current practice and entails much higher risk. The four-person investment team is small and may lack adequate access to or experience with alternatives. Given the endowment’s relatively small size, access to top hedge fund and private equity managers is unlikely."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 27,
+      "top_y": 0.738,
+      "bottom_y": 0.193,
+      "rows": [
+        [
+          "Most appropriate allocation",
+          "Justification"
+        ],
+        [
+          "Allocation 3",
+          "Allocation 1 nominal expected return: (0.45×4.1%) + (0.40×6.3%) + (0.10×7.5%) + (0.05×9.1%) = 5.57%. Allocation 2: (0.10×4.1%) + (0.15×6.3%) + (0.15×7.5%) + (0.30×5.0%) + (0.30×9.1%) = 6.71%. Allocation 3: (0.13×4.1%) + (0.32×6.3%) + (0.40×7.5%) + (0.05×5.0%) + (0.10×9.1%) = 6.71%. After 2.50% inflation, Allocation 1’s real return is 3.07%, below the 4% spending rate. Allocations 2 and 3 have 4.21% expected real returns, above spending. Allocation 3 is preferable because its 15% alternatives exposure is more feasible than Allocation 2’s 60% for a small staff and USD 200 million fund with limited access to top managers."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 29,
+      "top_y": 0.565,
+      "bottom_y": 0.331,
+      "rows": [
+        [
+          "Duration of shareholders’ equity",
+          "Verified formula and implication"
+        ],
+        [
+          "Change in equity value",
+          "ΔE/E = (ΔA/A)(A/E) − (ΔL/L)(A/E − 1). Asset losses, liability increases, and leverage affect equity capital; even small changes can have a large negative effect when leverage is high."
+        ],
+        [
+          "Modified duration of equity",
+          "D*_E = (A/E)D*_A − (A/E − 1)D*_L(Δi/Δy). Equity duration depends on leverage, asset and liability durations, and sensitivity of liability yield to asset yield."
+        ],
+        [
+          "Volatility of equity value",
+          "σ²(ΔE/E) = (A/E)²σ²(ΔA/A) + (A/E − 1)²σ²(ΔL/L) − 2(A/E)(A/E − 1)ρσ(ΔA/A)σ(ΔL/L). As asset/liability value-change correlation rises toward +1, equity volatility falls, especially for highly leveraged institutions."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 3,
+      "top_y": 0.807,
+      "bottom_y": 0.631,
+      "rows": [
+        [
+          "Percentile",
+          "Year 10 portfolio value",
+          "Year 15 portfolio value"
+        ],
+        [
+          "5th",
+          "3,519,282",
+          "3,651,548"
+        ],
+        [
+          "25th",
+          "1,981,896",
+          "1,869,445"
+        ],
+        [
+          "50th",
+          "765,821",
+          "589,655"
+        ],
+        [
+          "75th",
+          "180,923",
+          "254,522"
+        ],
+        [
+          "95th",
+          "122,123",
+          "(25,587)"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 7,
+      "top_y": 0.651,
+      "bottom_y": 0.414,
+      "rows": [
+        [
+          "Percentile",
+          "Portfolio A (USD thousands)",
+          "Portfolio B (USD thousands)"
+        ],
+        [
+          "95th",
+          "17,808",
+          "35,814"
+        ],
+        [
+          "90th",
+          "11,916",
+          "21,729"
+        ],
+        [
+          "75th",
+          "9,192",
+          "14,454"
+        ],
+        [
+          "50th",
+          "4,896",
+          "8,813"
+        ],
+        [
+          "25th",
+          "2,154",
+          "5,016"
+        ],
+        [
+          "10th",
+          "294",
+          "0"
+        ],
+        [
+          "5th",
+          "39",
+          "0"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 16,
+      "top_y": 0.603,
+      "bottom_y": 0.141,
+      "rows": [
+        [
+          "Assets (USD thousands)",
+          "Value",
+          "Liabilities and net wealth (USD thousands)",
+          "Value"
+        ],
+        [
+          "Financial capital",
+          "",
+          "Debts",
+          ""
+        ],
+        [
+          "Checking account",
+          "27",
+          "Residential mortgage",
+          "285"
+        ],
+        [
+          "Taxable investment account",
+          "625",
+          "Home equity line of credit — outstanding balance",
+          "38"
+        ],
+        [
+          "Residence",
+          "525",
+          "",
+          ""
+        ],
+        [
+          "Cash value of life insurance (combined Bradley and Reagan)",
+          "119",
+          "University education for children",
+          "350"
+        ],
+        [
+          "",
+          "",
+          "Vacation home",
+          "325"
+        ],
+        [
+          "Human capital (combined Bradley and Reagan)",
+          "3,940",
+          "Lifetime consumption (present value)",
+          "3,700"
+        ],
+        [
+          "",
+          "",
+          "Planned donations",
+          "400"
+        ],
+        [
+          "Employer pensions (combined Bradley and Reagan)",
+          "956",
+          "Total liabilities",
+          "5,098"
+        ],
+        [
+          "Military pension (Reagan)",
+          "1,320",
+          "Net wealth",
+          "2,414"
+        ],
+        [
+          "Total assets",
+          "7,512",
+          "Total liabilities and net wealth",
+          "7,512"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 19,
+      "top_y": 0.619,
+      "bottom_y": 0.501,
+      "rows": [
+        [
+          "Asset class",
+          "Portfolio weight"
+        ],
+        [
+          "Treasury bills",
+          "5%"
+        ],
+        [
+          "A-rated corporate amortizing ABS",
+          "10%"
+        ],
+        [
+          "AAA-rated government bonds",
+          "10%"
+        ],
+        [
+          "Small-cap domestic equities",
+          "25%"
+        ],
+        [
+          "Large-cap international equities",
+          "50%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 20,
+      "top_y": 0.882,
+      "bottom_y": 0.434,
+      "rows": [
+        [
+          "Asset class",
+          "Explanation"
+        ],
+        [
+          "Treasury bills",
+          ""
+        ],
+        [
+          "A-rated corporate amortizing ABS",
+          "Alonso’s human capital is bond-like because his contract pays fixed amounts for 10 years. It is subject to the team owner’s creditworthiness, resembling corporate credit risk. His human capital gradually depletes, like amortizing ABS principal. Although ABS payments are usually not indexed to inflation, this class most closely matches the structure and payment stream of his human capital."
+        ],
+        [
+          "AAA-rated government bonds",
+          ""
+        ],
+        [
+          "Small-cap domestic equities",
+          ""
+        ],
+        [
+          "Large-cap international equities",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "page": 7,
+      "top_y": 0.583,
+      "bottom_y": 0.355,
+      "rows": [
+        [
+          "Trading costs",
+          "Description"
+        ],
+        [
+          "Fixed costs",
+          "Employ buy-side traders; proper trading tools; office space."
+        ],
+        [
+          "Variable costs — explicit",
+          "Commission costs, transaction taxes, and exchange fees."
+        ],
+        [
+          "Variable costs — implicit",
+          "Bid-ask spread; market impact (effect of trade on transaction prices); delay costs or slippage (inability to trade immediately); opportunity costs (failure to execute promptly)."
+        ],
+        [
+          "Inside bid-ask spread",
+          "Best bid is highest bid; best ask is lowest ask; market spread = best ask − best bid. Inside spread is narrower than individual dealer spreads. Midquote = average of inside bid and ask."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "page": 7,
+      "top_y": 0.329,
+      "bottom_y": 0.129,
+      "rows": [
+        [
+          "Effective spread",
+          "Definition or limitation"
+        ],
+        [
+          "Benchmark price",
+          "Midquote at the time of trade."
+        ],
+        [
+          "Buy order",
+          "Effective spread = 2 × (trade price − midquote); transaction cost estimate = trade size × [trade price − (bid + ask)/2]."
+        ],
+        [
+          "Sell order",
+          "Effective spread = 2 × (midquote − trade price); transaction cost estimate = trade size × [(bid + ask)/2 − trade price]."
+        ],
+        [
+          "Price improvement",
+          "If order fills at a better price than quoted, its effective spread is lower."
+        ],
+        [
+          "Limitations",
+          "Effective spread does not fully capture market impact when a large order is split. It does not measure delay or opportunity costs."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 4,
+      "top_y": 0.498,
+      "bottom_y": 0.258,
+      "rows": [
+        [
+          "Reference price benchmark",
+          "Definition and use"
+        ],
+        [
+          "Pre-trade: decision price",
+          "Security price when the portfolio manager made the decision."
+        ],
+        [
+          "Pre-trade: previous close",
+          "Closing price on previous trading day; often a proxy for decision price for quantitative managers."
+        ],
+        [
+          "Pre-trade: opening price",
+          "Opening price of the security for the day."
+        ],
+        [
+          "Pre-trade: arrival price",
+          "Price when the order is entered into the market for execution; useful when managers want to transact near current market prices and trade urgency is greater."
+        ],
+        [
+          "Intraday benchmarks",
+          "Used when managers do not expect short-term price momentum and trade passively over the day."
+        ],
+        [
+          "VWAP",
+          "Useful when managers rebalance during the day and have both buy and sell orders."
+        ],
+        [
+          "TWAP",
+          "Equal-weighted average price; excludes potential trade outliers and may be preferable when market participants cannot fully participate in trades."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 5,
+      "top_y": 0.9,
+      "bottom_y": 0.753,
+      "rows": [
+        [
+          "Reference price benchmark",
+          "Definition and use"
+        ],
+        [
+          "Post-trade: closing price",
+          "Used by index managers and mutual funds that execute at the closing price to minimize fund risk and tracking error. Advantage: matches fund valuation price. Disadvantage: performance versus the benchmark is unknown until trading is complete."
+        ],
+        [
+          "Price target",
+          "Managers seeking short-term alpha may target a more favorable price for an undervalued or overvalued security."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 14,
+      "top_y": 0.374,
+      "bottom_y": 0.142,
+      "rows": [
+        [
+          "Trade cost measure",
+          "Definition"
+        ],
+        [
+          "Implementation shortfall",
+          "Compares actual portfolio return with paper return at decision price. Includes execution cost, opportunity cost, and explicit fees."
+        ],
+        [
+          "Execution cost",
+          "Cost from trading pressure and corresponding market risk."
+        ],
+        [
+          "Opportunity cost",
+          "Cost of shares not executed because of adverse price movement or insufficient liquidity."
+        ],
+        [
+          "Fees",
+          "Commissions, exchange fees and taxes."
+        ],
+        [
+          "Expanded implementation shortfall",
+          "Further separates execution cost into delay cost and trading cost. Delay cost arises from not submitting the order at the time of the manager’s investment decision. Trading cost arises from changes after order release."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 16,
+      "top_y": 0.581,
+      "bottom_y": 0.455,
+      "rows": [
+        [
+          "Trade governance",
+          "Requirement"
+        ],
+        [
+          "Objective of trade policy",
+          "Ensure asset manager execution and order-handling procedures meet fiduciary duty to clients for best execution."
+        ],
+        [
+          "Policy contents",
+          "Define best execution; factors determining optimal order execution; list eligible brokers and venues; process to monitor execution arrangements."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 10,
+      "top_y": 0.307,
+      "bottom_y": 0.194,
+      "rows": [
+        [
+          "Execution cost calculation",
+          "Value"
+        ],
+        [
+          "Formula",
+          "Σ(executed shares × execution price) − (executed shares × decision price)"
+        ],
+        [
+          "BYYP",
+          "[(10,000×$40.75)+(30,000×$41.25)+(20,000×$41.50)+(30,000×$41.75)] − (90,000×$40.00) = $3,727,500 − $3,600,000 = $127,500"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 11,
+      "top_y": 0.793,
+      "bottom_y": 0.725,
+      "rows": [
+        [
+          "Opportunity cost calculation",
+          "Value"
+        ],
+        [
+          "Formula",
+          "(Order shares − executed shares) × (closing price − decision price)"
+        ],
+        [
+          "BYYP",
+          "(120,000 − 90,000) × ($42.50 − $40.00) = $75,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 11,
+      "top_y": 0.525,
+      "bottom_y": 0.449,
+      "rows": [
+        [
+          "Arrival cost",
+          "Value"
+        ],
+        [
+          "Formula",
+          "Side × [(average execution price − arrival price) / arrival price] × 10,000 bp"
+        ],
+        [
+          "BYYP buy order",
+          "(+1) × [($41.42 − $40.50) / $40.50] × 10,000 = 227.2 bp"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 13,
+      "top_y": 0.259,
+      "bottom_y": 0.208,
+      "rows": [
+        [
+          "Implementation shortfall",
+          "Value"
+        ],
+        [
+          "Formula",
+          "Implementation shortfall ($) / (total order shares × decision price) × 10,000 bp"
+        ],
+        [
+          "West Commerce",
+          "5,570 / (10,000 × $27.10) × 10,000 = 206 bp"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 11,
+      "top_y": 0.397,
+      "bottom_y": 0.145,
+      "rows": [
+        [
+          "Factor affecting defined benefit liabilities",
+          "Impact"
+        ],
+        [
+          "Service / tenure",
+          "Longer service or tenure often produces larger benefit payments, depending on plan design."
+        ],
+        [
+          "Salary / earnings",
+          "Faster earnings growth increases benefit payments."
+        ],
+        [
+          "Additional or matching contributions",
+          "These may cause a step increase in benefit payments."
+        ],
+        [
+          "Mortality / longevity",
+          "Longer life expectancy increases obligations."
+        ],
+        [
+          "Expected vesting",
+          "Lower employee turnover increases expected vesting."
+        ],
+        [
+          "Expected investment returns",
+          "Higher expected returns may permit a higher discount rate and hence lower liabilities."
+        ],
+        [
+          "Discount rate",
+          "Higher discount rate lowers liabilities; lower rate raises them."
+        ],
+        [
+          "Funded ratio",
+          "Fair value of plan assets / present value of defined benefit obligations. Some underfunded plans take more investment risk to grow assets; others reduce risk and increase contributions or reduce benefits."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 12,
+      "top_y": 0.701,
+      "bottom_y": 0.598,
+      "rows": [
+        [
+          "Driver of liquidity needs",
+          "Effect"
+        ],
+        [
+          "Active employees relative to retirees",
+          "More mature pension funds need more liquidity. Frozen DB plans have negative cash flow and need more cash and liquid investments."
+        ],
+        [
+          "Age of workforce",
+          "Liquidity needs rise as workforce age increases."
+        ],
+        [
+          "DB funded status",
+          "A well-funded sponsor may reduce contributions, creating a need to hold more liquid assets to pay benefits."
+        ],
+        [
+          "Ability to switch or withdraw",
+          "If participants can switch plans or withdraw on short notice, more liquid assets are needed."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 12,
+      "top_y": 0.577,
+      "bottom_y": 0.525,
+      "rows": [
+        [
+          "Liquidity need",
+          "Asset allocation implication"
+        ],
+        [
+          "Lower",
+          "May hold larger balances in private investments such as private equity and hedge funds, and more equities and credit."
+        ],
+        [
+          "Higher",
+          "May hold more cash, government bonds, and liquid investment-grade corporate bonds."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 12,
+      "top_y": 0.373,
+      "bottom_y": 0.132,
+      "rows": [
+        [
+          "Category",
+          "Variable",
+          "Risk tolerance implication"
+        ],
+        [
+          "Plan status",
+          "Funded status, surplus or deficit",
+          "Higher pension surplus or funded status implies greater potential risk tolerance."
+        ],
+        [
+          "Sponsor financial status and profitability",
+          "Debt to assets; current and expected profitability; plan size relative to sponsor market capitalization",
+          "Lower debt ratios and higher profitability increase tolerance. A larger sponsor relative to pension plan also increases tolerance."
+        ],
+        [
+          "Common sponsor and pension fund risk exposures",
+          "Correlation of sponsor operating results with pension asset returns",
+          "Lower correlation increases risk tolerance, all else equal."
+        ],
+        [
+          "Plan features",
+          "Early retirement and lump-sum distributions",
+          "These shorten liability duration and lower risk tolerance."
+        ],
+        [
+          "Workforce characteristics",
+          "Age; active relative to retired lives; turnover",
+          "Younger workforce and more active lives lengthen liabilities and raise tolerance. Longer average tenure vests more liabilities and reduces funded status."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 19,
+      "top_y": 0.742,
+      "bottom_y": 0.601,
+      "rows": [
+        [
+          "Sovereign wealth fund",
+          "Liquidity need"
+        ],
+        [
+          "Budget stabilization",
+          "Maintain high liquidity in accessible, low-risk assets; significant cash and high-grade fixed income."
+        ],
+        [
+          "Development",
+          "Depends on strategic economic development initiatives."
+        ],
+        [
+          "Savings",
+          "Very long investment horizon and low liquidity needs."
+        ],
+        [
+          "Reserve",
+          "Lower liquidity need than stabilization funds but higher than savings funds."
+        ],
+        [
+          "Pension reserve",
+          "Accumulation: significant equity and relatively illiquid investments. Decumulation: gradually shift toward more liquid, high-quality fixed income."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 20,
+      "top_y": 0.852,
+      "bottom_y": 0.676,
+      "rows": [
+        [
+          "Fund type",
+          "Investment objective"
+        ],
+        [
+          "Budget stabilization",
+          "Preserve capital with returns above inflation and low probability of a negative annual return. Avoid cyclical assets correlated with main government revenue sources."
+        ],
+        [
+          "Development",
+          "Earn a real return above real domestic GDP or productivity growth."
+        ],
+        [
+          "Savings",
+          "Maintain purchasing power in perpetuity and earn enough to sustain government spending."
+        ],
+        [
+          "Reserve",
+          "Earn above monetary stabilization bond return to eliminate negative carry of excess FX reserves."
+        ],
+        [
+          "Pension reserve",
+          "Maximize likelihood of meeting future unfunded pension, social security, and healthcare liabilities."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 20,
+      "top_y": 0.555,
+      "bottom_y": 0.395,
+      "rows": [
+        [
+          "Fund type",
+          "Asset allocation"
+        ],
+        [
+          "Development",
+          "Limited flexibility; operate within a limited investment universe set by mandate."
+        ],
+        [
+          "Budget stabilization",
+          "Primarily fixed income for defensive, stable returns and diversification against cyclical factors."
+        ],
+        [
+          "Savings",
+          "Tilt toward growth assets, equities and alternatives; very long horizon permits high alternatives allocation."
+        ],
+        [
+          "Reserve",
+          "Similar to savings but less allocated to alternatives."
+        ],
+        [
+          "Pension reserve",
+          "Heavily tilted toward equities with significant alternatives; long horizon and low liquidity needs during accumulation."
+        ],
+        [
+          "Savings or pension reserve SWFs",
+          "Often follow endowment or Canada model."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 3,
+      "top_y": 0.901,
+      "bottom_y": 0.65,
+      "rows": [
+        [
+          "Institutional characteristic",
+          "Implication"
+        ],
+        [
+          "Scale: small institutions",
+          "Difficulty building diversified public/private portfolios because of high minimum investments; difficulty hiring skilled professionals; may outsource to external managers."
+        ],
+        [
+          "Scale: large institutions",
+          "Wider investment universe and ability to hire professionals, but some niche opportunities cannot absorb large capital; external manager capacity and market impact can constrain deployment."
+        ],
+        [
+          "Investment horizon",
+          "Pensions, SWFs, endowments, foundations: long horizons and relatively low liquidity needs. Banks and insurers: stronger asset/liability focus and tight regulation."
+        ],
+        [
+          "Regulatory framework",
+          "Different legal, regulatory, tax and accounting rules apply."
+        ],
+        [
+          "Governance",
+          "Board/investment committee sets strategic allocation and may delegate tactical allocation. Investment office implements strategy. Management may be internal or outsourced."
+        ],
+        [
+          "Principal–agent issues",
+          "Internal agents include committee and staff; external agents include asset managers, broker/dealers, consultants and board members."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 7,
+      "top_y": 0.453,
+      "bottom_y": 0.35,
+      "rows": [
+        [
+          "Effect of bond market liquidity",
+          "Example"
+        ],
+        [
+          "Pricing",
+          "Less transparent; matrix pricing may be needed."
+        ],
+        [
+          "Portfolio construction",
+          "High liquidity need may lower yield; illiquidity raises trading costs; conventional corporate bonds usually have lower spreads than nonstandard or complex issues."
+        ],
+        [
+          "Alternatives to direct bonds",
+          "Fixed-income derivatives; bond ETFs and pooled vehicles such as mutual funds, including in-kind deposits and redemptions."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 9,
+      "top_y": 0.416,
+      "bottom_y": 0.202,
+      "rows": [
+        [
+          "Selected data on global bond portfolio",
+          "Value"
+        ],
+        [
+          "Notional principal of portfolio (millions)",
+          "€200"
+        ],
+        [
+          "Average bond coupon payment per €100 par",
+          "€2.25"
+        ],
+        [
+          "Coupon frequency",
+          "Annual"
+        ],
+        [
+          "Investment horizon",
+          "1 year"
+        ],
+        [
+          "Current average bond price",
+          "€98.45"
+        ],
+        [
+          "Expected average bond price in one year, unchanged yield curve",
+          "€98.62"
+        ],
+        [
+          "Average bond convexity",
+          "22"
+        ],
+        [
+          "Average bond modified duration",
+          "5.19"
+        ],
+        [
+          "Expected benchmark yield-to-maturity change",
+          "0.15%"
+        ],
+        [
+          "Expected credit spread change (widening)",
+          "0.13%"
+        ],
+        [
+          "Expected currency gain (€ appreciation versus $)",
+          "0.65%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 28,
+      "top_y": 0.57,
+      "bottom_y": 0.314,
+      "rows": [
+        [
+          "Passive bond market exposure method",
+          "Characteristics"
+        ],
+        [
+          "Mutual funds",
+          "Redeemable at net asset value with a one-day time lag; economies of scale for smaller investors; diversification; no maturity date; investors can redeem at NAV rather than sell illiquid positions."
+        ],
+        [
+          "Bond ETFs",
+          "Trade on an exchange; ETF shares may be exchanged for a basket of underlying securities; greater intraday liquidity, although price may stay at a discount or premium to NAV."
+        ],
+        [
+          "Total return swap",
+          "Synthetic bond-index exposure with less initial cash outlay and access to hard-to-buy assets. Receiver obtains index cash flows and appreciation; payer receives LIBOR plus spread and is compensated for index depreciation and default losses. Swap adds counterparty, rollover and regulatory risks."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 57,
+      "top_y": 0.619,
+      "bottom_y": 0.369,
+      "rows": [
+        [
+          "Global credit market",
+          "Considerations"
+        ],
+        [
+          "Developed",
+          "Liquid established derivatives and debt markets with varied issuers. Sector composition differs; MBS and other ABS form a much larger share of the US market. For real-estate exposure in European or Asian developed bond markets, consider covered bonds or bank bonds."
+        ],
+        [
+          "Emerging / frontier",
+          "Issuers often include sovereign, state-owned or controlled firms, banks and dominant industries, limiting diversification. Growth is more volatile, with more geopolitical risk, currency restrictions and capital controls. Trade conflicts have larger effects. Start with sovereign risk analysis."
+        ],
+        [
+          "Sovereign credit ratios",
+          "Government debt / GDP for indebtedness; annual budget deficit or surplus / GDP for fiscal stability; external debt / GDP for leverage; currency reserves / GDP for credit liquidity. Fixed or restrictive exchange-rate regimes limit monetary policy effectiveness and heighten crisis impacts."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 14,
+      "top_y": 0.565,
+      "bottom_y": 0.256,
+      "rows": [
+        [
+          "Financial information",
+          "USD"
+        ],
+        [
+          "Checking account",
+          "27,000"
+        ],
+        [
+          "Taxable investment account",
+          "625,000"
+        ],
+        [
+          "Residence",
+          "525,000"
+        ],
+        [
+          "Residential mortgage",
+          "285,000"
+        ],
+        [
+          "Outstanding balance on USD 100,000 home equity line of credit",
+          "38,000"
+        ],
+        [
+          "Bradley defined-contribution plan (vested; retirement age 65)",
+          "796,000"
+        ],
+        [
+          "Cash value of Bradley life insurance (USD 250,000 death benefit)",
+          "67,000"
+        ],
+        [
+          "Present value of Bradley future earnings",
+          "2,150,000"
+        ],
+        [
+          "Reagan defined-benefit plan (vested; retirement age 65)",
+          "160,000"
+        ],
+        [
+          "Present value of Reagan military pension (vested, inflation indexed, survivor benefit)",
+          "1,320,000"
+        ],
+        [
+          "Cash value of Reagan life insurance (USD 250,000 death benefit)",
+          "52,000"
+        ],
+        [
+          "Present value of Reagan future earnings",
+          "1,790,000"
+        ],
+        [
+          "Present value of future consumption",
+          "3,700,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 8,
+      "top_y": 0.891,
+      "bottom_y": 0.231,
+      "rows": [
+        [
+          "Algorithmic strategy",
+          "Use and appropriateness"
+        ],
+        [
+          "Percentage-of-volume (POV)",
+          "Participates more when liquidity rises. Costs can rise for buy orders when prices rise, and completion by deadline is not assured."
+        ],
+        [
+          "Scheduled: VWAP / TWAP",
+          "Time-specified schedule ensures shares execute by a specified time but may force trades during poor liquidity. VWAP follows historical intraday volume (often U-shaped); TWAP follows equal-weighted time intervals. Suitable when adverse price movement is not expected, market impact matters more than speed, and orders are small or liquid or part of a risk-balanced basket."
+        ],
+        [
+          "Liquidity-seeking / opportunistic",
+          "Searches liquidity across venues for large orders without substantial market impact, especially when displaying a limit order would leak information and securities are thinly traded or liquidity is episodic."
+        ],
+        [
+          "Arrival price",
+          "Trades near current price when order arrives, often front-loaded. Suitable when adverse price movement is expected, trader is risk averse, and security is liquid or order is not outsized."
+        ],
+        [
+          "Dark strategy / liquidity aggregator",
+          "Uses opaque venues such as dark pools when information leakage matters, order is large, bid-ask spread is wide, or full execution is unnecessary."
+        ],
+        [
+          "Smart order router",
+          "Routes small marketable or limit orders to venues with best price and highest execution probability under current conditions."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 17,
+      "top_y": 0.745,
+      "bottom_y": 0.632,
+      "rows": [
+        [
+          "Maturity Date",
+          "Payment Amount"
+        ],
+        [
+          "1 October 2018",
+          "$9,572,000"
+        ],
+        [
+          "1 October 2019",
+          "$8,392,000"
+        ],
+        [
+          "1 October 2020",
+          "$8,200,000"
+        ]
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 24,
+      "table_index": 1,
+      "rows": [
+        [
+          "Laddered portfolio",
+          "Bullet portfolio",
+          "Barbell portfolio"
+        ],
+        [
+          "Spreads bond maturities and par values evenly along the yield curve.",
+          "Concentrates bonds at a particular point on the yield curve.",
+          "Places bonds at the short-term and long-term ends of the yield curve."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 2,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Cash flow yield",
+          "2.18%",
+          "2.14%",
+          "2.16%"
+        ],
+        [
+          "Macaulay duration",
+          "6.50",
+          "6.52",
+          "6.47"
+        ],
+        [
+          "Convexity",
+          "102.64",
+          "86.16",
+          "129.43"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 6,
+      "table_index": 1,
+      "rows": [
+        [
+          "Portfolio",
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "Market value",
+          "92,339,315",
+          "92,101,324",
+          "92,298,633"
+        ],
+        [
+          "Cash flow yield",
+          "2.679%",
+          "2.681%",
+          "2.677%"
+        ],
+        [
+          "Macaulay duration",
+          "9.998",
+          "10.002",
+          "9.537"
+        ],
+        [
+          "Convexity",
+          "119.079",
+          "121.344",
+          "108.969"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 7,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Bond A",
+          "Bond B",
+          "Bond C"
+        ],
+        [
+          "Coupon rate",
+          "0.50%",
+          "9.00%",
+          "4.45%"
+        ],
+        [
+          "Maturity date",
+          "15-Feb-2021",
+          "15-Aug-2023",
+          "15-Feb-2027"
+        ],
+        [
+          "YTM at purchase",
+          "2.95%",
+          "4.72%",
+          "4.97%"
+        ],
+        [
+          "Current YTM",
+          "1.85%",
+          "4.70%",
+          "5.07%"
+        ],
+        [
+          "Market value",
+          "USD 732,412",
+          "USD 930,720",
+          "USD 986,100"
+        ],
+        [
+          "Allocation",
+          "28%",
+          "35%",
+          "37%"
+        ],
+        [
+          "Macaulay duration",
+          "1.49",
+          "3.48",
+          "6.43"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 8,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Market value",
+          "$235,727",
+          "$233,428",
+          "$235,306"
+        ],
+        [
+          "Cash flow yield",
+          "2.504%",
+          "2.506%",
+          "2.502%"
+        ],
+        [
+          "Macaulay duration",
+          "9.998",
+          "10.002",
+          "9.503"
+        ],
+        [
+          "Convexity",
+          "119.055",
+          "121.498",
+          "108.091"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 13,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Lawson",
+          "Wharton"
+        ],
+        [
+          "Market value of assets",
+          "USD 15,498,000",
+          "USD 8,351,000"
+        ],
+        [
+          "Duration of assets",
+          "7.79",
+          "7.82"
+        ],
+        [
+          "Duration of liabilities",
+          "7.78",
+          "10.01"
+        ],
+        [
+          "Semiannual portfolio dispersion",
+          "46.07",
+          "147.22"
+        ],
+        [
+          "Accumulated benefit obligation",
+          "USD 14,389,000",
+          "USD 7,470,000"
+        ],
+        [
+          "Portfolio cash flow yield",
+          "4.47%",
+          "4.51%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 14,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Market value",
+          "$245,178",
+          "$248,230",
+          "$251,337"
+        ],
+        [
+          "Cash flow yield",
+          "2.521%",
+          "2.520%",
+          "2.516%"
+        ],
+        [
+          "Money duration",
+          "2,609,981",
+          "2,609,442",
+          "2,609,707"
+        ],
+        [
+          "Convexity",
+          "147.640",
+          "139.851",
+          "132.865"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 16,
+      "table_index": 3,
+      "rows": [
+        [
+          "",
+          "Liabilities",
+          "Assets"
+        ],
+        [
+          "Value",
+          "EUR 47.3 million",
+          "EUR 49.8 million"
+        ],
+        [
+          "Modified duration",
+          "12.6 years",
+          "18.4 years"
+        ],
+        [
+          "Basis point value (BPV)",
+          "EUR 59,598",
+          "EUR 91,632"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 22,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Manager A",
+          "Manager B",
+          "Manager C",
+          "Index"
+        ],
+        [
+          "MBS",
+          "10.3",
+          "8.9",
+          "13.7",
+          "10.1"
+        ],
+        [
+          "Average maturity (years)",
+          "7.63",
+          "7.84",
+          "8.55",
+          "7.56"
+        ],
+        [
+          "Modified duration (years)",
+          "5.23",
+          "5.25",
+          "6.16",
+          "5.22"
+        ],
+        [
+          "Average yield (%)",
+          "1.98",
+          "2.08",
+          "2.12",
+          "1.99"
+        ],
+        [
+          "Turnover (%)",
+          "207",
+          "220",
+          "290",
+          "205"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 30,
+      "table_index": 3,
+      "rows": [
+        [
+          "Duration",
+          "US YTM",
+          "Germany YTM"
+        ],
+        [
+          "1 year",
+          "2.00%",
+          "−0.20%"
+        ],
+        [
+          "2 years",
+          "2.50%",
+          "0.15%"
+        ],
+        [
+          "3 years",
+          "2.78%",
+          "0.32%"
+        ],
+        [
+          "5 years",
+          "2.90%",
+          "0.61%"
+        ],
+        [
+          "10 years",
+          "3.20%",
+          "0.95%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 35,
+      "table_index": 1,
+      "rows": [
+        [
+          "Tenor",
+          "KeyRateDur Active",
+          "KeyRateDur Index",
+          "Difference"
+        ],
+        [
+          "2y",
+          "−0.532",
+          "0.738",
+          "−1.270"
+        ],
+        [
+          "5y",
+          "0.324",
+          "1.688",
+          "−1.364"
+        ],
+        [
+          "10y",
+          "5.181",
+          "2.747",
+          "2.434"
+        ],
+        [
+          "30y",
+          "1.142",
+          "2.162",
+          "−1.020"
+        ],
+        [
+          "Portfolio",
+          "6.115",
+          "7.335",
+          "−1.220"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 38,
+      "table_index": 1,
+      "rows": [
+        [
+          "Tenor",
+          "Index",
+          "Portfolio 1",
+          "Portfolio 2"
+        ],
+        [
+          "2-year",
+          "0.75",
+          "1.50",
+          "0.75"
+        ],
+        [
+          "5-year",
+          "1.75",
+          "1.00",
+          "2.00"
+        ],
+        [
+          "10-year",
+          "2.75",
+          "2.75",
+          "2.00"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 44,
+      "table_index": 1,
+      "rows": [
+        [
+          "Issuer",
+          "Term",
+          "Coupon",
+          "Yield",
+          "ModDur"
+        ],
+        [
+          "Corporate",
+          "12y",
+          "3.00%",
+          "2.80%",
+          "9.99"
+        ],
+        [
+          "Government",
+          "10y",
+          "1.75%",
+          "1.85%",
+          "9.09"
+        ],
+        [
+          "Government",
+          "20y",
+          "2.25%",
+          "2.30%",
+          "15.94"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 45,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Bond 1",
+          "Bond 2",
+          "Bond 3"
+        ],
+        [
+          "Rating",
+          "A2",
+          "Baa2",
+          "B2"
+        ],
+        [
+          "Effective spread duration",
+          "5.25",
+          "8.00",
+          "3.75"
+        ],
+        [
+          "YTM",
+          "3.50%",
+          "3.75%",
+          "6.50%"
+        ],
+        [
+          "OAS spread",
+          "100 bps",
+          "225 bps",
+          "430 bps"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 51,
+      "table_index": 2,
+      "rows": [
+        [
+          "CDX contract",
+          "Tenor (years)",
+          "CDS spread",
+          "EffSpreadDur CDS"
+        ],
+        [
+          "CDX IG Index",
+          "5",
+          "85 bps",
+          "4.9"
+        ],
+        [
+          "CDX IG Index",
+          "10",
+          "135 bps",
+          "8.9"
+        ],
+        [
+          "CDX HY Index",
+          "5",
+          "175 bps",
+          "4.7"
+        ],
+        [
+          "CDX HY Index",
+          "10",
+          "275 bps",
+          "8.7"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 53,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "CDS spread",
+          "Effective spread duration (CDS)"
+        ],
+        [
+          "4-year CDS",
+          "145 bps",
+          "3.80"
+        ],
+        [
+          "5-year CDS",
+          "150 bps",
+          "4.70"
+        ],
+        [
+          "10-year CDS",
+          "200 bps",
+          "8.75"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 55,
+      "table_index": 1,
+      "rows": [
+        [
+          "Rating category",
+          "OAS",
+          "EffSpreadDur",
+          "Expected loss"
+        ],
+        [
+          "USD IG",
+          "1.25%",
+          "4.50",
+          "0.40%"
+        ],
+        [
+          "USD HY",
+          "3.00%",
+          "5.50",
+          "2.25%"
+        ],
+        [
+          "EUR IG",
+          "1.15%",
+          "4.75",
+          "0.50%"
+        ],
+        [
+          "EUR HY",
+          "3.25%",
+          "6.00",
+          "2.50%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 55,
+      "table_index": 2,
+      "rows": [
+        [
+          "Rating category",
+          "OAS",
+          "EffSpreadDur",
+          "Expected loss",
+          "E(excess spread)"
+        ],
+        [
+          "USD IG",
+          "1.25%",
+          "4.5",
+          "0.40%",
+          "0.85%"
+        ],
+        [
+          "USD HY",
+          "3.00%",
+          "5.5",
+          "2.25%",
+          "0.75%"
+        ],
+        [
+          "EUR IG",
+          "1.15%",
+          "4.75",
+          "0.50%",
+          "0.65%"
+        ],
+        [
+          "EUR HY",
+          "3.25%",
+          "6",
+          "2.50%",
+          "0.75%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 5,
+      "table_index": 1,
+      "rows": [
+        [
+          "Company",
+          "Plan status",
+          "Expected future contribution"
+        ],
+        [
+          "X",
+          "overfunded",
+          "—"
+        ],
+        [
+          "Y",
+          "underfunded",
+          "More contribution"
+        ],
+        [
+          "Z",
+          "underfunded",
+          "No more contribution"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 7,
+      "table_index": 1,
+      "rows": [
+        [
+          "Asset class",
+          "Expected return",
+          "Allocation 1",
+          "Allocation 2",
+          "Allocation 3"
+        ],
+        [
+          "US Treasuries",
+          "4.1%",
+          "45%",
+          "10%",
+          "13%"
+        ],
+        [
+          "US Equities",
+          "6.3%",
+          "40%",
+          "15%",
+          "32%"
+        ],
+        [
+          "Non-US Equities",
+          "7.5%",
+          "10%",
+          "15%",
+          "40%"
+        ],
+        [
+          "Hedge Funds",
+          "5.0%",
+          "0%",
+          "30%",
+          "5%"
+        ],
+        [
+          "Private Equity",
+          "9.1%",
+          "5%",
+          "30%",
+          "10%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "page": 2,
+      "table_index": 1,
+      "rows": [
+        [
+          "Bid dealer",
+          "Time entered",
+          "Bid price",
+          "Bid size",
+          "Ask dealer",
+          "Time entered",
+          "Ask price",
+          "Ask size"
+        ],
+        [
+          "B",
+          "10:10 a.m.",
+          "$17.15",
+          "900",
+          "C",
+          "10:11 a.m.",
+          "$17.19",
+          "1,200"
+        ],
+        [
+          "C",
+          "10:11 a.m.",
+          "$17.14",
+          "1,500",
+          "B",
+          "10:10 a.m.",
+          "$17.20",
+          "800"
+        ],
+        [
+          "A",
+          "10:11 a.m.",
+          "$17.12",
+          "1,100",
+          "A",
+          "10:12 a.m.",
+          "$17.22",
+          "1,100"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "page": 3,
+      "table_index": 1,
+      "rows": [
+        [
+          "Trade #",
+          "Time",
+          "Trade price",
+          "Trade size",
+          "Bid price",
+          "Ask price"
+        ],
+        [
+          "1",
+          "9:45 a.m.",
+          "$25.20",
+          "1,200",
+          "$25.17",
+          "$25.20"
+        ],
+        [
+          "2",
+          "9:55 a.m.",
+          "$25.22",
+          "1,300",
+          "$25.19",
+          "$25.22"
+        ],
+        [
+          "3",
+          "11:30 a.m.",
+          "$25.27",
+          "2,500",
+          "$25.22",
+          "$25.26"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Core",
+      "page": 4,
+      "table_index": 1,
+      "rows": [
+        [
+          "Bid dealer",
+          "Time entered",
+          "Bid",
+          "Size",
+          "Ask dealer",
+          "Time entered",
+          "Ask",
+          "Size"
+        ],
+        [
+          "C",
+          "9:46:50 AM",
+          "77.65",
+          "300",
+          "D",
+          "9:46:55 AM",
+          "79.80",
+          "600"
+        ],
+        [
+          "B",
+          "9:47:00 AM",
+          "77.65",
+          "400",
+          "C",
+          "9:46:50 AM",
+          "79.95",
+          "400"
+        ],
+        [
+          "A",
+          "9:47:00 AM",
+          "77.65",
+          "200",
+          "A",
+          "9:47:00 AM",
+          "79.95",
+          "700"
+        ],
+        [
+          "D",
+          "9:46:55 AM",
+          "77.65",
+          "600",
+          "B",
+          "9:47:00 AM",
+          "79.95",
+          "400"
+        ],
+        [
+          "C",
+          "9:46:55 AM",
+          "77.55",
+          "1,200",
+          "C",
+          "9:47:00 AM",
+          "80.00",
+          "800"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 10,
+      "table_index": 1,
+      "rows": [
+        [
+          "Trades",
+          "Execution price",
+          "Shares executed"
+        ],
+        [
+          "Trade 1",
+          "$40.75",
+          "10,000"
+        ],
+        [
+          "Trade 2",
+          "$41.25",
+          "30,000"
+        ],
+        [
+          "Trade 3",
+          "$41.50",
+          "20,000"
+        ],
+        [
+          "Trade 4",
+          "$41.75",
+          "30,000"
+        ],
+        [
+          "Total",
+          "",
+          "90,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 11,
+      "table_index": 2,
+      "rows": [
+        [
+          "Trades",
+          "Execution price",
+          "Shares executed"
+        ],
+        [
+          "Trade 1",
+          "40.20",
+          "2,000"
+        ],
+        [
+          "Trade 2",
+          "40.35",
+          "5,000"
+        ],
+        [
+          "Trade 3",
+          "40.45",
+          "1,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 13,
+      "table_index": 1,
+      "rows": [
+        [
+          "Trades",
+          "Execution price",
+          "Shares executed"
+        ],
+        [
+          "Trade 1",
+          "$26.80",
+          "6,000"
+        ],
+        [
+          "Trade 2",
+          "$26.30",
+          "3,000"
+        ],
+        [
+          "Total",
+          "",
+          "9,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 19,
+      "table_index": 2,
+      "rows": [
+        [
+          "Payment date",
+          "Debt payment due"
+        ],
+        [
+          "June Year 2",
+          "SEK 3,710,000"
+        ],
+        [
+          "June Year 3",
+          "SEK 6,620,000"
+        ],
+        [
+          "June Year 4",
+          "SEK 4,410,000"
+        ],
+        [
+          "June Year 5",
+          "SEK 5,250,000"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 19,
+      "table_index": 3,
+      "rows": [
+        [
+          "Coupon rate",
+          "Maturity date"
+        ],
+        [
+          "2.75%",
+          "May Year 2"
+        ],
+        [
+          "3.50%",
+          "May Year 3"
+        ],
+        [
+          "4.75%",
+          "May Year 4"
+        ],
+        [
+          "5.50%",
+          "May Year 5"
+        ]
+      ]
+    }
+  ],
+  "false_positives": [],
+  "notes": [
+    "Fixed Income-Core page 4 has a genuine bracket-and-arrow diagram, retained as a figure; its text and inflation-protection rows are also transcribed in a region table.",
+    "Fixed Income-Core page 24's three-column comparison is text-only and remains editable; its advantages bullets follow as text."
+  ]
+}

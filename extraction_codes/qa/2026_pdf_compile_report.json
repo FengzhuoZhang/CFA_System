@@ -1,0 +1,72 @@
+[
+  {
+    "tex": "extracted_files/2026_mock_exam/1-2026mock_pm_pp11题.tex",
+    "pdf": "extracted_files/2026_mock_exam/1-2026mock_pm_pp11题.pdf",
+    "pages": 26,
+    "tex_sha256": "2f25ee6751dfc7b39c7a967102a975ae439b5de62b85be87f9daba4bddecee6c",
+    "pdf_sha256": "4f65809fa5fe736d4ccf8f09b1ae33a118eef2bbc7917817f02626708b82747f"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/1资产配置pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/1资产配置pp.pdf",
+    "pages": 24,
+    "tex_sha256": "c3296b49f5416f515d132751ae950859d8fa5d9e28e5a131968b4d0c0f3a7172",
+    "pdf_sha256": "ea5db2a226b7cc2f27a1e436a6323455ceea24ff4bd2e8debffcef8ecff8c7d3"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/2-2026mock_pm_pp12题.tex",
+    "pdf": "extracted_files/2026_mock_exam/2-2026mock_pm_pp12题.pdf",
+    "pages": 23,
+    "tex_sha256": "a32af3ed983407cb60454e0ddc83cca20e20bdfe2bcf2fcd562b971c64e046d9",
+    "pdf_sha256": "0bce2a80cafca0b94e2c401f7438afb15fbd9dae83fb7ef9d9e478b21bdd3da2"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/2组合构建pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/2组合构建pp.pdf",
+    "pages": 23,
+    "tex_sha256": "a99614edaa61256963026cf819cdcb7df1e4ee28373572fe66d02a30a79a523d",
+    "pdf_sha256": "082f9f062a44ed3be7ff8a40b2ca32be6fc810bc4203e4f61701c8bb9001150f"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/3-2026mock_pm_pp21题.tex",
+    "pdf": "extracted_files/2026_mock_exam/3-2026mock_pm_pp21题.pdf",
+    "pages": 25,
+    "tex_sha256": "795cd893dd263320bd3aa8d2ea6e39157473eef36659a42998fef7bfd0024c64",
+    "pdf_sha256": "6a33e040da90997013d8f76d11467123831ce625cf72e8711ed663d05a08e620"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/3业绩度量pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/3业绩度量pp.pdf",
+    "pages": 16,
+    "tex_sha256": "9f51992dc9db6a035771975bbad669146d12cd8faccbe54a02557a66784f3a43",
+    "pdf_sha256": "57c231853045334818f7e4ded2a8734dd285fb57d2bc25f53e50151e0d5b3544"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/4-2026mock_pm_pp22题.tex",
+    "pdf": "extracted_files/2026_mock_exam/4-2026mock_pm_pp22题.pdf",
+    "pages": 25,
+    "tex_sha256": "6370b6b54df5a72eb63dd939788aaaf1c20c28220db06522158c0d31b94d3c41",
+    "pdf_sha256": "f744d5389bf6125bd1a3bc5d211ffbfd55362ecb2fa7530849fda90552ddd60f"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/4衍生品pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/4衍生品pp.pdf",
+    "pages": 17,
+    "tex_sha256": "f17d101ed63941dfe01beb2e3da543d50ad9d19e168412bafa67f4af1c07197b",
+    "pdf_sha256": "c59d79ca07f3665640b02b88ec53359d6e997e5e337cce0822cc62a0a3438c81"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/5道德pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/5道德pp.pdf",
+    "pages": 22,
+    "tex_sha256": "3364465f02d00c1186387718a2acfd0a068627a2ba2cf966cc06a20754067591",
+    "pdf_sha256": "8b064c9a11dbd83d7dbeb5b8a9ebc4406c385b406c743972c3b7bac4288fc9e2"
+  },
+  {
+    "tex": "extracted_files/2026_mock_exam/6组合管理pp.tex",
+    "pdf": "extracted_files/2026_mock_exam/6组合管理pp.pdf",
+    "pages": 47,
+    "tex_sha256": "bcaaf64118c09c3eab6afed045fe161cb454d6efb6bb32fdd5a0e584c9eb9a8d",
+    "pdf_sha256": "fd69ac700e78fae5b5dda4dc62e6eff375c6704310e33b46c7ef95c801188653"
+  }
+]

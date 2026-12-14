@@ -1,0 +1,132 @@
+{
+  "purpose": "Independent visual, line-by-line verification of PZ Derivatives/CME two-column tables discovered in second detector pass. Alternative-Core pages from the same batch are owned by root in a separate QA file.",
+  "reviewed_pages": [
+    {"file_contains": "Derivatives", "pages": [12, 18, 20, 40, 42]},
+    {"file_contains": "CME-Core", "pages": [35]}
+  ],
+  "tables": [
+    {
+      "file_contains": "Derivatives", "page": 12, "table_index": 1,
+      "rows": [
+        ["Country", "One-Year Yield"],
+        ["United States", "0.05%"],
+        ["United Kingdom", "0.40%"],
+        ["Eurozone", "0.11%"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 12, "table_index": 2,
+      "rows": [
+        ["Currency Pair", "One-Year Implied Volatility"],
+        ["USD/GBP", "5.50%"],
+        ["GBP/EUR", "7.50%"],
+        ["USD/EUR", "9.50%"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 18, "table_index": 2,
+      "rows": [
+        ["Country", "One-Year Yield"],
+        ["United States", "0.05%"],
+        ["United Kingdom", "0.40%"],
+        ["Eurozone", "0.11%"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 20, "table_index": 1,
+      "rows": [
+        ["Passive hedging", "matching benchmark currency exposures, minimize tracking errors relative to the benchmark"],
+        ["Discretionary hedging", "• some limited discretion on actual portfolio risk exposures (比较小幅偏离); • lessen currency risk while allowing the manager to earn modest incremental currency rewards"],
+        ["Active currency management", "• express directional opinions, but is nonetheless kept within mandated risk limits; • The goal is to create incremental return (alpha), not to reduce risk"],
+        ["Currency overlay (外包)", "• outsourced managing currency exposures to a firm specializing in FX management; • treat currency as an independent asset class and take directional views on future currency movements"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 20, "table_index": 2,
+      "rows": [
+        ["Trading costs", "• The bid/asked transaction cost; • Purchasing options to hedge; • Forward currency contracts: Rolling hedges will typically generate cash inflows or outflows; • Overhead costs is high"],
+        ["Opportunity costs", "To be 100% hedging is to forgo any possibility of favorable currency rate moves — opportunity cost."]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 40, "table_index": 4,
+      "rows": [
+        ["Expected Move in Implied Volatility / Outlook on the Trend of Underlying Asset", "Bearish", "Trading Range/Neutral View", "Bullish"],
+        ["Decrease", "Write calls", "Write straddle", "Write puts"],
+        ["Remain Unchanged", "Write calls and buy puts", "Calendar spread", "Buy calls and write puts"],
+        ["Increase", "Buy puts", "Buy straddle", "Buy calls"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 42, "table_index": 1,
+      "rows": [
+        ["Implied Volatility", "• Implied Volatility: the expected volatility of an underlying asset’s price and is derived from an option pricing model as the model price is equal to its market price; • Realized volatility (historical volatility): the square root of the realized variance of returns"],
+        ["Volatility Smile & Volatility Skew ★★★", "• Volatility Smile: When implied volatilities of OTM options exceed those of ATM options; • Volatility Skew: when implied volatility increases for OTM puts and decreases for OTM calls; • When investors are looking to hedge the underlying asset, the demand for put options exceeds that for call options; • A sharp increase in the level of the skew is an indicator that market sentiment is turning bearish; • Higher implied volatilities for calls indicate that investors are bullish and the demand for OTM calls to take on upside exposure is strong; • The shape of the volatility skew reflects varying degrees of market participants’ fear about future market stress; • long risk reversal = long calls + short puts → the put implied volatility is too high relative to the call implied volatility; then be delta-hedged by selling the underlying asset; • short risk reversal = short calls + long puts"],
+        ["Term Structure of Volatility", "• The term structure of volatility is often in contango, meaning that the implied volatilities for longer-term options are higher than for near-term ones; • When markets are in stress and de-risking sentiment prevails, market participants demand short-term options, causing the term structure of volatility to invert"]
+      ]
+    },
+    {
+      "file_contains": "CME-Core", "page": 35, "table_index": 1,
+      "rows": [
+        ["Standard deviation of returns", "30%"],
+        ["Correlation with global investable market (GIM) portfolio", "0.50"],
+        ["Sharpe ratio of GIM portfolio", "0.28"],
+        ["Degree of integration with GIM portfolio", "0.55"],
+        ["10-year government bond yield", "6.50%"]
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "file_contains": "Derivatives", "page": 20, "top_y": 0.524, "bottom_y": 0.360,
+      "rows": [
+        ["Factors shift the strategic decision formulation ★", ""],
+        ["The strategic currency positioning should be biased toward a more fully hedged currency management program the more:", ""],
+        ["1", "A short term investment objectives"],
+        ["2", "risk averse the beneficial owners of the portfolio are (and unconcerned with ex post regret over missed opportunities)"],
+        ["3", "immediate the income and/or liquidity needs of the portfolio"],
+        ["4", "bond exposure are held in a foreign-currency portfolio"],
+        ["5", "cheaply a hedging program can be implemented"],
+        ["6", "volatile (i.e., risky) financial markets are"],
+        ["7", "skeptical the beneficial owners and/or management oversight committee are of the expected benefits of active currency management"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 20, "top_y": 0.350, "bottom_y": 0.120,
+      "rows": [
+        ["2. Tactical Currency Management → 利用汇率风险获得 α", ""],
+        ["Economic fundamentals", "assumes that, in the long term, currency value will converge to fair value"],
+        ["Technical analysis", "• historical price data can be helpful in projecting future price movements; • historical patterns in the price data have a tendency to repeat; • does not attempt to determine where market prices should trade"],
+        ["A carry trade", "• borrowing in a lower interest rate currency and investing the proceeds in a higher r.; • The carry trade is based on a violation of uncovered interest rate parity (UCIRP) and trading the forward rate bias; • Implementing the carry trade: Borrow Low-yield, Invest High-yield currency; • Trading the forward rate bias: Borrow Forward premium currency, Invest High-yield currency; • Risk of carry trade: These high-yield currency advantages can be erased quickly, particularly if global financial markets are subject to sudden bouts of stress; • the carry trade is a leveraged position"],
+        ["Volatility Trading", "• Long straddle: long at-the-money call and put, manager expecting volatility to increase; • Short straddle: short an at-the-money call and put, volatility to decrease; • Strangle: Out-of-the-money calls and puts"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 40, "top_y": 0.898, "bottom_y": 0.698,
+      "rows": [
+        ["Option Combination ★★★", "Use both puts and calls"],
+        ["Straddle", ""],
+        ["Long straddle — Investment objective", "buying a call and a put with the same strike price and expiration; • The classic example is in anticipation of some event in which the outcome is uncertain but likely to significantly affect the price of the underlying asset; • Delta: When the exercise price is chosen close to the current stock price, the straddle is neither a bullish nor a bearish strategy — the delta of the straddle is close to zero. With any other exercise price, there may be a directional bias (non-zero delta)."],
+        ["Long straddle — Profit and loss", "Long straddle = long call + long put; Profit = max(0, S_T − X) − c_0 + max(0, X − S_T) − p_0"],
+        ["Short straddle — Investment objective", "selling both a call and a put option with the same strike price and expiration date; • when the investor expect that the underlying will experience little volatility, but the losses of short straddle are unlimited; • A straddle is an example of a directional play on the underlying volatility"]
+      ]
+    },
+    {
+      "file_contains": "Derivatives", "page": 40, "top_y": 0.665, "bottom_y": 0.448,
+      "rows": [
+        ["Collar", ""],
+        ["Investment objectives", "Collar = long stock + long put (X_p < S_0) + short call (X_c > S_0); • Collars allow a shareholder to acquire downside protection through a protective put but reduce the cash outlay by writing a covered call; • A zero-cost collar involves the purchase of a put and sale of a call with the same premium."],
+        ["Profit and Loss at Expiration", "Profit = (S_T − S_0) + max(0, X_p − S_T) − max(0, S_T − X_c) − p_0 + c_0; • Maximum loss = X_p − S_0 − p_0 + c_0; • Maximum profit = X_c − S_0 − p_0 + c_0; • Breakeven point: S_T = S_0 + p_0 − c_0"],
+        ["The Risk of a Collar", "• A collar sacrifices the positive part of the return distribution in exchange for the removal of the adverse portion; • A collar position is, economically, intermediate between pure equity and fixed-income exposure; • As the chosen put and call exercise prices move successively farther in opposite directions from the current price, the combined collar position begins to replicate the underlying gain/loss pattern of a long position in the underlying security; • Conversely, as the chosen strike prices approach and meet each other, the expected returns and volatility become less and less equity-like and eventually converge on those of a risk-free, fixed income return to the time horizon."]
+      ]
+    }
+  ],
+  "false_positives": [],
+  "review_notes": [
+    "Derivatives p20: visually verified the currency-management and cost tables; the tactical currency table and numbered strategic factors were severely flattened by OCR, so full regions restore every source line. The formula block at the top was previously manually transcribed and visually matches the source, except formatting is plain text. The source itself truncates the first carry-trade bullet after 'higher r.'; that wording is preserved rather than inferred.",
+    "Derivatives p40: the long/short straddle and collar blocks contain formulas and nested row labels that OCR scrambled. Region overrides restore them. Strategy matrix (table 4) visually matches its earlier verified override; repeated here for audit traceability.",
+    "Derivatives p42: previous table override was a summary that omitted hedging, sentiment, and long-risk-reversal qualifications. The replacement is source-complete line by line.",
+    "CME-Core p35: all five financial exhibit labels and values visually verified. The answer formula below the table is outside this table audit."
+    ,"Derivatives p12: visually verified four rows each in Panel A yields and Panel B currency-pair implied volatilities. Derivatives p18 repeats the Panel A yield table; the three source yields match p12 exactly."
+  ]
+}

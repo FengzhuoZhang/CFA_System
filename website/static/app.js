@@ -55,11 +55,19 @@
     return `#notes?doc=${encodeURIComponent(doc)}${item ? `&item=${encodeURIComponent(item)}` : ''}`;
   }
 
-  function testHash(bank, section, question) {
+  const practiceViews = ['tests', 'mock-2022-2025', 'mock-2026', 'pz-exams'];
+  const practiceTitles = {
+    tests: 'Practice tests',
+    'mock-2022-2025': '2022-2025 mock',
+    'mock-2026': '2026 mock',
+    'pz-exams': 'PZ exams',
+  };
+
+  function practiceHash(view, bank, section, question) {
     const parts = [`bank=${encodeURIComponent(bank)}`];
     if (section) parts.push(`section=${encodeURIComponent(section)}`);
     if (question) parts.push(`q=${encodeURIComponent(question)}`);
-    return `#tests?${parts.join('&')}`;
+    return `#${view}?${parts.join('&')}`;
   }
 
   function routeParts() {
@@ -133,7 +141,7 @@
 
   function renderShell(view) {
     const active = view === 'wrong-exam' ? 'wrong' : view;
-    const title = { notes: 'Read notes', tests: 'Practice tests', wrong: 'Wrong questions', 'wrong-exam': 'Wrong-question exam', history: 'Answer history' }[view] || 'Study desk';
+    const title = { notes: 'Read notes', ...practiceTitles, wrong: 'Wrong questions', 'wrong-exam': 'Wrong-question exam', history: 'Answer history' }[view] || 'Study desk';
     const stats = state.catalog?.stats || {};
     const attempts = Number(stats.attempts || 0);
     const wrong = Number(stats.wrong || 0);
@@ -146,6 +154,9 @@
           <div><div class="sidebar-label">Workspace</div><nav class="main-nav" aria-label="Study areas">
             ${navLink('notes', 'Notes', 'book', active === 'notes')}
             ${navLink('tests', 'Tests', 'test', active === 'tests')}
+            ${navLink('mock-2022-2025', '2022-2025 mock', 'test', active === 'mock-2022-2025')}
+            ${navLink('mock-2026', '2026 mock', 'test', active === 'mock-2026')}
+            ${navLink('pz-exams', 'PZ exams', 'test', active === 'pz-exams')}
             ${navLink('wrong', 'Wrong questions', 'wrong', active === 'wrong', wrong)}
             ${navLink('history', 'Answer history', 'history', active === 'history')}
           </nav></div>
@@ -274,12 +285,12 @@
     });
   }
 
-  function questionOutline(bank, section, questions, activeId) {
-    const bankSelect = `<select class="select-input" aria-label="Choose question bank" data-select="bank">${(state.catalog?.banks || []).map(item => `<option value="${esc(item.id)}" ${item.id === bank.id ? 'selected' : ''}>${esc(item.title)}</option>`).join('')}</select>`;
+  function questionOutline(view, bank, section, questions, activeId) {
+    const bankSelect = `<select class="select-input" aria-label="Choose question bank" title="${esc(bank.title)}" data-select="bank">${(state.catalog?.banks || []).filter(item => (item.collection || 'tests') === view).map(item => `<option value="${esc(item.id)}" ${item.id === bank.id ? 'selected' : ''}>${esc(item.title)}</option>`).join('')}</select>`;
     const sections = (bank.sections || []).map(item => {
       const isActive = item.id === section?.id;
-      const questionLinks = isActive ? questions.map((question, i) => `<a class="outline-link${question.id === activeId ? ' active' : ''}" href="${testHash(bank.id, item.id, question.id)}" ${question.id === activeId ? 'aria-current="page"' : ''}><span class="outline-number">${i + 1}</span><span>Question ${esc(question.number || i + 1)}</span></a>`).join('') : '';
-      return `<details class="outline-section" ${isActive ? 'open' : ''}><summary>${esc(item.title)} <span class="muted" style="margin-left:auto;font-size:10px">${esc(item.count ?? '')}</span></summary><div class="outline-items">${isActive ? questionLinks : `<a class="outline-link" href="${testHash(bank.id, item.id)}">Open section</a>`}</div></details>`;
+      const questionLinks = isActive ? questions.map((question, i) => `<a class="outline-link${question.id === activeId ? ' active' : ''}" href="${practiceHash(view, bank.id, item.id, question.id)}" ${question.id === activeId ? 'aria-current="page"' : ''}><span class="outline-number">${i + 1}</span><span>${esc(String(question.number || i + 1).startsWith('Part ') ? question.number : `Question ${question.number || i + 1}`)}</span></a>`).join('') : '';
+      return `<details class="outline-section" ${isActive ? 'open' : ''}><summary>${esc(item.title)} <span class="muted" style="margin-left:auto;font-size:10px">${esc(item.count ?? '')}</span></summary><div class="outline-items">${isActive ? questionLinks : `<a class="outline-link" href="${practiceHash(view, bank.id, item.id)}">Open section</a>`}</div></details>`;
     }).join('');
     return `<aside class="outline-card" aria-label="Test contents"><div class="outline-top"><p class="outline-heading">Question bank</p>${bankSelect}</div><div class="outline-list">${sections || '<div class="outline-empty">No sections found.</div>'}</div></aside>`;
   }
@@ -306,13 +317,15 @@
   function renderFeedback(question, attempt, correctKey, solution, mode) {
     if (!attempt && !solution) return '';
     const graded = question.grading_status === 'graded' && attempt && attempt.correct != null;
-    const result = graded ? Boolean(attempt.correct) : null;
+    const reviewed = attempt && attempt.correct != null;
+    const result = reviewed ? Boolean(attempt.correct) : null;
     const className = result === true ? '' : result === false ? ' incorrect' : ' ungraded';
-    const heading = result === true ? 'Correct answer' : result === false ? 'Review this one' : attempt ? 'Answer saved' : 'Source solution';
-    const detail = graded ? `<p style="margin:7px 0 0;font-size:12px">${result ? 'You chose the correct option.' : `Your choice was ${esc(attempt.choice || '—')}.`} <strong>The correct answer is ${esc(correctKey || 'shown below')}.</strong></p>` : attempt ? `<p style="margin:7px 0 0;font-size:12px">${(question.options || []).length ? 'This question does not have a reliable answer key for automatic grading.' : 'Written responses are saved and not graded automatically.'} The source solution is shown below.</p>` : '';
+    const heading = graded ? (result ? 'Correct answer' : 'Review this one') : reviewed ? (result ? 'Marked correct' : 'Marked incorrect') : attempt ? 'Answer saved' : 'Source solution';
+    const detail = graded ? `<p style="margin:7px 0 0;font-size:12px">${result ? 'You chose the correct option.' : `Your choice was ${esc(attempt.choice || '—')}.`} <strong>The correct answer is ${esc(correctKey || 'shown below')}.</strong></p>` : attempt ? `<p style="margin:7px 0 0;font-size:12px">Compare your ${question.options?.length ? 'choice' : 'response'} with the source answer below, then mark your result. Incorrect answers are added to Wrong questions.</p>` : '';
     const written = attempt?.response_text || attempt?.text;
     const response = written ? `<div class="response-preview"><strong>Your response</strong><br>${esc(written)}</div>` : '';
-    return `<div class="feedback-card${className}" role="status"><h3 class="feedback-title">${result === true ? icon('check', 'button-icon') : result === false ? icon('close', 'button-icon') : ''}${heading}</h3>${detail}${response}${solution ? `<div class="rich-content">${solution}</div>` : ''}${attempt && mode === 'tests' ? `<button class="quiet-button" type="button" data-action="retry-question" data-question-id="${esc(question.id)}" style="margin-top:12px">Try this question again</button>` : ''}</div>`;
+    const selfGrade = attempt && question.grading_status !== 'graded' && solution ? `<div class="button-row self-grade-actions"><button class="secondary-button${result === true ? ' selected' : ''}" type="button" data-action="self-grade" data-question-id="${esc(question.id)}" data-correct="true">I got it right</button><button class="danger-button${result === false ? ' selected' : ''}" type="button" data-action="self-grade" data-question-id="${esc(question.id)}" data-correct="false">I got it wrong</button></div>` : '';
+    return `<div class="feedback-card${className}" role="status"><h3 class="feedback-title">${result === true ? icon('check', 'button-icon') : result === false ? icon('close', 'button-icon') : ''}${heading}</h3>${detail}${response}${solution ? `<div class="rich-content">${solution}</div>` : ''}${selfGrade}${attempt && mode === 'tests' ? `<button class="quiet-button" type="button" data-action="retry-question" data-question-id="${esc(question.id)}" style="margin-top:12px">Try this question again</button>` : ''}</div>`;
   }
 
   function renderQuestion(question, options = {}) {
@@ -330,11 +343,11 @@
     const feedback = renderFeedback(question, attempt, correctKey, solution, mode);
     const status = question.grading_status === 'graded' ? '<span class="pill accent">Auto graded</span>' : '<span class="pill">Source solution</span>';
     const number = question.number || '';
-    return `${vignette}<article class="question-card"><div class="question-card-head"><div class="question-meta">${status}<span class="pill">${esc(question.section_title || '')}</span></div><h2 class="question-title">Question ${esc(number)}</h2></div><div class="question-card-body"><div class="rich-content">${question.prompt_html || ''}</div>${choiceArea}${reveal ? `<div style="margin-top:10px">${reveal}</div>` : ''}${feedback}</div>${options.footer || ''}</article>`;
+    return `${vignette}<article class="question-card"><div class="question-card-head"><div class="question-meta">${status}<span class="pill">${esc(question.section_title || '')}</span></div><h2 class="question-title">${esc(String(number).startsWith('Part ') ? number : `Question ${number}`)}</h2></div><div class="question-card-body"><div class="rich-content">${question.prompt_html || ''}</div>${choiceArea}${reveal ? `<div style="margin-top:10px">${reveal}</div>` : ''}${feedback}</div>${options.footer || ''}</article>`;
   }
 
-  async function renderTests(params, seq) {
-    const banks = state.catalog?.banks || [];
+  async function renderTests(params, seq, view = 'tests') {
+    const banks = (state.catalog?.banks || []).filter(item => (item.collection || 'tests') === view);
     const bankId = params.get('bank') || banks[0]?.id;
     const bank = banks.find(item => item.id === bankId) || banks[0];
     if (!bank) return setMain('<div class="empty-state"><h2>No question banks found</h2><p>Build the question content to start practicing.</p></div>', seq);
@@ -349,13 +362,13 @@
     let index = questions.findIndex(item => item.id === requested);
     if (index < 0) index = 0;
     const question = questions[index];
-    const header = pageHeader('Tests / Practice', bank.title, section.title, `<span class="pill accent">${questions.length} questions</span>`);
-    if (!question) return setMain(`${header}<div class="study-layout">${questionOutline(bank, section, [], '')}<div class="empty-state"><h2>No questions in this section</h2><p>Choose another section from the left.</p></div></div>`, seq);
+    const header = pageHeader(practiceTitles[view] || 'Tests / Practice', bank.title, section.title, `<span class="pill accent">${questions.length} questions</span>`);
+    if (!question) return setMain(`${header}<div class="study-layout">${questionOutline(view, bank, section, [], '')}<div class="empty-state"><h2>No questions in this section</h2><p>Choose another section from the left.</p></div></div>`, seq);
     state.activeQuestion = question;
     const previous = questions[index - 1];
     const next = questions[index + 1];
-    const footer = `<div class="question-footer"><div class="question-progress"><span>${index + 1} of ${questions.length}</span><div class="progress-track"><div class="progress-fill" style="width:${((index + 1) / questions.length) * 100}%"></div></div></div><div class="button-row"><a class="secondary-button" href="${previous ? testHash(bank.id, section.id, previous.id) : '#'}" ${previous ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>${icon('back', 'button-icon')} Previous</a><a class="secondary-button" href="${next ? testHash(bank.id, section.id, next.id) : '#'}" ${next ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>Next ${icon('arrow', 'button-icon')}</a></div></div>`;
-    setMain(`${header}<div class="study-layout">${questionOutline(bank, section, questions, question.id)}<div>${renderQuestion(question, { mode: 'tests', footer })}</div></div>`, seq);
+    const footer = `<div class="question-footer"><div class="question-progress"><span>${index + 1} of ${questions.length}</span><div class="progress-track"><div class="progress-fill" style="width:${((index + 1) / questions.length) * 100}%"></div></div></div><div class="button-row"><a class="secondary-button" href="${previous ? practiceHash(view, bank.id, section.id, previous.id) : '#'}" ${previous ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>${icon('back', 'button-icon')} Previous</a><a class="secondary-button" href="${next ? practiceHash(view, bank.id, section.id, next.id) : '#'}" ${next ? '' : 'aria-disabled="true" tabindex="-1" style="visibility:hidden"'}>Next ${icon('arrow', 'button-icon')}</a></div></div>`;
+    setMain(`${header}<div class="study-layout">${questionOutline(view, bank, section, questions, question.id)}<div>${renderQuestion(question, { mode: 'tests', footer })}</div></div>`, seq);
   }
 
   function groupWrong(questions) {
@@ -373,8 +386,8 @@
     if (seq !== state.routeSeq) return;
     const questions = data.questions || [];
     const header = pageHeader('Review / Question set', 'Wrong questions', 'Questions stay here until you remove them.', `<span class="pill warning">${questions.length} to revisit</span>${questions.length ? `<button class="primary-button" type="button" data-action="start-exam">${icon('play', 'button-icon')} Exam all wrong questions</button>` : ''}`);
-    if (!questions.length) return setMain(`${header}<div class="empty-state"><div class="empty-illustration">✓</div><h2>Your wrong-question set is empty</h2><p>Missed multiple-choice questions will appear here automatically. You can review them or take an exam from this set.</p><a class="primary-button" href="#tests">Open the tests ${icon('arrow', 'button-icon')}</a></div>`, seq);
-    const groups = groupWrong(questions).map(group => `<section><h2 class="list-group-heading">${esc(group.title)}</h2><div class="wrong-list">${group.questions.map(question => `<article class="wrong-card"><div><span class="pill">Question ${esc(question.number || '')}</span><h3>${esc(short(question.prompt_html, 110) || `Question ${question.number || ''}`)}</h3><p>${esc(question.group_title || 'Review your answer and the source solution.')}</p></div><div class="button-row"><a class="secondary-button" href="${testHash(question.bank_id, question.section_id, question.id)}">Review</a><button class="danger-button" type="button" data-action="remove-wrong" data-question-id="${esc(question.id)}">${icon('trash', 'button-icon')} Remove</button></div></article>`).join('')}</div></section>`).join('');
+    if (!questions.length) return setMain(`${header}<div class="empty-state"><div class="empty-illustration">✓</div><h2>Your wrong-question set is empty</h2><p>Incorrect multiple-choice answers appear here automatically. You can also mark written responses incorrect after comparing them with the source answer.</p><a class="primary-button" href="#tests">Open the tests ${icon('arrow', 'button-icon')}</a></div>`, seq);
+    const groups = groupWrong(questions).map(group => `<section><h2 class="list-group-heading">${esc(group.title)}</h2><div class="wrong-list">${group.questions.map(question => `<article class="wrong-card"><div><span class="pill">${esc(String(question.number || '').startsWith('Part ') ? question.number : `Question ${question.number || ''}`)}</span><h3>${esc(short(question.prompt_html, 110) || `Question ${question.number || ''}`)}</h3><p>${esc(question.group_title || 'Review your answer and the source solution.')}</p></div><div class="button-row"><a class="secondary-button" href="${practiceHash(question.collection || 'tests', question.bank_id, question.section_id, question.id)}">Review</a><button class="danger-button" type="button" data-action="remove-wrong" data-question-id="${esc(question.id)}">${icon('trash', 'button-icon')} Remove</button></div></article>`).join('')}</div></section>`).join('');
     setMain(`${header}${groups}`, seq);
   }
 
@@ -387,7 +400,7 @@
     const exam = state.exam;
     const total = exam.questions.length;
     const header = pageHeader('Review / Exam mode', 'Wrong-question exam', 'Work through every question currently in your wrong-question set.', `<span class="pill accent">${Math.min(exam.index + 1, total)} / ${total}</span>`);
-    if (!total) return setMain(`${header}<div class="empty-state"><h2>No questions to test yet</h2><p>Wrong multiple-choice answers will be collected automatically.</p><a href="#tests" class="primary-button">Open the tests</a></div>`, seq);
+    if (!total) return setMain(`${header}<div class="empty-state"><h2>No questions to test yet</h2><p>Incorrect multiple-choice answers and written responses you mark wrong will appear here.</p><a href="#tests" class="primary-button">Open the tests</a></div>`, seq);
     if (exam.index >= total) {
       const results = [...exam.results.values()];
       const correct = results.filter(item => item.correct === true).length;
@@ -397,7 +410,8 @@
     const question = exam.questions[exam.index];
     const result = exam.results.get(question.id) || null;
     state.activeQuestion = question;
-    const footer = `<div class="question-footer"><div class="question-progress"><span>Question ${exam.index + 1} of ${total}</span><div class="progress-track"><div class="progress-fill" style="width:${((exam.index + 1) / total) * 100}%"></div></div></div><div class="button-row"><button class="secondary-button" type="button" data-action="exam-prev" ${exam.index === 0 ? 'disabled' : ''}>${icon('back', 'button-icon')} Previous</button><button class="primary-button" type="button" data-action="exam-next" ${!result ? 'disabled' : ''}>${exam.index === total - 1 ? 'Finish exam' : 'Next question'} ${icon('arrow', 'button-icon')}</button></div></div>`;
+    const readyForNext = result && result.correct != null;
+    const footer = `<div class="question-footer"><div class="question-progress"><span>Question ${exam.index + 1} of ${total}</span><div class="progress-track"><div class="progress-fill" style="width:${((exam.index + 1) / total) * 100}%"></div></div></div><div class="button-row"><button class="secondary-button" type="button" data-action="exam-prev" ${exam.index === 0 ? 'disabled' : ''}>${icon('back', 'button-icon')} Previous</button><button class="primary-button" type="button" data-action="exam-next" ${readyForNext ? '' : 'disabled'}>${exam.index === total - 1 ? 'Finish exam' : 'Next question'} ${icon('arrow', 'button-icon')}</button></div></div>`;
     setMain(`${header}<div style="max-width:950px;margin:0 auto">${renderQuestion(question, { mode: 'exam', examResult: result, footer })}</div>`, seq);
   }
 
@@ -427,7 +441,7 @@
     if (!state.authenticated) return;
     const seq = ++state.routeSeq;
     const { name, params } = routeParts();
-    const view = ['notes', 'tests', 'wrong', 'wrong-exam', 'history'].includes(name) ? name : 'notes';
+    const view = ['notes', ...practiceViews, 'wrong', 'wrong-exam', 'history'].includes(name) ? name : 'notes';
     const currentReader = document.querySelector('.reader-body[data-note-id]');
     const selectedNote = params.get('doc') || state.catalog?.notes?.[0]?.id;
     if (view === 'notes' && state.activeView === 'notes' &&
@@ -440,7 +454,7 @@
     renderShell(view);
     try {
       if (view === 'notes') await renderNotes(params, seq);
-      if (view === 'tests') await renderTests(params, seq);
+      if (practiceViews.includes(view)) await renderTests(params, seq, view);
       if (view === 'wrong') await renderWrong(seq);
       if (view === 'wrong-exam') await renderExam(seq);
       if (view === 'history') await renderHistory(seq);
@@ -511,6 +525,28 @@
     }
   }
 
+  async function saveSelfGrade(questionId, correct) {
+    if (state.busy) return;
+    state.busy = true;
+    try {
+      const result = await api('/api/self-grade', {
+        method: 'POST', body: JSON.stringify({ question_id: questionId, correct }),
+      });
+      if (state.activeView === 'wrong-exam' && state.exam) {
+        const previous = state.exam.results.get(questionId);
+        state.exam.results.set(questionId, { ...previous, correct, attempt: result.attempt });
+        renderExam(state.routeSeq);
+      } else {
+        await route();
+      }
+      refreshCatalog().catch(() => {});
+    } catch (error) {
+      showToast(error.message, true);
+    } finally {
+      state.busy = false;
+    }
+  }
+
   async function revealSolution(questionId) {
     if (state.busy) return;
     state.busy = true;
@@ -554,7 +590,7 @@
   document.addEventListener('change', event => {
     const target = event.target;
     if (target.matches('[data-select="note"]')) location.hash = noteHash(target.value);
-    if (target.matches('[data-select="bank"]')) location.hash = testHash(target.value);
+    if (target.matches('[data-select="bank"]')) location.hash = practiceHash(state.activeView, target.value);
     if (target.matches('input[data-question-id]')) saveChoice(target);
   });
 
@@ -573,6 +609,7 @@
       const open = target.closest('.notes-outline')?.classList.toggle('is-open');
       target.setAttribute('aria-expanded', String(Boolean(open)));
     }
+    if (action === 'self-grade') await saveSelfGrade(target.dataset.questionId, target.dataset.correct === 'true');
     if (action === 'toggle-nav') document.getElementById('app-shell')?.classList.toggle('nav-open');
     if (action === 'close-nav') document.getElementById('app-shell')?.classList.remove('nav-open');
     if (action === 'retry-route') route();

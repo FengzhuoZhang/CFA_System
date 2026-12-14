@@ -42,6 +42,17 @@ class SiteFlowTest(unittest.TestCase):
                 "grading_status": "ungraded",
             },
         ]), encoding="utf-8")
+        (data_dir / "exam_questions.json").write_text(json.dumps([{
+            "id": "exam-q1", "collection": "mock-2022-2025",
+            "bank_id": "exam1", "bank_title": "2024 mock A",
+            "section_id": "exam1-set1", "section_title": "Question Set 1",
+            "group_id": "exam1-set1", "group_title": "Question Set 1",
+            "context_html": "<p>Case</p>", "number": "1",
+            "prompt_html": "<p>Choose one.</p>",
+            "options": [{"key": key, "html": key} for key in "ABC"],
+            "correct_key": "B", "solution_html": "<p>B is correct.</p>",
+            "grading_status": "graded",
+        }]), encoding="utf-8")
         self.data = StudyData(data_dir)
         self.store = ProgressStore(data_dir / "progress.sqlite3")
         self.server = StudyServer(
@@ -129,6 +140,43 @@ class SiteFlowTest(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertEqual(result["wrong_count"], 0)
         self.assertEqual(self.request("GET", "/api/wrong")[1]["questions"], [])
+
+    def test_mock_exam_and_written_self_review(self):
+        self.assertEqual(self.request("POST", "/api/login", {
+            "password": "test-only-password"
+        })[0], 200)
+        banks = self.request("GET", "/api/catalog")[1]["banks"]
+        self.assertEqual(next(bank for bank in banks if bank["id"] == "exam1")["collection"],
+                         "mock-2022-2025")
+        exam = self.request("GET", "/api/questions?bank_id=exam1")[1]["questions"]
+        self.assertEqual([question["id"] for question in exam], ["exam-q1"])
+        self.assertNotIn("correct_key", exam[0])
+
+        status, result = self.request("POST", "/api/answers", {
+            "question_id": "exam-q1", "choice": "A"
+        })
+        self.assertEqual(status, 200)
+        self.assertFalse(result["correct"])
+        self.assertEqual(result["wrong_count"], 1)
+        self.assertEqual(self.request("POST", "/api/self-grade", {
+            "question_id": "exam-q1", "correct": False
+        })[0], 409)
+
+        self.assertEqual(self.request("POST", "/api/self-grade", {
+            "question_id": "q2", "correct": False
+        })[0], 409)
+        self.assertEqual(self.request("POST", "/api/answers", {
+            "question_id": "q2", "text": "My written response"
+        })[0], 200)
+        status, review = self.request("POST", "/api/self-grade", {
+            "question_id": "q2", "correct": False
+        })
+        self.assertEqual(status, 200)
+        self.assertFalse(review["attempt"]["correct"])
+        self.assertEqual(review["wrong_count"], 2)
+        wrong = self.request("GET", "/api/wrong?exam=1")[1]["questions"]
+        self.assertEqual({question["id"] for question in wrong}, {"exam-q1", "q2"})
+        self.assertNotIn("solution_html", next(q for q in wrong if q["id"] == "q2"))
 
 
 if __name__ == "__main__":

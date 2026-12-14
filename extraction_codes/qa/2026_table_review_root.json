@@ -1,0 +1,1250 @@
+[
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 1,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 4,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4778,
+        "bottom": 0.1844,
+        "cells": [
+          [
+            "",
+            "Advantage",
+            "Disadvantage"
+          ],
+          [
+            "Approach 1",
+            "Intuitive and simple in construction",
+            "Historical data is subject to frequent revision"
+          ],
+          [
+            "Approach 2",
+            "Structural changes are easily incorporated",
+            "No clear mechanism for combining disparate information"
+          ],
+          [
+            "Approach 3",
+            "Many factors included to approximate reality",
+            "Require adequate measures for the real-world activities and relationships"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 7,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4644,
+        "bottom": 0.2871,
+        "cells": [
+          [
+            "Expected inflation rate",
+            "4%"
+          ],
+          [
+            "Target inflation rate",
+            "3%"
+          ],
+          [
+            "Expected real GDP growth rate",
+            "5%"
+          ],
+          [
+            "Trend real GDP growth rate",
+            "3%"
+          ],
+          [
+            "Neutral real policy rate",
+            "2%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 9,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.925,
+        "bottom": 0.6957,
+        "cells": [
+          [
+            "Country",
+            "Monetary Policy and Fiscal Policy",
+            "Bond Yields",
+            "Yield Curve"
+          ],
+          [
+            "1",
+            "Loose",
+            "Low",
+            "Steep"
+          ],
+          [
+            "2",
+            "Tight",
+            "High",
+            "Flat to inverted"
+          ],
+          [
+            "3",
+            "Becoming restrictive",
+            "Rising",
+            "Flattening from longest maturities inward"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 12,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 13,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4809,
+        "bottom": 0.369,
+        "cells": [
+          [
+            "",
+            "Country 1",
+            "Country 2",
+            "Country 3"
+          ],
+          [
+            "Fiscal deficit to GDP",
+            "3.5%",
+            "3.9%",
+            "4.5%"
+          ],
+          [
+            "Debt-to-GDP",
+            "80%",
+            "65%",
+            "70%"
+          ],
+          [
+            "Annual real growth",
+            "8%",
+            "5%",
+            "3.5%"
+          ],
+          [
+            "Foreign exchange reserve to short-term debt",
+            "100%",
+            "70%",
+            "90%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 14,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.68,
+        "bottom": 0.4514,
+        "cells": [
+          [
+            "Factor",
+            "Indicative guideline of weak economy",
+            "Country 1",
+            "Country 2",
+            "Country 3"
+          ],
+          [
+            "Fiscal deficit to GDP",
+            "Above 4%",
+            "Positive",
+            "Positive",
+            "Negative"
+          ],
+          [
+            "Debt-to-GDP",
+            "Exceed 70% - 80%",
+            "Negative",
+            "Positive",
+            "Negative"
+          ],
+          [
+            "Annual real growth",
+            "Less than 4%",
+            "Positive",
+            "Positive",
+            "Negative"
+          ],
+          [
+            "Foreign exchange reserve to short-term debt",
+            "Less than 100%",
+            "Positive",
+            "Negative",
+            "Negative"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 15,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.8586,
+        "bottom": 0.7142,
+        "cells": [
+          [
+            "Correlation of US share market with global market",
+            "0.60"
+          ],
+          [
+            "US market Sharpe ratio",
+            "0.40"
+          ],
+          [
+            "Global market Sharpe ratio",
+            "0.35"
+          ],
+          [
+            "Risk-free rate",
+            "1.5%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 22,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 43,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 48,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4959,
+        "bottom": 0.369,
+        "cells": [
+          [
+            "Expected Contribution to Total Return",
+            "Portfolio 1",
+            "Portfolio 2",
+            "Portfolio 3"
+          ],
+          [
+            "Interest income",
+            "25%",
+            "25%",
+            "40%"
+          ],
+          [
+            "Dividend income",
+            "30%",
+            "45%",
+            "30%"
+          ],
+          [
+            "Long-term capital gains",
+            "45%",
+            "30%",
+            "30%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 1,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 5,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.3474,
+        "bottom": 0.2111,
+        "cells": [
+          [
+            "Sector",
+            "Sector Return",
+            "Sector Weight"
+          ],
+          [
+            "Financials",
+            "8%",
+            "20%"
+          ],
+          [
+            "Industrials",
+            "3%",
+            "45%"
+          ],
+          [
+            "Real Estate",
+            "5%",
+            "35%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 6,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.5979,
+        "bottom": 0.4161,
+        "cells": [
+          [
+            "Sector",
+            "Sector Return",
+            "Sector Weight",
+            "Contribution to Return"
+          ],
+          [
+            "Financials",
+            "8%",
+            "20%",
+            "1.60%"
+          ],
+          [
+            "Industrials",
+            "3%",
+            "45%",
+            "1.35%"
+          ],
+          [
+            "Real Estate",
+            "5%",
+            "35%",
+            "1.75%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 11,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 21,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4026,
+        "bottom": 0.1413,
+        "cells": [
+          [
+            "",
+            "Dividend Yield (%)",
+            "Stock Price ($)",
+            "Forward EPS ($)",
+            "Sector Average P/E",
+            "Forecasted EPS Growth (%)"
+          ],
+          [
+            "Stock 1",
+            "2",
+            "72",
+            "6",
+            "12",
+            "2"
+          ],
+          [
+            "Stock 2",
+            "0",
+            "80",
+            "4",
+            "25",
+            "5"
+          ],
+          [
+            "Stock 3",
+            "7",
+            "54",
+            "3",
+            "18",
+            "4"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 23,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.9403,
+        "bottom": 0.6752,
+        "cells": [
+          [
+            "",
+            "Dividend Yield (%)",
+            "Stock Price ($)",
+            "Forward EPS ($)",
+            "Sector Average P/E",
+            "Forecasted EPS Growth (%)"
+          ],
+          [
+            "Stock 1",
+            "6",
+            "51",
+            "3",
+            "17",
+            "5"
+          ],
+          [
+            "Stock 2",
+            "0",
+            "72",
+            "2",
+            "20",
+            "18"
+          ],
+          [
+            "Stock 3",
+            "2",
+            "84",
+            "7",
+            "12",
+            "15"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 25,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.3946,
+        "bottom": 0.1801,
+        "cells": [
+          [
+            "",
+            "EPS Growth",
+            "Corporate Governance"
+          ],
+          [
+            "Company 1",
+            "Faster",
+            "Weaker"
+          ],
+          [
+            "Company 2",
+            "Slower",
+            "Weaker"
+          ],
+          [
+            "Company 3",
+            "Slower",
+            "Stronger"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 28,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 29,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4501,
+        "bottom": 0.2356,
+        "cells": [
+          [
+            "",
+            "Long Positions",
+            "Short Positions"
+          ],
+          [
+            "Portfolio A",
+            "120",
+            "0"
+          ],
+          [
+            "Portfolio B",
+            "130",
+            "30"
+          ],
+          [
+            "Portfolio C",
+            "0",
+            "100"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 32,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.9305,
+        "bottom": 0.7183,
+        "cells": [
+          [
+            "",
+            "Manager A",
+            "Manager B"
+          ],
+          [
+            "Active Share",
+            "0.73",
+            "0.77"
+          ],
+          [
+            "Active Risk",
+            "6.5%",
+            "2.7%"
+          ],
+          [
+            "Number of Positions",
+            "40",
+            "36"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 36,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4809,
+        "bottom": 0.2623,
+        "cells": [
+          [
+            "Active risk (%)",
+            "3.0"
+          ],
+          [
+            "Information coefficient",
+            "0.15"
+          ],
+          [
+            "Transfer coefficient",
+            "0.6"
+          ],
+          [
+            "Expected active return (%)",
+            "1.6"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 40,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.499,
+        "bottom": 0.3588,
+        "cells": [
+          [
+            "",
+            "Active Share",
+            "Annualized Volatility (%)",
+            "Expected Annualized Return (%)"
+          ],
+          [
+            "Product 1",
+            "0.78",
+            "19.2",
+            "6.3"
+          ],
+          [
+            "Product 2",
+            "0.77",
+            "14.2",
+            "6.2"
+          ],
+          [
+            "Product 3",
+            "0.42",
+            "14.1",
+            "5.6"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 41,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.4049,
+        "bottom": 0.2235,
+        "cells": [
+          [
+            "",
+            "Long Position",
+            "Short Position",
+            "Cash"
+          ],
+          [
+            "Portfolio 1",
+            "130",
+            "30",
+            "0"
+          ],
+          [
+            "Portfolio 2",
+            "90",
+            "90",
+            "100"
+          ],
+          [
+            "Portfolio 3",
+            "40",
+            "100",
+            "160"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 43,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 47,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.8914,
+        "bottom": 0.7081,
+        "cells": [
+          [
+            "Benchmark",
+            "Composition",
+            "Duration"
+          ],
+          [
+            "1",
+            "Investment grade corporate bond index",
+            "5.1"
+          ],
+          [
+            "2",
+            "High yield corporate bond index",
+            "9.2"
+          ],
+          [
+            "3",
+            "Sovereign bond index",
+            "8.5"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 50,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.6817,
+        "bottom": 0.4985,
+        "cells": [
+          [
+            "",
+            "Portfolio 1",
+            "Portfolio 2",
+            "Portfolio 3"
+          ],
+          [
+            "Market value",
+            "$549,500",
+            "$551,800",
+            "$552,970"
+          ],
+          [
+            "Macaulay duration",
+            "4.980",
+            "5.040",
+            "5.310"
+          ],
+          [
+            "Convexity",
+            "84.170",
+            "78.550",
+            "79.850"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 51,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.3699,
+        "bottom": 0.1844,
+        "cells": [
+          [
+            "",
+            "Portfolio 1",
+            "Portfolio 2",
+            "Portfolio 3"
+          ],
+          [
+            "Cash flow yield",
+            "2.540%",
+            "2.560%",
+            "2.554%"
+          ],
+          [
+            "Money duration",
+            "$1,541,350",
+            "$1,542,250",
+            "$1,541,900"
+          ],
+          [
+            "Convexity",
+            "92.530",
+            "98.732",
+            "95.125"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 57,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 62,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.9387,
+        "bottom": 0.7058,
+        "cells": [
+          [
+            "Tenor (Years)",
+            "Modified Duration",
+            "Active Portfolio Position (in $ million)",
+            "Index Portfolio Position (in $ million)"
+          ],
+          [
+            "2",
+            "1.68",
+            "30",
+            "30"
+          ],
+          [
+            "5",
+            "4.52",
+            "40",
+            "45"
+          ],
+          [
+            "10",
+            "8.32",
+            "30",
+            "55"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 63,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.947,
+        "bottom": 0.7963,
+        "cells": [
+          [
+            "Tenor",
+            "Active key rate duration (a)",
+            "Index key rate duration (b)"
+          ],
+          [
+            "2 Year",
+            "1.68 × 30 / 100 = 0.504",
+            "1.68 × 30 / 130 ≈ 0.388"
+          ],
+          [
+            "5 Year",
+            "4.52 × 40 / 100 = 1.808",
+            "4.52 × 45 / 130 ≈ 1.565"
+          ],
+          [
+            "10 Year",
+            "8.32 × 30 / 100 ≈ 2.496",
+            "8.32 × 55 / 130 = 3.520"
+          ]
+        ]
+      },
+      {
+        "top": 0.3986,
+        "bottom": 0.2131,
+        "cells": [
+          [
+            "Tenor (Years)",
+            "Price",
+            "Modified Duration",
+            "Convexity"
+          ],
+          [
+            "2",
+            "104.85",
+            "1.906",
+            "4.7"
+          ],
+          [
+            "6",
+            "111.26",
+            "5.378",
+            "33.4"
+          ],
+          [
+            "12",
+            "116.42",
+            "10.251",
+            "120.5"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 64,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Formula in prose, not a table; source visibly has (ΔYield)^2."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 65,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.8915,
+        "bottom": 0.6875,
+        "cells": [
+          [
+            "Tenor (Years)",
+            "Coupon",
+            "Yield",
+            "Price",
+            "Modified Duration",
+            "Convexity"
+          ],
+          [
+            "2",
+            "5.0%",
+            "2.5%",
+            "104.85",
+            "1.906",
+            "4.7"
+          ],
+          [
+            "6",
+            "4.0%",
+            "2.0%",
+            "111.26",
+            "5.378",
+            "33.4"
+          ],
+          [
+            "12",
+            "3.0%",
+            "1.5%",
+            "116.42",
+            "10.251",
+            "120.5"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 66,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.8217,
+        "bottom": 0.6155,
+        "cells": [
+          [
+            "Tenor (Years)",
+            "Coupon",
+            "Yield",
+            "Price"
+          ],
+          [
+            "2",
+            "5.5%",
+            "4.0%",
+            "102.86"
+          ],
+          [
+            "5",
+            "4.2%",
+            "3.1%",
+            "105.06"
+          ],
+          [
+            "10",
+            "3.5%",
+            "2.6%",
+            "107.88"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 67,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.5014,
+        "bottom": 0.3484,
+        "cells": [
+          [
+            "Portfolio",
+            "Modified Duration",
+            "Convexity"
+          ],
+          [
+            "Active (25/25/50)",
+            "6.946",
+            "69.8"
+          ],
+          [
+            "Index (Equally weighted)",
+            "5.845",
+            "52.9"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 70,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.8546,
+        "bottom": 0.5127,
+        "cells": [
+          [
+            "Time",
+            "90-Day Country X Rate",
+            "X/AUD Spot Rate"
+          ],
+          [
+            "Today",
+            "6.5%",
+            "5.80"
+          ],
+          [
+            "90 Days",
+            "6.6%",
+            "5.82"
+          ],
+          [
+            "180 Days",
+            "6.7%",
+            "5.85"
+          ],
+          [
+            "270 Days",
+            "7.0%",
+            "5.90"
+          ],
+          [
+            "360 Days",
+            "–",
+            "5.95"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 71,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.5113,
+        "bottom": 0.1761,
+        "cells": [
+          [
+            "Statistic",
+            "Bullet Strategy",
+            "Barbell Strategy"
+          ],
+          [
+            "Investment horizon (years)",
+            "1.0",
+            "1.0"
+          ],
+          [
+            "Average portfolio bond price in Year 0 (today)",
+            "94.50",
+            "96.00"
+          ],
+          [
+            "Average portfolio bond price in Year 1 (stable yield curve)",
+            "98.00",
+            "99.00"
+          ],
+          [
+            "Expected portfolio effective duration in Year 1",
+            "5.00",
+            "5.00"
+          ],
+          [
+            "Expected portfolio convexity in Year 1",
+            "11.70",
+            "38.00"
+          ],
+          [
+            "Expected change in euro zero-coupon yields",
+            "−0.50%",
+            "−0.50%"
+          ],
+          [
+            "Expected change in the EUR against the USD",
+            "−0.40%",
+            "−0.40%"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 73,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 83,
+    "status": "source_agent_verified",
+    "verified_tables": [],
+    "review_note": "Source extraction agent already transcribed and visually checked this table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 84,
+    "status": "source_agent_verified",
+    "verified_tables": [],
+    "review_note": "Source extraction agent already transcribed and visually checked this table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 86,
+    "status": "visually_verified",
+    "verified_tables": [
+      {
+        "top": 0.9367,
+        "bottom": 0.7306,
+        "cells": [
+          [
+            "Rating Category",
+            "Current OAS",
+            "Expected Loss (POD × LGD)",
+            "Effective Spread Duration"
+          ],
+          [
+            "A",
+            "1.5%",
+            "0.2%",
+            "4.0"
+          ],
+          [
+            "BBB",
+            "2.0%",
+            "0.8%",
+            "5.0"
+          ],
+          [
+            "BB",
+            "3.5%",
+            "2.8%",
+            "6.0"
+          ]
+        ]
+      }
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 93,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 106,
+    "status": "not_a_table",
+    "verified_tables": [],
+    "review_note": "Formula in prose, not a table; source B calculation visibly has 10^4. Source C calculation appears to print 104 without superscript."
+  }
+]

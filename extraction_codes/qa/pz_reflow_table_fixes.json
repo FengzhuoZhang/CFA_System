@@ -1,0 +1,44 @@
+{
+  "purpose": "Source-checked table regions revealed during sentence-boundary review",
+  "reviewed_pages": [
+    {"file_contains": "Alternative-Core", "pages": [4]},
+    {"file_contains": "Individual IPS-Core", "pages": [19]},
+    {"file_contains": "CME-Core", "pages": [14]}
+  ],
+  "tables": [],
+  "false_positives": [],
+  "regions": [
+    {
+      "file_contains": "Alternative-Core",
+      "page": 4,
+      "top_y": 0.610,
+      "bottom_y": 0.450,
+      "rows": [
+        ["Statement 1", "Short-biased equity strategies generally provide alpha when used to diversify public equities."],
+        ["Statement 2", "Short-biased equity strategies are expected to provide a higher reduction in volatility than bonds over a long time horizon."],
+        ["Statement 3", "Short-biased equity strategies are expected to mitigate the risk of public equities by reducing the overall portfolio beta of the fund."]
+      ]
+    },
+    {
+      "file_contains": "Individual IPS-Core",
+      "page": 19,
+      "top_y": 0.385,
+      "bottom_y": 0.296,
+      "rows": [
+        ["Determine which one asset class in Alonso's portfolio most closely resembles his current human capital. (circle one)", "Justify your response with two reasons."]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 14,
+      "top_y": 0.765,
+      "bottom_y": 0.325,
+      "rows": [
+        ["Cash", "The fund benefits from its cyclically low holdings of cash. With the economy contracting and inflation falling, short-term rates will likely be in a sharp decline. Cash, or short-term interest-bearing instruments, is unattractive in such an environment. However, deflation may make cash particularly attractive if a zero lower bound is binding on the nominal interest rate. Otherwise, deflation is simply a component of the required short-term real rate."],
+        ["Bonds", "The fund's holdings of high-quality bonds will benefit from falling inflation or deflation. Falling inflation results in capital gains as the expected inflation component of bond yields falls. Persistent deflation benefits the highest-quality bonds because it increases the purchasing power of their cash flows. It will, however, impair the creditworthiness of lower-quality debt."],
+        ["Equities", "The fund's holdings of asset-intensive and commodity-producing firms will be negatively affected by falling inflation or deflation. Within the equity market, higher inflation benefits firms with the ability to pass along rising costs. In contrast, falling inflation or deflation is especially detrimental for asset-intensive and commodity-producing firms unable to pass along the price increases."],
+        ["Real Estate", "The fund's real estate holdings will be negatively affected by falling inflation or deflation. Falling inflation or deflation will put downward pressure on expected rental income and property values. Especially negatively affected will be sub-prime properties that may have to cut rents sharply to avoid rising vacancies."]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage{amsmath,amssymb,graphicx,geometry,longtable,array,xcolor}
+\geometry{margin=21mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+\emergencystretch=3em
+\graphicspath{{extracted_files/pictures/PZ_exam/}{../pictures/PZ_exam/}}
+\newcommand{\Answer}[1]{\par\smallskip\noindent\textcolor{red}{\textbf{Correct Answer: #1}}\par}
+\begin{document}
+\section*{4.品职教育 2025 CFA三级 经典题通关课 Trading-Pathway 有答案}
+% OCR of 16 scanned source pages; answer text follows its question in source order.
+% Source PDF page 1
+\noindent 目录\par
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}@{}}
+\hline
+Pathway-Portfolio Management-Trading....... &  &  &  & ...2 \\ \hline
+ & Module 7 Trade Strategy and Execution...... &  &  & 2 \\ \hline
+ &  & 1 & Motivations To Trade \& Trade Strategy Inputs. & .2 \\ \hline
+ &  & 2 & Reference Prices. & ..3 \\ \hline
+ &  & 3 Trade Implementation Choices \& Algorithmic Trading.. &  & ..5 \\ \hline
+ &  & 4 Comparison of Markets................ &  & .8 \\ \hline
+ &  & 5 & Trade Evaluation. & ...9 \\ \hline
+ &  & 6 & Trade Governance ... & ......15 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Source PDF page 2
+\noindent Pathway-Portfolio Management-Trading\par
+\section*{Module 7 Trade Strategy and Execution}
+\noindent 1 Motivations To Trade \& Trade Strategy Inputs\par
+\noindent 1.1 Harding begins the meeting by asking Yellow about factors that affect the selection of an appropriate trading strategy. Yellow tells Harding:\par
+\noindent Statement 1: Trading with greater urgency results in lower execution risk.\par
+\noindent Statement 2: Trading larger size orders with higher trade urgency reduces market impact.\par
+\noindent Statement 3: Securities with high rates of alpha decay require less aggressive trading to realize alpha.\par
+\noindent Which of Yellow's statements regarding the factors affecting the selection of a trading strategy is correct?\par
+\noindent\hspace*{1em}\textbf{A.} Statement 1\par
+\noindent\hspace*{1em}\textbf{B.} Statement 2\par
+\noindent\hspace*{1em}\textbf{C.} Statement 3\par
+\Answer{A}
+\noindent Greater trade urgency results in lower execution risk because the order is executed over a shorter period of time, which decreases the time the trade is exposed to price volatility and changing market conditions. In contrast, lower trade urgency results in higher execution risk because the order is executed over a longer period of time, which increases the time the trade is exposed to price volatility and changing market conditions.\par
+\noindent 1.2 Angels made the following general statements about trading strategies.\par
+\noindent Statement 1: Trading in securities with a higher rate of alpha decay, like MPU, will have better execution if we adopt a longer trade time horizon.\par
+\noindent Statement 2: The more liquid the security, such as MPU, the higher the market impact of trading will be.\par
+\noindent Which of Lenny Angels's statements regarding trading strategies is most likely to be correct?\par
+\noindent\hspace*{1em}\textbf{A.} Statement 1.\par
+\noindent\hspace*{1em}\textbf{B.} Statement 2.\par
+\noindent\hspace*{1em}\textbf{C.} Neither Statement 1 nor Statement 2 is correct.\par
+\Answer{C}
+\noindent Depending on the expected rate of alpha decay, portfolio managers are better off trading the order faster (by selecting a higher trade urgency). Higher rates of alpha decay, or alpha loss, require faster (or more accelerated) trading, to realize alpha before it is traded on by other market participants.\par
+% Source PDF page 3
+\noindent All else being equal, greater liquidity reduces market impact.\par
+\noindent 1.3 Morris meets Robin Barker, portfolio manager for North Circle Advisors' small-cap value fund, the Pengwyn Fund, which just received a very large cash inflow. Barker expects equity markets will drift higher in the near-term and asks Morris about the best ways to minimize cash drag for the Pengwyn Fund after the inflow.\par
+\noindent Describe an appropriate cash management strategy for Barker.\par
+\Answer{}
+\noindent To minimize cash drag on a portfolio, or fund underperformance from holding uninvested cash in a rising market, Barker may use a strategy known as equitization. In this case, equitization refers to temporarily investing cash using futures or ETFs to gain the desired equity exposure before investing in the underlying securities longer term. Equitization may be required if large inflows into a portfolio are hindered by lack of liquidity in the underlying securities. So, if the Pengwyn Fund's large inflow cannot be invested immediately, Barker can equitize the cash using equity futures or ETFs and then gradually trade into the underlying positions and trade out of the futures/ETF position.\par
+\noindent Motivations To Trade\par
+\noindent Motivations To Trade\par
+\noindent Trade venues.\par
+\noindent "Lit" markets: (Exchanges) pre-and post-trade transparency.\par
+\noindent • alternative trading systems: (dark pool) less transparency\par
+\noindent • As their investment views change, portfolio managers will trade their holdings.\par
+\noindent • Portfolio managers seeking longer-term profits: stable views\par
+\noindent • Managers seeking shorter-term profits: higher turnover and trading.\par
+\noindent • Trade urgency\par
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Profit seeking & • Greater trade urgency: executing over shorter execution horizons, • Lower trade urgency: executing over longer execution horizons. Alpha decay • Refers to the erosion or deterioration in short-term alpha once an investment decision is made. • Managers following a short-term alpha-driven strategy will trade with greater urgency to realize alpha before it dissipates (decays). • Managers following a longer-term strategy will trade with less urgency if alpha decay is expected to be slower. Motivations To Trade \\ \hline
+Risk Management/ & As environment change, portfolios need to be traded or rebalanced \\ \hline
+Hedging Needs & For hedging needs, determine whether trades in the underlying portfolio are necessary. • Cash flow needs may involve high or low trade urgency. \\ \hline
+Cash Flow Needs & This type of trading is often client driven, arising from fund inflows (orders, mandates) and outflows (redemptions, liquidations). \\ \hline
+Corporate actions & retrie, detonine i ad, are pioner, erasere compos). Trading may also be necessitated by corporate actions (e.g., dividend/coupon reinvestment, distributions, margin calls, and expiration of derivative contracts). \\ \hline
+index reconstitutions & contes wein orangest ney anet is hearing de orient For index tracking portfolios: such index changes as additions, deletions, and constituent weight changes are generally traded in the manager's portfolio. \\ \hline
+margin calls & are asted nates as conter in ell on everage positions as porfolio managers Cash needs can also arise from margin calls on leveraged positions as portfolio managers are asked to increase cash collateral. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 2 Reference Prices\par
+% Source PDF page 4
+\noindent 2.1 After further discussion about Yellow's statements, Harding provides Yellow a list of trades that he wants to execute. He asks Yellow to recommend a price benchmark. Harding wants to use a benchmark where the reference price for the benchmark is computed based on market prices that occur during the trading period, excluding trade outliers.\par
+\noindent Given the parameters for the benchmark given by Harding, Yellow should recommend a benchmark that is based on the:\par
+\noindent\hspace*{1em}\textbf{A.} arrival price.\par
+\noindent\hspace*{1em}\textbf{B.} time-weighted average price.\par
+\noindent\hspace*{1em}\textbf{C.} volume-weighted average price.\par
+\Answer{B}
+\noindent Harding asked Yellow to execute a list of trades, and he wants to use a price benchmark where the reference price for the benchmark is computed based on market prices that occur during the trading period, excluding trade outliers. Portfolio managers often specify an intraday benchmark for funds that are trading passively over the day, seeking liquidity, and for funds that may be rebalancing, executing a buy/sell trade list, and minimizing risk. An intraday price benchmark is based on a price that occurs during the trading period. The most common intraday benchmarks used in trading are volume-weighted average price (VWAP) and time-weighted average price (TWAP). Portfolio managers choose TWAP when they wish to exclude potential trade outliers.\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Reference price benchmark & Definition and use \\ \hline
+Pre-trade: decision price & Security price when the portfolio manager made the decision. \\ \hline
+Pre-trade: previous close & Closing price on previous trading day; often a proxy for decision price for quantitative managers. \\ \hline
+Pre-trade: opening price & Opening price of the security for the day. \\ \hline
+Pre-trade: arrival price & Price when the order is entered into the market for execution; useful when managers want to transact near current market prices and trade urgency is greater. \\ \hline
+Intraday benchmarks & Used when managers do not expect short-term price momentum and trade passively over the day. \\ \hline
+VWAP & Useful when managers rebalance during the day and have both buy and sell orders. \\ \hline
+TWAP & Equal-weighted average price; excludes potential trade outliers and may be preferable when market participants cannot fully participate in trades. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Source PDF page 5
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Reference price benchmark & Definition and use \\ \hline
+Post-trade: closing price & Used by index managers and mutual funds that execute at the closing price to minimize fund risk and tracking error. Advantage: matches fund valuation price. Disadvantage: performance versus the benchmark is unknown until trading is complete. \\ \hline
+Price target & Managers seeking short-term alpha may target a more favorable price for an undervalued or overvalued security. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 3 Trade Implementation Choices \& Algorithmic Trading\par
+\noindent 3.1 Right after the earnings announcement, the pre-market price of ABC was \$75. Concerned that the under-reaction would be short-lived, Harding directed Yellow to buy 30,000 shares of ABC stock. Yellow and Harding discussed a trading strategy, knowing that ABC shares are very liquid and the order would represent only about 1\% of the expected daily volume. They agreed on trading a portion of the order at the opening auction and then filling the remainder of the order after the opening auction. The strategy for filling the remaining portion of the order was to execute trades at prices close to the market price at the time the order was received.\par
+\noindent To fill the remaining portion of the ABC order, Yellow is using:\par
+\noindent\hspace*{1em}\textbf{A.} an arrival price trading strategy. 职教育\par
+\noindent\hspace*{1em}\textbf{B.} a TWAP participation strategy.\par
+\noindent\hspace*{1em}\textbf{C.} a VWAP participation strategy.\par
+\Answer{A}
+\noindent Given the trade urgency of the order, the very liquid market for ABC shares, and the small order size relative to ABC's expected volume, Yellow is using an arrival price trading strategy that would attempt to execute the remaining shares close to market prices at the time the order is received.\par
+\noindent 3.2 Harding and Yellow then shift their conversation to XYZ Corp. Harding tells Yellow that, after extensive research, he would like to utilize an algorithm to purchase some shares that are relatively liquid. When building the portfolio's position in XYZ, Harding's priority is to minimize the trade's market impact to avoid conveying information to market participants. Additionally, Harding does not expect adverse price movements during the trade horizon.\par
+\noindent What type of algorithm should be used to purchase the XYZ shares given Harding's priority in building the XYZ position and his belief about potential price movements?\par
+\noindent\hspace*{1em}\textbf{A.} Scheduled algorithm.\par
+\noindent\hspace*{1em}\textbf{B.} Arrival price algorithm.\par
+\noindent\hspace*{1em}\textbf{C.} Opportunistic algorithm.\par
+\Answer{A}
+% Source PDF page 6
+\noindent XYZ shares are relatively liquid, and Harding has prioritized minimizing the trade's market impact to avoid conveying information to market participants. Harding also does not expect adverse price movements during the trade horizon. Scheduled algorithms are appropriate for orders in which portfolio managers or traders do not have expectations for adverse price movement during the trade horizon. These algorithms are also used by portfolio managers and traders who have greater risk tolerance for longer execution time periods and are more concerned with minimizing market impact. Scheduled algorithms are often appropriate when the order size is relatively small (e.g., no more than 5\%-10\% of expected volume), the security is relatively liquid, or the orders are part of a risk-balanced basket and trading all orders at a similar pace will maintain the risk balance.\par
+\noindent 3.3 Wong follows the music industry and, specifically, Music Plus. After highly anticipated data about the music industry is released shortly after the market opens for trading, the share price of Music Plus quickly increases to \$15.25. Wong evaluates the new data as it relates to Music Plus and concludes that the share price increase is an overreaction. She expects the price to quickly revert back to her revised fair value estimate of \$14.20 within the same day. When the price is \$15.22, she decides to prepare a large sell order equal to approximately 20\% of the expected daily volume. She is concerned about information leakage from a public limit order. Wong's supervisor suggests using algorithmic trading for the sell order of the Music Plus shares.\par
+\noindent The trade algorithm that Wong should consider for the sell order of Music Plus shares is:\par
+\noindent\hspace*{1em}\textbf{A.} a POV algorithm.\par
+\noindent\hspace*{1em}\textbf{B.} an arrival price algorithm.\par
+\noindent\hspace*{1em}\textbf{C.} a liquidity-seeking algorithm.\par
+\Answer{C}
+\noindent Liquidity-seeking algorithms are appropriate for large orders that the portfolio manager or trader would like to execute quickly without having a substantial impact on the security price. The sell order for Music Plus shares is for 20\% of the expected volume and therefore is a large order.\par
+\noindent Liquidity-seeking algorithms are also used when displaying sizable liquidity via limit orders could lead to unwanted information leakage and adverse security price movement. In these cases, the priority is to minimize information leakage associated with order execution and avoid signaling to the market the trading intentions of the portfolio manager or trader. Wong is concerned that a large limit order will reveal to the market her opinion the shares are overvalued.\par
+\noindent A is incorrect because POV algorithms send orders following a volume participation schedule. As trading volume increases in the market, these algorithms will trade more shares, and as volume decreases, these algorithms will trade fewer shares. Wong needs to execute the sell order for Music Plus shares as quickly as possible because she expects the new information to be reflected in the share price quickly. Therefore, a POV algorithm is not appropriate.\par
+\noindent B is incorrect because even though arrival price algorithms are used for orders in which the portfolio manager or trader believes prices are likely to move unfavorably and wishes to trade more aggressively to capture alpha, they are used when the security is relatively liquid or the order is not outsized (size less than 15\% of the expected volume). The order size for Music Plus shares is large, at 20\% of the expected volume.\par
+% Source PDF page 7
+\noindent 3.4 Beatrice Minchow designs and implements algorithmic trading strategies for Enlightenment Era Partners LLC (EEP). Minchow is working with Portfolio Manager James Bean on an algorithm to implement a sell order for Bean's small position in the lightly-traded shares of public company Dynopax Inc. In a conversation with Minchow, Bean states the following:\par
+\noindent • I have no expectations of adverse price movements during the trade horizon and would like to use a scheduled algorithm.\par
+\noindent •  I want to minimize market impact, but I'm more concerned about getting the sell order completely executed in one day.\par
+\noindent Based on Bean's comments, Minchow considers three algorithms: POV, VWAP, and TWAP.\par
+\noindent Determine which algorithm Minchow is likely to use for the Dynopax sell order. Justify your response.\par
+\noindent Determine which algorithm Minchow is likely to use for the Dynopax sell order. (Circle one) POV  VWAP  TWAP\par
+\noindent Justify your response.\par
+\Answer{}
+\noindent Determine which algorithm Minchow is likely to use for the Dynopax sell order. (Circle one) POV  VWAP  TWAP\par
+\noindent Justify your response.\par
+\noindent Regarding Bean's alternatives, VWAP and TWAP algorithms release orders to the market following a time-specified schedule, trading a predetermined number of shares within the specified time interval (e.g., one day). Following a fixed schedule as VWAP algorithms do, however, may not be optimal for certain stocks because such algorithms may not complete the order in cases where volumes are low. Furthermore, while POV algorithms incorporate real-time volume by following (or chasing) volumes, they may not complete the order within the time period specified.\par
+\noindent TWAP algorithms, which send the same number of shares and the same percentage of the order to be traded in each time period, will help ensure the specified number of shares are executed within the specified time period. Given Bean's stated priority of complete execution in one day, he is likely to use a TWAP algorithm for the Dynopax sell order.\par
+% Source PDF page 8
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Algorithmic strategy & Use and appropriateness \\ \hline
+Percentage-of-volume (POV) & Participates more when liquidity rises. Costs can rise for buy orders when prices rise, and completion by deadline is not assured. \\ \hline
+Scheduled: VWAP / TWAP & Time-specified schedule ensures shares execute by a specified time but may force trades during poor liquidity. VWAP follows historical intraday volume (often U-shaped); TWAP follows equal-weighted time intervals. Suitable when adverse price movement is not expected, market impact matters more than speed, and orders are small or liquid or part of a risk-balanced basket. \\ \hline
+Liquidity-seeking / opportunistic & Searches liquidity across venues for large orders without substantial market impact, especially when displaying a limit order would leak information and securities are thinly traded or liquidity is episodic. \\ \hline
+Arrival price & Trades near current price when order arrives, often front-loaded. Suitable when adverse price movement is expected, trader is risk averse, and security is liquid or order is not outsized. \\ \hline
+Dark strategy / liquidity aggregator & Uses opaque venues such as dark pools when information leakage matters, order is large, bid-ask spread is wide, or full execution is unnecessary. \\ \hline
+Smart order router & Routes small marketable or limit orders to venues with best price and highest execution probability under current conditions. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 4 Comparison of Markets\par
+\noindent 4.1 Harding and Yellow conclude their meeting by comparing trade implementation for equities with the trade implementation for the new fixed-income, exchange-traded derivatives, and currency investments under consideration. Yellow tells Harding:\par
+\noindent Statement 4: Small currency trades and small exchange-traded derivatives trades are typically implemented using the direct market access (DMA) approach.\par
+% Source PDF page 9
+\noindent Statement 5: The high-touch agency approach is typically used to execute large, non-urgent trades in fixed-income and exchange-traded derivatives markets.\par
+\noindent Which of Yellow's statements regarding the trade implementation of non-equity investments is correct?\par
+\noindent\hspace*{1em}\textbf{A.} Only Statement 4\par
+\noindent\hspace*{1em}\textbf{B.} Only Statement 5\par
+\noindent\hspace*{1em}\textbf{C.} Both Statement 4 and Statement 5\par
+\Answer{A}
+\noindent Small currency trades are usually implemented using direct market access (DMA). Buy-side traders generally use DMA for exchange-traded derivatives, particularly for smaller trades.\par
+\noindent Comparison of Markets\par
+\noindent Comparison of Markets\par
+\noindent • Equities are traded on exchanges and Dark pools.\par
+\noindent • Equities are the most technologically advanced market.\par
+\noindent Equities  • Large, urgent trades, particularly in less liquid small-cap stocks, are generally executed as high-touch broker risk trades, where the broker acts as dealer and counterparty.\par
+\noindent • Large, non-urgent trades may be executed using trading algorithms.\par
+\noindent • For small trades in liquid securities, most buy-side traders use electronic trading.\par
+\noindent • Fixed-income markets are quite different from equity markets\par
+\noindent • Market transparency and price discovery are generally much lower;\par
+\noindent • Information available vary by market.\par
+\noindent • Individual bond issuers can have many bonds outstanding with different features Fixed  • Fixed-income securities are generally traded in a bilateral, dealer market structure.\par
+\noindent • There is limited algorithmic trading in bond markets.\par
+\noindent Income  • Small trades and large, urgent trades are usually implemented through broker risk trades (via RFQs), where the broker acts as the counterparty, because securities are hard to source otherwise.\par
+\noindent • Large, non-urgent trades are generally implemented using a high-touch approach, with brokers acting as agents to source liquidity (agency trades instead of principal trades).\par
+\noindent Comparison of Markets\par
+\noindent Most of the trading volume in exchange-traded derivatives is concentrated in futures.\par
+\noindent Exchange-Traded  • Electronic trading is pervasive, and algorithmic trading is growing.\par
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Derivatives & Large, non-urgent trades are implemented electronically through trading algorithms. • Buy-side traders generally use direct market access, particularly for small trades. • Trading OTC derivatives takes place through dealers. \\ \hline
+Over-the- & • Large, urgent trades are generally implemented as broker risk trades, where risk is \\ \hline
+Counter & transferred to a broker who takes the contract into his inventory. \\ \hline
+Derivatives & • Large, non-urgent trades are generally implemented using a high-touch agency trade, \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent Large the urger are are encel yes an ed sig in touch agency trade,  where the broker attempts to match buyers and sellers directly.\par
+\noindent • There is no exchange or centralized clearing place for spot currency trades.\par
+\noindent Spot currency markets consist of a number of electronic venues and broker markets.\par
+\noindent • The currency market is entirely an OTC market.\par
+\noindent Spot  • Electronic trading in currencies has grown substantially over the years.\par
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Foreign & • For large, urgent trades, RFQs are generally submitted to multiple dealers competing for a \\ \hline
+Exchange & trade. \\ \hline
+(Currency) & • Large, non-urgent trades are mostly executed using algorithms (such as TWAP) or a high- touch agency approach. • Small trades are usually implemented using DMA. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 5 Trade Evaluation\par
+% Source PDF page 10
+\noindent 5.1 The next day, Harding instructs Yellow to revisit their research on BYYP, Inc. Yellow's research leads her to believe that its shares are undervalued. She shares her research with Harding, and at 10 a.m. he instructs her to buy 120,000 shares when the price is \$40.00 using a limit order of \$42.00.\par
+\noindent The buy-side trader releases the order for market execution when the price is \$40.50. The only fee is a commission of \$0.02 per share. By the end of the trading day, 90,000 shares of the order had been purchased, and BYYP closes at \$42.50. The trade was executed at an average price of \$41.42. Details about the executed trades are presented in Exhibit 1.\par
+\par\smallskip\noindent\textbf{Exhibit 1 BYYP Trade Execution Details}\par
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.420\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}@{}}
+\hline
+Trades & Execution price & Shares executed \\ \hline
+Trade 1 & \$40.75 & 10,000 \\ \hline
+Trade 2 & \$41.25 & 30,000 \\ \hline
+Trade 3 & \$41.50 & 20,000 \\ \hline
+Trade 4 & \$41.75 & 30,000 \\ \hline
+Total &  & 90,000 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{(1)} Based on Exhibit 1, the execution cost for purchasing the 90,000 shares of BYYP is:\par
+\noindent\hspace*{1em}\textbf{A.} \$60,000.\par
+\noindent\hspace*{1em}\textbf{B.} \$82,500.\par
+\noindent\hspace*{1em}\textbf{C.} \$127,500.\par
+\Answer{C}
+\noindent Execution cost is calculated as the difference between the cost of the real portfolio and the paper portfolio. It reflects the execution price(s) paid for the number of shares in the order that were actually filled or executed. The execution cost is calculated as:\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Execution cost calculation & Value \\ \hline
+Formula & Σ(executed shares × execution price) − (executed shares × decision price) \\ \hline
+BYYP & [(10,000×\$40.75)+(30,000×\$41.25)+(20,000×\$41.50)+(30,000×\$41.75)] − (90,000×\$40.00) = \$3,727,500 − \$3,600,000 = \$127,500 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{(2)} Based on Exhibit 1, the opportunity cost for purchasing the 90,000 shares of BYYP is:\par
+\noindent\hspace*{1em}\textbf{A.} \$22,500.\par
+\noindent\hspace*{1em}\textbf{B.} \$60,000.\par
+\noindent\hspace*{1em}\textbf{C.} \$75,000\par
+% Source PDF page 11
+\Answer{C}
+\noindent Opportunity cost is based on the number of shares left unexecuted in the order and reflects the cost of not being able to execute all shares at the decision price. The opportunity cost is calculated as:\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Opportunity cost calculation & Value \\ \hline
+Formula & (Order shares − executed shares) × (closing price − decision price) \\ \hline
+BYYP & (120,000 − 90,000) × (\$42.50 − \$40.00) = \$75,000 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{(3)} The arrival cost for purchasing the 90,000 shares of BYYP is:\par
+\noindent\hspace*{1em}\textbf{A.} 164.4 bp.\par
+\noindent\hspace*{1em}\textbf{B.} 227.2 bp.\par
+\noindent\hspace*{1em}\textbf{C.} 355.0 bp.\par
+\Answer{B}
+\noindent The arrival cost is calculated as:\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Arrival cost & Value \\ \hline
+Formula & Side × [(average execution price − arrival price) / arrival price] × 10,000 bp \\ \hline
+BYYP buy order & (+1) × [(\$41.42 − \$40.50) / \$40.50] × 10,000 = 227.2 bp \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 5.2 Chatterjee decides to buy 10,000 shares of MPU with a decision price of yesterday's close at \$40.00 per share and sets a limit price of \$40.50 for the order. The trading venue charges \$0.03 per share as a commission.\par
+\noindent MPU faces strong demand and prices continue rising throughout the trading day. Angels is able to get three trades executed within the limit order set by Chatterjee. After the third trade, MPU shares trade at prices over the limit order and close at \$40.90. Chatterjee determines that MPU is now fairly valued and does not want to buy any more MPU shares at the current price. The trade execution details are shown in Exhibit 1.\par
+\par\smallskip\noindent\textbf{Exhibit 1}\par
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}@{}}
+\hline
+Trades & Execution Price &  & Shares Executed &  \\ \hline
+Trade 1 &  & 40.20 &  & 2,000 \\ \hline
+Trade 2 &  & 40.35 &  & 5,000 \\ \hline
+Trade 3 &  & 40.45 &  & 1,000 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{(1)} The opportunity cost of the MPU trade is closest to:\par
+% Source PDF page 12
+\noindent\hspace*{1em}\textbf{A.} 20 bps.\par
+\noindent\hspace*{1em}\textbf{B.} 45 bps.\par
+\noindent\hspace*{1em}\textbf{C.} 57 ops.\par
+\Answer{B}
+\noindent Opportunity cost = (S - [Sj) × (pn - Pa)\par
+\noindent = \{10,000 - (2,000 + 5,000 + 1,000)\} X (\$40.90 - \$40)\par
+\noindent = \$1,800\par
+\noindent = 1,800*10t/ (10,000*40) bps\par
+\noindent = 45 bps\par
+\par\smallskip\noindent\textbf{(2)} The implementation shortfall of the MPU trade is closest to:\par
+\noindent\hspace*{1em}\textbf{A.} \$4,640\par
+\noindent\hspace*{1em}\textbf{B.} \$4,400\par
+\noindent\hspace*{1em}\textbf{C.} \$4,500\par
+\Answer{A}
+\noindent Implementation shortfall (IS) = Execution cost + Opportunity cost + Fees\par
+\noindent Execution cost = (2,000 × 40.20 + 5,000 × 40.35 + 1,000 × 40.45) - (8,000 × 40) = \$2,600\par
+\noindent Opportunity cost = \{10,000 - (2,000 + 5,000 + 1,000)\} × (\$40.90 - \$40) = \$1,800\par
+\noindent Fees = 8,000 × 0.03 = \$240\par
+\noindent IS = \$2,600 + \$1,800 + \$240= \$4,640\par
+\par\smallskip\noindent\textbf{(3)} Which of the following improvements is most likely to reduce the opportunity cost of the trade execution?\par
+\noindent\hspace*{1em}\textbf{A.} Knowing beforehand which broker and/or algorithm is best suited to reduce the time between receipt of the order and market execution.\par
+\noindent\hspace*{1em}\textbf{B.} Knowing the share quantity that is most likely to be executed within a specified price range.\par
+\noindent\hspace*{1em}\textbf{C.} Selecting the proper trading urgency.\par
+\Answer{B}
+\noindent Opportunity cost can be reduced by knowing the order size and share quantity that is most likely to be executed in the market within a specified price range.\par
+\noindent Knowing beforehand which broker and/or algorithm is best suited to reduce the time between receipt of the order and market execution could help reduce the delay cost. Selecting the proper trading urgency can reduce the trading cost.\par
+% Source PDF page 13
+\noindent 5.3 Later the same day, West Commerce announces exciting new initiatives resulting in a substantial increase in its share price to \$27.10. Based on this price, Wong concludes that the stock is overvalued and sets a limit price of \$26.20 for a sell order of 10,000 shares. By the time the order is released to the market, the share price is \$26.90. The share price closes the day at \$26.00. SWM is charged a commission of \$0.03 per share and no other fees. Selected data about the trade execution are presented in following Exhibit.\par
+\noindent Selected Trade Data: West Commerce Sell Order\par
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.420\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}@{}}
+\hline
+Trades & Execution price & Shares executed \\ \hline
+Trade 1 & \$26.80 & 6,000 \\ \hline
+Trade 2 & \$26.30 & 3,000 \\ \hline
+Total &  & 9,000 \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent The value of the market index appropriate to West Commerce was 600 when the West Commerce sell order was released to the market, and its volume-weighted average price (VWAP) was 590 during the trade horizon. West Commerce has a beta of 0.9 with the index.\par
+\par\smallskip\noindent\textbf{(1)} The implementation shortfall, in basis points (bps), for the sell order of West Commerce shares is closest to:\par
+\noindent\hspace*{1em}\textbf{A.} 139.\par
+\noindent\hspace*{1em}\textbf{B.} 198.\par
+\noindent\hspace*{1em}\textbf{C.} 206.\par
+\Answer{C}
+\noindent Execution cost = [(-6,000 × 26.80) + (-3,000 × 26.30)] - (-9,000 × 27.10) = 4,200.\par
+\noindent Opportunity cost = [-10,000 - (-9,000)] × (26.00 - 27.10) = 1,100.\par
+\noindent Fees = 9,000 × 0.03 = 270.\par
+\noindent So, the implementation shortfall (S) is calculated as\par
+\noindent Implementation shortfall (\$) = 4,200 + 1,100 + 270 = 5,570.\par
+\noindent Finally, the implementation shortfall (bps) is calculated as\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Implementation shortfall & Value \\ \hline
+Formula & Implementation shortfall (\$) / (total order shares × decision price) × 10,000 bp \\ \hline
+West Commerce & 5,570 / (10,000 × \$27.10) × 10,000 = 206 bp \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\par\smallskip\noindent\textbf{(2)} The delay cost in dollars for the sell order of West Commerce shares is:\par
+\noindent\hspace*{1em}\textbf{A.} \$1,800.\par
+\noindent\hspace*{1em}\textbf{B.} \$2,000.\par
+\noindent\hspace*{1em}\textbf{C.} \$2,700.\par
+% Source PDF page 14
+\Answer{A}
+\noindent The delay cost in dollars is calculated as\par
+\noindent ES,)Po-LS,)Pa\par
+\noindent Delay cost =\par
+\noindent Therefore, the delay cost in dollars for the sell order is calculated as\par
+\noindent Delay cost = (-9,000 × 26.90) - (-9,000 × 27.10) = \$1,800\par
+\par\smallskip\noindent\textbf{(3)} The market-adjusted cost in basis points for the sell order of West Commerce shares is closest to a:\par
+\noindent\hspace*{1em}\textbf{A.} cost of 249 bps\par
+\noindent\hspace*{1em}\textbf{B.} savings of 50 bps\par
+\noindent\hspace*{1em}\textbf{C.} savings of 68 bps\par
+\Answer{B}
+\noindent (6,000 × 26.80 + 3,000 × 26.30)\par
+\noindent - = 26.63\par
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}>{\raggedright\arraybackslash}p{0.184\linewidth}@{}}
+\hline
+Therefore, Average execution price = &  &  &  & 9,000 \\ \hline
+ & -1x (26.63-26.90) &  & -x 10* bps = 100.37 bps &  \\ \hline
+Arrival cost (bps) = &  590 - 600 & 26.90 &  &  \\ \hline
+ & -1x- & -x10* =166.67 bps &  &  \\ \hline
+Index cost (bps) = &  & 600 &  &  \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent Market-adjusted cost (bps) = 100.37 bps - 0.9 × 166.67 bps \textasciitilde{}-50bps\par
+\noindent Since the result is negative, the market-adjusted cost for the sell order of West Commerce is a savings of approximately 50 bps.\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Trade cost measure & Definition \\ \hline
+Implementation shortfall & Compares actual portfolio return with paper return at decision price. Includes execution cost, opportunity cost, and explicit fees. \\ \hline
+Execution cost & Cost from trading pressure and corresponding market risk. \\ \hline
+Opportunity cost & Cost of shares not executed because of adverse price movement or insufficient liquidity. \\ \hline
+Fees & Commissions, exchange fees and taxes. \\ \hline
+Expanded implementation shortfall & Further separates execution cost into delay cost and trading cost. Delay cost arises from not submitting the order at the time of the manager’s investment decision. Trading cost arises from changes after order release. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+% Source PDF page 15
+\noindent Trade Cost Measurement\par
+\noindent A positive value: indicates underperformance compared with the benchmark.\par
+\noindent A negative value: indicates a better performance compared with the benchmark.\par
+\noindent Cost in total dollars (\$):\par
+\noindent CostS) = Side x (P -P*) × Shares\par
+\noindent Cost in dollars per share (\$/share):\par
+\noindent Cost(\$/ share) = Side x (P-P')\par
+\par\smallskip\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}@{}}
+\hline
+Trade cost & Cost in basis points (bps): &  &  \\ \hline
+ &  Decision price & Cost (bps) = Side × [P-P*") x10,000 bps Arrival Price, VWAP, TWAP, Market on Close Market-Adjusted Cost Inder cost (bps) = Sidex Index VW AP - Index arrival price) x 10* Market-adjusted cost (bps) = Arrival cost (bps) - B X Index cost (bps) & x 10, 000 bps Index arrival price \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\noindent 6 Trade Governance\par
+\noindent 6.1 While the buy-side trader executes the BYYP trade, Harding and Yellow review ValleyRise's trade policy document. After reviewing the document, Yellow recommends several changes: 1) add a policy for the treatment of trade errors; 2) add a policy that ensures over-the-counter derivatives are traded on venues with rules that ensure minimum price transparency; and 3) alter the list of eligible brokers to include only those that provide execution at the lowest possible trading cost.\par
+\noindent As it relates to the trade policy document, ValleyRise should implement Yellow's recommendation related to:\par
+\noindent\hspace*{1em}\textbf{A.} the list of eligible brokers.\par
+\noindent\hspace*{1em}\textbf{B.} a policy for the treatment of trade errors.\par
+\noindent\hspace*{1em}\textbf{C.} a policy for over-the-counter derivatives trades.\par
+\Answer{B}
+\noindent Firms should have a policy in place for the treatment of trade errors. Errors from trading and any resulting gains/losses need to be disclosed to a firm's compliance department and documented in a trade error log. The trade error log should include any related documentation and evidence that trade errors are resolved in a way that avoids adverse impact to the client.\par
+\noindent 6.2 At the end of the day, Wong meets with a long-term client of SWM to discuss SWM's trade policies. The client identifies two of SWM's trade policies and asks Wong whether these are consistent with good trade governance:\par
+\noindent Policy 1: SWM works only with pre-approved brokers and execution venues, and the list is reviewed and updated regularly.\par
+\noindent Policy 2: SWM is allowed to pool funds when appropriate, and executed orders are allocated to the accounts on a pro-rata basis.\par
+\noindent Which of SWM's trading policies identified by the client are consistent with good trade governance?\par
+% Source PDF page 16
+\noindent\hspace*{1em}\textbf{A.} Only Policy 1\par
+\noindent\hspace*{1em}\textbf{B.} Only Policy 2\par
+\noindent\hspace*{1em}\textbf{C.} Both Policy 1 and Policy 2\par
+\Answer{C}
+\noindent Both of SWM's trading policies are consistent with good governance. Asset managers should have a list of approved brokers and execution venues for trading and the criteria used to create this list.\par
+\noindent Creating and maintaining the list should be a collaborative effort shared by portfolio execution, compliance, and risk management. A best practices approach is to create a Best Execution Monitoring Committee within an investment management firm that is responsible for maintaining and updating the list regularly, or as circumstances require, and for distributing the list to all parties involved in trade execution. Furthermore, if several accounts follow the same or a similar investment strategy and have similar trading needs, then pooling the trades for trade execution may make sense in some situations. If a pooled trade is not fully executed, the order amount that is executed generally needs to be allocated to accounts on a pro-rata basis so that no account is disadvantaged relative to the others.\par
+% Visually verified full table region
+\par\smallskip\begingroup\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.700\linewidth}@{}}
+\hline
+Trade governance & Requirement \\ \hline
+Objective of trade policy & Ensure asset manager execution and order-handling procedures meet fiduciary duty to clients for best execution. \\ \hline
+Policy contents & Define best execution; factors determining optimal order execution; list eligible brokers and venues; process to monitor execution arrangements. \\ \hline
+\end{longtable}
+\endgroup\smallskip
+\end{document}

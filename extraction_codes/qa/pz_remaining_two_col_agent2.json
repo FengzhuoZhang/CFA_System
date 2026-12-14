@@ -1,0 +1,50 @@
+{
+  "purpose": "Independent visual, line-by-line verification of newly detected two-column PZ tables.",
+  "reviewed_pages": [
+    {"file_contains": "Equity-Pathway", "pages": [18]},
+    {"file_contains": "Performance-Core", "pages": [13]}
+  ],
+  "tables": [
+    {
+      "file_contains": "Equity-Pathway", "page": 18, "table_index": 1,
+      "rows": [
+        ["Firm", "Description"],
+        ["Altitude Funds", "Uses the 12-month forward price-to-earnings ratio (P/E) over the forecasted earnings per share (EPS) to select stocks."],
+        ["Pioneer Funds", "Compares a company P/E with an industry average P/E in order to invest in firms that are under-priced."],
+        ["Regulas Funds", "Invests in a combination of global equity securities from 5–10 different countries. Portfolio weights are adjusted to take advantage of companies that appear to have the best near-term growth prospects."]
+      ]
+    },
+    {
+      "file_contains": "Performance-Core", "page": 13, "table_index": 2,
+      "rows": [
+        ["Average annual return", "8.20%"],
+        ["Minimum acceptable return (MAR)", "5.00%"],
+        ["Sharpe ratio", "0.95"],
+        ["Sortino ratio", "0.87"],
+        ["Upside capture", "0.66"],
+        ["Downside capture", "0.50"],
+        ["Maximum drawdown", "−24.00%"],
+        ["Drawdown duration", "4 months"]
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "file_contains": "Performance-Core", "page": 13, "top_y": 0.902, "bottom_y": 0.636,
+      "rows": [
+        ["Benchmarking Alternative Investments", ""],
+        ["Hedge Funds", "• Broad market indexes are unsuitable as hedge fund benchmarks; • The risk-free rate plus a spread for arbitrage-based hedge fund strategies; • Hedge fund manager universes are often used as hedge fund benchmarks. The characteristics of peer group is not representative of the single fund. Survivorship and backfill bias. Performance data are self-reported and typically not confirmed by the index provider."],
+        ["Real Estate Investments", "• Open-end funds, for which the contributions and withdrawals are at the discretion of the investor, generally use time-weighted rates of return; • Closed-end funds for which the timing of the contributions and withdrawals is at the discretion of the fund manager, generally report using internal rates of return."],
+        ["Private Equity", "• The return uses an internal rate of return (IRR); • The benchmarks can be appropriate peer group."],
+        ["Commodity", "• based on the performance of futures-based commodity investments."],
+        ["Managed Derivatives", "• The benchmarks are specific to a single investment strategy (No Market indexes); • Other derivative benchmarks are based on peer groups."],
+        ["Distressed Securities", "• Difficult to find suitable benchmarks; • Illiquid and almost non-marketable at the time of purchase; • Difficult to estimate the true market values (stale pricing is inevitable); • Possible strategy is to use market indexes, like Barclay Distressed Securities Index."]
+      ]
+    }
+  ],
+  "false_positives": [],
+  "review_notes": [
+    "Equity-Pathway p18 brochure table: joined wrapped firm names and descriptions; all text was visually verified.",
+    "Performance-Core p13 first teaching table: retained each benchmark qualification, including peer-group limitations and stale pricing. Second numerical exhibit: verified all eight values and labels."
+  ]
+}

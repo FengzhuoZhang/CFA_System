@@ -1,0 +1,1428 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont{Menlo}
+\usepackage{fvextra}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\DefineVerbatimEnvironment{SourceText}{Verbatim}{fontsize=\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.5em}
+\begin{document}
+\title{2023\_CFA\_LIII\_MockExamA-AM}
+\author{Paired question paper and guideline answers}
+\date{}
+\maketitle
+\noindent\textit{Question source: 2023\_CFA\_LIII\_MockExamA-AM.pdf; answer source: 2023\_CFA\_LIII\_MockExamA-Answer Key.pdf.}\par
+\tableofcontents
+\clearpage
+\section*{Question Set 1: PORTFOLIO MANAGEMENT – ASSET ALLOCATION}
+\addcontentsline{toc}{section}{Question Set 1: PORTFOLIO MANAGEMENT – ASSET ALLOCATION}
+% Question PDF pages 3-6; answer key pages 2-5
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – ASSET ALLOCATION
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Julie Brown, a research analyst at an investment management firm, has developed and validated a questionnaire for determining a client’s preference and capacity for taking risk. The end product of the questionnaire is the investor’s risk aversion coefficient or lambda (λ). Brown administers the questionnaire to a new client, Robert Simon, and finds that Simon, with a lambda value of 4, is moderately risk averse. Taking into account Simon’s level of risk aversion, Exhibit 1 presents three strategic asset allocation choices developed by Brown.
+
+                                         Exhibit 1
+             Strategic Asset Allocation             A            B         C
+             Expected return                      9.25%        7.25%     6.85%
+             Standard deviation of return          13%          10%       5%
+
+Brown takes a second approach to determining Simon’s strategic asset allocation that distinguishes a nominal risk-free asset and minimizes volatility subject to satisfying his expected return objective. Simon’s primary goal is to maintain his portfolio’s purchasing power, after a 2% annual distribution of assets. The management fee charged to Simon is 30 bps of the portfolio value. Economists at Brown’s firm expect the annual rate of inflation to be 4.5%. As of the date of the optimization, the risk-free rate is determined to be 2.2%. Exhibit 2 presents the corner portfolios that partially define the risky-asset efficient frontier.
+
+                                          Exhibit 2
+              Portfolio                              1         2          3
+              Expected nominal return             9.45%     8.88%      7.24%
+              Standard deviation                  20.65%    18.10%     13.95%
+              Sharpe ratio                         0.351     0.369      0.361
+
+Concerned with the accuracy of her analysis, Brown decides to examine the marginal contribution to total risk (MCTR) of each asset class in Portfolio 2. Brown forms a version of the global market portfolio using approximate global market-capitalization weights for the six asset classes in the opportunity set. She then calculates the beta of each asset class relative to this version of the global market portfolio. Exhibit 3 lists these beta values along with the weights of the asset classes in Portfolio 2.
+
+                                          Exhibit 3
+                     Asset Class                      Weight      Beta
+                     Domestic equity                   30.4%      1.09
+                     International equity              24.4%      1.05
+                     Domestic fixed income             20.0%      0.98
+                     International fixed income        15.0%      0.39
+                     Real assets                       10.0%      1.60
+                     Cash                               0.2%      0.00
+                     Total                            100.0%        –
+
+As part of new client orientation, Brown reviews the firm’s percent-range portfolio rebalancing policies. Factors that are taken into consideration when setting the optimal corridor width for each asset class include transaction costs, correlation, and volatility.
+
+For each asset class Brown considers the balance of the portfolio to be a single hypothetical asset and computes the asset class’s correlation with it, which is the asset class’s correlation factor. The volatility factor of each asset class is the volatility of the balance of the portfolio, excluding the asset class itself. Exhibit 4 lists these factors and the firm’s recommended corridor widths for the asset classes Simon is likely to consider for investment. Brown assumes that Simon’s risk tolerance is constant across all asset classes.
+
+Exhibit 4
+Volatility
+
+                                                                   Factor      Correlation
+                                                                    with       Factor with
+                                     Corridor                      Rest of     Rest of
+     Asset Class                      Width            Cost       Portfolio    Portfolio
+     Domestic equity                   ± 5%           10 bps        14%           0.52
+     International equity              ± 8%           12 bps        16%           0.45
+     Domestic fixed income             ± 4%           6 bps         22%           0.35
+     International fixed income        ± 6%           8 bps         20%           0.28
+     Real assets                      ± 10%           25 bps        15%           0.19
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which strategic asset allocation in Exhibit 1 would provide the highest certainty-equivalent return for Simon?
+
+A. Allocation A
+B. Allocation B
+C. Allocation C
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 3-6-a, b, c, i
+
+The certainty-equivalent returns offered by Allocation A and Allocation B are less than that provided by Allocation C.
+
+The objective function for mean–variance optimization is expressed as:
+
+UM = E (RM) – 0.005λ σM2 where
+
+UM = the investor’s utility for asset mix (allocation) M RM = the return for asset mix M λ = the investor’s risk aversion coefficient σM2 = the expected variance of return for asset mix M
+
+The value of 0.005 in the above equation assumes E(RM) and σM2 are expressed as percentages rather than decimals. The following calculations use the decimal representation of these parameters instead.
+
+For Allocation C: UM = 0.0685 – 0.5 (4) (0.0025) UM = 0.0685 – 0.0050 UM = 0.0635 UM = 6.35%
+
+For Allocation A: UM = 0.0925 – 0.5 (4) (0.0169) UM = 0.0925 – 0.0338 UM = 0.0587 UM = 5.87%
+
+For Allocation B: UM = 0.0725 – 0.5 (4) (0.010) UM = 0.0725 – 0.0200 UM = 0.0525 UM = 5.25%
+
+Reference: Reading 6, Principles of Asset Allocation, Section 2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Given Simon’s return objective, what is the most appropriate strategic asset allocation between a portfolio and the risk-free asset?
+
+A. 64.5% Portfolio 1 / 35.5% risk-free asset
+B. 70.5% Portfolio 2 / 29.5% risk-free asset
+C. 93.5% Portfolio 3 / 6.5% risk-free asset
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. B
+
+LOS: Study Session 3-6-a, b, c, i
+
+The expected return objective for the client is calculated:
+
+= [(1 + annual distribution rate) × (1 + inflation rate) × (1 + management fee)] –1 = [(1.02) (1.045) (1.003)] – 1 = 0.06910 = 6.91%
+
+Portfolio 2 has the highest Sharpe ratio and is the tangency portfolio. With an expected return of 8.88%, it can be combined with the risk-free asset, with a return of 2.2%, to achieve an expected return of 6.91%:
+
+6.91 = 8.88w + 2.2 (1 – w) 4.71 = 8.88w – 2.2w 4.71 = 6.68w w = 70.51%
+
+This portfolio lies on a linear efficient frontier formed by a ray from the risk-free rate to the tangency portfolio and can be shown to have the same Sharpe ratio as the tangency portfolio.
+
+While allocation weights for portfolios 1 and 3 can be calculated that will result in an expected return of 6.91% (when combined with the risk-free asset), the portfolios have lower Sharpe ratios than portfolio 2.
+
+Reference: Reading 6, Principles of Asset Allocation, Section 2.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Which asset class in Portfolio 2 has the highest marginal contribution to total risk?
+
+A. Real assets
+B. Domestic equity
+C. Domestic fixed income
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. A
+LOS: Study Session 3-6-e, f
+
+The MCTR of Real Assets exceeds that for Domestic Equity and Domestic Fixed Income.
+
+The marginal contribution to total risk (MCTR) is defined:
+
+(Asset beta relative to portfolio) × (Portfolio standard deviation)
+
+The MCTR of Real Assets is: = 1.60 (18.10) = 28.96
+
+The MCTR of Domestic Equity is: = 1.09 (18.10) = 19.73
+
+The MCTR of Domestic Fixed Income is: = 0.98 (18.10) = 17.74
+
+Reference: Reading 6, Principles of Asset Allocation, Section 8.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. The narrower rebalancing corridor for domestic equity relative to international equity for Simon’s portfolio is most likely the result of the difference in:
+
+A. volatility.
+B. correlation.
+C. transaction costs.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Session 3-6-o
+
+Effect on Optimal Width of Corridor (All
+
+      Factor                         Else Equal)                    Intuition
+                               The higher the
+                                                          High transaction costs set a
+                               transaction costs, the
+      Transaction costs                                   high hurdle for rebalancing
+                               wider the optimal
+                                                          benefits to overcome.
+                               corridor.
+                                                          When asset classes move in
+                               The higher the             sync, further divergence
+      Correlation with the
+                               correlation, the wider     from target weights is less
+      rest of the portfolio
+                               the optimal corridor.      likely.
+
+Higher volatility makes large The higher the
+
+      Volatility of the rest                              divergences from the
+                               volatility, the narrower
+      of the portfolio                                    strategic asset allocation
+                               the optimal corridor.
+                                                          more likely.
+
+Domestic equity has a higher correlation factor and a lower volatility factor compared to international equity. This would call for domestic equity to have a wider corridor than international equity, but its corridor is narrower (±5% versus ±8%). However, transaction costs are lower for domestic equity compared to international equity. This would typically imply a narrower corridor for domestic equity.
+
+Reference: Reading 6, Principles of Asset Allocation, Section 20.
+\end{SourceText}
+
+\section*{Question Set 2: EQUITY INVESTMENTS}
+\addcontentsline{toc}{section}{Question Set 2: EQUITY INVESTMENTS}
+% Question PDF pages 6-9; answer key pages 5-8
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: EQUITY INVESTMENTS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Emily Reed is the founder and CIO of Two Bridges Capital (TBC), a New York-based investment manager with $2 billion in assets under management (AUM). TBC manages US equity portfolios for institutional clients by applying an actively managed quantitative strategy developed by Reed five years ago. The strategy, branded Accelerated Equity (AE), produced strong results for the first two years before underperforming for the last three. Eager to improve results, Reed meets with her mentor, Danielle Schiller, for advice.
+
+Reed begins by expressing her eagerness to find new ways for AE to generate additional income and reduce costs. She explains that the strategy generates a regular stream of dividends by virtue of its broad diversification but that this is the only source of income for AE. Reed is reluctant to reduce management or performance fees and would prefer to explore other ways of improving after-fee returns. She also states that TBC’s clients are all non-taxable entities. Schiller suggests several changes Reed can make to both generate additional income and reduce costs without changing management or performance fees.
+
+After noting Schiller’s suggestions, Reed turns the discussion to her investment process, which posits that overweighting an unconventional factor related to consumer spending results in excess returns versus the US equity market. After developing her thesis, Reed acquired ten years of historical unstructured data through a third party provider, processed it for consistency, and back-tested and evaluated the AE strategy. Schiller responds by asking Reed if she considered any pitfalls associated with quantitative strategies while evaluating the back-tested results.
+
+Reed asks Schiller to provide some feedback on AE’s approach to portfolio construction. Reed has gathered current portfolio data on AE and on a strategy managed by TBC’s closest competitor, Cortland Capital (CC). These data are summarized in Exhibit 1. Reed is eager to understand why AE’s relative performance has been so disappointing the last three years and is hopeful that a comparative analysis will reveal some useful insights. She notes that the benchmark, the Russell 1000® Index, a US large cap index, has delivered trailing 3-year annualized performance of 10.0%. Schiller reviews the data and makes a few observations.
+
+                                          Exhibit 1
+                                              AE            CC            Factor Return
+ 3-year performance (annualized)            7.5%           12.0%                –
+ Active share                                0.92           0.71                –
+ Active risk                                15.1%          7.2%                 –
+ Number of positions                          42            124                 –
+ Beta to:
+   Market                                    0.96           0.97               7.8%
+   Size                                      0.20           0.20               9.2%
+   Value                                     0.10           0.05               3.2%
+   Momentum                                  –0.20          0.30               8.1%
+ R 2                                         0.72           0.98                 –
+
+Before concluding their discussion, Reed mentions to Schiller that as AE’s AUM have grown over the last five years, she has increased the percentage weighting of small-cap companies. Currently, the average small-cap company in her pipeline has a market capitalization of $1 billion and 2% of its capitalization trades each day. Reed has a rule that limits an individual position size to 2% of AE’s AUM and another rule that limits AE’s daily trading activity to 5% of a company’s daily volume. Schiller is surprised to learn that Reed has been purchasing small-cap names and wonders what else may have changed about the AE product over the last five years. She asks Reed if she can provide some additional historical data. The data are provided in Exhibit 2.
+
+                                        Exhibit 2
+                                                           First 2       Last 3
+                                                           Years         Years
+        Performance – AE (annualized)                      12.5%         7.5%
+        Performance – Russell 1000® (annualized)            8.4%         10.0%
+        Average AUM ($ millions)                             235         1,770
+        Average number of positions                           18           40
+        Portfolio turnover (average)                        40%           20%
+        Beta to:
+         Market                                              0.84        0.96
+         Size                                                0.05        0.20
+         Value                                               0.20        0.10
+         Quality                                             0.30        0.00
+         Momentum                                            0.00        –0.20
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Describe one suggestion Schiller can make to increase income and one suggestion she can make to reduce costs without changing management and performance fees.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Two suggestions Schiller can make to Reed to generate additional income for AE are to:
+
+• Implement a securities lending program. Stock lenders receive a fee on the stock loan plus a return on the reinvestment of any cash collateral received. Reed could start a lending program and generate incremental income.
+
+• Begin writing options contracts on securities held in client portfolios. Additional income can be generated by writing contracts such as covered calls or cash-covered puts. Reed could write covered calls on positions held in client portfolios or write cash-covered puts on names she would be comfortable buying in client portfolios at a given strike price.
+
+Other ways of increasing income include implementing a dividend capture trading strategy.
+
+Three suggestions Schiller can make to Reed to lower costs for AE are to:
+
+• Reduce administrative fees. Reed could seek to reduce custody fees for clients by identifying a cheaper custodian.
+
+• Reduce marketing and distribution costs. Reed could lower costs by reducing advertising spend or reducing costs of employing marketing, sales, or client service staff.
+
+• Reduce trading costs. Reed could search for a broker that can provide lower explicit costs and/or implicit costs.
+
+Other ways of reducing costs include altering AE’s investment approach so that it takes more of a buy-and-hold approach to reduce the frequency of trading.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Describe two pitfalls associated with quantitative strategies that Reed should have considered while evaluating the back-tested results of AE.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Reed could have considered any of the following pitfalls in evaluating back-tested results of AE.
+
+• Survivorship Bias: When back-tests use only those companies that are currently in business today, they ignore the stocks that have left the investment universe due to bankruptcy, delisting, or acquisition. This leads to overly optimistic results and can cause investors to arrive at incorrect conclusions.
+• Look-Ahead Bias: This comes from using information that was unknown or unavailable at the time an investment decision was made.
+• Data Mining & Overfitting: Data mining refers to automated computational processes for discovering patterns in large datasets. It can introduce a bias that results in model overfitting. Model overfitting is an excessive search and analysis of past financial data to uncover patterns and to conform to a pre-determined model for potential use in investing.
+• Transaction Costs: Trading is not free. Transaction costs can easily erode returns significantly.
+• Constraints on Turnover: Managers may face constraints on turnover, which may impact their ability to capture a model’s expected excess return in a live trading process.
+• Availability of Positions: If a position is not readily available to purchase or sell short, it can also limit the ability to capture a model’s expected excess return.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Discuss one way in which differences in portfolio construction reflect differences in the investment strategies of AE and CC.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+AE has a higher active share than CC (0.92 vs. 0.71) and a higher active risk than CC (15.1% vs. 7.2%). As such, AE’s portfolio holdings are more differentiated relative to the benchmark than CC’s holdings are, and AE’s returns are less correlated with the benchmark than CC’s returns are (note: the benchmark in this case is the Russell 1000® Index). Exhibit 1 also shows that AE has fewer portfolio holdings than CC (42 vs. 124), which may explain why it has both higher active share and higher active risk.
+
+Overall, AE has high security concentration and high idiosyncratic risk. Given the somewhat lower R2 (0.72), factor exposure doesn’t appear to have as strong an influence. Given these considerations, AE appears to be a concentrated stock-picking strategy. On the other hand, CC has a moderate level of security concentration and moderate level of idiosyncratic risk. It has a much higher R2 (0.98), which suggests that factor selection is very important. Therefore, CC appears to be a concentrated factor betting strategy.
+\end{SourceText}
+
+\subsection*{Part D}
+\textbf{Question}
+\begin{SourceText}
+D. Calculate the number of days it would take Reed to purchase the maximum allowable position in the average small-cap company in her pipeline.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part D
+The number of days to purchase the maximum allowable position in the average small-cap company in Reed’s pipeline is calculated as follows:
+
+Maximum Position Size = Strategy AUM × Position Size Limit = $2 billion × 2% = $40 million
+
+Average Daily Volume = Average Mkt Cap × Average % Daily Volume = $1 billion × 2% = $20 million
+
+Daily Purchase Volume = Average Daily Volume × Cap = $20 million × 5% = $1 million
+
+# of Days to Purchase = Maximum Position Size / Daily Purchase Volume = $40 million / $1 million = 40 days
+\end{SourceText}
+
+\subsection*{Part E}
+\textbf{Question}
+\begin{SourceText}
+E. Discuss one way in which AE’s growth in AUM over the last five years has most likely impacted Reed’s portfolio construction decisions.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part E
+The data in Exhibit 2 show that, as the AUM in AE has increased over the last five years, the average number of portfolio holdings has more than doubled (from 18 to 40). We know that the number of small-cap names in the portfolio has increased, based both on Reed’s comments and the change in beta to size during the period (from 0.05 to 0.20). As smaller-cap names typically take longer to purchase, this has likely contributed to the decline in portfolio turnover (from 40% to 20%). The implicit costs associated with purchasing small-cap names may be limiting Reed’s ability to generate alpha.
+
+In addition, as the fund has gotten bigger, it appears that factor exposures have drifted. During the period, AE has increased its exposure to the market factor (from 0.84 to 0.96). The increase in the number of positions has likely reduced idiosyncratic risk and may be limiting Reed’s ability to generate alpha. In addition, AE has decreased its exposure to the Quality (from 0.3 to 0.0), Momentum (from 0.0 to –0.2), and Value (from 0.2 to 0.1) factors. As AUM has grown, Reed has had difficulty finding additional names that fit her strategy, which has resulted in a meaningful amount of style drift.
+
+LOS: 7-15-c; 8-17-d, h; 8-18-b, c, f
+
+Reference: Reading 15, Overview of Equity Portfolio Management, Section 3; Reading 17, Active Equity Investing: Strategies, Sections 7 & 11; Reading 18, Active Equity Investing: Portfolio Construction, Sections 3, 4 & 10.
+\end{SourceText}
+
+\section*{Question Set 3: DERIVATIVES}
+\addcontentsline{toc}{section}{Question Set 3: DERIVATIVES}
+% Question PDF pages 9-11; answer key pages 8-11
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: DERIVATIVES
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Alpha Gamma Advisors (AGA) is a Florida-based investment firm that provides multiple investment and hedging services to its clients. Ying Yue is a portfolio manager and Pete David is a senior derivatives analyst at AGA. Yue manages client portfolios and David oversees hedging portfolio risk using exchange-traded derivative instruments. Yue is meeting with David to review client portfolios and to discuss hedging strategies.
+
+Russ Condon is a client portfolio manager at Lonestar Investments, a small institutional money manager. Three months ago, Condon purchased 500,000 shares of Telestar Motor Corporation (TMC) at a price of $750 per share. TMC is actively looking for potential targets within the auto manufacturing sector to gain synergies from supply chain management. TMC is in advanced stages of negotiation to acquire Torque Inc., a lithium-ion battery manufacturing firm. Due to the recent acquisition news, TMC’s share price fell more than 5% and is currently trading at $710.50 per share.
+
+Condon meets with Yue and David to review his position in TMC stock and seek suitable strategies based on his immediate outlook and portfolio requirements. Condon explains that he is confident about the long-term performance of TMC stock and does not want to sell his position. Condon also mentions that he must generate immediate cash flow of $1 million to pay for client redemptions and wants to gain downside protection from any negative earnings surprises. Condon asks Yue and David to develop option strategies that would meet at least one of these two objectives. David gathers TMC option prices and Greeks as shown in Exhibit 1. Each option contract covers 100 shares.
+
+                                          Exhibit 1
+   Call          Call         Call         Exercise          Put                     Put
+   Vega          Delta      Premium         Price         Premium         Put       Vega
+                                                                         Delta
+   0.161        0.895        32.15            680            1.21       –0.213      0.161
+   0.197        0.763        23.04            690            2.83       –0.347      0.197
+   0.215        0.652        15.54            700            5.27       –0.422      0.215
+   0.321        0.507        9.71             710            9.23       –0.515      0.321
+   0.226        0.383        5.46             720           15.66       –0.613      0.226
+   0.191        0.273        3.41             730           22.81       –0.746      0.191
+   0.176        0.214        2.12             740           31.31       –0.892      0.176
+
+After reviewing the data, David recommends that Condon use one of the following strategies.
+
+Strategy 1: To generate temporary cash flow, implement a covered call strategy by selling call options with a strike price of $730.
+
+Strategy 2: To protect downside risk, implement a collar by buying $700 puts and selling $720 calls.
+
+Strategy 3: To generate temporary cash flow, implement a bull spread by selling $740 puts and buying $710 puts.
+
+TMC’s stock price increases to $790 at the option expiration date.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. The number of covered call contracts required to generate a $1 million cash flow in Strategy 1 is closest to:
+
+A. 1,833.
+B. 2,433.
+C. 2,933.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 4-8-e
+
+Condon is holding the TMC shares. A covered call involves selling an OTM $730 call to receive a premium against the existing TMC shares.
+
+Condon will sell the calls with an exercise price of $730, generating a premium of $341 per contract ($3.41 call premium from Exhibit 1, times 100 shares per option contract).
+
+To generate a $1 million cash flow selling $730 calls, the number of contracts to sell is:
+
+= $1,000,000/$341 = 2,932.55 = 2,933 contracts (rounded)
+
+Reference: Reading 8, Options Strategies, Section 6.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. The combined delta of Strategy 2 and Condon’s TMC stock position is closest to:
+
+A. 0.039.
+B. 0.195.
+C. 1.039.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. B
+LOS: Study Session 4-8-f, g
+
+Strategy 2 is to implement a collar by buying a $700 put and selling a $720 call.
+
+Collar = Long Stock + Long Put + Short Call
+
+Collar Delta = delta of stock + delta of long put – delta of long call
+
+= 1 + (–0.422) – (0.383) = 0.195
+
+Reference: Reading 8, Options Strategies, Section 8.1.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. The minimum percentage change in TMC’s stock price required for Strategy 3 to break even is closest to:
+
+A. 1.04%.
+B. 3.67%.
+C. 4.41%.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. A
+LOS: Study Session 4-8-e, f, g
+
+Strategy 3 implements a bull spread by selling a $740 put to receive $31.31 and buying a $710 put by paying $9.23. Note: the equations in the readings are for call bull spreads. Because this bull spread uses puts, certain terms have been reversed to reflect the behavior, premium and profit of puts.
+
+Overall credit to implement Strategy 3 is $31.31 – $9.23 = $22.08
+
+Breakeven Price = XH – (PH – PL) = $740 – ($31.31 – $9.23) = $717.92
+
+Current price of TMC stock = $710.50
+
+The stock should move $717.92 – $710.50 = $7.42
+
+Percentage change = $7.42/$710.50 = 1.04%
+
+Reference: Reading 8, Options Strategies, Sections 7 & 8.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Which of David’s recommended strategies results in the largest profit at expiration?
+
+A. Strategy 1
+B. Strategy 2
+C. Strategy 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Session 4-8-e, f, g
+
+Strategy 3 If the stock price is $790, both puts expire worthless and the investor keeps the $22.08 credit received per option plus any upside on the stock.
+
+Any upside in the stock price is protected as there are no short calls in this strategy.
+
+Capital Gain (unrealized) = 500,000 × ($790 – $750) = $20,000,000
+
+Option Premia Received = 500,000 × $31.31 = $15,655,000
+
+Option Cost Incurred = 500,000 × $9.23 = –$4,615,000
+
+Profit = $20,000,000 + $15,655,000 – $4,615,000 = $31,040,000
+
+Ignoring the increased value of the underlying, the profit from this option strategy alone = $15,655,000 – $4,615,000 = $11,040,000
+
+Strategy 1 If the stock price is $790, the short calls are assigned and the investor will forgo all profits above the strike price of $730.
+
+Hence, any upside in the stock price above $730 is nullified by the short $730 call.
+
+Capital Loss Incurred = 500,000 × ($730 – $750) = –$10,000,000
+
+Option Premia Received = 500,000 × $3.41 = $1,705,000
+
+Profit = –$10,000,000 + $1,705,000 = –$8,295,000
+
+Strategy 2 If the stock price is $790, the puts expire worthless and the short calls are assigned so the investor will forgo all profits above the call strike price of $720.
+
+Any upside in the stock price above $720 is nullified by the short $720 call.
+
+Capital Loss Incurred = 500,000 × ($720 – $750) = –$15,000,000
+
+Option Premia Received = 500,000 × $5.46 = $2,730,000
+
+Option Cost Incurred = 500,000 × $5.27 = –$2,635,000
+
+Profit = –$15,000,000 + $2,730,000 – $2,635,000 = –$14,905,000
+
+Reference: Reading 8, Options Strategies, Sections 6, 7 & 8.
+\end{SourceText}
+
+\section*{Question Set 4: FIXED INCOME}
+\addcontentsline{toc}{section}{Question Set 4: FIXED INCOME}
+% Question PDF pages 11-12; answer key pages 11-12
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Mark Thorn is a senior investment officer at a large global asset manager, Zero Capital (ZC). ZC manages fixed income investments for institutional clients. Thorn is preparing for his quarterly meeting with one of his biggest clients, Alpha Corporation (AC).
+
+In preparation for the meeting, Thorn meets with his team to discuss potential fixed income investment strategies. Alex Book, a junior fixed income portfolio manager, updates Thorn on the spread analysis he has used to identify potential trades. Book makes the following statements.
+
+Statement 1: An increase in interest rate volatility will cause nominal spreads on callable corporate bonds to widen.
+
+Statement 2: Using putable bonds will allow us to obtain full protection from any large deterioration in an issuer’s credit.
+
+Statement 3: Buying MBS will add convexity to the portfolio, which will result in a greater benefit from a large change in interest rates.
+
+The conversation next turns to the state of the economy. Another member of Thorn’s team, David Yung, concludes that the economy will weaken, causing the yield curve to experience a downward parallel shift. Yung proposes two trades.
+
+Trade 1:       Sell a 5-year A-rated callable corporate bond Buy a 5-year A-rated non-callable bond of the same issuer
+
+Trade 2:       Sell a 10-year fixed-rate corporate bond Buy a 10-year floating-rate bond of the same issuer
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Determine whether each of Book’s three statements is most likely correct. Justify each response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Statement 1 is correct. A callable bond is a bond with an embedded short call option. The value of a callable bond is equal to the value of an option-free bond less the value of the embedded option. The value of the embedded call option owned by the issuer will increase as volatility rises, reducing the value of the bond versus a similar option-free bond, thus causing nominal spreads to increase.
+
+Statement 2 is incorrect. A putable bond is a bond with an embedded long put option. An investor buying a putable bond buys a bond with a long put option, giving him the right to redeem the bond before maturity. In the event of significant credit deterioration, the issuer’s ability to meet the put and redeem the bond would be in question.
+
+Statement 3 is incorrect. An MBS is a bond with an embedded short call option. A short call option has negative convexity. Adding more MBS to a portfolio will decrease the convexity of the portfolio and thus result in a smaller (not greater) benefit from a large change in interest rates.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Determine, given Yung’s conclusions, whether each of his proposed trades would most likely be profitable. Justify each response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Trade 1 should be executed. Interest rates decline when the economy weakens. Due to negative convexity, callable bonds underperform non-callable bonds during periods of declining interest rates. Callable bonds have a price limit imposed by the call price. Consequently, the bond would most likely be called when rates decline. The trade will, therefore, be profitable.
+
+Trade 2 should not be executed. Given Yung’s economic outlook and anticipation of a parallel downward shift in the yield curve, duration should be increased, not decreased. Fixed-rate bonds have higher duration than floating-rate bonds as coupons are fixed rather than adjusting periodically to market interest rates. Selling higher-duration bonds to invest in lower-duration bonds as rates decline would not be appropriate.
+
+LOS: 5-11- b; 6-13-d; 6-14-a
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 4; Reading 13, Yield Curve Strategies, Section 3; Reading 14, Fixed-Income Active Management: Credit Strategies, Section 2.
+\end{SourceText}
+
+\section*{Question Set 5: FIXED INCOME}
+\addcontentsline{toc}{section}{Question Set 5: FIXED INCOME}
+% Question PDF pages 12-14; answer key pages 12-14
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Kevin Black is a junior analyst at Capital Advisors Ltd. (CAL), a UK-based investment firm specializing in fixed income securities. Black was tasked with evaluating a US fixed income fund that CAL is planning to offer to its UK clients. Selected financial data for the fund are presented in Exhibit 1. All expected values are for a one-year investment time horizon. Black assumes that there is no reinvestment income.
+
+                                           Exhibit 1
+                Notional principal                                     $120 million
+                Average annual coupon (per 100 par)                         $5.50
+                Current average bond price                                 $94.28
+                Expected average bond price in 1 year
+                (assuming an unchanged yield curve)                        $95.14
+                Average bond modified duration                               6.12
+                Average bond convexity                                      12.30
+                Average bond ratings                                   BBB+/Baa1
+                Expected spread change                                    +0.28%
+                Expected credit losses                                    –0.05%
+                Expected USD gain vs. GBP                                 +0.14%
+
+Black meets with his supervisor, John Clooney, to present the findings of his work. Black makes the following statements.
+
+Statement 1: High-yield bonds are generally more liquid than investment-grade bonds because they are equity-like.
+
+Statement 2: The total outstanding dollar amount of US investment-grade bonds is larger than that of US high-yield bonds.
+
+Clooney makes a few observations about credit markets in emerging markets.
+
+Statement 3: Emerging markets debt indexes are dominated by issuers concentrated in the commodities and banking sectors.
+
+Statement 4: Governments own significant stakes in many emerging markets bond issuers. Hence, it is imperative to also monitor the legal risk associated with these bonds.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. The rolling yield of the fund over a one-year investment horizon is closest to:
+
+A. 5.50%.
+B. 6.41%.
+C. 6.74%.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 5-11-d
+
+The sum of the coupon income and the rolldown return is called the rolling yield.
+
+Coupon income = annual coupon payment / current bond price 5.5 / 94.28 = 5.83%
+
+Rolldown return = bond’s percentage price change assuming an unchanged curve over the strategy horizon (95.14 / 94.28) – 1 = 0.91%
+
+Rolling yield = 5.83 + 0.91% = 6.74%
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 6.1.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Based only on the expected spread change, the expected change in the average bond price over a one-year investment horizon is closest to:
+
+A. –1.71%.
+B. 0.00%.
+C. 1.72%.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. A
+LOS: Study Session 5-11-d
+
+Price change due to investor’s benchmark yield view = (–MD × ΔYield) + [½ × Convexity × (ΔYield)^2] = (–6.12 × 0.28% + ½ × 12.30 × (0.28%)^2) = –1.71%
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 6.1.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Which of Black’s statements about the characteristics of the investment-grade and high-yield bond markets is(are) most likely correct?
+
+A. Statement 1 only
+B. Statement 2 only
+C. Both Statements 1 and 2
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. B
+LOS: Study Session 5-11-c
+
+The total dollar amount of US investment grade bonds is much larger (multiple times over) than the total dollar amount of US high-yield bonds.
+
+High-yield bonds are less liquid than investment grade bonds.
+
+For corporate bonds with low credit quality, it can be difficult to find a counterparty dealer with the securities in inventory or willing to take them into inventory. Bonds of infrequent issuers are often less liquid than the bonds of issuers with many outstanding issues because market participants are less familiar with companies that seldom issue debt. In addition, smaller issues are generally less liquid than larger issues because small bond issues are typically excluded from major bond indexes with minimum issue size requirements.
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 5.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Which of Clooney’s statements about emerging markets debt is(are) most likely correct?
+
+A. Statement 3 only
+B. Statement 4 only
+C. Both Statements 3 and 4
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Session 6-14-i
+
+Within emerging markets, investors are faced with a greater number of companies being owned wholly or partially by the government.
+
+If a company is owned by a government, there can be a conflict of interest for investors as governments often have a vast array of priorities other than generating investment value.
+
+Emerging markets are often dominated by sovereign issuers, state-owned or controlled enterprises, banks, and producers operating in a dominant domestic industry, such as basic commodities.
+
+Reference: Reading 14, Fixed-Income Active Management: Credit Strategies, Section 7.
+\end{SourceText}
+
+\section*{Question Set 6: FIXED INCOME}
+\addcontentsline{toc}{section}{Question Set 6: FIXED INCOME}
+% Question PDF pages 14-16; answer key pages 14-16
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Kevin Baker is a fixed income portfolio manager at White Capital Inc. (WC). WC is a US-based investment firm specializing in fixed income and alternative investments and manages accounts for many institutional clients.
+
+Baker meets with a client, Thomas Zerke, who wants to immunize a single 8-year liability of $65,000,000. The present value of the liability is $55,450,550.
+
+Baker explains to Zerke that immunization is a process of structuring and managing a fixed income bond portfolio to minimize the variance in the realized rate of return over a known time horizon. This variance arises from the volatility of future interest rates. Baker adds that there are several available methods for immunizing a liability, including cash flow matching, duration matching, and contingent immunization.
+
+To immunize Zerke’s liability, Baker considers three possible portfolios which consist of non-callable investment-grade coupon-paying bonds. Baker presents the details of the portfolios in Exhibit 1 to Zerke.
+
+                                          Exhibit 1
+                            Portfolio A         Portfolio B           Portfolio C
+  Market value              $55,600,000         $55,300,000           $55,500,000
+  Cash flow yield              4.12%                4.13%                 4.11%
+  Macaulay duration             7.98                 8.01                  7.50
+  Convexity                    43.00                38.00                 49.00
+  Average maturity           9.50 years           9.75 years            9.05 years
+  Average ratings             A–/Baa1            BBB+/Baa1               A–/Aa3
+
+One year later, the liability has a present value of $56,200,350 and a modified duration of 6.54. The immunization portfolio has a market value of $57,350,400 and a modified duration of 6.85. Baker closes the duration gap with a derivative overlay strategy using US Treasury note futures. Based on the cheapest-to-deliver (CTD) bond, Baker determines that the BPV (basis point value) for one futures contract is $68.49.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Describe the cash flow matching and the duration matching immunization methods.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Cash flow matching is an immunization approach that attempts to ensure that all future liability payouts are matched precisely by cash flows from bonds or fixed income derivatives. A motive for cash flow matching can be accounting defeasance, whereby both the assets and liabilities are removed from the balance sheet.
+
+Duration matching is an immunization approach that is based on the durations of assets and liabilities. Ideally, the liabilities being matched (the liability portfolio) and the portfolio of assets (the bond portfolio) should be affected similarly by changes in interest rates.
+
+The characteristics of a bond portfolio structured to immunize a single liability are that it (1) has an initial market value that equals or exceeds the present value of the liability; (2) has a portfolio Macaulay duration that matches the liability’s due date; and (3) minimizes the portfolio convexity statistic.
+
+Duration matching only works with parallel changes in interest rates.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Determine which portfolio in Exhibit 1 would best immunize Zerke’s liability. Justify your response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Portfolio A is the most appropriate portfolio to immunize the future liability.
+
+1. Market Value: The immunizing portfolio’s initial market value must equal or exceed the present value of the liability.
+
+Portfolio A’s initial market value of $55,600,000 exceeds the present value of the liability of $55,450,550. Portfolio B is not appropriate because its market value of $55,300,000 is less than the present value of the liability.
+
+2. Macaulay Duration: The immunizing portfolio’s Macaulay duration must closely match the due date of the single liability.
+
+Portfolio A’s Macaulay duration of 7.98 closely matches the 8-year horizon of the liability. Portfolio C is not appropriate because its Macaulay duration of 7.50 does not closely match the investment horizon of eight years.
+
+3. Convexity: For given levels of Macaulay duration and cash flow yield, a lower convexity is preferable to minimize structural risk. Minimizing convexity is the same as minimizing dispersion when considering portfolios with similar Macaulay durations and cash flow yields. Reducing a portfolio’s dispersion reduces its structural risk.
+
+Although Portfolio B has the lowest convexity at 38, its market value is lower than that of the single liability. Of the remaining two portfolios, Portfolio A has the lower convexity at 43. Moreover, Portfolio C’s Macaulay duration stated above was judged to be inappropriate.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Determine whether Baker should take a long or short position in the futures contracts to close the duration gap. Calculate the number of futures contracts required to close the duration gap.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+To determine the number of futures contracts required to close the duration gap, compute the money durations for the liability and the immunization portfolio:
+
+Money duration = modified duration × market value Liability money duration = 6.54 × $56,200,350 = $367,550,289 Immunization portfolio money duration = 6.85 × $57,350,400 = $392,850,240
+
+BPVs can then be calculated for the liability and the immunization portfolio: BPV = money duration × 1 bp = money duration × 0.0001 Liability BPV = $367,550,289 × 0.0001 = $36,755 Immunization portfolio BPV = $392,850,240 × 0.0001 = $39,285
+
+Calculate the number of futures contracts using the BPVs: Nf = (liability BPV – immunization portfolio BPV) / futures BPV Nf = ($36,755 – $39,285) / $68.49 = –36.94 Nf ≈ 37 futures contracts
+
+Since the money duration of the liability is less than that of the immunizing portfolio, Baker should short 37 futures contracts to close the duration gap.
+
+LOS: 5-11-a; 5-12-b, c, e
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 2; Reading 12, Liability-Driven and Index-Based Strategies, Sections 3 & 4.
+\end{SourceText}
+
+\section*{Question Set 7: DERIVATIVES}
+\addcontentsline{toc}{section}{Question Set 7: DERIVATIVES}
+% Question PDF pages 16-18; answer key pages 16-18
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: DERIVATIVES
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Patricia Cunningham is a risk analyst at Hillside Analytics, which specializes in portfolio management and hedging services for institutional and retail clients. Cunningham uses advanced risk management strategies to achieve specific investment objectives and to mitigate downside risk exposures.
+
+Lynn Braceras, age 55, is an operations manager at Seaport Inc. (SEA), an international logistics firm. Braceras has a portfolio valued at $5 million, which is allocated 60% to equities and 40% to bonds. Within the equity portion of her portfolio, Braceras has allocated $2 million to the stock of her employer, SEA.
+
+Cunningham advises Braceras to reduce the concentrated exposure to SEA. Braceras is confident about her employer’s long-term performance and expects a significant increase in the stock price. Braceras does not want to sell her employer’s stock but requests a recommendation to protect the position from any short-term downside risk. SEA is currently trading at $110.50. Cunningham gathers the option pricing information in Exhibit 1. Each option contract covers 100 shares.
+
+                                          Exhibit 1
+                Call Premium           Strike Price           Put Premium
+                   $21.30                   $90                   $0.84
+                   $10.80                  $100                   $1.40
+                    $3.08                  $110                   $5.05
+                    $0.93                  $120                  $12.65
+                    $0.31                  $130                  $22.35
+
+Cunningham makes the following statements:
+
+Statement 1: Across the option series, a delta hedge of at-the-money options would be the most difficult to maintain because it has the highest gamma.
+
+Statement 2: In a bearish market, implied volatility of out-of-the-money puts increases compared to that of out-of-the-money calls, resulting in a volatility skew.
+
+Another Hillside client, Mark Frazier, manages a small endowment portfolio valued at $450 million with a beta of 1.08. Frazier has invested 40% of the portfolio in QQQ, a technology sector ETF which has a beta of 1.45. With the recent downturn in technology stocks, Frazier wants to reduce his exposure to QQQ and to reduce the beta of this portion of the portfolio to 1.08, but he is also concerned about tax consequences. He asks Cunningham to recommend a suitable strategy to temporarily eliminate the endowment’s exposure to QQQ without having to sell any of the position. Cunningham presents selected information for S&P 500® futures contracts and QQQ futures contracts in Exhibit 2. She recommends selling QQQ futures contracts and buying S&P 500® futures contracts such that the beta of this portion of the portfolio is reduced to 1.08.
+
+                                       Exhibit 2
+                                 S&P 500® Futures                QQQ Futures
+ Futures price                         3,975                        305
+ Multiplier                            $250                        $1,000
+ Futures beta                           0.90                        1.16
+ Maturity                            6 months                     6 months
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Formulate a strategy that would limit the downside exposure of SEA. Calculate the cost of the strategy.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+To protect SEA stock from short-term downside risk, Braceras should use an at-the-money protective put option from the available set of options in Exhibit 1.
+
+Holding the asset and buying a put on the asset is protective put strategy. A protective put provides downside protection while keeping upside potential (other than the cost of the puts).
+
+Protective put = long the underlying stock + long a put option contract
+
+Number of put contracts to buy = notional / (strike price × contract size) = ($2,000,000) / ($110 × 100) = 181.82 put contracts
+
+Braceras should buy 182 put contracts.
+
+Each $110 put is priced at $5.05. For 182 contracts, it is 182 × $5.05 × 100 = $91,910.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Determine whether each of Cunningham’s statements is most likely correct. Justify each response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Statement 1 is correct. At-the-money options provide the best choice to delta hedge any existing position. For example, SEA stock is currently trading at $110.50. If one buys a $110 put, which is the closest to the money option from Exhibit 1, the downside risk below $110 is protected. However, the delta hedge is difficult to maintain as gamma tends to be largest for at-the-money options.
+
+Statement 2 is correct. Volatility skew is a more common shape of the implied volatility curve, where the implied volatility for out-of-the-money puts increases relative to that of out-of-the-money calls. This shape persists across asset classes and over time because investors generally have less interest in out-of-the-money calls, whereas out-of-the-money put options have broader demand as portfolio insurance against a market sell-off.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Calculate the number of QQQ futures contracts and the number of S&P 500® futures contracts required to eliminate the QQQ exposure and to reduce the beta of the current QQQ exposure to 1.08.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+The current allocation to QQQ ETF is 40% of the overall portfolio of USD 450 million.
+
+40% × ($450,000,000) = $180,000,000
+
+To synthetically sell $180 million of QQQ ETF using QQQ futures contracts, Frazier needs to sell: Nbf = [(βT – βS)/βf] × [S / (fb × m)]
+Where
+Nbf = number of QQQ futures contracts βT = target beta (0) βS = beta of existing QQQ ETF (1.45) βf = futures beta (1.16)
+
+S = market value of QQQ to synthetically convert to cash ($180,000,000) fb = QQQ futures price (305) m = multiplier (1,000)
+
+Number of QQQ futures to sell = [(0 – 1.45) / 1.16] × [$180,000,000 / (305 × 1,000)] = –737.70
+
+Frazier needs to sell 738 QQQ futures contracts.
+
+To synthetically invest $180 million of synthetic cash into an equity portfolio with a beta of 1.08 using S&P 500® futures contracts, Frazier needs to buy:
+
+NSf = [(βT – βS) / βf] × [S / (fs × m)]
+
+Where
+NSf = number of S&P 500 futures contracts βT = target beta (1.08) βS = beta of synthetic cash (0) βf = futures beta (0.90) S = market value of synthetic cash ($180,000,000) fs = S&P 500® futures contract price (3,975) m = multiplier (250)
+
+Number of S&P futures to buy = [(1.08 – 0) / 0.90] × [$180,000,000 / (3,975 × 250)] = 217.35
+
+Frazier should buy 217 S&P 500® futures contracts.
+
+LOS: 4-8-b, c, d, e; 4-9-f
+
+Reference: Reading 8, Options Strategies, Sections 3.1, 4.1, 4.2, 5 & 6.2; Reading 9, Swaps, Forwards, and Futures Strategies, Sections 8.1 & 8.2.
+\end{SourceText}
+
+\section*{Question Set 8: PORTFOLIO MANAGEMENT – ASSET ALLOCATION}
+\addcontentsline{toc}{section}{Question Set 8: PORTFOLIO MANAGEMENT – ASSET ALLOCATION}
+% Question PDF pages 18-20; answer key pages 18-21
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – ASSET ALLOCATION
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+The Endowment Fund (TEF) of a domestic research university is currently undergoing its triennial governance audit and review of operations. The research, selection, and evaluation of investment managers are the responsibilities of the investment committee. Individual asset selection is delegated by the committee to outside managers and reviewed by internal staff. Performance evaluation and reporting are conducted by the internal staff, with input from consultants and custodians.
+
+TEF’s mission is threefold: (1) support scholarships, (2) support capital improvements, and (3) fund a portion of the university’s operating budget. In addition to considering expected return in relation to volatility, the investment committee wants to include the following factors in its strategic asset allocation review:
+
+• The domestic equity market represents only 7% of global equity market capitalization.
+• The university attracts a global student body, and enrollment levels tend to track the performance of developed market economies.
+• The university plans to significantly increase its spending on capital improvements over the next several years.
+• Since contributions typically come from external donors, TEF has little control over the timing and amounts of contributions to the fund.
+
+TEF’s current investment objective is to generate a real rate of return in excess of that required to fund ongoing distributions in accordance with TEF’s mission, with a maximum acceptable volatility of 16% per year, and to maximize the Sharpe ratio of TEF’s total financial assets . TEF is intent on selecting portfolios that make efficient use of asset risk. TEF employs a mean–variance optimization approach that considers only the expected returns, risks, and correlations of the asset classes in the opportunity set.
+
+The current financial assets of TEF consist of $45 million in domestic large and mid-cap equities and $35 million in domestic nominal fixed income. The present value of expected future contributions to TEF is estimated to be $230 million. The financial liabilities of TEF consist of mortgage debt currently valued at $19 million. The present value of expected future support is estimated to be $171 million. TEF invests through external managers.
+
+As part of the review of operations, a consultant examines the asset class correlations of TEF’s current equity investments, finding that none of the classes’ pairwise correlations exceed 0.95.
+
+The consultant considers domestic small-cap equities a separate asset class that would not raise any new regulatory restrictions. The consultant recommends that TEF consider adding this asset class to its existing domestic equity allocation.
+
+A range of potential strategic asset allocation choices for consideration by the investment committee are developed by the internal staff through optimization exercises and are presented in Exhibit 1.
+
+                                          Exhibit 1
+               Description                      Mix A       Mix B     Mix C
+               Domestic equity                   50%         20%       45%
+               Global equity, ex-domestic          –         30%       10%
+               Fixed income, nominal             30%         15%       10%
+               Fixed income, inflation-linked      –         15%       10%
+               Private/direct real estate        20%         10%       25%
+               Hedge funds                         –         10%         –
+               Expected return                  7.46%       7.41%     7.84%
+               Standard deviation              14.11%      13.87%    15.83%
+               Sharpe ratio                     0.369       0.371     0.353
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which of the following rights and responsibilities within TEF’s investment program is most likely inconsistent with effective investment governance?
+
+A. Portfolio construction
+B. Performance evaluation
+C. Investment manager selection
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 3-5-a
+
+The research, evaluation, and selection of investment managers and service providers are typically delegated by an investment committee to investment staff as these functions more effectively reside with staff. Individual manager selection is an implementation and execution decision designed to achieve strategic decisions made by the investment committee, and is typically not a strategic decision itself. Manager evaluation has substantial data analysis and technical elements that can be efficiently provided by staff experts and consultants.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. TEF’s broad approach to asset allocation can best be described as:
+
+A. asset-only.
+B. goals-based.
+C. liability-relative.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. A
+LOS: Study Session 3-5-c
+
+Asset-only approaches to asset allocation focus solely on the asset side of the investor’s balance sheet. Liabilities are not explicitly modeled. Mean–variance optimization (MVO) is the most familiar and deeply studied asset-only approach. MVO considers only the expected returns, risks, and correlations of the asset classes in the opportunity set. In contrast, liability-relative and goals-based approaches explicitly account for the liability side of the economic balance sheet, dedicating assets to meet, respectively, legal liabilities or quasi-liabilities (other needs that are not strictly liabilities but are treated as such) and goals.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 4.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Adding domestic small-cap equities to TEF’s portfolio will most likely result in:
+
+A. overlapping asset classes.
+B. duplicating risk exposures already present.
+C. diminished opportunities for applying active strategies.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. B
+LOS: Study Session 3-5-e
+
+Asset classes should be diversifying. For risk control purposes, an included asset class should not have extremely high expected correlations with other asset classes or with a linear combination of other asset classes. Otherwise, the included asset class will be effectively redundant in a portfolio because it will duplicate risk exposures already present. In general, a pairwise correlation above 0.95 is undesirable.
+
+Asset classes should be mutually exclusive. Overlapping asset classes will reduce the effectiveness of strategic asset allocation in controlling risk and could introduce problems in developing asset class return expectations.
+
+Asset classes as a group should make up a preponderance of world investable wealth. From the perspective of portfolio theory, selecting an asset allocation from a group of asset classes satisfying this criterion should tend to increase expected return for a given level of risk.
+
+The inclusion of more markets expands—not diminishes—the opportunities for applying active investment strategies.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 5.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Which strategic asset allocation in Exhibit 1 best meets TEF’s investment objective and addresses the factors noted by the investment committee?
+
+A. Mix A
+B. Mix B
+C. Mix C
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. B
+LOS: Study Session 3-5-g
+
+Under Mix A: (a) The allocation to domestic nominal fixed income falls significantly, from 44% to 30%; (b) 20% of the portfolio would be reallocated to real estate; (c) the current 56% allocation to domestic equities falls to 50%; (d) the Sharpe ratio is slightly lower and volatility slightly higher than Mix B.
+
+Under Mix B: (a) The fixed income allocation has been diversified by adding exposure to inflation-linked bonds, matching the allocation to nominal fixed income; (b) exposure to non-domestic equities has been added, making up 60% of the allocation to stocks, (c) hedge funds have been added, matching the allocation to real estate; (d) the Sharpe ratio is the highest and volatility the lowest of the three mixes.
+
+Under Mix C: (a) While exposure to non-domestic equities is added, more than 80% of equity allocation remains in domestic stocks;the overall allocation to equities at 55% is higher than Mixes A and B but nearly identical to the current equity allocation of 56%; (b) exposure to inflation-linked fixed income securities is added, but the overall allocation to fixed income declines by one-third; (c) 25% of the portfolio would be reallocated to real estate; (d) the Sharpe ratio is the lowest and volatility the highest of the three mixes.
+
+Comments:
+
+The university plans to significantly increase its spending on capital improvements over the next several years. Given the illiquid nature of private and direct real estate, the university’s plans could come under pressure under Mixes A and C. TEF has little control over the timing and amounts of contributions to the fund, making liquidity an important consideration. Because hedge funds are more liquid than private real estate, the overall liquidity profile of TEF improves with the addition of this asset class in Mix B.
+
+The domestic equity market represents only 7% of the value of world equity markets. By biasing toward the home market, TEF is not optimally aligning regional weights with the global market portfolio and the internal staff is implicitly implementing a market view. Potential investment explanations for the bias, such as offsetting liabilities that are denominated in the home currency, are likely not relevant in this case – the university attracts a global student body and enrollment levels tend to track the performance of developed market economies. Only Mix B meaningfully addresses this home-market bias.
+
+While Mix C has a higher expected return than Mix B, its lower Sharpe ratio indicates that Mix C makes inefficient use of its additional risk. While the expected return for Mix A is slightly higher than Mix B, this cannot overcome its deficiencies. Overall, Mix B appears to provide the greatest improvement on the current asset allocation.
+
+Reference: Reading 5, Overview of Asset Allocation, Sections 5, 6 & 7.
+\end{SourceText}
+
+\section*{Question Set 9: ECONOMICS}
+\addcontentsline{toc}{section}{Question Set 9: ECONOMICS}
+% Question PDF pages 20-22; answer key pages 21-23
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ECONOMICS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Anne Klein and Josh Tao are research analysts at Prudent Capital, an investment advisory firm in the US. Klein and Tao are responsible for creating and updating the firm’s capital market expectations. Klein focuses on equities and low-credit-quality fixed income, utilizing only data from liquid public markets. Tao focuses on high-credit-quality fixed income and real assets.
+
+Klein and Tao work together to analyze the global macroeconomic environment and the expected trend rate of economic growth. Their analysis incorporates a blend of the most commonly used approaches: checklists, econometric models, and leading indicators. In a recent investment committee meeting, Klein and Tao discussed the strengths and weaknesses of each approach. During the meeting, the following statements were made.
+
+Statement 1: One approach to economic modeling is to use the checklist approach. It is quite simple, as well as flexible, since one can include a wide array of economic data. However, it is time consuming due to the need to continually monitor the data already being used, as well as to consider other data that could be included. Also, it is inherently subjective as it relies on the analyst’s opinion of what economic data should be included.
+
+Statement 2: Another approach is to use statistics to model relationships among types of economic data. By understanding the past relationship between consumer spending, housing income, and interest rates, an analyst can forecast future economic growth rates based on their belief of where certain economic variables will be in the coming years. These models are robust and tend to forecast turning points in an economy well.
+
+Statement 3: An approach that is commonly used and easy to understand is looking at leading economic indicators. These can be individual economic data items, such as the unemployment rate, or a combination of items to create a composite index. While this approach is helpful, the data used are subject to frequent revisions, which impact the reliability of interpreting the data in real time.
+
+Klein and Tao are assessing the impact that each phase of the business cycle has on their short- and long-term capital market expectations. Within the US, they have observed low unemployment, strong profits, rising wages and inflation, and capacity pressures. The central bank has communicated its intent to raise rates for the foreseeable future.
+
+Based on this assessment of the US business cycle, Klein and Tao make the following statements.
+
+Statement 4: Equity and low-credit-quality fixed income will deliver higher returns over the next three years than our long-term forecasted returns.
+
+Statement 5: The US has transitioned beyond initial recovery and is firmly in the early expansion phase.
+
+Statement 6: We are considering a recommendation to increase the allocation to real assets over the short term, as we expect inflation to be higher than the consensus expectation and overall economic growth to be durable but weakening.
+
+For the US, Klein and Tao estimate the neutral real policy rate to be 2.5%, the target inflation rate to be 2.0%, and trend real growth to be 3.0%. Their forecasts are 3.5% for inflation and 5.0% for real growth. The US central bank is expected to target a nominal policy rate of 5.25%.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which data measurement error or bias most likely impacts the asset classes covered by Tao more than those covered by Klein?
+
+A. Survivorship bias
+B. Transcription errors
+C. Appraisal (smoothed) data
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 2-3-b
+
+For certain asset classes without liquid public markets, appraisal data are used in lieu of transaction data. Appraisal values tend to be less volatile than market-determined values. As a result, measured volatilities are biased downward and correlations with other assets tend to be understated. Real estate, a sub-asset class of real assets, typically utilizes appraisal values. The real assets asset class is covered by Tao, whereas it is stated that Klein utilizes data only from liquid public markets.
+
+There are no indications from the information given that transcription errors or survivorship bias would apply more to either Klein or Tao.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Section 2.2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Which statement made during the investment committee meeting is least likely to be correct?
+
+A. Statement 1
+B. Statement 2
+C. Statement 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. B
+LOS: Study Session 3-5-e
+
+The approach described in Statement 2 is the use of econometric models. Econometric models rarely forecast turning points well. Relationships among variables fluctuate over time because of changes in economic structure and/or because the model may have been based on faulty assumptions as to how the world works, which can lead to a misspecified model.
+
+Statements 1 and 3 are correct.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Sections 5.1 through 5.4.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Given Klein’s and Tao’s assessment of the US business cycle, which of the following statements is most likely correct?
+
+A. Statement 4
+B. Statement 5
+C. Statement 6
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. C
+LOS: Study Sessions 3-6-g, 3-7-g
+
+Based on the description provided by Klein and Tao, the US is most likely in the late expansion phase. In late expansion, cyclical assets may underperform while inflation hedges outperform. Real assets would likely perform well in a period of higher-than-expected inflation with durable, but weakening, growth. Equity and low-credit-quality fixed income are cyclical assets and will typically underperform at this stage of a business cycle, especially over a three-year period as the economy is likely to transition into the slowdown phase over that time.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Sections 6.1, 6.2 & 7.1.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Based on the Taylor rule, if the central bank targets a 5.25% nominal policy rate, what is the mostly likely near-term outcome for the US economy?
+
+A. Lower inflation and higher real growth
+B. Stable inflation and stable real growth
+C. Higher inflation and lower real growth
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Session 3-8-h
+
+According to the Taylor rule, the expected nominal policy rate target of 5.25% is too low. If the central bank does not raise rates to the 7.75% implied by the Taylor rule, the economy would likely grow too fast and this could cause a significant tightening in the output gap of the economy. This environment is unsustainable and will likely lead to higher inflation and weaker real growth.
+
+i = rneutral + πe + 0.5(YY e – YY trend) + 0.5(πe – πtarget)
+
+Where: i = target nominal policy rate rneutral = real policy rate that would be targeted if growth is expected to be at trend and inflation on target πe, πtarget = the expected and target inflation rates YY e, YY trend = the expected and trend real GDP growth rates
+
+Using the information provided, the target nominal policy rate is i = 2.50% + 3.5% + 0.5(5.0% – 3.0%) + 0.5(3.5% – 2.0%) i = 7.75%
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Section 8.1.
+\end{SourceText}
+
+\section*{Question Set 10: PORTFOLIO MANAGEMENT – BEHAVIORAL FINANCE}
+\addcontentsline{toc}{section}{Question Set 10: PORTFOLIO MANAGEMENT – BEHAVIORAL FINANCE}
+% Question PDF pages 22-24; answer key pages 23-25
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – BEHAVIORAL FINANCE
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Herman Clark advises small and medium-sized companies on retirement savings plan offerings for employees. These companies typically have less than 1,000 participants in their retirement savings plans. Clark has been working with Castle Computer Corporation (CCC) to improve the defined contribution (DC) plan participant experience and results. CCC sponsors the DC retirement savings plan, but each participant has their own account and makes their own investment decisions for that account.
+
+Within CCC’s plan, participants can make trades without transaction costs and do not incur taxes. Clark recommends that the company expand the number of fund offerings in the plan and provide information to help employees make investment decisions. As part of the education process Clark suggests that, in addition to annual returns, CCC provide plan participants with long-term compound annual return data for the funds.
+
+Clark notes that many participants have larger-than-expected allocations to company stock. He suggests to the company that this may be inappropriate given the risk tolerance of some of the participants. CCC’s stock has outperformed the broad market over the most recent five and ten year periods.
+
+Additionally, Clark makes the following observations about participants’ behavior:
+
+Observation 1:         New plan participants tend to allocate evenly across all mutual funds in the plan.
+
+Observation 2:         Plan participants have little to no exposure to foreign stocks.
+
+Observation 3:         Many participants have not reallocated their portfolios since they joined the plan.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Identify which of the following behavioral characteristics may be mitigated by providing long-term compound return data as suggested by Clark.
+
+(Adjustment bias, Framing bias, Illusion of control, Myopic loss aversion, Status quo bias)
+
+Explain the impact this characteristic may have on portfolio risk.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Myopic loss aversion is the behavioral characteristic that may be mitigated by providing long-term compound return data.
+
+Investors presented with annual return data for stocks and bonds tend to adopt more conservative strategies (i.e., a lower allocation to equities) than those presented with longer-term return data, such as 30-year compound returns. Investors place stocks and bonds into separate mental accounts, rather than thinking of them together in a portfolio context. Investors seem to be more concerned with the potential for short-term losses than with planning for the relevant time horizon and focusing on long-term results. The argument is that investors evaluate their portfolios on an annual, or more frequent, basis and as a result overemphasize short-term gains and losses and weigh losses more heavily than gains.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Discuss two reasons why some participants’ allocations to company stock may be higher than expected.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Any two of the following may be cited.
+
+• Familiarity and overconfidence effects. Employees underestimate risk because of their familiarity with their employer and overconfidence in their estimates of their employer’s performance.
+
+• Naïve extrapolation of past returns. Plan participants at companies whose stock has done well in the past may expect this performance to continue and hence wish to hold company stock in their account.
+
+• Framing and status quo effect of matching contributions. Employees may take the company’s decision to contribute stock to their plan as implicit advice.
+
+• Loyalty effects. Employees may be willing to hold employer’s stock to assist the company (e.g., companies with high levels of employee stock holdings may be harder to take over).
+
+• Financial incentives. Employees may rationally invest in their employer’s stock when there are financial incentives for them to do so. These could include the ability to purchase stock at a discount to market price, or beneficial tax treatment.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Select, for each of the following observations, the behavioral bias that is most likely exhibited by the plan participants.
+
+       i.      Observation 1
+       ii.     Observation 2
+       iii.    Observation 3
+
+(1/n diversification, Adjustment bias, Endowment bias, Framing bias, Illusion of control, Sample-size neglect, Status quo bias, Self-control bias)
+
+Explain the potential impact of each bias on portfolio construction, risk, or return.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+
+Explain the potential impact on portfolio construction,
+
+Statement                           Characteristic              risk, or return
+
+Observation 1:                    1/n diversification    This allocation strategy
+New plan participants tend                               ignores correlations that
+to allocate evenly across                                create diversifiable risk. Total
+all mutual funds in the                                  risk and return are likely not
+plan.                                                    optimized.
+
+Observation 2:                     Illusion of control   Familiarity with a country may
+Plan participants have little                            lead investors to hold high
+to no exposure to foreign                                amounts of domestic
+stocks.                                                  investments. This is an
+                                                         illusion of control leading to
+                                                         concentration and
+                                                         diversifiable risk.
+
+Observation 3:                     Status quo bias       Leaving the asset allocation
+Many participants have not                               fixed over time may result in
+reallocated their portfolios                             risk and return becoming
+since they joined the plan.                              inconsistent with a
+                                                         participant’s changing
+                                                         circumstances.
+
+LOS: Study Sessions 1-1-b; 1-2-c
+
+Reference: Reading 1, The Behavioral Biases of Individuals, Section 6.1; Reading 2, Behavioral Finance and Investment Processes, Sections 4.1, 4.2, 4.3 & 4.5.
+\end{SourceText}
+
+\section*{Question Set 11: FIXED INCOME}
+\addcontentsline{toc}{section}{Question Set 11: FIXED INCOME}
+% Question PDF pages 24-26; answer key pages 25-27
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Andy Smith is a fixed income portfolio manager at Ivory Capital (IC), a US-based investment firm specializing in fixed income and alternative investments for individual and institutional clients.
+
+Smith meets with Thomas Kane, a potential client who is interested in adding fixed income investments to his personal portfolio. Kane has limited experience with fixed income securities and has recently read a financial paper describing bonds as safe investments that pay regular cash flows.
+
+Smith makes the following statements about the roles of fixed income securities in a portfolio.
+
+Statement 1: Fixed income securities typically produce regular cash flows.
+
+Statement 2: Fixed income securities are an excellent hedge for inflation.
+
+Smith then proceeds to discuss the use of leverage in fixed income portfolios. He states that there are a number of instruments that allow investors to take leveraged positions and thus amplify gains, such as futures contracts, interest rate swaps, and repo transactions.
+
+Smith makes the following statements related to these instruments.
+
+Statement 3: Futures contracts exhibit significant leverage because they provide exposure to a large quantity of the underlying asset without having to transact in the asset.
+
+Statement 4: Entering a pay-fixed, receive-floating swap increases exposure to fixed-coupon bonds and increases the portfolio’s duration.
+
+Kane inquires about fixed income active management, specifically with regard to credit strategies. Smith explains credit strategies in detail and then proceeds to show numerical examples for the two bonds shown in Exhibit 1.
+
+                                        Exhibit 1
+                 Rating       Credit Spread       Effective Spread Duration
+                    A–             2.75%                      5.5
+                  BBB+             3.25%                      4.7
+
+In the first example, Smith presents a scenario for the bond rated A– in which credit spreads narrow by 10 bps over a three-month horizon. In the second example, Smith presents a scenario for the bond rated BBB+ that involves an instantaneous 20 bps decline in yields. The BBB+ rated bond has a loss given default of 20% and an annualized probability of default of 1%.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which of Smith’s statements about the roles of fixed income securities in a portfolio is(are) correct?
+
+A. Statement 1 only
+B. Statement 2 only
+C. Both Statements 1 and 2
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. A
+LOS: Study Session 5-11-a
+
+Fixed income investments typically produce regular cash flows for a portfolio. Regular cash flows allow investors to meet future obligations.
+
+It is important to note that reliance on regular cash flows assumes that no credit event occurs, which may cause actual cash flows of fixed income securities to differ from expected cash flows.
+
+Only floating-rate securities and TIPs provide a hedge against inflation. Fixed-rate securities do not provide an inflation hedge.
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Sections 2.1, 2.2 & 2.3.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Which of Smith’s statements about the use leverage in fixed income portfolios is(are) correct?
+
+A. Statement 3 only
+B. Statement 4 only
+C. Both Statements 3 and 4
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. A
+LOS: Study Session 5-11-e
+
+Futures contracts provide exposure to large amounts of an asset with a relatively small amount of capital, typically a modest investment in the form of a margin deposit.
+
+Leveraging a bond portfolio means borrowing at short-term rates to invest at longer-term rates. That makes being the fixed-rate payer in a swap the opposite of leverage. Entering a swap as the fixed-rate payer actually decreases, not increases, the portfolio’s duration.
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 7.2.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Ignoring spread duration changes and assuming no default losses, the excess return of the A– rated bond in Smith’s first example is closest to:
+
+A. 0.1375%.
+B. 0.6875%.
+C. 1.2375%.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. C
+LOS: Study Session 6-14-b
+
+Excess Return ≈ (Spread0 / Periods Per Year) – (Effective Spread Duration × ΔSpread)
+
+Spread0 = 2.75% Periods Per Year = 4 (because the horizon is three months) Effective Spread Duration = 5.5 Spread Change = –0.10%
+
+Excess Return ≈ (2.75% / 4) – [5.5 × (–0.10%)] = 1.2375%
+
+Reference: Reading 14, Fixed-Income Active Management: Credit Strategies, Section 2.2.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Ignoring spread duration changes, the expected excess return of the BBB+ rated bond in Smith’s second example is closest to:
+
+A. –1.14%.
+B. 0.74%.
+C. 0.94%.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. B
+LOS: Study Session 6-14-b
+
+Expected Excess Return = Spread0 − (Effective Spread Duration × ΔSpread) − (POD × LGD)
+
+Spread0 = 0 (because the decline in yields is instantaneous, i.e., a holding period of zero) Effective Spread Duration = 4.7 Spread Change = –0.20% POD = 1% LGD = 20%
+
+Expected Excess Return = 0 – [4.7 × (–0.20%)] – (1% × 20%) = 0.74%
+
+Reference: Reading 14, Fixed-Income Active Management: Credit Strategies, Section 2.2.
+\end{SourceText}
+
+\end{document}

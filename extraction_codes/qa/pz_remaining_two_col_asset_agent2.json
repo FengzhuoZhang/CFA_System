@@ -1,0 +1,88 @@
+{
+  "purpose": "Independent visual, line-by-line verification of PZ Asset allocation two-column tables missed by the dense-table detector. Source page numbering is the PDF page number.",
+  "reviewed_pages": [
+    {"file_contains": "Asset allocation", "pages": [11, 35, 39]}
+  ],
+  "tables": [
+    {
+      "file_contains": "Asset allocation", "page": 11, "table_index": 1,
+      "rows": [
+        ["Three Broad Approaches in Asset Allocation ★ (结论)", ""],
+        ["Asset-only approach", ""],
+        ["Basic principle", "• focus solely on the asset side; • selecting portfolios that make efficient use of asset risk; • mean-variance optimization; • Sharpe ratio is a key descriptor of an asset allocation. The limitations of Sharpe ratio: it does not capture other characteristics; it cannot confirm that the absolute level of portfolio risk is within the range; a higher Sharpe ratio of an asset may not improve the portfolio's Sharpe ratio."],
+        ["Global market portfolio in asset-only approaches", "as a baseline of asset allocation; • It is the portfolio that minimizes non-diversifiable risk; • It mitigate any investment biases, such as home-country bias."],
+        ["Liability-relative approach (结论)", ""]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation", "page": 11, "table_index": 2,
+      "rows": [
+        ["Asset-only approaches", "• a decline in equity values would put the plan into underfunded status; • creates contribution risk for the plan sponsor."],
+        ["Liability-relative approaches", "• An allocation to a fixed-income portfolio that is very closely matched with liability risk exposures; • The equities allocation can provide potential for increasing the size of the buffer between pension assets and liabilities with negligible risk to funded status."]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation", "page": 11, "table_index": 3,
+      "rows": [
+        ["Identify goals", "range from supporting lifestyle needs to aspirational needs. E.g., Personal risk bucket, Market risk bucket, and Aspirational risk bucket."],
+        ["Construct Sub-Portfolios", "问题：这个 allocation 可以满足哪一个 goal？重要问题！ • If the portfolio invest more cash and bond, it stresses liquidity and stability, which may be appropriate to meet short-term lifestyle and education goals; • If the portfolio invest more equity, it has a greater growth emphasis, which may be appropriate to funding the long-term and desired goals."]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation", "page": 11, "table_index": 4,
+      "rows": [
+        ["Liabilities", "Goals"],
+        ["Liabilities of institutional investors are legal obligation or debts", "Goals, such as meeting lifestyles or aspirational objectives are not legal."],
+        ["Institutional liabilities are uniform in nature", "Individual's goals may be many and varied."],
+        ["Liabilities of institutional investor may often be forecast with confidence", "Individual goals are not subject to the law of large numbers."]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation", "page": 39, "table_index": 1,
+      "rows": [
+        ["Risk parity asset allocation", "Optimal use of risk in the pursuit of return"],
+        ["Each asset should contribute equally to the total risk of the portfolio", "The ratio of excess return (over the risk-free rate) to MCTR is the same for all assets."],
+        ["w_i × Cov(r_i, r_p) = (1/n) × σ_p²", "MCTR_i = Beta of asset class i with respect to portfolio × Portfolio return volatility."],
+        ["Investors with a greater appetite for risk than the market as a whole would borrow money to lever up", "ACTR_i = Weight_i × MCTR_i."]
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "file_contains": "Asset allocation", "page": 35, "top_y": 0.899, "bottom_y": 0.675,
+      "rows": [
+        ["2. Monte Carlo Simulation ★★★ → 解决 single-period framework", ""],
+        ["Strengths", "• Monte Carlo simulation complements MVO by addressing the limitations of MVO as a single-period framework and formulating the multi-period problem."],
+        ["", "• Monte Carlo simulation can help paint a realistic picture of potential future outcomes when investor's risk tolerance is either unknown."],
+        ["", "• Investigate the effects of trading/rebalancing costs and taxes."],
+        ["", "• Monte Carlo simulation can solve path dependent problem."],
+        ["Interpretation of MCS results (解释MCS的结果)", "The median terminal (at age 90) value of the retirement portfolio is less than CA$1 million. The adjacent source chart shows real-wealth paths and the 10th, 25th, 50th, 75th, and 90th percentiles."]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation", "page": 35, "top_y": 0.655, "bottom_y": 0.230,
+      "rows": [
+        ["3. Reverse Optimization & 4. Black-Litterman Method ★★★ → 解决 highly sensitive to the inputs", ""],
+        ["Strengths of Reverse Optimization", "• Take as its inputs a set of asset allocation weights that are assumed to be optimal and solves for expected returns, which are referred to as implied or imputed returns; • Relate assets' expected returns to their systematic risk."],
+        ["Criticisms of Reverse Optimization", "• Portfolio manager often have alternative forecasts or views regarding the expected return of the asset classes that differ from the returns implied by reverse optimization."],
+        ["Black-Litterman Method → reflect an investor's own distinctive views", ""],
+        ["Strengths of Black-Litterman Method", "• It enables investors to combine their unique forecasts of expected returns with reverse-optimized returns; • lead to well-diversified asset allocations."],
+        ["5. Adding Constraints Beyond the Budget Constraints → 解决 highly concentrated of MVO portfolio", "There are two primary reasons: (1) to incorporate real-world constraints into the optimization problem; (2) to help overcome some of the potential shortcomings of mean-variance optimization."],
+        ["6. Resampled Mean-Variance Optimization ★★ → 解决 highly sensitive to the inputs", ""],
+        ["Strengths", "• Resampling uses Monte Carlo simulation to estimate a large number of potential capital market assumptions and averaged simulated frontiers; • more-diversified asset allocations."],
+        ["Criticisms", "• (1) Some frontiers have concave ‘bumps’; • (2) the ‘riskier’ asset allocations are over-diversified; • (3) the asset allocations inherit the estimation errors in the original inputs; • (4) the approach lacks a foundation in theory."],
+        ["7. Other Non-Normal Optimization Approaches ★ → 解决 MVO 只关心 mean and variance", ""],
+        ["Strengths", "• MVO assume that many investors are only concerned about the mean and variance; • Investor preferences may concern the third and fourth moments—skewness and kurtosis; • the asymmetrical risk preferences observed in investors."]
+      ]
+    }
+  ],
+  "false_positives": [],
+  "figures": [
+    {"file_contains": "Asset allocation", "page": 35, "bounds_top_left": [0.54, 0.13, 0.84, 0.33], "description": "Genuine Monte Carlo percentile line chart; retain as figure crop alongside editable slide text."}
+  ],
+  "review_notes": [
+    "Asset p11 has four distinct teaching tables. All rows above were compared visually against the source page, including the three liability/goals contrast rows.",
+    "Asset p35 contains a genuine plotted chart, so its visual data cannot be represented solely as editable text. Two region overrides restore surrounding teaching text and the chart is separately flagged for cropping.",
+    "Asset p39 risk-parity formula transcribed in readable plain notation; the source subscript and superscript formatting is represented by ASCII subscripts and Unicode σ_p²."
+  ]
+}

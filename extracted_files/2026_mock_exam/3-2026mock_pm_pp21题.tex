@@ -1,0 +1,767 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage{amsmath,amssymb,graphicx,geometry,array,tabularx,longtable}
+\geometry{margin=21mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\emergencystretch=3em
+\begin{document}
+
+\section*{3-2026mock\_pm\_pp21题}
+% Answer source: original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf
+% Question source: original_files/2026_mock_exam/付费mock/mock题/3-2026mock_pm_pp21题.pdf
+
+% Source PDF page 1
+
+\subsection*{案例分析题}
+\subsection*{Question 1}
+\textbf{TOPIC:ASSET ALLOCATION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Eva Thompson is a portfolio manager advising both institutional and high-net-worth individual investors. She is discussing asset allocation strategies with two new clients: FPG Insurance, a property and casualty insurance company, and Eric Monroe， a private investor.\par
+\noindent FPG Insurance FPG estimates its liability cash flows using probabilistic models of insured risks that are spread across multiple periods. FPG's portfolio is rebalanced monthly and includes government and corporate bonds as well as large-cap equities. Thompson reviews both the surplus optimization and integrated asset-liability approaches to asset allocation to determine the most suitable approach for FPG.\par
+\noindent Thompson reviews FPG's rebalancing policy for global equities. She observes that transaction costs have increased by an average of 15 bps and the correlation of global equities with the rest of the portfolio has increased slightly. Thompson also notes that the volatility of the non-global-equities portion of the portfolio has increased by 20\%. She recommends increasing the optimal corridor width for global equities.\par
+\noindent Eric Monroe Monroe is retired and has \$4.2 million of financial assets. One of Monroe's goals is to fund expected nominal expenditures of \$120,000 in each of the next three years at a 95\% required probability of success. Thompson suggests using a goals-based approach to construct a portfolio that meets this goal. She identifies a set of three available optimized sub-portfolio modules, as shown in Exhibit 1. She assumes that each year's expenditures will be a single year-end cash outflow.\par
+
+% Source PDF page 2
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Module A & Module B & Module C\\
+Expected return & 8.56\% & 9.06\% & 9.81\%\\
+Expected volatility & 6.28\% & 7.33\% & 8.43\%\\
+3-year annualized minimum expectation return at 95\% required probability of success & 2.60\% & 2.10\% & 1.80\%\\
+\end{tabularx}
+\end{center}
+\noindent Determine which liability-relative asset allocation approach is most suitable for FPG.\par
+\noindent （Surplus optimization approach, Integrated asset-liability approach）\par
+\noindent Explain why the other approach is less suitable.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent An integrated asset-liability approach is most suitable for a property and casualty insurance company such as FPG, which must make asset investment decisions in conjunction with business decisions about its portfolio of incurred risks （its liabilities）.\par
+\noindent The vignette mentions that FPG's liability cash flows are estimated using probabilistic models （because the liabilities of a P\&C insurer depend on events which are difficult to hedge） and that the company's insured risks are spread across multiple periods-both of which imply a complex liability portfolio that should be addressed using an integrated approach There are numerous applications of the liability-relative perspective in which the institution must render significant decisions regarding the composition of its liabilities in conjunction with the asset allocation. Banks， long-short hedge funds （for which short positions constitute liabilities）， insurance companies, and re-insurance companies routinely fall into this situation. These approaches are often implemented in the context of multi-period models.\par
+\noindent A property/casualty insurance company must make asset investment decisions in conjunction with business decisions about the portfolio of insured properties, its iabilities. To that end, asset ana liability decisions are frequently integrated in an enterprise risk management system. In fact, the liability portfolio is essential to the company' s long-term viabiity.\par
+\noindent Surplus optimization is less suitable for FPG because： it is a single-period model which is less suitable for incorporating risks that are spread across multiple periods, like those of FPG; and it is not able to incorporate portfolio rebalancing, which FPG does on a monthly basis.\par
+
+% Source PDF page 3
+
+\noindent Surplus optimization involves adapting asset-only mean-variance optimization by substituting surplus return for asset return over any given time horizon. This surplus efficient frontier approach is a straightforward extension of the asset-only portfolio model.\par
+\noindent The traditional mean-variance model assumes that the investor follows a buy-and-hold strategy over the planning horizon. Thus, the portfolio is not rebalanced at intermediate dates. A portfolio investment model requires multiple time periods if rebalancing decisions are to be directly incorporated into the model.\par
+\noindent Applicable to both asset-only and liability-relative asset allocation, multi-period portfolio models are more comprehensive than single-period models but are more complex to implement. These models are generally implemented by means of the integrated asset-liability methods.\par
+\subsection*{Question 2}
+\noindent Discuss two factors that support Thompson's recommendation regarding FPG's optimal corridor width for globalequities.\par
+\noindent Note: Each discussion should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Increasing the optimal corridor width for global equities in FPG's portfolio is supported by the higher transaction costs and the higher correlation of global equities with the rest of the portfolio, but not by the increase in volatility of the rest of the portfolio.\par
+\noindent The higher the transaction costs, the wider the optimal corridor as high transaction costs set a high hurdle for rebalancing benefits to overcome. Said differently, FPG is less likely to benefit from rebalancing if the transaction costs in doing so are high, therefore a wider corridor is needed to make rebalancing transactions less frequent.\par
+\noindent The higher the correlation of global equities with the rest of the portfolio, the wider the optimal corridor because when asset classes move more in sync, further divergence from target weights is less likely. Suppose one asset class is above its target weight, so the other asset class is below its target weight. A further increase in the value of the overweight asset class implies, on average, a smaller divergence in the asset mix if the asset classes' returns are more highly positively correlated （because the denominator in computing the overweight asset class's weight is the sum of the values of the two asset classes）.\par
+
+% Source PDF page 4
+
+\noindent The higher volatility of the rest of the portfolio does not support Thompson's recommendation to widen the rebalancing range because higher volatility makes large divergence from the strategic asset allocation more likely.\par
+\subsection*{Question 3}
+\noindent Determine the most appropriate sub-portfolio module to meet Monroe's 3-year expenditure goal.\par
+\noindent （Module A, Module B, Module C）\par
+\noindent Calculate the amount that should be allocated to this sub-portfolio module today.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Module A has the highest annualized minimum expectation return of 2.6\% for a 3-year time horizon and a 95\% required probability of success. As a result, this is the module that should be used to meet Monroe's expenditure goal.\par
+\noindent Therefore： The cash outflow will be \$120,000 at the end of each of the next three years.\par
+\noindent Using a PV calculation, these cash flows are discounted back to Year O using a 2.6\% discount rate.\par
+\noindent Using a financial calculator, set to end-of-year payments, the PV of \$342,061 （which represents the initial investment） is calculated as follows: N = 3, I/Y = 2.6, PMT = 120,000, FV = 0, solve for PV.\par
+\noindent The calculation can also be done as follows：\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Year 1 & Year 2 & Year 3\\
+Annual expenditure & \$120,000 & \$120,000 & \$120,000\\
+Discount factor & 1/(1.026\textsuperscript{1}) & 1/(1.026\textsuperscript{2}) & 1/(1.026\textsuperscript{3})\\
+PV by year & \$116,959.06 & \$113,995.19 & \$111,106.42\\
+Total PV & \$342,061 &  & \\
+\end{tabularx}
+\end{center}
+
+% Source PDF page 5
+
+\subsection*{Question 4}
+\textbf{TOPIC: PORTFOLIO CONSTRUCTION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Duke Barnette was recently hired as an analyst for the Highland University Endowment, a US-based endowment with \$30 billion in assets. Previously, Barnette worked at a US-based private foundation that outsourced the management of most of its \$1 billion investment portfolio and had a flow-through spending policy for donations.\par
+\noindent Barnette reviews the endowment's investment approach. The endowment favors active management, a high allocation to alternative investments, and internally managed assets. In addition, it uses a reference portfolio to define a risk-equivalent benchmark for the endowment portfolio.\par
+\noindent The endowment has a perpetual investment horizon and its investment objective is to increase long-term purchasing power by targeting a real annual return of 5\%.\par
+\noindent The spending policy is to pay out 4\% each year based on a 3-year moving average of asset values.\par
+\noindent Barnette reviews the endowment's current asset allocation and develops 10-year projected annual returns for each asset class, as shown in Exhibit 1. Inflation is projected to be 2\% per year during this period.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Asset Class & Current Allocation & 10-Year Projected Annual Return (Nominal)\\
+Global equity & 40\% & 6.5\%\\
+Private equity & 20\% & 8.5\%\\
+Real assets & 15\% & 5.0\%\\
+Hedge funds & 15\% & 5.0\%\\
+US Treasuries & 10\% & 2.0\%\\
+\end{tabularx}
+\end{center}
+
+% Source PDF page 6
+
+\noindent The endowment's CIO tells Barnette that the endowment is in the process of growing its ESG investing capabilities and that the risks associated with climate change should be factored into portfolio construction.\par
+\noindent Barnette believes that climate change has created attractive investment opportunities and suggests that the endowment focus on business segments in the area of climate adaptation.\par
+\noindent Compared to Barnette's previous employer, the endowment most likely：\par
+\noindent \textbf{A.} has lower liquidity needs.\par
+\noindent \textbf{B.} incurs lower market impact costs.\par
+\noindent \textbf{C.} has fewer investment professionals on its board.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the liquidity needs of university endowments are relatively low compared to foundations.\par
+\noindent Also, annual net spending is at least 5\% of assets for US foundations, whereas annual net spending is typically 2\% to 4\% of assets （after alumni gifts and donations） for US university endowments.\par
+\noindent B.Incorrect because large institutional investors also face the costs of market impact given their sizable trading orders.\par
+\noindent Because the endowment manages 30 times the assets of Barnette's previous employer, the endowment likely incurs higher （not lower） market impact costs.\par
+\noindent C.Incorrect because the boards of foundations tend to be different in terms of skill sets than the boards of endowments. University endowments typically have alumni sitting on their boards—people with a special relationship to the university and who may have significant financial market skills （for example, in private equity or hedge funds）.\par
+\noindent Board members for foundations, however, are typically individuals involved with grant making and not necessarily investment professionals.\par
+\subsection*{Question 5}
+
+% Source PDF page 7
+
+\noindent The endowment's investment approach is most consistent with the：\par
+\noindent \textbf{A.} Norway model.\par
+\noindent \textbf{B.} Canada model.\par
+\noindent \textbf{C.} endowment model.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the Norway model is characterized by a 60\%/40\% equity/fixed-income allocation, few alternatives, largely passive investments, tight tracking error limits, and the benchmark as a starting position.\par
+\noindent The endowment favors active management and a high allocation to alternatives. In addition, the use of a reference portfolio as a risk-equivalent benchmark （as the endowment does） is unique to the Canada model.\par
+\noindent B.Correct because the endowment favors active management, a high allocation to alternative investments， internally managed assets, and the use of a reference portfolio, and the Canada model is characterized by high alternatives exposure, active management, and insourcing. Also, among the unique and innovative features of the Canada model is the "reference portfolio."\par
+\noindent C.Incorrect because the endowment model is characterized by high alternatives exposure, active management, and outsourcing. In this case, the endowment favors internally managed assets. In addition, the use of a reference portfolio as a risk-equivalent benchmark （as the endowment does） is unique to the Canada model.\par
+\subsection*{Question 6}
+\noindent Based on Barnette's projections, the endowment's 10-year projected annual return is：\par
+\noindent \textbf{A.} lower than its target.\par
+\noindent \textbf{B.} equal to its target.\par
+
+% Source PDF page 8
+
+\noindent \textbf{C.} higher than its target.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the endowment's stated investment objective is a long-term real annual return of 5\%， while Barnette's projected annual real rate of return for the endowment is 4\% arithmetically （3.92\% geometrically）， calculated as follows：\par
+\noindent Global equity： （40\%） （6.5\%） = 2.6\%\par
+\noindent Private equity： （20\%） （8.5\%） = 1.7\%\par
+\noindent Real assets： （15\%） （5.0\%） = 0.75\%\par
+\noindent Hedge funds： （15\%） （5.0\%） = 0.75\%\par
+\noindent US Treasuries： （10\%） （2.0\%） = 0.2\%\par
+\noindent Projected nominal return = 2.6\% + 1.7\% + 0.75\% + 0.75\% + 0.2\% = 6.0\%\par
+\noindent Projected annual real rate of return = Projected nominal return - Projected inflation rate = 6\% -2\% = 4\% （arithmetic）\par
+\noindent Alternatively， （1.06 / 1.02） -1 = 3.92\% （geometric）\par
+\noindent B.Incorrect because the endowment's projected annual real return of 4\% arithmetically （or 3.92\% geometrically） is below the target of 5\% rea.\par
+\noindent C.Incorrect because the endowment's projected annual real return of 4\% arithmetically （or 3.92\% geometrically） is below the target of 5\% real.\par
+\subsection*{Question 7}
+\noindent Which of the following business segments is best aligned with Barnette's suggested focus for the endowment's climate-related investments？\par
+\noindent \textbf{A.} Smart grids\par
+\noindent \textbf{B.} Clean energy\par
+
+% Source PDF page 9
+
+\noindent \textbf{C.} Sustainable agriculture\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because smart grids are characterized as climate mitigation opportunities. Climate mitigation includes companies that are positioned to benefit, directly or indirectly, from efforts to curb or mitigate the long-term effects of global climate change, to address the environmental challenges presented by global climate change, or to improve the efficiency of resource consumption.\par
+\noindent B.Incorrect because clean energy is characterized as a climate mitigation opportunity. Climate mitigation includes companies that are positioned to benefit, directly or indirectly, from efforts to curb or mitigate the long-term effects of global climate change, to address the environmental challenges presented by global climate change, or to improve the efficiency of resource consumption.\par
+\noindent C.Correct because sustainable agriculture is characterized as a climate adaptation opportunity. Climate adaptation includes companies that would help better adjust to actual or expected future change in climate with an aim to reduce vulnerability to the harmful effects of climate change, such as food insecurity, sea-level rise, and frequent extreme weather events.\par
+\subsection*{Question 8}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+
+% Source PDF page 10
+
+\noindent Anna Kalamakis is an investment consultant specializing in liability-driven investing.\par
+\noindent She meets with Jake Christie, the CFO of Otton Corp.， a power generation company. Christie would like to immunize an outstanding zero-coupon bond liability that matures in five years. The liabillity has a book value of \$853 million and a market value of \$850 million. She considers the three portfolios in Exhibit 1 for the immunization. All three portfolios have sufficiently close cash flow yields. The yield curve is upward sloping.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Portfolio A & Portfolio B & Portfolio C\\
+Market value (\$ millions) & 845.00 & 851.30 & 853.00\\
+Macaulay duration & 5.10 & 5.01 & 5.04\\
+Convexity & 25.00 & 29.00 & 35.00\\
+\end{tabularx}
+\end{center}
+\noindent Kalamakis knows that, as the duration changes over time, the immunization portfolio needs to be rebalanced.\par
+\noindent She considers using two interest rate derivatives for this purpose: government bond futures and market reference rate （MRR） interest rate swaps. She evaluates which derivative would introduce the least amount of spread risk to the immunization.\par
+\noindent Kalamakis then meets with another client, Mike Samuelson, who is the manager of the Nexus Forge defined benefit pension plan. The plan was previously immunized and now has a duration gap. The plan's characteristics are presented in Exhibit 2.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Market value of liabilities (\$ millions) & 729\\
+Market value of assets (\$ millions) & 687\\
+Modified duration of liabilities & 11.36\\
+Modified duration of assets & 7.02\\
+Basis point value (BPV) of liabilities (\$) & 828,144\\
+BPV of assets (\$) & 482,274\\
+\end{tabularx}
+\end{center}
+\noindent Samuelson is concerned about the pension plan's interest rate exposure if the duration gap is not closed. He asks Kalamakis to analyze how the plan's funding status would change under three yield curve scenarios.\par
+\noindent a parallel upward shift a parallel downward shift a bear steepening with short-term rates remaining unchanged Kalamakis recommends using a 10-year, 2.90\% receiVe-fixed interest rate swap with an effective duration of 8.24 and a BPV of \$0.1743 per \$100 of notional principal to close the plan's duration gap.\par
+
+% Source PDF page 11
+
+\noindent Determine which portfolio best immunizes Otton's zero-coupon bond liability.\par
+\noindent （Portfolio A, Portfolio B, Portfolio C） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Kalamakis should recommend the portfolio that covers the value of the liability and minimizes the structural risks of twists and non-parallel shifts in the yield curve. Portfolio B is the only portfolio that satisfies all three criteria for immunizing a single liability: 1. has an initial market value that equals or exceeds the present value of the liability, 2. has a portfolio Macaulay duration that matches the liability's due date, and 3. minimizes the portfolio's convexity statistic.\par
+\noindent Market value: The immunization portfolio should have a market value that is equal to or exceeds the market value of the liability. Portfolio A has a market value of \$845 million, below the market value of the liability of \$850 million. So Kalamakis can only consider Portfolios B and C, which have higher market values than the nability.\par
+\noindent Macaulay duration and convexity: Both Portfolios B and C have duration that is Close to that of the liability （5.01 and 5.04, respectively）； however, Portfolio B has lower convexity of 29 versus Portfolio C's convexity of 35.\par
+\noindent Therefore, Portfolio B will be best for immunization as it will minimize structural risk.\par
+\subsection*{Question 9}
+\noindent Determine which of the derivatives that Kalamakis considers for rebalancing would introduce the least amount of spread risk to the Otton's immunization. （Government bond futures, Interest rate swaps） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 12
+
+\noindent The futures contracts are based on government bonds whereas Otton's liability is a corporate bond. Typically， there is less volatility in the corporate/swap spread than in the corporate/government bond spread because both the swap rate and corporate bond yields contain credit risk vis-a-vis government bonds. Therefore, one of the usual advantages to hedging corporate bond risk with interest rate swaps is that those derivatives pose less spread risk than government bond futures contracts.\par
+\subsection*{Question 10}
+\noindent Determine which interest rate scenario would most likely cause the funding status of the Nexus Forge pension plan to deteriorate.\par
+\noindent （Parallel upward shift, Paralle. downward Shift, Bear steepening） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent If interest rates go down, the market value of the liabilities, which have a modified duration of 11.36, will increase by more than the market value of the assets, which have a modified duration of 7.02.\par
+\noindent As a result, the funding status of the plan will deteriorate.\par
+\noindent In a parallel upward shift scenario, the market value of liabilities will decrease by more than the market value of assets and the funding status of the plan will improve. In a bear steepening scenario, with short-term rates remaining unchanged and long-term rates going up, the market value of liabilities will decrease by more than the market value of assets and the funding status of the plan will improve.\par
+\subsection*{Question 11}
+\noindent Calculate the notional principal （in \$） of the interest rate swap that would reduce the duration gap of the Nexus Forge pension plan to zero.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 13
+
+\noindent The notional principal of the interest rate swap needed to reduce the duration gap to zero can be calculated with this expression：\par
+\noindent Asset BPV +［NP × Swap BPV/100］ = Liability BPV Asset BPV is \$482,274, liability BPV is \$828,144, and swap BPV is \$0.1743 per \$100 of notional principal.\par
+\noindent \$482,274 + ［NP x \$0.1743/\$100］ = \$828,144\par
+\noindent NP = ［\$828,144 - \$482,274］ ×\$100/\$0.1743 = \$198,433,735\par
+\subsection*{Question 12}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Marketdex, Inc. publishes various equity index products including the Marketdex Low Volatility Europe Index， which tracks 205 stocks from 13 European countries. Stocks from the UK, France, Switzerland, and Germany make up about 75\% of the index. Index returns are based on daily closing prices from each constituent stock’ s primary exchange （e.g, London Stock Exchange, Euronext Paris） converted to USD as of the primary market close. Currently, there are no listed futures for the Marketdex Low Volatility Europe Index, although the MSCI Minimum Volatility regional indices do have futures available in the US.\par
+\noindent Centerpoint Management and Research Company （CMR） manages and markets investment products in the US such as the Low Volatility Europe ETF （LVEU） and the Low Volatility Europe Institutional Shares mutual fund （LVEUX）.\par
+\noindent Both funds are designed to track the Marketdex Low Volatility Europe Index and are managed by the same team, resulting in similar portfolio compositions. Equity futures are used to manage cash flows for both funds, and trades are executed through major brokerage firms using market-on-close （MOC） orders.\par
+
+% Source PDF page 14
+
+\noindent For performance reporting, CMR applies the same pricing practices as Marketdex for the LVEUX mutual fund but follows pricing practices required for exchange-traded stocks for the LVEU ETF. Both CMR funds engage in securities lending and use local brokers to trade foreign stocks, with European brokers often offering commission-free MOC trades to attract passive investors. Typical commissions for market purchases average around 0.25\%. Key performance data for the two CMR funds is summarized in Exhibit 1.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Fund Name & Low Volatility Europe ETF (LVEU) & Low Volatility Europe Institutional Shares Mutual Fund (LVEUX)\\
+Number of holdings & 98 & 99\\
+Purchase cost (load) & N/A & 0.25\%\\
+Annual management fee & 0.22\% & 0.24\%\\
+3-year annualized tracking error & 1.15\% & 0.67\%\\
+3-year annualized excess return & 0.05\% & −0.03\%\\
+\end{tabularx}
+\end{center}
+\noindent The type of investment and portfolio construction approach most likely used by both the LVEU ETF and the LVEUX mutual fund is：\par
+\noindent \textbf{A.} full replication.\par
+\noindent \textbf{B.} derivatives-based.\par
+\noindent \textbf{C.} stratified sampling with optimization.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the number of holdings in both funds is about half the number of index constituents.\par
+\noindent Therefore, these funds do not attempt to fully replicate the index.\par
+\noindent B.Incorrect because a derivatives-based approach would be unlikely to hold as many as 98 or 99 issues and there is no indication that appropriate derivatives products exist to provide low-tracking-error performance relative to this low-volatility equity strategy.\par
+\noindent C.Correct because a stratified sampling approach combined with optimization could be used to limit the number of smaller holdings and is a plausible implementation to produce low tracking error with a somewhat reduced number of holdings.\par
+
+% Source PDF page 15
+
+\subsection*{Question 13}
+\noindent The factor that increases the published tracking error of the LVEU ETF but not the LVEUX mutual fund is most likely the：\par
+\noindent \textbf{A.} effect of management fees.\par
+\noindent \textbf{B.} effect of market bid-ask spreads on trade prices.\par
+\noindent \textbf{C.} difference in pricing practices between the index and the fund.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because management fees have a minimal impact on the LVEU ETF compared to the LVEUX mutual fund, as the annual fees differ by only a couple basis points.\par
+\noindent B.Incorrect because mutual fund performance is reported using the same asset closing prices as the index provider, so any tracking error would be due to differences in portfolio composition rather than pricing. ETFs are traded intraday like stocks, but daily returns are based on market close prices which do not account for bid-ask spreads. Although ETF authorized participants may incur bid-ask spreads when creating or redeeming units, these transactions are in kind and do not incur spread costs for the fund itself.\par
+\noindent C.Correct because index constituent prices and returns are based on the closing prices of the primary markets, with major European exchanges closing at 4:30 p.m. London time （11:30 a.m. New York time）.\par
+\noindent Both daily index returns and mutual fund prices and returns are determined using equity prices and foreign exchange rates published at this time. For the ETF, which trades in the US like a stock, the daily price is the last trade price at the US market close. Although the ETF holdings'local currency prices remain unchanged after European markets close, changes in foreign exchange rates （e.g.， EUR/USD and GBP/USD） and market sentiment in US afternoon trading are reflected in the ETF's trading price during the remainder of the day.\par
+
+% Source PDF page 16
+
+\noindent This may lead to increased tracking error for the LVEU ETF compared to the LVEUX mutual fund, which does not experience similar effects.\par
+\subsection*{Question 14}
+\noindent The factor that decreases a fund investor's realized excess return in the LVEU ETF but not the LVEUX mutual fund is most likely the：\par
+\noindent \textbf{A.} effect of management fees.\par
+\noindent \textbf{B.} effect of market bid-ask spreads on trade prices.\par
+\noindent \textbf{C.} difference in pricing practices between the index and the fund.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the effect of management fees cannot be worse for LVEU than for LVEUX since the fees are slightly smaller, 0.22\% vs. 0.24\%.\par
+\noindent B.Correct because a fund investor's realized returns include the effect of both direct and indirect trading costs. The direct cost to purchase shares of each fund （commissions for LVEU, the load for LVEUX） are both about 0.25\%.\par
+\noindent However, investor trades in ETF shares are also subject to indirect market bid-ask spread costs in the same manner as ordinary equity trades. In contrast, mutual fund shares are traded directly with the fund management company at the daily fund price with no market spread effect. In addition, fund manager trades for the mutual fund portfolio can be accomplished at the same net market closing prices used in determining benchmark index returns due to the zero-commission trading arrangements offered by the European brokers.\par
+\noindent C.Incorrect because, although differences in pricing practices contribute to tracking error, they would be expected to have a random effect on an investor's realized returns, i.e.， no consistently negative （or positive） effect.\par
+\subsection*{Question 15}
+
+% Source PDF page 17
+
+\noindent The impact on fund excess returns of securities lending activity is most likely：\par
+\noindent \textbf{A.} positive for both funds.\par
+\noindent \textbf{B.} negative for both funds.\par
+\noindent \textbf{C.} positive for one fund and negative for the other.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because securities lending generates revenue for the lending fund, and both funds participate in the CMR securities lending program. All securities lending activity will contribute positively to fund performance and have no negative impact on returns. Although the amount of securities lending revenue to each fund may be unpredictable, the direction of its impact is not.\par
+\noindent B.Incorrect because both funds participate in the CMR securities lending program and all securities lending activity will contribute positively to fund performance.\par
+\noindent C.Incorrect because both funds participate in the CMR securities lending program and all securities lending activity will contribute positively to fund performance.\par
+\subsection*{Question 16}
+\textbf{TOPIC: PORTFOLIO CONSTRUCTION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+
+% Source PDF page 18
+
+\noindent Boris Yankov is a fixed-income investment consultant. He is reviewing various fixed-income strategies for three clients.\par
+\noindent Client A, a pension fund, has a bond portfolio of only short-term and long-term government bonds. Yankov recommends adding a corporate bond fund to Client A's portfolio. Client A plans to use 50\% leverage when buying the corporate bond fund. The corporate bond fund's expected return is 9.1\% for the next year. Client A's cost of borrowing is 6.0\% and the annualized required rate of return for the levered investment is a minimum of 11.5\%.\par
+\noindent Client A is also considering adding one of the three bonds shown in Exhibit 1 to its portfolio and is concerned about differences in liquidity. Based on the bonds' characteristics in Exhibit 1, Yankov determines which of the three bonds has the lowest liquidity premium.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+Characteristic & Bond X & Bond Y & Bond Z\\
+Credit rating & A & A & BBB\\
+Maturity & 3 years & 5 years & 5 years\\
+Bond issues outstanding from the issuer & 13 & 7 & 2\\
+\end{tabularx}
+\end{center}
+\noindent Client B asks for a breakdown of the expected return for one of their domestic bond portfolios. Yankov gathers the relevant characteristics and expectations for the bond portfolio in Exhibit 2. Yankov expects yield spreads to remain unchanged.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Notional principal of portfolio (in millions) & \$100.00\\
+Investment horizon & 1 year\\
+Current bond price & \$92.48\\
+Expected bond price in 1 year (assuming an unchanged yield curve) & \$94.00\\
+Average annual bond coupon payment (per \$100 par value) & \$1.00\\
+Average bond convexity in 1 year & 25\\
+Average bond modified duration in 1 year & 1.9\\
+Expected average change in benchmark yield-to-maturity & 0.5\%\\
+\end{tabularx}
+\end{center}
+\noindent Finally, Yankov works with Client C which has an allocation to callable bonds in their portfolio. Yankov expects interest rates to change over the coming year and recommends the client sell the callable bonds and replace them with non-callable bonds while maintaining the same portfolio duration. Client C asks how the convexity of the portfolio would be affected.\par
+
+% Source PDF page 19
+
+\noindent Determine if the leveragea corporate bond fund investment meets Client A's minimum return requirement.\par
+\noindent （Does meet, Does not meet） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Leverage increases portfolio returns if the securities in the portfolio have returns higher than the cost of borrowing.\par
+\noindent Leveraged return = r1 + VB / VE （r1- rB） where：\par
+\noindent r1 = Return on the invested funds （investment returns） = 9.1\%\par
+\noindent VB = Borrowea funds = 50\%\par
+\noindent VE = Value of the portfolio' s equity = 100\%\par
+\noindent rB = Borrowing rate （cost of borrowing） = 6\%\par
+\noindent The leveraged investment return for the corporate bond fund is：\par
+\noindent 9.1\% +50\%/ 100\% × （9.1\%-6.0\%） = 9.1\%+0.5 × 3.1\% = 9.1\% +1.55\% = 10.65\%\par
+\noindent This does not meet the client's required return of 11.5\% from the leveraged investment and hence the investment should not be made.\par
+\subsection*{Question 17}
+\noindent Determine which bond most likely has the lowest liquidity premium.\par
+\noindent （Bond X, Bond Y, Bond Z） Justify your response with two reasons.\par
+\noindent Note: Each justification should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 20
+
+\noindent A bond's liquidity is determined by several factors. Bonds of large, high-credit-quality corporations that have many outstanding bond issues are the most liquid among corporate bonds, and thus they have relatively low bid-ask spreads compared with smaller, less creditworthy companies. Liquid bonds have lower liquidity premium than illiquid bonds.\par
+\noindent Bond X has the same credit quality as Bond Y but has more bonds outstanding and shorter maturity and is likely the more liquid holding. Bond X has lower maturity, has better credit quality, has more bonds outstanding than Bond Z and hence is the more liquid holding. While Bond Y and Bond Z have the same maturity, neither would be more liquid when compared to Bond X which has a shorter maturity and more bond issues outstanding.\par
+\noindent Low credit ratings, longer time since issuance, smaller issuance size, smaller issuance outstanding, and longer time to maturity typically are associated with lower liquidity （and thus a higher liquidity premium）.\par
+\noindent Conversely, higher credit quality, higher issuance outstanding and shorter time to maturity are typically associated with higher liquidity （and thus a lower liquidity premium）.\par
+\noindent Regarding credit quality, an investor is likely to find that bonds of a highly creditworthy government issuer are more liquid, have greater price transparency, and have lower search costs than bonds of, for example, a corporate issuer with lower credit quality.\par
+\subsection*{Question 18}
+\noindent Calculate the rolling yield for Client B's bond portfolio.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The sum of the coupon income and the rolldown return is referred to as the bond' s rolling yield.\par
+\noindent Coupon income （or current yield） = Annual coupon payment / Current bond price = \$1.00/ \$92.48 = 1.08\%\par
+\noindent Rolldown return = （Bond price End-of-horizon period - Bond price Beginning-of-horizon period） / Bond price Beginning-of-horizon period = （\$94.00 - \$92.48）/ \$92.48 = \$1.52/ \$92.48 = 1.64\%\par
+
+% Source PDF page 21
+
+\noindent Rolling yield = 1.08\% + 1.64\% = 2.72\%\par
+\subsection*{Question 19}
+\noindent Determine the most likely impact on Client C's portfolio convexity if Yankov's recommendation is implemented.\par
+\noindent （Decrease, Remain the same, Increase） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Client B's bond portfolio consists of an allocation to callable bonds （which have negative convexity）.\par
+\noindent A callable bond exhibits negative convexity because when interest rates fal, its price does not increase as much as a non-callable bond as it is likely to be called by the issuer at par.\par
+\noindent Yankov's recommendation to replace callable bonds with non-callable bonds of the same duration will increase the convexity of the portfolio （sell negative convexity. buy positive convexity）. Convexity is more valuable when yields to maturity are volatile. Since Yankov expects the yield to maturity to be more volatile in the future, he recommends increasing convexity, by selling negative convexity.\par
+\subsection*{Question 20}
+\textbf{TOPIC: ETHICAL AND PROFESSIONAL STANDARDS}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+
+% Source PDF page 22
+
+\noindent Martin Johnson, CFA, is a portfolio manager at Blanco Asset Management, a firm that advises large non-profit organizations.\par
+\noindent Johnson obtains a meeting with non-profit organization VR Research, which is searching for a new firm to manage its endowment portfolio. In preparing for the meeting, Johnson reviews a list of selected current clients who have given their permission to appear in Blanco's marketing materials. Johnson meets with Michael Reed, the VR board chairman, and delivers the list. Reed tells Johnson that he is impressed by the inclusion of VR's largest competitor in Blanco's client list. A few days later, Johnson learns that the list was Incorrect as Blanco had received a termination notice from VR's competitor prior to the meeting with Reed.\par
+\noindent Johnson does not communicate to Reed that the mandate of VR's competitor has been terminated.\par
+\noindent Johnson learns that Reed is a candidate in an upcoming local political election. After the meeting, Johnson makes a substantial monetary contribution to Reed's election campaign fund. He does not disclose his contribution to Blanco. One month later, Blanco wins the VR mandate and Johnson is named the portfolio manager for the account.\par
+\noindent Johnson is approached by a stock promoter for Surf Pharma Inc. The promoter offers to pay Johnson a commission fee if he purchases Surf Pharma stock for clients. Johnson analyzes Surf Pharma and concludes that it is a suitable investment for VR. After purchasing Surf Pharma's stock for the VR account, Johnson is invited to join the board of Surf Pharma. He will receive \$50,000 per year from Surf Pharma for his service as a board director. Johnson's role as a Surf Pharma director is disclosed to Blanco clients.\par
+\noindent Johnson builds substantial positions in Seagull Biotech Inc. stock for the VR account, his personal account， and a proprietary Blanco account. After a strong earnings report, Seagull shares surge well past Johnson's price target. Johnson's updated research suggests that Seagull is now overvalued. He sells VR's position, then executes a block trade that includes both his own shares and those in the Blanco account. Because Seagull's share price continues to rise during this time, he realizes a higher price in his own and in Blanco's account than he did for VR.\par
+\noindent Does Johnson violate the Standards in his actions involving Blanco's client list？\par
+\noindent \textbf{A.} No\par
+\noindent \textbf{B.} Yes, by delivering the client list with incorrect information\par
+
+% Source PDF page 23
+
+\noindent \textbf{C.} Yes, by failing to communicate the correction to the client list\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because Standard I（C） states that Members and Candidates must not knowingly make any misrepresentations relating to investment analysis, recommendations, actions or other professional activities.\par
+\noindent A misrepresentation may be made by noncorrection of known errors. Johnson was not aware of the termination of the mandate of VR's competitor when the Blanco client list was distributed, but he became aware of it after the meeting with Reed and should have informed Reed of the termination. As a result, he is in violation of Standard I（C）.\par
+\noindent B.Incorrect because Standard I（C） states that Members and Candidates must not knowingly make any misrepresentations relating to investment analysis, recommendations, actions or other professional activities.\par
+\noindent Because Johnson did not knowingly make the misrepresentation at the time he first delivered the client list to Reed, he did not violate Standard I（C） at that point. The marketing department was responsible for the client list and Johnson did not know that the list was inaccurate at the time he delivered it to Reed. However, he did violate Standard I（C） once he found out that the list was not correct and did not notify Reed\par
+\noindent C.Correct because Standard I（C） states that Members and Candidates must not knowingly make any misrepresentations relating to investment analysis, recommendations, actions or other professional activities.\par
+\noindent misrepresentation may be made by noncorrection of known errors. By failing to inform Reed that the mandate of VR's competitor had been terminated, Johnson has violated Standard I（C）. Even though he may not have been directly responsible for the misrepresentation concerning the mandate of VR's competitor in Blanco's client list, Johnson became aware of the misrepresentation and should have informed Reed that the mandate of VR's competitor had been terminated.\par
+\subsection*{Question 21}
+\noindent With regard to his contribution to the election campaign fund, Johnson violates the Standard relating to independence and objectivity：\par
+
+% Source PDF page 24
+
+\noindent \textbf{A.} only because Reed is a prospective client.\par
+\noindent \textbf{B.} only because Johnson does not disclose the contribution to Blanco.\par
+\noindent \textbf{C.} both because Reed is a prospective client and because Johnson does not disclose the contribution to Blanco.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because Standard I（B） Independence and Objectivity states that Members and Candidates must use reasonable care and judgment to achieve and maintain independence and objectivity in their professional activities. Members and Candidates must not offer, solicit, or accept any gift, benefit, compensation or consideration that reasonably could be expected to compromise their own or another's independence and objectivity. Johnson's contribution to Reed's political campaign fund is done with the intent to gain Reed's favor at a time when VR's board is considering whether to approve Blanco's mandate and can reasonably be expected to compromise Reed's independence and objectivity towards Blanco and Johnson. To that extent， Johnson's contribution is in violation of Standard I（B）.\par
+\noindent B.Incorrect because Standard I（B） Independence and Objectivity states that Members and Candidates must use reasonable care and judgment to achieve and maintain independence and objectivity in their professional activities. Members and Candidates must not offer, solicit, or accept any gift, benefit, compensation or consideration that reasonably could be expected to compromise their own or another's independence and objectivity. Johnson's failure to disclose the political contribution given to Reed （a prospective client） to Blanco （his employer） is not a violation of Standard I（B）， which is a professionalism standard that addresses the action itself rather than any related disclosure. In addition, this is a personal political contribution and， even if it was made with the intent to influence the manager selection process, Johnson's and Blanco's interests in obtaining a new client for the firm are aligned （i.e.， there is no issue of conflict of interest with the employer）.\par
+\noindent C.Incorrect because, although Johnson's contribution to Reed's political campaign fund at a time when VR's board is considering whether to approve Blanco's mandate can reasonably be expected to compromise Reed's independence and objectivity towards Blanco and Johnson, Johnson's failure to disclose the political contribution given to Reed （a prospective client） to Blanco （his employer） is not a violation of Standard I（B）， which is a professionalism standard that addresses the action itself rather than any related disclosure. In addition, this is a personal political contribution and, even if it was made with the intent to influence the manager selection process, Johnson's and Blanco's interests in obtaining a new client for the firm are aligned （i.e.， there is no issue of conflict of interest with the employer）.\par
+
+% Source PDF page 25
+
+\subsection*{Question 22}
+\noindent To comply with the Standards, what must Johnson disclose to VR regarding Surf Pharma？\par
+\noindent \textbf{A.} The commission fee only\par
+\noindent \textbf{B.} The board compensation only\par
+\noindent \textbf{C.} Both the commission fee and the board compensation\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because Standard VI（A） Disclosure of Conflicts states that Members and Candidates must make full and fair disclosure of all matters that could reasonably be expected to impair their independence and objectivity or interfere with respective duties to their clients, prospective clients, and employer. Members and Candidates must ensure that such disclosures are prominent, and are delivered in plain language, and communicate the relevant information effectively. Under Standard VI（A）， members and candidates are required to disclose additional compensation arrangements for recommending and selling stock to their clients. Under Standard VI（A）， Johnson is required to disclose to VR as his client the commission fee as additional compensation provided by Surf Pharma for the purchase of the stock in VR's portfolio.\par
+\noindent B.Incorrect because, under the Code and Standards, Johnson is not required to disclose to clients the amount of the compensation for serving on the Surf Pharma board. Standard VI（A） Disclosure of Conflicts states that Members and Candidates must make full and fair disclosure of all matters that could reasonably be expected to impair their independence and oojectivity or interfere with respective duties to their clients, prospective clients, and employer. Members and Candidates must ensure that such disclosures are prominent, and are delivered in plain language, and communicate the relevant information effectively. Johnson's position on the board of Surf Pharma must be disclosed to clients as it could impair his objectivity. However, he need not disclose his compensation as a board member to his clients as it is not a referral fee.\par
+
+% Source PDF page 26
+
+\noindent C.Incorrect because Johnson is not required to disclose to VR the amount of compensation he receives from serving on the Surf Pharma board. Standard VI（A） Disclosure of Conflicts states that Members and Candidates must make full and fair disclosure of all matters that could reasonably be expected to impair their independence and objectivity or interfere with respective duties to their clients, prospective clients, and employer. Members and Candidates must ensure that such disclosures are prominent, and are delivered in plain language, and communicate the relevant information effectively. Under Standard VI（A）， Johnson is required to disclose the commission fee to his client VR as additional compensation he receives for recommending stocks to VR. Johnson's position on the board of Surf Pharma must also be disclosed to clients as it could impair his objectivity. However, he need not disclose his compensation as a board member to his clients as it is not a referral fee.\par
+\subsection*{Question 23}
+\noindent When selling the Seagull Biotech shares, does Johnson violate the Standards？\par
+\noindent \textbf{A.} No\par
+\noindent \textbf{B.} Yes, because he sold his own shares at the same time as those of his employer\par
+\noindent \textbf{C.} Yes, because he obtained a better price for himself and his employer than for the client\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because Standard VI（B） Priority of Transactions states that investment transactions for clients and employers must have priority over investment transactions in which a Member or Candidate is the beneficial owner. By executing his order simultaneously with that of the Blanco account, Johnson violates the Standard\par
+\noindent B.Correct because members or candidates may undertake transactions in accounts for which they are a beneficial owner only after their clients and employers have had adequate opportunity to act on a recommendation. By executing his order simultaneously with that of the Blanco account, Johnson violates Standard VI（B） Priority of Transactions.\par
+
+% Source PDF page 27
+
+\noindent C.Incorrect because, under the Standards, the fact that Johnson sold his own and his employer's Seagull position at a better price than his client's is not relevant; he violated Standard VI（B） Priority of Transactions because he executed the trade for his own account simultaneously with that for his employer's account.\par
+\subsection*{Question 24}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Leia Christensen is an equity fund manager. She manages two funds that follow a growth at a reasonable price （GARP） strategy. The Opportunities Fund is a small-cap and mid-cap fund, while the Horizons Fund is a large-cap fund.\par
+\noindent Due to the growth of the Opportunities Fund, the average trade sizes and trade volumes of the Opportunities Fund and the Horizons Fund are now similar. Christensen examines the difference in the slippage costs between the two funds in the current upward trending market.\par
+\noindent Christensen recently increased the Horizons Fund's allocation to the utilities sector, reducing its underweight to its benchmark. This increased allocation was funded using the fund's cash holdings. She reviews the risk profile of the fund after the allocation change.\par
+\noindent Christensen considers two companies as possible investments for the Horizons Fund. She wants to determine which company is most suitable for the fund based on the GARP approach. Selected information of the two companies is shown in Exhibit 1.\par
+
+% Source PDF page 28
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\scriptsize
+\begin{tabularx}{\linewidth}{*{6}{>{\raggedright\arraybackslash}X}}
+Company & Share Price & 12-Month Forward EPS & 3-Year EPS Growth Forecast & Dividend Yield & Sector Average P/E\\
+1 & \$25.94 & \$3.38 & 9.7\% & 1.7\% & 11.1\\
+2 & \$166.01 & \$5.84 & 13.2\% & 3.0\% & 18.3\\
+\end{tabularx}
+\end{center}
+\noindent Christensen's research team has identified Company 3 as a potential activist investor target and as a potential investment for the Horizons Fund. Company 3 sells digital interactive fitness products and has a market capitalization of \$13 billion. Despite strong growth in the years following its IPO, competitive pressure has recently eroded its sales growth and the company has struggled to maintain its growth relative to its peers.\par
+\noindent Following a net loss reported for the past year, the company's share price declined 44\%.\par
+\noindent The company's corporate governance has been classified as better-than-average when compared to its peers by an independent research firm.\par
+\noindent Determine which fund most likely has higher slippage costs.\par
+\noindent （Horizons Fund, Opportunities Fund） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Slippage is often measured as the difference between the execution price and the midpoint of the bid and ask quotes at the time the trade was first entered. It incorporates both the effect of volatility/trend costs and market impact. Volatility/trend costs are the costs associated with buying in a rising market and selling in a declining market. Studies have shown that small-cap stocks have consistently had higher effective trading costs than large-cap stocks. It is difficult to quantify this cost, out we know intuitively that a given trading volume causes a larger price move for a less liquid asset. The larger a trade size relative to a stock's average daily volume, the more likely the trade will affect prices.\par
+\noindent In the case, the Opportunities Fund is a small-and mid-cap fund, while the Horizons Fund is a large-cap fund.\par
+\noindent Since the average size of the trades of both funds is similar and the trade volumes are comparable, slippage costs would be higher for the Opportunities Fund.\par
+
+% Source PDF page 29
+
+\subsection*{Question 25}
+\noindent Determine, based on the recent change in its asset allocation, the most likely effect on the Horizons Fund's active risk.\par
+\noindent （Decrease, No change, Increase） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Active risk depends on the difference between the security weights in the portfolio and the security weights in the benchmark. On the other hand, cash has higher active risk because it has a low correlation with the equity benchmark. Therefore, by reducing cash to reduce the utilities sector deviation from the benchmark weight, active risk decreases.\par
+\subsection*{Question 26}
+\noindent Determine, based on the GARP approach, which company is most suitable for the Horizons Fund.\par
+\noindent （Company 1, Company 2） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Company 1's forward P/E is 25.94/3.38 = 7.67, and its P/E-to-growth ratio （PEG） is 7.67/9.7 = 0.79.\par
+\noindent Company 2's forward P/E is 166.01/5.84 = 28.43, and its P/E-to-growth ratio （PEG） is 28.43/13.2 = 2.15.\par
+\noindent GARP （growth at a reasonable price） is a sub-discipline within growth investing. This approach is used by investors who seek out companies with above-average growth that trade at reasonable valuation multiples and is often referred to as a hybrid of growth and value investing. Many investors who use GARP rely on the P/E-to-growth （PEG） ratio.\par
+\subsection*{Question 27}
+\noindent Discuss why Company 3 would be considered an attractive investment by an activist investor.\par
+
+% Source PDF page 30
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Activist investors look for specific characteristics in deciding which companies to target. On average, target companies feature slower revenue and earnings growth than the market, suffer negative share price momentum and have weaker-than-average corporate governance.\par
+\noindent npany 3 is most likely an activist target as it is not able to maintain its growth compared to rivals and suffers negative share price momentum. Both of these elements are required for the company to be considered attractive. If sales growth has declined without a share price decline or the price declines without a growth decline, then the activist investor may not be able to make changes to improve the share price， which is their objective.\par
+\noindent The recent net loss and better-than-average corporate governance would not make Company 3 attractive to an activist investor. The recent net loss does not signal a sustained operating challenge and the better corporate governance does not provide as much opportunity to make management changes to improve growth and share price as in companies with weaker-than-average governance.\par
+\subsection*{Question 28}
+\textbf{TOPIC: PERFORMANCE MEASUREMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Valerie Janovich is the performance consultant for the defined benefit pension plan of Palmer School District.\par
+\noindent The plan has allocations to equities and bonds and delegates portfolio management to external managers.\par
+\noindent In a meeting with the plan trustees, Janovich first discusses the performance of the plan's equity allocation.\par
+\noindent The plan has one all-cap growth manager and one large-cap value manager, and has overweighted its allocation to growth relative to its benchmark. Exhibit 1 presents the Brinson returns-based attribution at the plan level. In her attribution analysis, Janovich includes the interaction effect as part of selection.\par
+
+% Source PDF page 31
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Selection & Allocation & Total\\
+Growth manager & 0.87\% & 0.14\% & 1.01\%\\
+Value manager & 0.06\% & 0.14\% & 0.20\%\\
+\end{tabularx}
+\end{center}
+\noindent A trustee asks Janovich about the equity benchmarks used in the attribution analysis. Janovich states that each equity benchmark reflects the investment discipline of the manager and incorporates restrictions on security weights imposed by the plan.\par
+\noindent Another item on the meeting agenda is whether to hire a small-cap value manager that Janovich has evaluated. Compared to its chosen benchmark, for the past 20 quarters the manager's upside capture was 112\% and its downside capture was 95\%.\par
+\noindent Janovich is evaluating an alternative benchmark for the small-cap value manager. Janovich uses the following characteristics to test the benchmark' s quality.\par
+\noindent The correlation between active returns and style returns is 0.15\par
+\noindent The correlation between style returns and returns in excess of the broad market is 0.80\par
+\noindent Both correlations are statistically different from zero\par
+\noindent The value added by the plan's decision to hire the growth manager is：\par
+\noindent \textbf{A.} 0.14\%.\par
+\noindent \textbf{B.} 0.87\%.\par
+\noindent \textbf{C.} 1.01\%.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the allocation part of the return attribution measures the value added by the Plan sponsor deviating from its strategic （i.e.， benchmark） allocations. The allocation part of the return attribution is 0.14\% and represents only the value associated with the deviation from benchmark weights, not the decision to hire the growth manager.\par
+
+% Source PDF page 32
+
+\noindent B.Correct because the value added from hiring the growth manager is that part of the return associated with selection plus interaction. After the Plan makes its decision to overweight growth, the value added by the manager that they hired is the selection plus interaction part of the return attribution. Looking to Exhibit 1， the selection plus interaction is 0.87\%.\par
+\noindent C.Incorrect because this is the total amount of value added （1.01\%） due to the growth manager and includes both the selection effect （value added by that manager's decisions = 0.87\%） and the allocation effect （due to deviating from the Plan's benchmark weights = 0.14\%）.\par
+\subsection*{Question 29}
+\noindent The benchmarks used for the equity managers are best described as：\par
+\noindent \textbf{A.} returns-based.\par
+\noindent \textbf{B.} capitalization-based.\par
+\noindent \textbf{C.} custom security-based.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a returns-based benchmark （i.e.， a Sharpe style analysis） is a type of benchmark where a portfolio is related to a set of factors that explain portfolio returns. No returns-based analysis is done by Janovich.\par
+\noindent B.Incorrect because a capitalization-based index would not reflect client restrictions. Janovich states in the case that the benchmark does reflect client restrictions.\par
+
+% Source PDF page 33
+
+\noindent C.Correct because a benchmark that reflects the manager's investment discipline that includes the restrictions placed by the client is best described as a custom security-based benchmark. Capitalization-based indices do not reflect client restrictions, so the only class of benchmark available is a custom type benchmark. Janovich notes that the benchmark does reflect Plan restrictions on security weights.\par
+\subsection*{Question 30}
+\noindent The capture ratios for the small-cap value manager show：\par
+\noindent \textbf{A.} a concave return profile.\par
+\noindent \textbf{B.} a return profile with negative asymmetry.\par
+\noindent \textbf{C.} outperformance when the benchmark return was negative.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the manager's capture ratio, 112/95, is greater than one, indicating a convex return profile. A concave return profile has a capture ratio less than one.\par
+\noindent B.Incorrect because the upside and downside capture demonstrate a return profile with positive asymmetry， not negative asymmetry. The return profile can be described using the capture ratio which is defined as the ratio of upside capture （112\%） to downside capture （95\%）.\par
+\noindent The capture ratio （112\%/95\%） is clearly greater than 1.0, and a value greater than 1.0 demonstrates a return profile that has positive asymmetry.\par
+\noindent C.Correct because a downside capture ratio < 100\% （it is 95\%） shows that the portfolio manager outperformed the benchmark when the benchmark return was negative. In essence, downside capture is the ratio of the manager's return to the benchmark return when the benchmark return is negative. A value less than 100\% indicates that when the benchmark return is negative, the manager's return is less negative. In other words, the manager did better than the benchmark.\par
+\subsection*{Question 31}
+
+% Source PDF page 34
+
+\noindent Do the characteristics of the potential benchmark for the small-cap value manager indicate that it is a quality benchmark？\par
+\noindent \textbf{A.} Yes\par
+\noindent \textbf{B.} No, because of the correlation between active returns and style returns\par
+\noindent \textbf{C.} No, because of the correlation between style returns and returns in excess of the broad market\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a quality benchmark should have an insignificant correlation between active and style returns. In the vignette, we see that there is a significant correlation between A and S, so the new benchmark fails the quality test.\par
+\noindent B.Correct because the values reported in the vignette do not support a quality benchmark. Janovich examines two correlations：\par
+\noindent 1. Correlation between the manager's active return （A） and style return （S）\par
+\noindent 2. Correlation between the style return （S） and the excess return （E） where：\par
+\noindent A = Manager's active return = Portfolio return - Benchmark return = P - B\par
+\noindent S= Style return = B - M （where M is broad market）\par
+\noindent E= Excess return = P - M A good benchmark will exhibit zero correlation between A and S. That is, a good benchmark should show that the manager’s active decisions do not align with the style currently favored by the market （i.e.， the manager’s decisions are good in up/down markets）. In this case, however, the correlation between A and S of 0.15 is significantly different from zero, which does not support a quality benchmark.\par
+\noindent A good benchmark will also exhibit positive correlation between S and E. That is, when the manager’s style is in （out） of favor relative to the market, we expect both the benchmark and the account to outperform （underperform） the market - yielding a positive correlation. In this case, the correlation between S and E of 0.80 is signiicantly different from zero, which does support a quality benchmark.\par
+
+% Source PDF page 35
+
+\noindent C.Incorrect because a quality benchmark should have a statistically significant positive correlation between style and excess returns. In the vignette, we see that there is significant correlation between S and E, so the new benchmark does meet this part of the quality test.\par
+\subsection*{Question 32}
+\textbf{TOPIC: ASSET ALLOCATION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Dinesh Ferrera is a senior macro analyst at Lake Tree Associates, a wealth management firm that serves high-net-worth investors. Ferrera has been tasked with analyzing and forecasting asset class returns for various capital markets.\par
+\noindent Ferrera is using the building block approach to forecast expected fixed income returns in Country A, which is experiencing high growth and high inflation with the expectation of further increases in both. He believes that this growth and inflation are both being driven primarily by aggregate supply. Ferrera is considering the impact of these expectations on the term premium in Country A.\par
+\noindent Ferrera next examines the risks in the fixed-income market of Country B, an emerging market. He is aware that emerging market economies have many characteristics that make them more likely to experience distress. Using the macroeconomic data shown in Exhibit 1, Ferrera calculates several ratios to identify areas of potential vulnerability in Country B's economy.\par
+
+% Source PDF page 36
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Nominal GDP & \$175.00 billion\\
+Short-term external debt & \$8.00 billion\\
+Medium- and long-term external debt & \$134.00 billion\\
+Foreign exchange reserves & \$7.25 billion\\
+\end{tabularx}
+\end{center}
+\noindent Finally, Ferrera is considering whether to change the asset allocation of a 50/50 equity-fixed income portfolio invested in Country C. The economy is approaching the trough of its current business cycle. However, since the last time the asset allocation was changed, Country C has begun to experience higher overall trend growth due to faster growth in productivity. Ferrera does not believe that these developments have been sufficiently reflectea in stock or bond prices.\par
+\noindent Determine, given the expectations for growth and inflation, the most likely impact on the term premium in Country A （Decrease, Increase） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The term premium in Country A will most likely increase, for the following reasons： Level-dependent inflation uncertainty: Inflation is arguably the main driver of long-run variation in both nominal yields and the term premium. Higher levels of inflation （as in Country A） tend to coincide with greater inflation uncertainty. Hence, nominal yields rise with inflation because of changes in both expected inflation and the inflation risk component of the term premium.\par
+\noindent Ability to hedge recession risk: When growth and inflation are driven primarily by aggregate supply （as in Country A）， nominal bond returns tend to be positively correlated with growth, necessitating a higher term premium.\par
+\subsection*{Question 33}
+
+% Source PDF page 37
+
+\noindent Calculate, using data from Exhibit 1, one ratio whose level indicates potential vulnerability in Country B's economy.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Debt-to-GDP ratio = （\$8.00 billion + \$134.00 billion） / \$175.00 billion = 81.1\%. A debt-to-GDP ratio exceeding 70\%-80\%， perhaps of only mild concern for a developed market, is a sign of vulnerability for an emerging market.\par
+\noindent Foreign exchange reserves / short-term debt = \$7.25 billion / \$8.00 billion = 90.6\%.\par
+\noindent Foreign exchange reserves less than 100\% of short-term debt is risky.\par
+\subsection*{Question 34}
+\noindent Determine the most appropriate change in the equity allocation of the Country C portfolio.\par
+\noindent （Decrease, Increase） Justify your response with one reason related to the phase of the business cycle and one reason related to trend growth.\par
+\noindent Note: Each justification should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The equity allocation of the Country C portfolio should be increased.\par
+\noindent Regarding the phase of the business cycle, the best time to buy equities is generally when the economy is approaching the trough of the business cycle （as in Country C）. Valuation multiples and expected earnings growth rates are low and set to rise. At this stage of the cycle, the term premium is high （the yield curve is steep） and the credit premium is high （credit spreads are wide）.\par
+\noindent However, short-term interest rates are likely to start rising soon, and the yield curve can be expected to flatten again as the economy gains strength.\par
+\noindent Regarding trend growth, all else the same, an increase in trend growth （as in Country C） favors equities because it implies more rapid long-run earnings growth. Faster growth due to productivity is especially beneficial. In contrast, higher trend growth generally results in somewhat higher real interest rates, a negative for currently outstanding bonds.\par
+
+% Source PDF page 38
+
+\subsection*{Question 35}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Annabel Stirton is a fixed-income advisor for an investment consulting firm. Stirton analyzes strategies for two of her clients, State Brook Management and the Solid Stream Fund. The domestic yield curve is upward sloping.\par
+\noindent State Brook Management State Brook manages separately managed accounts （SMAs） for its clients. Stirton gathers information about the portfolio weights for three SMAs in Exhibit 1. All three SMAs are invested in option-free government bonds. Negative signs indicate short positions. The portfolio manager for these SMAs expects a negative butterfly movement in the shape of the yield curve and asks Stirton to assess the performance of the SMAs if this movement occurs.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & SMA 1 & SMA 2 & SMA 3\\
+Short-term bond portfolio & −50\% & 50\% & 50\%\\
+Medium-term bond portfolio & 100\% & −100\% & 0\%\\
+Long-term bond portfolio & −50\% & 50\% & 50\%\\
+\end{tabularx}
+\end{center}
+\noindent State Brook expects a significant increase in interest rate volatility. To position portfolios for this expectation， Stirton recommends State Brook sell option-free bonds from the portfolios and replace them with bonds with embedded options but otherwise similar characteristics to the bonds sold, or with derivative positions that would add to portfolio return if State Brook's expectation is realized.\par
+
+% Source PDF page 39
+
+\noindent Solid Stream Fund Solid Stream is a long-only fixed-income fund that has the same duration as its benchmark index. The fund's mandate permits investment of up to 5\% of the portfolio in securities outside of the index; however, all securities must have a maturity of less than or equal to ten years.\par
+\noindent The Solid Stream portfolio manager expects the yield curve to be unchanged in the next 12 months. Stirton proposes a positioning strategy to generate excess returns relative to the index.\par
+\noindent \textbf{A.} year later, the manager changes the portfolio's duration and its portfolio key rate durations, expecting a change in the yield curve. Stirton compares the fund's active position to that of the index in Exhibit 2.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+Maturity & Portfolio Key Rate Duration & Index Key Rate Duration & Difference\\
+1 year & 0.07 & 0.37 & −0.30\\
+5 years & 0.97 & 0.97 & 0.00\\
+10 years & 3.57 & 2.87 & 0.70\\
+\end{tabularx}
+\end{center}
+\noindent Which SMA portfolio would perform the worst under the yield curve change expected by the State Brook portfolio manager？\par
+\noindent SMA 1\par
+\noindent \textbf{B.} SMA2\par
+\noindent \textbf{C.} SMA3\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because SMA 1 is a long bullet and short barbell and will incur losses in a negative butterfly scenario. A negative butterfly scenario indicates an increase in the butterfly spread due to an increase in medium-term yields and a decrease in short-and long-term yields. A short barbell position will incur losses if interest rates at the short-and long-term maturities of the yield curve decrease. A long position in a bullet will incur losses from rising interest rates at medium-term maturities.\par
+
+% Source PDF page 40
+
+\noindent B.Incorrect because SMA 2 is a short bullet and long barbell and will perform best under a negative butterfly scenario. A negative butterfly scenario indicates an increase in the butterfly spread due to an increase in medium-term yields and a decrease in short- and long-term yields. A long barbell position will benefit from falling interest rates at the short- and long-term maturities of the yield curve. A short position in a bullet will benefit from rising interest rates at medium-term maturities.\par
+\noindent C.Incorrect because SMA 3 is a long barbell and will perform well in a negative butterfly scenario. SMA 3may outpertorm SMA 2 depending on the negative carry Involved In SMA 2. A negative buttertly scenarlo Indicates an increase in the butterfly spread due to an increase in medium-term yields and a decrease in short- and long-term yields. A long barbell position will benefit from falling interest rates at the short- and long-term maturities of the yield curve.\par
+\subsection*{Question 36}
+\noindent Given State Brook's volatility expectation, which of the following should Stirton recommend as a replacement for the option-free bonds？\par
+\noindent \textbf{A.} Long a callable bond\par
+\noindent \textbf{B.} Short a payer swaption\par
+\noindent \textbf{C.} Long a bond put option\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because purchasing a callable bond will cause the investor to be short volatility, but one wants to be long volatility if it is expected to increase. A rise in volatility decreases the value of the callable bond compared to a straight bond because the investor is short the option.\par
+\noindent B.Incorrect because by shorting a swaption an investor will be short volatility when in fact they need to be long volatility, given the expectation that it will increase in the future.\par
+
+% Source PDF page 41
+
+\noindent C.Correct because State Brook expects a significant increase in interest rate volatility, therefore they should go long volatility. This can be done via a long position in a bond put option, which will give the investor the right to deliver a bond in the future.\par
+\noindent An active manager's choice between purchasing or selling bonds with embedded call or put options versus an option-free bond with otherwise similar characteristics hinges upon expected changes in the option value and whether the investor is short volatility （i.e, has sold the right to call a bond at a fixed price to the issuer）， as in the case of callable bonds, or long volatility （i.e.， owns the right to sell the bond at a fixed price to the issuer）， as for putable bonds.\par
+\subsection*{Question 37}
+\noindent Which of the following trades is likely to be the most profitable under the Solid Stream manager's yield curve expectation？\par
+\noindent \textbf{A.} Buy a 10-year bond financed with a repo\par
+\noindent \textbf{B.} Sell a 5-year bond and buy a 1-year bond\par
+\noindent \textbf{C.} Sell an existing bond and buy a new bond with the same yield and duration but greater convexity\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because a repo carry trade is used when the manager expects a stable interest rate environment as it adds leverage risk to the portfolio to increase returns. The repo market involves buying a long-term security and financing it at a short-term rate below the long-term yield-to-maturity, earning a positive repo carry.\par
+\noindent B.Incorrect because the purchase of a 1-year bond will shorten the duration of the fund versus the benchmark and thus will decrease the expected return of the fund. The current yield curve is upward sloping and the manager expects the yield curve to be unchanged in the next 12 months. In this scenario, to profit from this expectation, the investor needs to increase the duration above the benchmark's. If the relationship between long- and short-term yields-to-maturity remains stable over this period, the manager is rewarded with higher return from the incremental duration.\par
+
+% Source PDF page 42
+
+\noindent C.Incorrect because the manager expects the yield curve to remain unchanged and upward sloping in the next 12 months and should extend the duration to earn higher yields. Increasing convexity will help mitigate changes in yield curve slope and shape, but not increase returns in a static upward-sloping interest rate environment. Also, because maturities are no greater than 10 years, swapping a longer-maturity bond with a more convex longer-maturity bond would not add more return than buying a 10-year bond financed with short-term borrowing.\par
+\subsection*{Question 38}
+\noindent Based on its active position one year later, the Solid Stream Fund is most likely to outperform the index if the yield curve experiences：\par
+\noindent \textbf{A.} a bull flattening.\par
+\noindent \textbf{B.} an upward parallel shift.\par
+\noindent \textbf{C.} a positive butterfly movement.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because, in a bull flattening scenario, long-term rates fall by more than short-term rates. The fund is underweight the short-term maturity and overweight the long-term maturity versus the index. It will outperform the index because it is generally long duration and the long-term holdings will gain more than the index and will outweigh the underperformance versus the index in the shorter maturity.\par
+\noindent B.Incorrect because an upward parallel shift will cause interest rates to go up, and since the fund has longer duration than the index （4.61= 0.07 + 0.97 + 3.57 versus 4.21 = 0.37 + 0.97 + 2.87）， it will underperform the benchmark.\par
+
+% Source PDF page 43
+
+\noindent C.Incorrect because a positive butterfly involves a decrease in the butterfly spread as a result of an increase in short-and long-term interest rates and a decrease in medium-term rates. The fund is underweight the short-term maturity.\par
+\noindent equally weighted in the medium-term maturity, and overweight the long-term maturity. The fund will underperform the benchmark as a result of being overweight the long-term maturity, which is more sensitive to the increase in interest rates.\par
+\subsection*{Question 39}
+\textbf{TOPIC: DERIVATIVES AND RISK MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Monica Voruganti is the head of Maverik Venture Capital LLC. Voruganti is conducting an annual review of Maverik' s overall exposure to various investments.\par
+\noindent Maverik holds 1 million shares in White Rock' s Bitcoin ETF （WBIT）， which is currently trading at \$60.25.\par
+\noindent Voruganti believes that there will be more industry adoption of cryptocurrencies and blockchain technology in the future. Although bullish on the longer-term outlook, she is concerned about short-term volatility and would like to protect the WBIT position for the next three months while keeping the cost of the protection to a minimum. Voruganti believes a short seagull spread would be the cheapest form of protection. She gathers three-month WBlT option prices in Exhibit 1.\par
+
+% Source PDF page 44
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Call Premium & Exercise Price & Put Premium\\
+\$9.23 & \$55 & \$0.71\\
+\$3.26 & \$60 & \$3.11\\
+\$0.84 & \$65 & \$8.21\\
+\end{tabularx}
+\end{center}
+\noindent Voruganti asks Liam Brothers, a quantitative portfolio analyst at Maverik, to recommend another suitable strategy to protect the WBIT position. Using the prices in Exhibit 1 and assuming an expiration price of \$47.50, Brothers calculates the profit at expiration of the following strategies：\par
+\noindent Strategy 1: A collar using the \$60 and \$65 strikes\par
+\noindent Strategy 2: A bull call spread using the \$55 and \$65 strikes\par
+\noindent Strategy 3: A bear put spread using the \$55 and \$65 strikes Voruganti and Brothers next discuss a possible investment in Ether （ETH） cryptocurrency, which is currently trading at \$3,710. Ether's technology is going through a major upgrade in the next six months, and Voruganti expects increased volatility as a result. She believes ETH will have a 25\% price move, but she is uncertain about the direction of the move. Brothers collects the data in Exhibit 2 and recommends a long straddle using at-the-money options\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Call Premium & Exercise Price & Put Premium\\
+\$131.55 & \$3,600 & \$1.71\\
+\$43.26 & \$3,700 & \$35.78\\
+\$3.48 & \$3,800 & \$112.21\\
+\end{tabularx}
+\end{center}
+\noindent Calculate the total cost of implementing a short seagull spread to hedge the WBIT position.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A short seagull spread consists of three individual options and combines a bear put spread and a covered call, as follows：\par
+\noindent Short seagull spread = Long an ATM put + Short an OTM put + Short an OTM call The premium paid for the ATM put option （i.e， \$60 strike） is \$3.11.\par
+
+% Source PDF page 45
+
+\noindent The premium received for the OTM put option （i.e.， \$55 strike） is \$0.71.\par
+\noindent The premium received for the OTM call option （i.e.， \$65 strike） is \$0.84.\par
+\noindent Cost of short seagull spread （per share） = \$3.11 -\$0.71- \$0.84 = \$1.56\par
+\noindent Total cost of implementing the short seagull spread to protect WBIT position： = Total number of WBIT shares x Cost of short seagull spread （per share） = 1,000,000 × \$1.56= \$1,560,000 =\$1.56 million\par
+\subsection*{Question 40}
+\noindent Determine, assuming an expiration price for WBIT of \$47.50, which strategy presented by Brothers would be most profitable at expiration.\par
+\noindent （Strategy 1,\par
+\noindent Strategy 2,\par
+\noindent Strategy 3） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Strategy 1 is the most profitable. The calculations are as follows： Strategy 1\par
+\noindent Collar = Buy an ATM \$60 strike put and sell an OTM \$65 strike call\par
+\noindent Total premium = \$3.11-\$0.84 = \$2.27\par
+\noindent At expiration, the price of WBIT is \$47.50.\par
+\noindent The \$60 put option is in the money （ITM） and the \$65 call option expires worthless. The total profit on the collar is：\par
+\noindent Profit on the put option - Total premium =\par
+\noindent （\$60- \$47.50）- \$2.27 = \$12.50- \$2.27 = \$10.23\par
+\noindent Strategy 2\par
+\noindent Bull call spread = Buy an ITM \$55 strike call and sell an OTM \$65 strike call At expiration, the price of WBIT is \$47.50 so both call options expire worthless. Hence, this bull call spread does not yield any profit.\par
+\noindent Loss = -Total premium = -（\$9.23- \$0.84） = -\$8.39\par
+\noindent Strategy 3\par
+
+% Source PDF page 46
+
+\noindent Bear put spread = Buy an ITM \$65 strike put and sell an OTM \$55 strike put\par
+\noindent Total premium = \$8.21-\$0.71 = \$7.50\par
+\noindent At expiration, the price of WBIT is \$47.50 so both put options are ITM. The total profit on the bear put spread IS： Profit on \$65 strike put - Loss on \$55 strike put - Total premium = （\$65-\$47.50） - （\$55 -\$47.50） -\$7.50 = \$17.50-\$7.50-\$7.50 = \$2.50\par
+\subsection*{Question 41}
+\noindent Calculate each of the following for the ETH straddle： i. Maximum loss ii. Upside breakeven price\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Long straddle = Buy an ATM call + Buy an ATM put The maximum loss in a long straddle is the total premium paid： Premium on \$3,700 strike call + Premium on \$3,700 strike put =\par
+\noindent \$43.26 + \$35.78 = \$79.04\par
+\noindent There are two breakeven prices for a straddle, one on the downside and one on the upside. The downside breakeven price is：\par
+\noindent Strike price - Total premium paid = \$3,700 - \$79.04 = \$3,620.96\par
+\noindent The upside breakeven price is：\par
+\noindent Strike price + Total premium paid = \$3,700 + \$79.04 = \$3,779.04\par
+\end{document}

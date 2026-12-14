@@ -1,0 +1,1400 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont{Menlo}
+\usepackage{fvextra}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\DefineVerbatimEnvironment{SourceText}{Verbatim}{fontsize=\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.5em}
+\begin{document}
+\title{2022\_CFA\_LIII\_MockExam-PM}
+\author{Paired question paper and guideline answers}
+\date{}
+\maketitle
+\noindent\textit{Question source: 2022\_CFA\_LIII\_MockExam-PM.pdf; answer source: 2022\_CFA\_LIII\_MockExam-Answer Key.pdf.}\par
+\tableofcontents
+\clearpage
+\section*{Question Set 1: FIXED INCOME}
+\addcontentsline{toc}{section}{Question Set 1: FIXED INCOME}
+% Question PDF pages 3-5; answer key pages 20-22
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Jennifer Jones is a fixed income portfolio manager for Cannon Wealth Advisors. Jones expects that the UK economy is headed for a year of modest growth and believes there could be increased volatility in the capital markets as a result of political tensions. Jones meets with Bryson Key, Cannon’s market strategist. Key explains that the addition of inflation-linked bonds could provide diversification to Jones’s conventional bond portfolio and dampen the volatility of returns.
+
+Bill Simmons is the head US interest rate portfolio manager for Cannon. Simmons believes that 2-year rates will remain stable while all other rates in the yield curve will rise by 50 bps. Simmons presents key rate duration data for the index and two portfolios to the investment committee, as shown in Exhibit 1.
+
+                                            Exhibit 1
+Tenor                            Index                  Portfolio 1             Portfolio 2
+2-year                            0.75                     1.50                    0.75
+5-year                            1.75                     1.00                    2.00
+10-year                           2.75                     2.75                    2.00
+30-year                           2.25                     2.75                    2.25
+
+John Rucker, a member of Cannon’s investment committee, agrees with Simmons’s view for interest rate levels but also believes that interest rate volatility will likely rise in the coming year. Rucker wants to use derivatives to capitalize on the out-of-consensus view and asks other members of the committee for ideas that could generate positive excess returns for clients.
+
+Tim Salmon is another portfolio manager at Cannon who is responsible for managing the firm’s treasury portfolios with remaining maturities of two years or less. Salmon believes that front-end rates will fall as a result of accommodative monetary policy but is unsure on the direction of market volatility. Given the constant daily flows in his portfolios, Salmon is extremely focused on liquidity.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. What is the most likely reason UK inflation-linked bonds will exhibit lower return volatility compared to conventional bonds?
+
+A. Inflation-linked bonds have better liquidity.
+B. Inflation-linked bond returns depend on real interest rates.
+C. Inflation is unlikely to rise during a period of modest growth.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: FIXED INCOME
+
+1. B
+LOS: Study Session 5-11-a
+
+Inflation-linked bonds typically exhibit lower return volatility than conventional bonds and equities. The returns on inflation-linked bonds depend on the volatility of real, rather than nominal, interest rates. The volatility of real interest rates is typically lower than the volatility of nominal interest rates, which impact the returns of conventional bonds and equities.
+
+Reference: Reading 11, Overview of Fixed-Income Portfolio Management, Section 2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Given Simmons’s view on interest rates, which statement is most likely correct?
+
+A. Portfolio 1 will underperform the index.
+B. Portfolio 2 will perform in line with the index.
+C. Both Portfolio 1 and Portfolio 2 will outperform the index.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. C
+LOS: Study Session 6-13-e
+
+Both portfolios are likely to outperform the index.
+
+While Portfolio 1 is + 0.50 overweight the 30-year, the – 0.75 underweight in the 5-year more than offsets the impact. Portfolio 2 is neutral in the 2-year, but given the overall –0.50 duration position, the portfolio will outperform compared to the index.
+
+Index returns = –3.38% = (–0.75 × 0.00%) + (–1.75 × 0.50%) + (–2.75 × 0.50%) + (–2.25 × 0.50%)
+
+Portfolio 1 = –3.25% = (–1.50 × 0.00%) + (–1 × 0.50%) + (–2.75 × 0.50%) + (–2.75 × 0.50%)
+
+Portfolio 2 = –3.13% = (– 0.75 × 0.00%) + (–2 × 0.50%) + (–2 × 0.50%) + (–2.25 × 0.50%)
+
+Reference: Reading 13, Yield Curve Strategies, Section 3.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Given Rucker’s outlook, which action is least likely to generate excess portfolio returns?
+
+A. Short a payer swaption on a 10-year rate.
+B. Long a call option on a 5-year futures contact.
+C. Long a put option on a 10-year futures contract.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. A
+LOS: Study Session 6-13-d
+
+A payer swaption is an option to pay-fixed/receive-floating in an interest rate swap. Going short a payer swaption for the 10-year will result in a negative return if the 10-year rate rises 50 bps.
+
+Reference: Reading 13, Yield Curve Strategies, Section 3.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Given Salmon’s outlook on the level and volatility of front-end interest rates, which strategy is most likely to result in higher returns, while maintaining liquidity in his portfolio?
+
+A. Buy 1-year bonds with a call option.
+B. Buy 1-year bonds with no embedded option.
+C. Go long a 1-year pay-fixed interest rate swap.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. B
+LOS: Study Session 6-13-c, d
+
+Buying 1-year bonds with no embedded options is most likely to result in higher returns given Salmon’s view for lower front-end rates. Answer Choice (A) is incorrect because the call option will limit the return upside if the 1-year rate falls and liquidity is likely to be higher for bonds with no options. Answer Choice (C) is incorrect since going long a pay-fixed interest rate swap will result in negative returns if rates fall.
+
+Reference: Reading 13, Yield Curve Strategies, Section 3.
+\end{SourceText}
+
+\section*{Question Set 2: ECONOMICS}
+\addcontentsline{toc}{section}{Question Set 2: ECONOMICS}
+% Question PDF pages 5-8; answer key pages 22-24
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ECONOMICS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 18 POINTS*
+
+Bill Morgan is a research analyst at Whittaker & Co., an investment management firm. Sarah Cunningham, Whittaker’s director of portfolio management, asks Morgan to formulate capital market expectations. In his research, Morgan finds that there are two main issues with using historical data for capital market expectations:
+
+1) Historical data may not reflect what could happen in the future.
+2) Statistics calculated from the extrapolation of past data may provide poor estimates of future events.
+
+Morgan and his colleague Samantha Tyler discuss the importance of the expected trend rate of economic growth and how it is a key consideration in forming capital market expectations. From Tyler, Morgan gains insight into the trend rate of economic growth and its relationship in forming his capital market expectations.
+
+Morgan needs to forecast developed market equity returns for one of his client’s investment portfolios. He believes that the Grinold–Kroner model could present a reasonable approximation and asks his associate Harry Keegan to help him with the calculation. Keegan provides the following forecasts for Country A in Exhibit 1.
+
+                                           Exhibit 1
+                      Dividend Yield on Equities                  2.25%
+                      Rate of Net Share Equity Repurchases          2%
+                      Current P/E Multiple                          22
+                      Long-Term Corporate Earnings Growth         5.25%
+                      Rate
+                      Expansion Rate for P/E Multiples             0.5%
+
+Cunningham also asks Morgan to provide a risk-return analysis for emerging market equity securities. Morgan knows that opportunities exist but has been told that there are unique risks that must be considered in the investment process. Cunningham needs to know the risks and how they may impact investment returns.
+
+A client of Whittaker expresses interest in real estate investments. Morgan knows equity and fixed income investing but is less experienced with real estate investments. Although Morgan assumes that investing in real estate would increase the diversification of the portfolio, he is less certain about the overall risks and returns from this sector. He discusses the real estate market with Mary DeMarco, a real estate investment specialist with his firm. DeMarco informs Morgan there are certain issues to consider when deciding whether a REIT or a direct real estate investment is more suitable for a client’s portfolio.
+
+* This question set is comprised of six questions.
+\end{SourceText}
+
+\subsection*{Question 5}
+\textbf{Question}
+\begin{SourceText}
+5. Which of the following is an explicit step for developing capital market expectations Morgan would most likely take?
+
+A. Establish a range of risk and returns, as precise as possible (to ensure accuracy), based on historical performance.
+B. Interpret the current investment environment, using the selected data and methods, applying experience and judgment.
+C. Use as broad a set of expectations as possible, including the time horizon(s) to which they apply, to ensure all potential outcomes are considered.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: ECONOMICS
+
+5. B
+LOS: Study Session 2-3-a
+
+Answer Choice (A) is not stated in the text. As for Answer Choice (C), specify the set of expectations needed, including the time horizon(s) to which they apply. This includes formulating an explicit list of the asset classes and investment horizons, not a broad set as the answer states. The framework is designed to narrow, not broaden, the expectations.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Section 1.1.
+\end{SourceText}
+
+\subsection*{Question 6}
+\textbf{Question}
+\begin{SourceText}
+6. When Morgan considers the limitations of historical estimates, which of the following is most likely correct?
+
+A. When many variables are considered, a larger number of observations is not a statistical necessity.
+B. The analyst should use the longest data history for which there is a reasonable assurance of stationarity.
+C. Using higher-frequency data (e.g., monthly, rather than annual observations) will provide more precise estimates, since this will improve the precision of the sample mean.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+6. B
+LOS: Study Session 2-3-b
+
+Answer Choice (A) is incorrect: when many variables are considered, a large number of observations may be a statistical necessity. Answer Choice (C) is also incorrect: although it is tempting to assume that using higher-frequency data (e.g., monthly rather than annual observations) will also provide more precise estimates, this assumption is not necessarily true. Although higher-frequency data improve the precision of sample variances, covariances and correlations, they do not improve the precision of the sample mean.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Section 2.3.
+\end{SourceText}
+
+\subsection*{Question 7}
+\textbf{Question}
+\begin{SourceText}
+7. Which of the following statements regarding the role that the trend rate of economic growth plays in forming capital market expectations is most likely correct?
+
+A. It is an important input to discounted cash flow models of expected return.
+B. A higher trend rate of growth in the economy is negative in that it indicates that accelerating inflation is a current and significant concern.
+C. A country with a lower trend rate of growth may offer equity investors a particularly good return, if that growth has not already been priced into the market.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+7. A
+LOS: Study Session 2-3-d
+
+Answer Choice (B) is incorrect. A higher trend rate of growth in the economy allows actual growth to be faster before accelerating inflation becomes a significant concern. Answer Choice (C) is also incorrect. A country with a higher trend rate of growth may offer equity investors a particularly good return if that growth has not already been priced into the market.
+
+Reference: Reading 3, Capital Market Expectations, Part 1: Framework and Macro Considerations, Section 4.
+\end{SourceText}
+
+\subsection*{Question 8}
+\textbf{Question}
+\begin{SourceText}
+8. Based on the information given, what is the expected rate of return on Country A’s equities using the Grinold–Kroner model?
+
+A. 10.0%
+B. 10.3%
+C. 10.6%
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+8. A
+LOS: Study Session 2-4-c DD EE (RRe) ≈    + (%ΔEE − %ΔS) + %ΔP/E PP
+
+E(Re) ≈ 2.25% + [5.25% − (− 2.0%)] + 0.5% = 10.0%
+
+Reference: Reading 4, Capital Market Expectations, Part 2: Forecasting Asset Class Returns, Section 5.2.
+\end{SourceText}
+
+\subsection*{Question 9}
+\textbf{Question}
+\begin{SourceText}
+9. For emerging market equity securities, which of the following best describes the risks faced by investors and their effects on investments?
+
+A. For emerging markets, country effects still tend to be more important than (global) industry effects.
+B. Local economic and market factors exert less influence on risk and return in emerging markets as they are more dependent on the global economy and the global markets.
+C. Emerging market equity investors need to focus on the many ways that the value of their ownership claims may be expropriated by the government, but less so for corporate insiders or dominant shareholders.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+9. A
+LOS: Study Session 2-4-d
+
+On the whole, country effects still tend to be more important than (global) industry effects. This is particularly true for emerging markets.
+
+Answer Choice (B) is incorrect: local economic and market factors exert greater influence on risk and return in these markets than in developed markets. Answer Choice (C) is also incorrect; emerging market equity investors need to focus on the many ways that the value of their ownership claims may be expropriated by the government, corporate insiders, or dominant shareholders.
+
+Reference: Reading 4, Capital Market Expectations, Part 2: Forecasting Asset Class Returns, Section 5.4.
+\end{SourceText}
+
+\subsection*{Question 10}
+\textbf{Question}
+\begin{SourceText}
+10. In DeMarco’s discussion with Morgan regarding the comparison of REITs versus direct real estate as an investment, which of the following statements are most likely correct?
+
+A. Although REITs tend to act like real estate in the short run, they act like stocks in the longer run.
+B. Studies have shown that direct real estate investment is a good diversifier since it is not very highly correlated with equities.
+C. REITs are more highly correlated with direct real estate investment and less highly correlated with equities over multi-year time horizons.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+10. C
+LOS: Study Session 2-4-e
+
+Answer Choice (A) is incorrect. Although REITs tend to act like stocks in the short run, they act like real estate in the longer run.
+
+Answer Choice (B) is also incorrect. In contrast, direct real estate is often touted as a good diversifier based on the notion that it is not very highly correlated with equities.
+
+The smoothed nature of most published real estate returns is a major contributor to the appearance of low correlation with financial assets, including REITs. Once that is corrected, however, the correlation is higher, even over reasonably short horizons, such as a quarter or a year.
+
+Reference: Reading 4, Capital Market Expectations, Part 2: Forecasting Asset Class Returns, Section 6.6.
+\end{SourceText}
+
+\section*{Question Set 3: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+\addcontentsline{toc}{section}{Question Set 3: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+% Question PDF pages 8-10; answer key pages 24-26
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Wade Sanaa is a senior investment adviser at a private wealth management firm. Sanaa is mentoring a new associate, Roberta Hasting. Hasting reviews three broad approaches to asset allocation and makes the following statements with respect to investment objectives and risk concepts:
+
+Statement 1: In goals-based approaches, each goal is associated with cash flows, time horizons and risk tolerance.
+
+Statement 2: A liability-hedging portfolio and surplus optimization are both examples of liability-relative approaches.
+
+Statement 3: Asset-only and goals-based approaches focus on the asset side of the investor’s balance sheet, dedicating assets to meet the investor’s goals.
+
+Sanaa determines client asset allocations using mean-variance optimization (MVO). He compiles the expected return and standard deviation of returns for three strategic asset allocations for his clients (Exhibit 1).
+
+                                        Exhibit 1
+                Asset Allocation    Expected Return    Standard Deviation
+                      A                  11%                20%
+                      B                  8%                 12%
+                      C                  5%                 2%
+
+Sanaa meets with Ashley Tang for her annual investment review. Tang is single, 50 years old, and has no children. She is employed as a head nurse at a local hospital. Tang recently inherited sizable assets from her parents, which doubles her liquid assets. Sanaa updates Tang’s risk aversion coefficient (λ) to 4, as compared to the previous estimate of 6. Sanaa uses the following utility function to determine a preferred asset allocation for Tang:
+
+Um = E(Rm) – 0.005λσm2
+
+Tang also tells Sanaa that her favorite nephew, Kristopher, suffered a serious injury during football practice and is now disabled. Tang expresses a strong desire to help with Kristopher’s future care by setting up a special needs trust for his benefit with funding to occur upon her retirement in 15 to 20 years. Her other goals, such as lifestyle and charitable giving, are unchanged. Sanaa asks Hasting to summarize Tang’s goals qualitatively as shown in Exhibit 2.
+
+                                        Exhibit 2
+Goal                          Required Probability of Achieving       Time Horizon
+Lifestyle-minimum                         Low                            Short
+Charitable gift                           Moderate                       Long
+Trust for Kristopher                      High                           Long
+
+Sanaa explains to Tang that he uses MVO in asset allocation and makes the following statements:
+
+Statement 1: Sources of risk may not be accounted for in MVO.
+
+Statement 2: Characteristics of asset class returns, such as variance and skewness, are not fully accounted for in MVO.
+
+Statement 3: Tools, such as reverse optimization, may be used to address the tendency of MVO to produce efficient portfolios that are not well diversified.
+\end{SourceText}
+
+\subsection*{Question 11}
+\textbf{Question}
+\begin{SourceText}
+11. Which of the Hasting’s statements about different asset allocation approaches is least likely correct?
+
+A. Statement 1
+B. Statement 2
+C. Statement 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+
+11. C
+LOS: Study Session 3-5-c, d
+
+Statement 3 is incorrect. While asset-only approaches focus solely on the asset side of the economic balance sheet, goals-based approaches explicitly account for the liability (not asset) side, in which specific goals are associated with individual sub-portfolios or dedicated assets to meet the goals.
+
+Reference: Reading 5, Overview of Asset Allocation, Sections 4.
+\end{SourceText}
+
+\subsection*{Question 12}
+\textbf{Question}
+\begin{SourceText}
+12. Which of the asset allocations is most likely appropriate for Tang?
+
+A. Asset allocation A
+B. Asset allocation B
+C. Asset allocation C
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+12. B
+LOS: Study Session 3-6-b
+
+Asset allocation B is the most appropriate because its utility, as calculated below, is the highest, using Tang’s current risk aversion coefficient of 4.
+
+Um = E(Rm) – 0.005λσm2
+
+Utility for asset allocation B: UB = 8 – 0.005 * 4 * (12)2 = 5.12 or 5.12%
+
+       Asset         Expected      Standard            Utility_______
+       Allocation    Return        Deviation     λ=4           λ=6
+       A             11%           20%           3.00%         –1.00%
+       B             8%            12%           5.12%         3.68%
+       C             5%            2%            4.92%         4.88%
+
+Reference: Reading 6, Principles of Asset Allocation, Section 2.
+\end{SourceText}
+
+\subsection*{Question 13}
+\textbf{Question}
+\begin{SourceText}
+13. Which of Tang’s goals is least likely appropriate?
+
+A. Goal 1
+B. Goal 2
+C. Goal 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+13. A
+LOS: Study Session 3-5-c, d
+
+Goal 1 is least appropriate. Lifestyle-minimum is intended to provide protection for Tang’s lifestyle in a disaster scenario, which would require a high (not low) probability of achieving with a short to distant (not short) time horizon.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 9.
+\end{SourceText}
+
+\subsection*{Question 14}
+\textbf{Question}
+\begin{SourceText}
+14. Which of Sanaa’s statements about the use of MVO in asset allocation is least likely correct?
+
+A. Statement 1
+B. Statement 2
+C. Statement 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+14. B
+LOS: Study Session 3-6-a
+
+Statement 2 is incorrect. MVO focuses on the mean and variance of return, while ignoring skewness and kurtosis.
+
+Statements 1 and 3 are correct.
+
+Reference: Reading 6, Principles of Asset Allocation, Section 4.
+\end{SourceText}
+
+\section*{Question Set 4: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+\addcontentsline{toc}{section}{Question Set 4: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+% Question PDF pages 10-13; answer key pages 26-28
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+To capture revenue from the country’s abundant reserves of rare earth minerals, the government of the resource-rich country has recently established the Rare Earth Minerals Corporation (REMCO), a sovereign wealth fund. Rare earth minerals are used in the production of a wide range of products from mobile phones to batteries for electric vehicles.
+
+REMCO board members have limited experience in overseeing a sovereign wealth fund, and there are currently no dedicated investment staff. The board hires Samuel Kwan, an investment consultant, to provide recommendations with respect to structuring REMCO’s investment governance and portfolio construction.
+
+Kwan reviews REMCO’s financial information. The fund currently has $100 million in assets and expects substantial cash inflows from mineral sales annually for several years, which could double or triple the fund’s asset size. Previous meeting minutes of the board noted discussions regarding the adoption of ESG considerations and the exclusion of mining companies from possible portfolio investments. REMCO board members do not expect to make distributions from the fund in the foreseeable future. The portfolio has a current asset allocation of 80% global equities and 20% global government bonds.
+
+Kwan uses asset-only approaches to asset allocation and provides three possible portfolio allocations for REMCO, as shown in Exhibit 1. The appropriate risk-free rate is 3.5%
+
+Exhibit 1
+Kwan’s Forecasts
+
+                                            Expected   Standard Deviation
+                        Asset Allocation    Return     of Return
+                              A             15%             25%
+                              B             10%             16%
+                              C             5%               4%
+
+Kwan creates an IPS for REMCO. Deion West, a board member, asks Kwan about effective investment governance. Kwan makes the following statements:
+
+Statement 1: The purpose of an IPS is to ensure that the established policies and procedures are effective.
+
+Statement 2: The IPS is the foundation document that should be revised slowly over time and only when approved by an independent third party.
+
+Statement 3: The IPS should establish a reporting framework to evaluate performance against benchmarks and to address compliance with investment guidelines.
+
+Having established the strategic asset allocation policy, Kwan moves on to address implementation choices for asset classes. He drafts the following list of key factors that may affect the decisions to invest passively or actively:
+
+• Costs of active management,
+• Scalability of active strategies, and
+• Feasibility of investing passively while incorporating client-specific constraints.
+
+Kwan reviews a range of issues surrounding portfolio rebalancing. He drafts a hypothetical example of a strategic asset mix along with rebalancing ranges under different approaches (Exhibit 2). Before he completes the last two columns, however, West walks into his office.
+
+                                            Exhibit 2
+Asset Class                    Strategic     Fixed Width Proportional            Cost-Benefit
+                               Target        Ranges      Ranges                  Ranges
+                                             (+/– 3%)    (+/– 600bps)               ---
+US Equity               50%                  47%–53% 47.0%–53.0%                    ---
+Non-US Developed Equity 20%                  17%–23%          ---                   ---
+Emerging Markets Equity 10%                   7%–13%          ---                   ---
+Bonds                   20%                  17%–23%          ---                   ---
+
+West makes the following statements:
+
+Statement 1: Rebalancing ranges for bonds under the proportional range approach should be 18.8% to 21.2%.
+
+Statement 2: Rebalancing ranges for bonds should be narrower than equities under the cost-benefit approach because it has a lower correlation with the balance of the portfolio.
+
+Statement 3: Rebalancing ranges for non-US developed equity should be wider than US equity under the proportional range approach because it has a higher currency risk.
+\end{SourceText}
+
+\subsection*{Question 15}
+\textbf{Question}
+\begin{SourceText}
+15. Which is the most appropriate allocation for REMCO?
+
+A. Asset allocation A
+B. Asset allocation B
+C. Asset allocation C
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+
+15. A
+LOS: Study Sessions 3-5-g; 3-6-b
+
+Asset allocation A is most likely recommended for REMCO based on the Sharpe ratio, as computed below. Allocation A provides the highest Sharpe ratio among the three options.
+
+Sharpe ratio = (Expected return – Risk-free rate) / Standard deviation of return
+
+Sharpe ratio for asset class A: Sharpe ratio = (15% – 3.5%) / 25% = 0.46
+
+Sharpe Ratio
+
+       Asset Allocation     (computed)
+             A                 0.46
+             B                 0.41
+             C                 0.38
+
+Reference: Reading 5, Overview of Asset Allocation, Section 7; Reading 6, Principles of Asset Allocation, Section 2.1.
+\end{SourceText}
+
+\subsection*{Question 16}
+\textbf{Question}
+\begin{SourceText}
+16. Which of Kwan’s statements about the IPS is most likely correct?
+
+A. Statement 1
+B. Statement 2
+C. Statement 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+16. C
+LOS: Study Session 3-5-a
+
+Statement 1 is incorrect. To ensure that the established policies and procedures are effective is the purpose of the governance audit (not IPS).
+
+Statement 2 is incorrect. The IPS is the foundation document that is typically revised slowly over time. An initial and updated IPS must be approved by the investment committee (or board), while outside consultants may provide input and recommendations.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 2.
+\end{SourceText}
+
+\subsection*{Question 17}
+\textbf{Question}
+\begin{SourceText}
+17. Which of the factors on passive/active allocations is least likely relevant to REMCO?
+
+A. Costs of active management
+B. Scalability of active strategies
+C. Feasibility of investing passively, while incorporating client-specific constraints
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+17. B
+LOS: Study Session 3-5-i
+
+Answer Choice (B) is least relevant to REMCO. REMCO’s asset size is neither too large nor too small to invest in certain assets/strategies such as hedge funds. REMCO employs external consultants and investment managers, so limited in-house resources should not be a material factor.
+
+The other two factors (Answer Choices A and C) are both relevant. The board had discussed the merits of adopting ESG considerations and excluding mining companies from possible investments (presumably to lower risk of industry concentration given REMCO’s primary source of funding being sales of rare earth mining.
+
+Reference: Reading 5, Overview of Asset Allocation, Section 10.
+\end{SourceText}
+
+\subsection*{Question 18}
+\textbf{Question}
+\begin{SourceText}
+18. Which of West’s statements regarding rebalancing ranges is least likely correct?
+
+A. Statement 1
+B. Statement 2
+C. Statement 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+18. C
+LOS: Study Sessions 3-5-j; 3-6-o
+
+Statement 3 is incorrect. Rebalancing ranges for non-US developed equity should be wider than US equity under the cost-benefit (not proportional range) because it has higher transaction costs. Rebalancing ranges under the proportional range approach are defined as +/– 600 basis points for all asset classes in this example and are computed as follows.
+
+Rebalancing ranges for bonds under the proportional range approach:
+
+20% × (1 + 600 bps) = 20% × 1.06 = 21.2% 20% × (1 – 600 bps) = 20% × 0.94 = 18.8%
+
+Hypothetical Rebalancing Ranges under Three Different Approaches
+
+       Asset Class              Strategic  Fixed Width Proportional Cost-Benefit
+                                Target     Ranges        Ranges        Ranges
+                                           (+/– 3%)      (+/– 600 bps)
+
+       US Equity               50%             47%–53%       47.0%–53.0% 47%–53%
+       Non-US Developed Equity 20%             17%–23%       18.8%–21.2% 16%–24%
+       Emerging Markets Equity 10%              7%–13%        9.4%–10.6% 8%–12%
+       Bonds                   20%             17%–23%       18.8%–21.2% 19%–21%
+
+Reference: Reading 5, Overview of Asset Allocation, Section 11; Reading 6, Principles of Asset Allocation, Section 20.
+\end{SourceText}
+
+\section*{Question Set 5: ETHICAL AND PROFESSIONAL STANDARDS}
+\addcontentsline{toc}{section}{Question Set 5: ETHICAL AND PROFESSIONAL STANDARDS}
+% Question PDF pages 13-16; answer key pages 28-30
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 18 POINTS*
+
+Guerriere Capital Management is a private equity fund of funds with investment vehicles that (1) invest in other private equity funds and (2) co-invest alongside private equity funds directly in underlying companies. Guerriere has adopted the CFA Institute Asset Manager Code of Professional Conduct and notified the CFA Institute. Guerriere appointed a current employee at the firm, Alex Dziadosz, CFA, as chief compliance officer. Dziadosz also retains his duties to underwrite potential funds and co-investments. Guerriere’s website noted that it adopted the Code, verified by the CFA Institute for the current year.
+
+Lynnette Booker, CFA, is a Guerriere investment professional. She made the following comments to Dziadosz upon his appointment as chief compliance officer:
+
+Statement 1: When a firm is not the lead investor on co-investments, investment managers, such as Guerriere, may rely upon external third-party research in making investment recommendations to senior management.
+
+Statement 2: Some co-investments Guerriere has with private equity funds are not fairly valued. In those instances, Guerriere is permitted to rely upon the underlying private equity fund’s valuations.
+
+Guerriere has prepared its annual returns for the last nine years as shown in Exhibit 1 using the Global Investment Performance Standards (GIPS).
+
+Exhibit 1
+Total Firm
+
+Year Ended      Gross       Net                               Internal   Assets
+December        Annual      Annual     Benchmark Number       Dispersion ($ in
+31              Return      Return %   Return %  of           %          billions)
+                %                                Accounts
+Last year       10.6        9.1        7.2       12           0.9          $6.0
+2 years ago     12.2        8.6        8.2       10           0.9           4.0
+3 years ago     13.2        8.9        8.1       10           0.7           4.0
+4 years ago     13.4        8.8        7.9        8           0.4           2.5
+5 years ago     13.1        8.4        8.0        8           -             2.5
+6 years ago     10.8        8.0        8.1        6           -             1.5
+7 years ago      8.4        7.5        8.2        6           -             1.5
+8 years ago      8.6        7.5        6.6        4           -             1.0
+9 years ago      8.1        7.0        6.8        2           -             0.5
+
+* This question set is comprised of six questions.
+\end{SourceText}
+
+\subsection*{Question 19}
+\textbf{Question}
+\begin{SourceText}
+19. Which of the following best describes Guerriere’s appointment of a compliance officer?
+
+A. The Asset Management Code of Conduct does not require the appointment of a compliance officer.
+B. The Asset Management Code of Conduct allows for a chief compliance officer who is an employee of the firm.
+C. The appointment of Dziadosz as the chief compliance officer violates the Asset Management Code of Conduct because of his other duties at the firm.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+
+19. B
+LOS: Study Session 16-34-c
+
+Item D of the Asset Manager Code of Professional Conduct involves Risk Management, Compliance, and Support. Managers must appoint a compliance officer responsible for administering the policies and procedures and for investigating complaints regarding the conduct of the manager or its personnel. Managers may designate an existing employee to also serve as the compliance officer.
+
+Reference: Reading 34, Asset Manager Code of Professional Conduct, Appendix 6.
+\end{SourceText}
+
+\subsection*{Question 20}
+\textbf{Question}
+\begin{SourceText}
+20. Guerriere’s adoption of the Code most likely is:
+
+A. sufficient to meet Guerriere’s ethical responsibilities.
+B. sufficient to meet Guerriere’s regulatory responsibilities.
+C. insufficient to meet Guerriere’s ethical and regulatory responsibilities.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+20. C
+LOS: Study Session 16-34-a
+
+Adoption of the Code is insufficient by itself for a manager to meet ethical and regulatory responsibilities.
+
+Reference: Reading 34, Asset Manager Code of Professional Conduct, Section 1.
+\end{SourceText}
+
+\subsection*{Question 21}
+\textbf{Question}
+\begin{SourceText}
+21. Guerriere’s website disclosure regarding its adoption of the Code:
+
+A. does not comply with the Standards.
+B. complies with the Standards because it was verified by the CFA Institute.
+C. complies with the Standards because it was communicated to the CFA Institute.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+21. A
+LOS: Study Session 16-34-a
+
+Once a manager has met each of the required elements of the Code, the firm must make the following statement whenever the firm claims compliance with the Code:
+
+“[Insert name of Firm] claims compliance with the CFA Institute Asset Manager Code of Professional Conduct. This claim has not been verified by CFA Institute.”
+
+The CFA Institute does not verify either the manager’s claim of compliance nor actual compliance with the Code.
+
+Reference: Reading 34, Asset Manager Code of Professional Conduct, Section 1.
+\end{SourceText}
+
+\subsection*{Question 22}
+\textbf{Question}
+\begin{SourceText}
+22. Do both of Booker’s statements to Dziadosz most likely comply with the Code?
+
+                Statement 1          Statement 2
+        A.      Complies             Does not comply
+        B.      Does not comply      Complies
+        C.      Complies             Complies
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+22. A
+LOS: Study Sessions 16-35-c
+
+Statement 1 complies with the Code. Managers can rely on external third-party research as long as managers have made reasonable and diligent efforts to determine that such research has a reasonable basis.
+
+Statement 2 does not comply with the Code. Managers must use fair value of any securities for which no independent, third-party market quotation is readily available. Even if the underlying private equity fund does not use fair value for its co-investment with Guerriere, Guerriere must use its own fair valuation to comply with the Code.
+
+Reference: Reading 34, Asset Manager Code of Professional Conduct, Appendices 4 & 7.
+\end{SourceText}
+
+\subsection*{Question 23}
+\textbf{Question}
+\begin{SourceText}
+23. With respect to GIPS, the internal dispersion returns reported in Exhibit 1:
+
+A. comply with GIPS.
+B. are not required for the first five years of firm’s existence.
+C. are not required if the composite contains five or fewer accounts (portfolios) for the full year.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+23. C
+LOS: Study Session 16-35-h
+
+To be GIPS compliant, a measure of internal dispersion of individual portfolio returns is required for each annual period, if the composite contains six or more portfolios for the full year.
+
+Reference: Reading 35, Overview of the Global Investment Performance Standards, Section 8.
+\end{SourceText}
+
+\subsection*{Question 24}
+\textbf{Question}
+\begin{SourceText}
+24. Guerriere may choose to present money-weighted returns if the portfolios are:
+
+                Open-End    Fixed Life   Liquid Investments
+        A.         Yes         Yes              No
+        B.         No          Yes              No
+        C.         Yes         No               Yes
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+24. B
+LOS: Study Session 16-35-c
+
+A firm may choose to present money-weighted returns instead of time-weighted returns if the firm has control over the external cash flows and (1) the portfolios are closed-end, fixed life or fixed commitment or (2) illiquid investments are a significant part of the investment strategy.
+
+Reference: Reading 35, Overview of the Global Investment Performance Standards, Section 4.
+\end{SourceText}
+
+\section*{Question Set 6: ETHICAL AND PROFESSIONAL STANDARDS}
+\addcontentsline{toc}{section}{Question Set 6: ETHICAL AND PROFESSIONAL STANDARDS}
+% Question PDF pages 16-18; answer key pages 30-31
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Fraser Booth is a Level III CFA candidate working as a research analyst at Superior Investments, an asset management company domiciled in Country A. Local securities law prohibits firms and employees of those firms from holding, purchasing or otherwise trading in securities that have published recommendations regarding those securities.
+
+Booth attends a research seminar covering several topics regarding all of the utilities in Country A’s economy. Two topics of interest to Booth address regional utilities, which typically pay large dividends, and the impact that a proposed tax rate change might have on the future payment of dividends. While tax rate changes have yet to be confirmed, Booth lowers the price targets on the most prominent utility in Country A and the other utilities he covers, citing concerns on potential tax rate changes without attributing the source in the research reports.
+
+Booth has always been bullish regarding the Country A economy’s ability to grow, but during the conference, a highly regarded economist’s presentation convinces Booth that his growth assumptions may not materialize. Consequently, Booth modifies his research reports and cites the economist’s presentation as the reason for his change of outlook. Booth’s uncle, who currently is a board observer at one of the utilities, agrees with the conclusions of the report. Booth’s uncle has an account at Superior and is the reason Booth personally holds shares on the most prominent utility in Country A.
+
+Michael Grodi, Booth’s roommate, works for an events firm that promoted and sponsored the research seminar attended by Booth. Grodi requested Booth’s expertise on social media’s so-called “viral” promotions. Booth agreed to help Grodi’s business and received payment for his services. Booth’s work for Grodi occurred outside the normal work hours of his current job.
+\end{SourceText}
+
+\subsection*{Question 25}
+\textbf{Question}
+\begin{SourceText}
+25. To comply with the Standards, Booth would most likely need to follow which action to sell his shares of the utility? Booth may:
+
+A. not sell the shares at this time.
+B. sell the shares concurrently with the clients of his firm.
+C. sell the shares only after the orders of clients of the firm are fulfilled.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+
+25. A
+LOS: Study Session 15-31-a
+
+Standard I: Professionalism concerns association governing professional activities. In the event of conflict, members and candidates must comply with the stricter law, rule or regulation. Country A’s securities law prohibits firms and employees of those firms from holding, purchasing or otherwise trading in securities that have published recommendations regarding those securities. Even though the Code allows such sales, Booth must abide by the stricter local law.
+
+Reference: Reading 31, Code of Ethics and Standards of Professional Conduct.
+\end{SourceText}
+
+\subsection*{Question 26}
+\textbf{Question}
+\begin{SourceText}
+26. Did Booth’s research report regarding the potential tax law change and the economist’s presentation violate the Standards regarding plagiarism?
+
+                  Tax                Economist
+                Speculation          Presentation
+        A.        Yes                   No
+        B.        No                    Yes
+        C.        No                    No
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+26. C
+LOS: Study Session 15-32-a
+
+Standards against plagiarism are part of Standard I(C): Misrepresentation. Neither action taken by Booth regarding his research report violated the Standards as they relate to plagiarism. Since speculations generally have no identifiable source, there can be no plagiarism. Booth cited the economist’s presentation in his research report.
+
+Reference: Reading 32, Guidance for Standards I–VII.
+\end{SourceText}
+
+\subsection*{Question 27}
+\textbf{Question}
+\begin{SourceText}
+27. Booth’s work for Grodi most likely:
+
+A. does not violate the Standards.
+B. violates the Standards on opening competitive practice with his employer.
+C. violates the Standards because Booth did not receive prior approval from his employer.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+27. A
+LOS: Study Session 15-32-a
+
+Standard IV(A) is the requirement that members and candidates abstain from independent competitive activity that could conflict with the interests of their employer. Booth’s work for Grodi’s event firm occurs outside his work hours. It is strongly recommended that Booth obtain permission from his employer.
+
+Reference: Reading 32, Guidance for Standards I–VII.
+\end{SourceText}
+
+\subsection*{Question 28}
+\textbf{Question}
+\begin{SourceText}
+28. To comply with the Standards, Booth’s firm would most likely need to follow which action to sell his uncle’s shares of the utility?
+
+A. Sell the shares upon the uncle’s request.
+B. The firm may not sell the uncle’s shares at this time.
+C. Sell the uncle’s shares only after the clients of Booth’s firm orders are filled.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+28. A
+LOS: Study Session 15-32-a
+
+This is part of Standard VI(B): Priority of Transactions. Even though he is a relative, Booth’s uncle is a client of his firm and is deemed to have the same rights and privileges of all of the other client accounts.
+
+Reference: Reading 32, Guidance for Standards I–VII.
+\end{SourceText}
+
+\section*{Question Set 7: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+\addcontentsline{toc}{section}{Question Set 7: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+% Question PDF pages 18-20; answer key pages 31-33
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Taksh Bhatt is the co-head of equity research at Kohinoor Asset Management. Bhatt meets annually with Audrey Turner, a fund performance analyst, to review the European Equity Fund performance. Turner explains that the increasing market volatility in the European market is due to the pandemic and considers this as a rebalancing opportunity for the fund. Turner presents the European Equity Fund allocation in Exhibit 1.
+
+                                            Exhibit 1
+                             Portfolio   Benchmark       Portfolio   Benchmark
+         Sector               Weight       Weight         Return       Return
+         France                25%          30%           5.90%        3.25%
+         Germany               30%          20%           7.62%        4.56%
+         Italy                 20%          32%           8.35%        6.82%
+         Switzerland           25%          18%           4.57%        7.36%
+         Total                100%         100%           6.57%        5.40%
+
+Bhatt asks Turner about the risk-adjusted performance measures and selection of an appropriate appraisal measure to evaluate the performance of investment managers of three funds: a mid-cap growth, a small-cap growth and a mid-cap value fund. Turner presents the risk-adjusted measures in Exhibit 2.
+
+                                            Exhibit 2
+                             Mid-Cap         Small-Cap
+Sector                       Growth           Growth         Mid-Cap Value
+                             Manager          Manager          Manager       Benchmark
+Sharpe Ratio                   0.75             0.86              0.71          0.82
+Treynor Ratio                  0.41             0.39              0.26          0.48
+Information Ratio              0.35             0.31              0.28           ---
+Sortino Ratio                  0.62             0.53              0.99          0.98
+
+The minimum acceptable return (MAR) for Sortino ratio is 4%.
+
+Turner also makes the following statements:
+
+Statement 1: The Sharpe ratio effectively distinguishes between positively skewed and negatively skewed returns and is therefore a better performance measure for hedge funds and commodity funds.
+
+Statement 2: The Treynor–Black ratio measures the reward of active management relative to non-systematic risk.
+\end{SourceText}
+
+\subsection*{Question 29}
+\textbf{Question}
+\begin{SourceText}
+29. The impact (in basis points) of the Equity Fund manager’s decision to overweight Switzerland is closest to:
+
+A. –19 bps.
+B. 14 bps.
+C. 19 bps.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+
+29. B
+LOS: Study Session 13-26-e
+
+The impact due to the manager’s decision to overweight Switzerland is:
+
+(25% – 18%) (7.36% – 5.40%) = 0.1372% = 13.72 bps (14 bps rounded)
+
+The manager’s decision to overweight Switzerland 25% compared to the benchmark 18% gained 13.72 bps because Switzerland overperformed the benchmark (7.36% vs. 5.4%).
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 3.3.
+\end{SourceText}
+
+\subsection*{Question 30}
+\textbf{Question}
+\begin{SourceText}
+30. Turner’s statements are most likely:
+
+Statement 1 Statement 2
+
+        A.      Correct     Incorrect
+        B.      Incorrect   Correct
+        C.      Incorrect   Incorrect
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+30. B
+LOS: Study Session 13-26-n
+
+Statement 1 is incorrect. The Sharpe ratio does not distinguish between strategies with greater-than-normal upside volatility (i.e., positively skewed strategies, such as trend following) and strategies with greater-than-normal downside volatility (i.e., negatively skewed strategies, such as option writing). Both types of volatility are penalized equally in the Sharpe ratio.
+
+Statement 2 is correct. The appraisal ratio (AR), which also referred to as the Treynor–Black ratio, or the Treynor–Black appraisal ratio, is a returns-based measure calculated as the annualized alpha divided by the annualized residual risk (non-systematic risk).
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 10.2.
+\end{SourceText}
+
+\subsection*{Question 31}
+\textbf{Question}
+\begin{SourceText}
+31. Which manager produced the highest returns relative to the systematic risk?
+
+A. Mid-cap value manager
+B. Mid-cap growth manager
+C. Small-cap growth manager
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+31. B
+LOS: Study Session 13-26-n
+
+The mid-cap growth manager produced the highest return relative to the systematic risk as this manager’s Treynor and information ratios are the highest. The Treynor ratio measures the excess return per unit of systematic risk. The information ratio is the ratio of portfolio’s mean excess return relative to its benchmark by the variability of that excess return.
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 10.2.
+\end{SourceText}
+
+\subsection*{Question 32}
+\textbf{Question}
+\begin{SourceText}
+32. Which manager is least likely to generate higher returns relative to downside risk?
+
+A. Mid-cap value manager
+B. Mid-cap growth manager
+C. Small-cap growth manager
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+32. C
+LOS: Study Session 13-26-n
+
+The small-cap growth manager has the lowest Sortino ratio, which is a measure of returns relative to downside risk. The Sortino ratio uses a measure of downside risk known as semi-standard deviation. The Sortino ratio penalizes managers only for “harmful” volatility and is measure of return per unit of downside risk.
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 10.2.
+\end{SourceText}
+
+\section*{Question Set 8: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+\addcontentsline{toc}{section}{Question Set 8: PORTFOLIO MANAGEMENT AND WEALTH PLANNING}
+% Question PDF pages 20-22; answer key pages 33-35
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Myles Kennedy is an investment performance manager at Apex Analysts. Kennedy uses a proprietary performance model that includes qualitative and quantitative factors as inputs to identify, evaluate and select a manager.
+
+Maya Johansson, age 25, is a software engineer at a large technology firm. Johansson is single, debt free and saves 25% of her income, after covering all expenses. Johansson received an inheritance of $2 million from her parents and is currently working with Kennedy to establish her investment policy and to identify appropriate investment vehicles. Johansson has a long-term investment time horizon and is not concerned with any short-term drawdown. Johansson’s objective is to maximize her portfolio returns. Upon request, Kennedy presents a list of funds suitable for Johansson in Exhibit 1.
+
+                                         Exhibit 1
+                           Upside     Downside         Capture           Maximum
+    Fund                  Capture      Capture           Ratio          Drawdown
+    Atlas Star Fund         100%        100%              1.00              61%
+    Blue Star Fund           90%         10%              9.00              33%
+    Leo Star Fund            60%         40%              1.50              29%
+
+Kennedy also makes the following statements regarding fund manager selection.
+
+Statement 1: Type I errors create opportunity costs and are psychologically less painful because of an incorrect decision of selecting an underperforming manager.
+
+Statement 2: Type II errors are more transparent in tracking a manager who outperforms expectations.
+
+Eleanor Rossi, age 66, is recently retired and has $680,000 in her retirement savings. Rossi is meeting with Kennedy to change her investment policy. Rossi states that a clear and concise investment philosophy and investment process are important factors to select the manager who can identify inefficiencies in the market. Rossi wants to confirm her understanding of returns-based style analysis (RBSA) and holdings-based style analysis (HBSA) and makes the following statements:
+
+Statement 3: RBSA is subjected to window dressing and is more accurate than HBSA for estimating risk exposures of illiquid portfolios.
+
+Statement 4: HBSA is a bottom-up approach of estimating risk exposure from securities held in the portfolio.
+\end{SourceText}
+
+\subsection*{Question 33}
+\textbf{Question}
+\begin{SourceText}
+33. The fund most suitable for Johansson is the:
+
+A. Atlas Star Fund.
+B. Blue Star Fund.
+C. Leo Star Fund.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT AND WEALTH PLANNING
+
+33. B
+LOS: Study Session 13-27-d
+
+Blue Star Fund results in better performance relative to both the Atlas Star Fund and the Leo Star Fund.
+
+Atlas Star Fund participates equally in upside and downside markets. Consequently, Atlas Star Fund has to increase by a greater percentage to recover after drawdowns.
+
+Blue Star Fund participates 90% in the upside market and lags by only 10% in the downside market, creating an opportunity for more upside potential.
+
+Leo Star Fund participates only 60% in the upside market, sacrificing some of the performance. Compared to Leo Star Fund, Blue Star Fund has higher capital appreciations prospects.
+
+Reference: Reading 27, Investment Manager Selection, Sections 4.1 & 5.
+\end{SourceText}
+
+\subsection*{Question 34}
+\textbf{Question}
+\begin{SourceText}
+34. Which of Kennedy’s statements is most likely correct?
+
+Statement 1 Statement 2
+
+        A.      Correct     Incorrect
+        B.      Incorrect   Correct
+        C.      Incorrect   Incorrect
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+34. C
+LOS: Study Session 13-27-a
+
+Statement 1 is incorrect. Type I errors create explicit costs and not opportunity costs. Type I errors are errors of commission, active decisions that turn out to be incorrect, whereas Type II errors are errors of omission, or inaction. Type I errors create explicit costs, whereas Type II errors create opportunity costs. Because individuals appear to put less weight on opportunity costs, Type I errors are psychologically more painful than Type II errors.
+
+Statement 2 is incorrect. Type II errors are not transparent to the investors as it is difficult to track fired managers or evaluate the performance of a manager not hired.
+
+Reference: Reading 27, Investment Manager Selection, Sections 2.1, 2.2, 3.1 & 3.2.
+\end{SourceText}
+
+\subsection*{Question 35}
+\textbf{Question}
+\begin{SourceText}
+35. Which of the following is least likely an active strategy inefficiency to identify security mispricing?
+
+A. Balanced inefficiency
+B. Structural inefficiency.
+C. Behavioral inefficiency
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+35. A
+LOS: Study Session 13-27-e
+
+Inefficiencies can be categorized as behavioral or structural. Balanced inefficiency is the least likely inefficiency related to active strategies.
+
+Active strategies assume markets are sufficiently inefficient that security mispricing can be identified and exploited. These opportunities typically arise when market behavior deviates from the manager’s fundamental assumptions.
+
+Behavioral inefficiencies are perceived mispricing, created by the actions of other market participants, usually associated with biases, such as trend following or loss aversion. These inefficiencies are temporary, lasting only long enough for the manager to identify, and possibly exploit, them before the market price and perceived intrinsic value converge.
+
+Structural inefficiencies are perceived mispricing created by external or internal rules and regulations. These inefficiencies can be long-lived and assume a continuation of the rules and regulations, rather than convergence.
+
+Reference: Reading 27, Investment Manager Selection, Section 6.1.
+\end{SourceText}
+
+\subsection*{Question 36}
+\textbf{Question}
+\begin{SourceText}
+36. Rossi’s statements are most likely:
+
+Statement 3 Statement 4
+
+        A.      Correct     Incorrect
+        B.      Incorrect   Correct
+        C.      Incorrect   Incorrect
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+36. B
+LOS: Study Session 13-27-c
+
+Statement 3 is incorrect. Returns-based style analysis (RBSA) is a top-down approach that involves estimating a portfolio’s sensitivities to security market indices representing a range of distinct factors.
+
+RBSA process is comparable across managers and through time, and the use of returns data provides an objective style check that is not subject to window dressing.
+
+RBSA is most useful when applied to strategies that hold publicly traded securities where pricing is frequent. If the portfolio contains illiquid securities, stale prices may understate the risk exposure of the strategy.
+
+Statement 4 is correct. HBSA is a bottom-up approach that estimates the risk exposures from the actual securities held in the portfolio at a point in time.
+
+Reference: Reading 27, Investment Manager Selection, Section 4.1.
+\end{SourceText}
+
+\section*{Question Set 9: DERIVATIVES}
+\addcontentsline{toc}{section}{Question Set 9: DERIVATIVES}
+% Question PDF pages 22-25; answer key pages 35-37
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: DERIVATIVES
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Stefan Ozturk, CFA, is the president of Core Vision Investments (CVI), a global advisory firm. CVI is based in New York City, with offices in London, Singapore, Hong Kong, and Mumbai. With investments in multiple jurisdictions and global expansion anticipated, Ozturk hires Advik Khatri, a derivatives specialist with specific experience in foreign exchange products, swaps, options and interest rate futures. Ozturk requests Khatri to identify suitable derivatives strategies for two clients, Papadopoulos and Gravity Ventures.
+
+Papadopoulos, a pharmaceutical manufacturing start-up, has recently discovered a new opportunity for expansion and has raised $1 billion through Series E funding. Many global institutional investors participated in funding and, in three months, Papadopoulos will receive CAD 31 million (Canadian dollars) and BRL 51.5 million (Brazilian reals). Carter Moore, the treasury manager at Papadopoulos, expects short-term volatility in the BRL/USD currency pair and prepares three possible strategies to hedge the BRL position.
+
+Strategy 1: A short position in a BRL/USD forward contract.
+
+Strategy 2: A long position in an at-the-money (ATM) call option in BRL/USD.
+
+Strategy 3: A short position in a BRL/USD foreign exchange variance swap.
+
+Moore is meeting with Khatri to discuss a suitable hedge for their CAD position. Because of increasing trade activity, Moore expects that the USD might appreciate against CAD in the next three months and asks Khatri to find a profit-making trade. Khatri presents call and put pricing data in Exhibit 1 and recommends implementing a risk reversal strategy.
+
+                                           Exhibit 1
+          Strike Price                     Call Premium                Put Premium
+              1.20                          USD 0.1210                  USD 0.0125
+              1.25                          USD 0.0625                  USD 0.0575
+              1.30                          USD 0.0250                  USD 0.1125
+
+The current CAD/USD spot rate is 1.25. Each option contract equals 100,000 CAD/USD.
+
+Gravity Ventures has an existing cash position of USD 1 million. Gustav Dimitrov, a portfolio manager at Gravity Ventures, anticipates that Arc Media (ARKM) shares will increase from their current price of USD 85 to USD 91 over the next quarter as a result of expanded viewership and subscriptions. Dimitrov asks Khatri to suggest a suitable options strategy to profit from the anticipated price increase of ARKM shares. After running a quantitative model, Khatri identifies that the implied volatility has been constant for the last quarter and expects the same for the next quarter. Khatri presents the three-month call options currently available in Exhibit 2 and suggests implementing a long call strategy using the total cash position. Each option contract comprises 100 shares.
+
+                                             Exhibit 2
+       Strategy             Strike Price     Option Premium      Delta          Gamma
+      Long call 1             USD 80            USD 7.30         0.67            0.042
+      Long call 2             USD 85            USD 3.40         0.53            0.048
+      Long call 3             USD 90            USD 1.30         0.28            0.036
+
+At the end of three months, Dimitrov reviews the option position to prepare the overall quarterly profit and loss statement and finds that ARKM shares closed at USD 91.
+\end{SourceText}
+
+\subsection*{Question 37}
+\textbf{Question}
+\begin{SourceText}
+37. The strategy that hedges Papadopoulos’s BRL exposure is most likely:
+
+A. Strategy 1.
+B. Strategy 2.
+C. Strategy 3.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: DERIVATIVES
+
+37. B
+LOS: Study Sessions 4-9-d; 4-10-f, g
+
+Papadopoulos has a long exposure to BRL in three months. This position can be hedged by selling BRL against USD, or in other words, buying USD, the base currency. A long call on BRL/USD will protect against base currency appreciation.
+
+A short position in BRL/USD is selling USD and buying BRL against USD, the base currency. This will not hedge Papadopoulos’s position. In fact, it will increase the exposure to BRL.
+
+A variance swap can hedge the risk against the currency pair’s volatility, but the appropriate position to implement in this situation is a long position, not a short position. A long position in a BRL/USD variance swap will protect the investor from unexpected movements in the currency due to short-term volatility, whereas a short position will increase the exposure to the short-term volatility.
+
+Reference: Reading 9, Swaps, Forwards, and Futures Strategies, Sections 7.1, 8 & 8.1; Reading 10, Currency Management: An Introduction, Section 9.1.
+\end{SourceText}
+
+\subsection*{Question 38}
+\textbf{Question}
+\begin{SourceText}
+38. The cost of implementing each out-of-the-money (OTM) risk reversal strategy is closest to:
+
+A. USD 1,250.
+B. USD 2,500.
+C. USD 3,750.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+38. A
+LOS: Study Session 4-10-g
+
+A risk reversal strategy is implemented by buying an out-of-the-money (OTM) call and selling an out-of-the-money (OTM) put.
+
+Cost of OTM put option (i.e., $1.20 strike) is $0.0125. Cost of OTM call option (i.e., $1.30 strike) is $0.0250.
+
+= $0.0250 – $0.0125 = $0.0125
+
+Cost of each OTM risk reversal strategy = $0.0125 * 100,000 = $1,250
+
+Reference: Reading 10, Currency Management: An Introduction, Section 10.3.
+\end{SourceText}
+
+\subsection*{Question 39}
+\textbf{Question}
+\begin{SourceText}
+39. Which strategy will yield the greatest profit?
+
+A. Long call 1
+B. Long call 2
+C. Long call 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+39. B
+LOS: Study Session 4-8-e
+
+Profit per contract = Spot – (Strike + Premium)
+
+Cost of each contract = Premium * 100
+
+No. of contracts = $1,000,000 cash position / Cost of each contract
+
+Total profit = Profit per contract * No. of contracts
+
+         Strike         Option          Profit per      Cost of each    No. of            Total
+         Price         Premium          Contract         Contract      Contracts          Profit
+          $80           $7.30             $3.70                $730      1,370           $5,068
+          $85           $3.40             $2.60                $340      2,941           $7,647
+          $90           $1.30            –$0.30                $130      7,692          –$2,307
+
+Reference: Reading 8, Options Strategies, Section 6.3.
+\end{SourceText}
+
+\subsection*{Question 40}
+\textbf{Question}
+\begin{SourceText}
+40. The breakeven price for an $80/$90 bull call spread is closest to:
+
+A. USD 85.
+B. USD 86.
+C. USD 90.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+40. B
+LOS: Study Session 4-8-f
+
+A bull call spread is buying an ITM call and writing a deeper OTM call to gain income from the premium. Both options will have the same expiration.
+
+Premium paid to buy an ITM call at strike $80 = –$7.30 Premium received to write an OTM call at strike $90 = $1.30
+
+Total premium paid per bull call spread contract = $7.30 – $1.30 = $6.00
+
+Breakeven price = $80 + $6 = $86
+
+Reference: Reading 8, Options Strategies, Section 7.1.
+\end{SourceText}
+
+\section*{Question Set 10: ALTERNATIVE INVESTMENTS}
+\addcontentsline{toc}{section}{Question Set 10: ALTERNATIVE INVESTMENTS}
+% Question PDF pages 25-27; answer key pages 37-38
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ALTERNATIVE INVESTMENTS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Tyler McDonald, chief investment officer of the Lucy Vincent Foundation, is reviewing alternative investment options. Given its relatively small asset base of $150 million, the foundation has not invested in private equity or illiquid hedge funds. However, McDonald understands that there are liquid alternative investment vehicles that may offer attractive investment opportunities. McDonald performs preliminary research of the alternative investments market and makes the following two observations:
+
+Observation 1:         There has been a recent increase in liquid alternative investment options.
+
+Observation 2:         Historical evidence shows that liquid alternative vehicles significantly underperform their illiquid alternative counterparts.
+
+McDonald meets with Geoff Lawson, an alternatives portfolio manager at the foundation. Lawson is researching equity long/short hedge funds and would like to develop a better understanding of their risk profile, liquidity and role in a total portfolio. During their discussion, Lawson and McDonald make the following statements:
+
+Statement 1: An important characteristic of equity long/short funds is their focus on security selection and reduction of market beta.
+
+Statement 2: Regarding equity long/short funds, the more market neutral the strategy, the less leverage is typically used by the manager.
+
+Statement 3: Alpha should be generated by both the long and short side of the portfolio, not just the long side. I don’t want to pay the higher fees associated with hedge funds for only long-sided alpha.
+
+Statement 4: Due to the high amount of volatility with equity long/short funds, research should focus on low-volatility alternative investments.
+
+Finally, McDonald would like to explore distressed securities and asks Lawson to start a research project on distressed hedge fund managers and the risks associated with distressed investing.
+\end{SourceText}
+
+\subsection*{Question 41}
+\textbf{Question}
+\begin{SourceText}
+41. What is most likely the reason for Observation 1?
+
+A. Investors want more asset classes as investment options.
+B. Investors believe that alternative asset classes will generate higher returns relative to other asset classes.
+C. There is a demand for alternative investment options with daily liquidity, more transparency and lower fees.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+TOPIC: ALTERNATIVE INVESTMENTS
+
+41. C
+LOS: Study Session 9-19-a
+
+The best answer is that investors are seeking exposure to alternative investments with daily liquidity, greater transparency and lower fees.
+
+Reference: Reading 19, Hedge Fund Strategies, Section 1.1.
+\end{SourceText}
+
+\subsection*{Question 42}
+\textbf{Question}
+\begin{SourceText}
+42. Observation 2 is most likely correct because:
+
+A. there is a cash drag created from providing daily liquidity.
+B. liquid alternatives invest in securities that underperform relative to illiquid alternatives.
+C. illiquid alternatives benefit from an illiquidity risk premium that cannot be easily transported over to a mutual fund vehicle.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+42. C
+LOS: Study Session 9-19-a
+
+Illiquid alternatives can take advantage of an illiquidity risk premium that cannot be easily transported over to liquid vehicles, like mutual funds.
+
+Reference: Reading 19, Hedge Fund Strategies, Section 1.1.
+\end{SourceText}
+
+\subsection*{Question 43}
+\textbf{Question}
+\begin{SourceText}
+43. Which statements are most likely correct?
+
+A. Statement 1 and Statement 2
+B. Statement 1 and Statement 3
+C. Statement 3 and Statement 4
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+43. B
+LOS: Study Session 9-19-b
+
+A desirable characteristic of equity long/short funds is their isolation of alpha derived from security selection and the reduction of market beta. Market risk is lowered and the concentration is on alpha being added by the portfolio manager and/or equity analysts.
+
+Alpha should be contributed on both the long and short side of the portfolio in order to justify the higher fees associated with hedge funds.
+
+Reference: Reading 19, Hedge Fund Strategies, Section 2.1.1.
+\end{SourceText}
+
+\subsection*{Question 44}
+\textbf{Question}
+\begin{SourceText}
+44. Which research finding by Lawson best explains the risks associated with distressed investing?
+
+A. Return distributions are smoothed and can create problems determining correlations with other asset classes.
+B. Distressed investing entails high levels of illiquidity and may involve mark-to-marketvaluations; the ultimate results are binary: either very good or very bad.
+C. The outcome for distressed investments depends largely on the macroeconomic environment and less on security-specific characteristics.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+44. B
+LOS: Study Session 9-19-c
+
+Investing in distressed securities typically entails relatively high levels of illiquidity, especially if using a concentrated activist approach. Pricing may involve mark-to-market with return smoothing. Ultimate results are generally binary: either very good or very bad.
+
+Reference: Reading 19, Hedge Fund Strategies, Section 6.1.
+\end{SourceText}
+
+\end{document}

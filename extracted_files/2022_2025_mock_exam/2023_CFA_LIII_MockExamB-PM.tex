@@ -1,0 +1,1265 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont{Menlo}
+\usepackage{fvextra}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\DefineVerbatimEnvironment{SourceText}{Verbatim}{fontsize=\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.5em}
+\begin{document}
+\title{2023\_CFA\_LIII\_MockExamB-PM}
+\author{Paired question paper and guideline answers}
+\date{}
+\maketitle
+\noindent\textit{Question source: 2023\_CFA\_LIII\_MockExamB-PM.pdf; answer source: 2023\_CFA\_LIII\_MockExamB-Answer Key.pdf.}\par
+\tableofcontents
+\clearpage
+\section*{Question Set 1: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION}
+\addcontentsline{toc}{section}{Question Set 1: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION}
+% Question PDF pages 3-5; answer key pages 25-27
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Camila Nguyen is a senior portfolio manager at Accel Capital, a boutique investment firm. Nguyen has consistently outperformed her equity benchmark for the last five years and is the front-runner for the industry’s best portfolio manager award for the year.
+
+Nguyen is invited to a Bloomberg podcast with Matt Kenworth, a Bloomberg journalist. During the podcast, Kenworth asks Nguyen about her success strategy. Nguyen states that she uses the following performance measures to assist her in asset allocation and stock selection decisions.
+
+Measure 1:        The Treynor ratio to estimate the excess return per unit of total risk to make asset allocation decisions.
+
+Measure 2:        The appraisal ratio to estimate the alpha per unit of company-specific risk to make security selection decisions.
+
+Measure 3:        The Sharpe ratio to estimate returns in complex instruments, such as options and commodity derivatives, to make hedging decisions.
+
+Nguyen then presents the risk and return measures in Exhibit 1 to describe how Accel Capital is generating superior risk-adjusted returns compared to both its competitor Van Capital and her benchmark.
+
+                                          Exhibit 1
+         Ratio                    Accel Capital    Van Capital         Benchmark
+         Sharpe ratio                 0.75            0.71                0.10
+         Treynor ratio                0.43            0.38                0.18
+         Upside capture               0.76            0.61                0.50
+         Downside capture             0.82            0.53                0.50
+
+Julian Gerard, a research analyst at Accel Capital, creates a new report based on the geographical allocation of Nguyen’s portfolio using the Brinson–Fachler approach. The report’s content identifies opportunities to change allocations from the underperforming regions to the outperforming regions. Gerard presents the allocation of the portfolio in Exhibit 2 to Nguyen.
+
+Exhibit 2
+
+                      Portfolio   Benchmark      Portfolio   Benchmark       Market Index
+ Region                Weight       Weight        Return       Return          Return
+ APAC                   10%          30%            6%           4%             5.25%
+ EAFE                   30%          25%            4%           5%             5.50%
+ North America          35%          25%           12%           7%             8.50%
+ South Africa           25%          20%            6%           9%             6.75%
+ Total                 100%         100%           7.5%         6.0%             N/A
+
+Gerard makes the following recommendations.
+
+Recommendation 1: Due to positive asset allocation and security selection effects in APAC, increase the portfolio weight in this region.
+
+Recommendation 2: Due to negative asset allocation and security selection effects in South Africa, decrease the portfolio weight in this region.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which of her stated performance measures is Nguyen using correctly?
+
+A. Measure 1
+B. Measure 2
+C. Measure 3
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. B
+LOS: Study Sessions 13-26-n, 13-26-o
+
+Strategy 2 is correct. Treynor-Black ratio or appraisal ratio is a measure of portfolio’s alpha compared to the non-systematic (or residual risk or company specific) risk.
+
+Strategy 1 is incorrect. Treynor-Black ratio or appraisal ratio is a measure of a portfolio’s alpha compared to the systematic risk, not total risk.
+
+Strategy 3 is incorrect. Sortino ratio is a better performance indicator than the Sharpe ratio to estimate non-symmetrical return distributions, like option writing and commodity derivatives.
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 10.2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Which of the following is the correct assumption regarding the distribution of returns for the Accel capture ratios presented by Nguyen?
+
+A. Negative asymmetry of return
+B. Positive asymmetry of returns
+C. Symmetrical distribution of returns
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. A
+LOS: Study Session 13-26-n
+
+Capture Ratio = Upside Drawdown/Downside Drawdown = 0.76/0.82 = 0.93
+
+A capture ratio of less than one indicates negative asymmetry of returns or a concave return profile.
+
+Reference: Reading 26, Portfolio Performance Evaluation, Sections 11.1 & 11.2.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. What is the selection and interaction effect for North America?
+
+A. 125 bps
+B. 150 bps
+C. 175 bps
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. C
+LOS: Study Sessions 13-26-e, 13-26-h
+
+Using the Brinson–Fachler model, the combination of selection and interaction effect is:
+
+Selection Effect = Wb × (Rp – Rb) + Interaction Effect = (Wp – Wb) × (Rp – Rb)
+
+Wp = Portfolio Weight Wb = Benchmark Weight Rp = Portfolio Return Rb = Benchmark Return
+
+= (25%) × (12% – 7%) + (35% – 25%) × (12% – 7%)
+
+= 1.75% or 175 bps
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 3.3.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Which of Gerard’s recommendations is(are) most likely correct?
+
+A. Recommendation 1 only
+B. Recommendation 2 only
+C. Both Recommendation 1 and Recommendation 2
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. A
+LOS: Study Session 13-26-e
+
+Using the Brinson–Fachler model, the allocation effect is
+
+Allocation Effect = (Wp – Wb) × (Rb – B)
+
+Wp = Portfolio Weight Wb = Benchmark Weight Rb = Benchmark Return B = Overall Benchmark Return
+
+Allocation
+
+        Region              Wp – Wb           Rb – B                 Effect
+        APAC                 –20%             –2.00%                 0.40%
+        EAFE                  5%              –1.00%                –0.05%
+        North America         10%             1.00%                  0.10%
+        South Africa          5%              3.00%                  0.15%
+
+Selection Effect = Wb × (Rp – Rb)
+
+Wb = Benchmark Weight Rp = Portfolio Return Rb = Benchmark Return
+
+Selection
+
+         Region                  Wb               Rp – Rb             Effect
+         APAC                   30%                 2%               0.60%
+         EAFE                   25%                –1%               –0.25%
+         North America          25%                 5%               1.25%
+         South Africa           20%                –3%               –0.60%
+
+Recommendation 1 is correct: the APAC region has positive asset allocation and security selection effect.
+
+Recommendation 2 is incorrect: South Africa has a positive allocation effect.
+
+Reference: Reading 26, Portfolio Performance Evaluation, Section 3.3.
+\end{SourceText}
+
+\section*{Question Set 2: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION}
+\addcontentsline{toc}{section}{Question Set 2: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION}
+% Question PDF pages 5-7; answer key pages 27-29
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – PERFORMANCE EVALUATION
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Fei Hong is an Investment Advisor at High Life Advisors (High Life), which specializes in hedge funds and private placements. Amid volatility in equities, bonds, and commodities, many clients have scheduled meetings with Hong. Because of the perceived increase in risk, clients are interested in reviewing portfolio performance, and if appropriate, making changes to their investment policy statements.
+
+Natalie Benedetti is a deputy general counsel at Ajax Industries, a global manufacturing firm. Benedetti has a significant investment in the company’s stock and would like to diversify her holdings. Benedetti would like to invest 40% of her portfolio in hedge funds. To evaluate overall costs of hedge funds, Hong and Benedetti review the hedge fund fee structures presented in Exhibit 1.
+
+                                           Exhibit 1
+                                   Cloud Hedge       Pulse Hedge         Unicorn
+                                       Fund             Fund           Hedge Fund
+     Base fee                          2.00%            3.00%             4.00%
+     Sharing fee                      25.00%           20.00%            15.00%
+     Maximum annual fee                7.00%            6.00%             5.00%
+     Gross active return              18.25%           18.40%            17.50%
+
+Concerned with the recent and potentially continued volatility, Benedetti requests the following requirements be added to her fee schedule agreement.
+
+Requirement 1: To avoid the potential of managers assuming excessive downside risk to generate returns, reduce the maximum annual fee structure.
+
+Requirement 2: Include high-water marks to protect from paying the sharing fee for future outperformance before compensating for current underperformance.
+
+After the quantitative analysis of the performance and fees of the hedge funds, Hong explains some of the qualitative factors, such as investment and operational due diligence, that hedge funds implement to select a manager. Hong makes the following statements to describe the risks involved:
+
+Statement 1: Firing a manager who subsequently outperforms or performs in line with return and risk objectives/targets incurs explicit costs and a lot of psychological pain.
+
+Statement 2: Retaining a manager who subsequently underperforms the return and risk objectives/targets will not have any impact on the compensation of the person making the manager selection decision, as the opportunity cost is not actively measured.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. Which of Benedetti’s requirements is(are) most likely reasonable to include in the fee schedule of hedge fund managers?
+
+A. Requirement 1
+B. Requirement 2
+C. Both Requirement 1 and Requirement 2
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 13-27-h, i
+
+Requirement 1 is reasonable. Performance-based fee structures may lead to misestimates of portfolio risk converting symmetrical return distributions into asymmetrical return distributions. Managers tend to assume higher risk to generate higher performing fees. A maximum fee structure will avoid managers taking excessive risk.
+
+Requirement 2 is reasonable. High-water marks will protect from paying the sharing fee for the current outperformance before compensating for the prior underperformance. For example, a fund has negative returns in Year 1. Clients will not pay the performance- based fee until the Year 1 losses are recouped.
+
+Reference: Reading 27, Investment Manager Selection, Section 9.2.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. The overall fee incurred for Cloud Hedge Fund is closest to:
+
+A. 5%
+B. 6%
+C. 7%
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. B
+LOS: Study Session 13-27-h, i
+
+Gross Active Return for Cloud Hedge Fund = 18.25%
+
+Gross Active Return – Base Fee = 18.25% – 2.00% = 16.25%
+
+Additional Fee due to Sharing fee = 16.25% × 25% = 4.06%
+
+Billed Fee = Base Fee + Additional Fee due to Sharing Fee = 2.00% + 4.06% = 6.06%
+
+Billed Fee is less than the maximum fee structure of 7%, hence the overall fee is 6.06%
+
+Reference: Reading 27, Investment Manager Selection, Sections 9.1 & 9.2.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Which hedge fund most likely has the highest net active return?
+
+A. Pulse Hedge Fund
+B. Cloud Hedge Fund
+C. Unicorn Hedge Fund
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. C
+LOS: Study Session 13-27-h, i
+
+Unicorn Hedge Fund has the highest net active return among the three hedge funds.
+
+Sharing Fees = Sharing% × (Gross Active Return – Base Fee)
+
+Overall Fees = MIN[Maximum Annual Fee, (Sharing + Base Fee)]
+
+Net Active Return = Gross Active Return – Overall Fees
+
+                                    Cloud Hedge         Pulse Hedge        Unicorn Hedge
+                                        Fund               Fund                Fund
+       Base fee                        2.00%               3.00%               4.00%
+       Sharing                          25%                 20%                 15%
+       Maximum annual fee              7.00%               6.00%               5.00%
+       Gross active return             18.25%             18.40%              17.50%
+       Gross active return –
+       Base fee                         16.25%             15.40%               13.50%
+       Sharing fees                     4.06%               3.08%                2.03%
+       Sharing + Base fees              6.06%               6.08%                6.03%
+       Maximum annual fee               7.00%               6.00%                5.00%
+       Overall fees                     6.06%               6.00%                5.00%
+       Net active return                12.19%             12.40%               12.50%
+
+Reference: Reading 27, Investment Manager Selection, Section 9.2.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Which of Hong’s statements is(are) least likely correct?
+
+A. Statement 1
+B. Statement 2
+C. Both Statement 1 and Statement 2
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Session 13-27-b
+
+Statement 1 is incorrect. Firing a manager who subsequently outperforms or performs in line with expectations is a Type II error. Type II errors are not transparent to the investors as it is difficult to track fired managers or evaluate the performance of an unhired manager. Therefore, Type II errors create opportunity costs, not explicit costs. Because individuals appear to put less weight on opportunity costs, Type I errors are psychologically more painful than Type II errors.
+
+Statement 2 is incorrect. Retaining a manager who subsequently underperforms the expectations is a Type I error. Type I errors create explicit costs because the portfolio holdings and managers performance can be easily measured. Type I errors directly impact the decision maker’s compensation due to explicit costs.
+
+Type I errors are errors of commission, active decisions that turn out to be incorrect, whereas Type II errors are errors of omission, or inaction. Type I errors create explicit costs, whereas Type II errors create opportunity costs.
+
+Reference: Reading 27, Investment Manager Selection, Section 3.1.
+\end{SourceText}
+
+\section*{Question Set 3: ETHICAL AND PROFESSIONAL STANDARDS}
+\addcontentsline{toc}{section}{Question Set 3: ETHICAL AND PROFESSIONAL STANDARDS}
+% Question PDF pages 7-9; answer key pages 29-31
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Sandra Loy, CFA, is the offshore risk officer for Midland Investment Management (MIM). She is responsible for the firm’s UCITS (Undertakings for the Collective Investing in Transferable Securities) funds in the European Union (EU). UCITS may be marketed outside of the EU with the approval of local national authorities. European law requires that she be independent of the Investment Department chain of command, so Loy reports to the chief operating officer (COO) of MIM.
+
+MIM also manages US mutual funds and institutional portfolios. MIM claims compliance with the GIPS® standards and includes all eligible portfolios, including all funds, in its composites. The investment teams consist of identical personnel for each distinct asset class and management style across all portfolios. In her first two years on the job, Loy confronts a number of challenges.
+
+Challenge 1: During Loy’s first audit review of the UCITS prospectuses, she learns that an EU national regulator (EUNR) has been requiring an appendix containing financial and performance-based statistical data. A Pacific Rim national regulator (PRNR) has required an appendix depicting performance under its own distinct regulations. The firm has struggled to comply with both requirements and has had only partial success. Neither requirement is consistent with European law. Defying either country risks the local authorities revoking approval of MIM’s funds, causing harm to MIM’s shareholders and employees in those countries. Loy raises the issue with senior management, who in turn asks her to recommend an appropriate course of action.
+
+Challenge 2: MIM’s Fixed Income department manages several diversified fixed income (DFI) funds with allocations to emerging market debt (EMD). The EMD securities in which DFI invests often require large minimum lot and transaction sizes, which impact the investment team’s ability to achieve proper allocation and diversification in the smaller DFI funds. The Fixed Income department proposes an in-house pooled fund (POOL) of EMD assets into which the DFI funds would invest. The committee prepares a memo for the mutual fund and UCITS fund boards proposing this fund. The COO has forwarded the memo to Loy for review and comment.
+
+Challenge 3: Loy conducts a monthly analysis of the consistency of results between like managed domestic and offshore funds in each GIPS® composite. In a recent market downturn, she finds that one large domestic fixed income fund enjoyed extraordinarily performance versus its peers. Investigating, Loy finds that this fund had an excessive cash position, which persisted during the worst of the financial crisis. The fund is an insurance trust with a minimum contribution of $5 million and caters exclusively to insurance firms. The fund received a very large contribution at the beginning of the crisis. Consequently, it was difficult for the management team to invest the cash contribution.
+
+Three reasons are given supporting the proposal outlined in Challenge 2.
+
+Reason 1: Consolidating trading of EMD into the POOL will reduce some of the trading costs that the DFI funds have had to bear.
+
+Reason 2: The proposed approach will relieve what has been a significant and expensive burden on the operations of the investment department.
+
+Reason 3: Allowing the DFI funds to purchase shares in the POOL fund will eliminate the difficulties the investment team has had in achieving proper allocations and diversification in the DFI funds.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. In Challenge 1, which of the options below best describes Loy’s recommendation to senior management?
+
+A. Compliance with the EUNR requirement only
+B. Compliance with the PRNR requirement only
+C. Compliance with both the EUNR and PRNR requirements
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 15-32-a, b
+
+Several Standards are germane here. As a CFA charterholder, Loy has an obligation to follow and to encourage her firm to follow the strictest applicable legal requirements (Standard I(A): Professionalism – Knowledge of the Law). In addition, non-compliance exposes MIM and its shareholders and employees to significant harm.
+
+Although MIM is within its rights to challenge the regulation of an EU member nation that conflicts with the laws of the EU, doing so exposes its shareholders and employees within that nation to significant risk. Recommending this violates Loy’s duty to MIM’s clients in that country (Standard III(A): Duties to Clients – Loyalty Prudence, and Care) and her duty to her employer (Standard IV(A): Duties to Employers – Loyalty).
+
+Furthermore, the Pacific Rim nation is not an EU member and can establish its own requirements regardless of EU regulations. Defying it is an even more obvious violation of Standard I(A): Professionalism – Knowledge of the Law with inevitable adverse consequences.
+
+Loy has a duty to not recommend actions that might expose her employer to legal action or its shareholders to harm.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard I(A): Professionalism – Knowledge of the Law; Standard III(A): Duties to Clients – Loyalty, Prudence, and Care; Standard IV(A): Duties to Employers – Loyalty.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. In Challenge 2, which of the following comments by Loy is most consistent with her ethical duties?
+
+A. Only Reason 1 is acceptable
+B. Only Reason 1 and Reason 3 are acceptable
+C. Only Reason 2 and Reason 3 are acceptable
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. B
+LOS: Study Session 15-32-a, b
+
+Reason 1 is acceptable. Trading costs do reduce the return to the investor, and if MIM can achieve better execution via this plan, it benefits the shareholders of the DFI funds.
+
+Reason 2 is unacceptable. Both boards owe a fiduciary duty to their respective shareholders. Any rationale that the new procedure primarily benefits MIM or the investment management department is subordinate to this duty. The proposal to the boards should focus on how the shareholders will benefit.
+
+Reason 3 is acceptable. The proposal does eliminate difficulties for the investment team but is intended primarily for the benefit of the DFI funds’ shareholders.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard III(A): Duties to Clients – Loyalty, Prudence, and Care.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. In Challenge 3, which of the following best describes the procedure Loy was following that led her to question the performance of the domestic fund?
+
+A. This is a reasonable procedure but should be the sole responsibility of the performance team
+B. This is a reasonable procedure and falls clearly within the scope of Loy’s mandate and ethical duties
+C. As the offshore risk officer, Loy is overstepping her mandate by scrutinizing the management of domestic mutual funds
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. B
+LOS: Study Session 15-32-a, b
+
+Ensuring that MIM is treating both the domestic and offshore investors fairly is also demanded by Standard III(B): Duties to Clients – Fair Dealing.
+
+The performance team does have a duty to review dispersion among like managed funds, but their primary focus is on the integrity of their GIPS® composites. Loy’s focus as the offshore risk officer is on dispersion between two different families of funds within each composite.
+
+Loy has a duty to ensure fair dealing between the two families of funds. She would have been remiss in not following up on it.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard III(B): Duties to Clients – Fair Dealing.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Regarding Challenge 3, which of the following is the most appropriate follow-up action?
+
+A. No follow-up action is necessary
+B. Recommend in writing that the impact of this fund on the corresponding GIPS® composite be disclosed on the compliance report
+C. Recommend in writing that the fund in question be temporarily removed from their composite for the period in question as “non-discretionary” and a disclosure be added to the compliance report
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. C
+LOS: Study Sessions 15-32-a, b, 16-35-a, b, g
+
+Loy has a duty of loyalty to all of MIM’s clients and a duty to her employer. Her duty to the client requires her to ensure that clients and prospects of MIM’s services receive all the information they legitimately need to make informed decisions. Her duty to her employer requires her to ensure that all proper measures are taken to support the firm’s claim of compliance with the GIPS® standards.
+
+Not taking follow-up action ignores these other duties.
+
+The GIPS® composite should depict the results of an ongoing and consistent management process. While all the funds in the composite were briefly “non-discretionary” during this market disruption, this was an industry-wide event. The performance and dispersion impact on this fund was singularly significant and stemmed from a unique confluence of external circumstances not representative of the management style. It is large enough to compromise the integrity of the composite and be materially misleading to clients and prospects.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard III(D): Duties to Clients – Performance Presentation; Standard IV(A): Duties to Employers – Loyalty. Reading 35, Overview of the Global Investment Performance Standards, Sections 1-4.
+\end{SourceText}
+
+\section*{Question Set 4: EQUITY INVESTMENTS}
+\addcontentsline{toc}{section}{Question Set 4: EQUITY INVESTMENTS}
+% Question PDF pages 9-10; answer key pages 31-32
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: EQUITY INVESTMENTS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Louis Sadosky has compiled data on four funds and their respective benchmark. Selected fund information is presented in Exhibit 1. Returns are stated for a one-year period.
+
+                                       Exhibit 1
+ Fund          Holdings     Fund Return (%)      Variance of Return(portfolio – benchmark)
+ Fund A          100              3.5                          0.0012
+ Fund B          300              4.3                          0.0009
+ Fund C          200              4.1                          0.0002
+ Fund D          250              4.1                          0.0001
+
+The benchmark comprises 250 securities and had a return of 4.2% over the same period.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Identify the fund with the greatest tracking error. Justify your response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Tracking errorportfolio = √Variance of Return(portfolio – benchmark)
+
+Portfolio A has the greatest tracking error of the four funds.
+
+Tracking errorFund A = √0.0012 = 0.0346 Tracking errorFund B = √0.0009 = 0.0300 Tracking errorFund C = √0.0002 = 0.0141 Tracking errorFund D = √0.0001 = 0.0100
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Identify each fund manager’s likely portfolio construction approach based on the scope of the fund’s holdings versus the benchmark and describe the possible sources of tracking error with the benchmark.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+The manager of Fund A appears to be using a sampling approach having only 100, or 40%, of the holdings in the benchmark. The fund likely underperformed due to this reduced number of holdings and possibly other constraints imposed upon the manager (e.g., market capitalization or lot size restrictions, limiting positions to highly liquid securities, intraday trading, excessive cash positions, or minimum fund investment sizes).
+
+Fund B has 20% more holdings than the market with 300. The manager may be using full replication with additional securities used to buffer positions. This fund’s above benchmark return may be the result of securities lending or option overlays.
+
+Fund C has 80% of the benchmark’s holdings and may have been constructed by sampling and/or optimization techniques. The fund’s 200 holdings may be focused on securities with either favorable return (i.e., dividend or growth) prospects. The fund may be engaged in securities lending or option overlays to augment return. If optimized, it may have been constructed in such a way as to minimize tracking error and trading costs.
+
+Fund D appears to have been constructed using full replication. Its slightly lower-than-benchmark return likely results from typical fund expenses (e.g., trading, commissions and fees, intraday trading vs. closing prices, etc.).
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Identify one method a manager might use to offset cash and dividend drag.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+Cash and dividend drag may be offset through the use of futures contracts or ETFs that represent the benchmark. Swaps and options involving the benchmark may also be used.
+
+LOS: 7-16-c, d, e, f
+
+Reference: Reading 16, Passive Equity Investing, Sections 5, 6, 7 & 8.
+\end{SourceText}
+
+\section*{Question Set 5: PORTFOLIO MANAGEMENT – PRIVATE WEALTH}
+\addcontentsline{toc}{section}{Question Set 5: PORTFOLIO MANAGEMENT – PRIVATE WEALTH}
+% Question PDF pages 10-11; answer key pages 32-34
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – PRIVATE WEALTH
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Jonathan Jones is a summer intern with a large insurance company that offers many different types of insurance and annuity options. Jones asks a senior member, Sean Bennett, why there are different types of insurance products. Bennett replies with the following two statements.
+
+Statement 1: Someone with frequent occurrences of a high severity of loss wants coverage to mitigate the losses experienced.
+
+Statement 2: Events having a low frequency and a low severity of loss should typically be insured against these losses.
+
+Jones notes Bennett’s comments and asks how the cost of life insurance is determined for an individual. Bennett states life insurance’s main pricing drivers are mortality expectations and the loading that enables an insurance firm to cover expenses and make a profit. Jones believes there is another key element that drives the pricing as well.
+
+Jones reviews a policy that has a death benefit of $750,000 and a premium of $20,000 due at the start of each year. It is projected to pay dividends of $2,500 at the end of each year. Jones assumes the client has a life expectancy of 15 years and a discount rate of 4%.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Determine whether each of Bennett’s statements is correct. State the appropriate risk management technique for each correct statement.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Risk Management Technique
+Statement 1 Incorrect         Risk avoidance is the best course of action for high-severity and high-frequency items.
+
+Statement 2 Incorrect         Risk reduction is the best course of action for low-frequency and low-severity events.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Identify the additional relevant element that drives life insurance pricing.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+In addition to the two items listed by Bennett, the discount rate also plays an important role in determining the cost of life insurance. The discount rate is used as an assumption of the insurance company’s return on its portfolio and is applied to the expected outflows.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Calculate the net payment cost index per $1,000 of face value per year for the policy reviewed by Jones.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+The net payment cost index assumes the insured will die at the end of the 15-year life expectancy.
+
+1. Calculate the future value of an annuity due of an amount equal to the premium, compounded at a 4% discount rate for 15 years. An annuity due is used because premiums are paid at the beginning of the period. On a HP12C calculator: N = 15; I = 4; PV = 0; PMT = –20000; g BEG; FV = ? = $416,490.63
+
+2. Calculate the future value of an ordinary annuity of an amount equal to the projected annual dividend (if any), compounded at 4% for 15 years. An ordinary annuity is used because dividend payments are made at the end of the period. N = 15; I = 4; PV = 0; PMT = –2500; g END; FV = ? = –$50,058.97
+
+3. Subtract the total obtained in step 2 from that of step 1 to get the 15-year insurance cost:
+
+$416,490.63 – $50,058.97 = 366,431.66
+
+4. Calculate the payments for a 15-year annuity due with a future value equal to that in step 3 and a discount rate of 4%. This amount is the interest-adjusted cost per year. Again, an annuity due is used because premium payments occur at the beginning of the year. N = 15; I = 4; PV = 0; FV = 366,431.66; g BEG; PMT = ? = –17,596.15
+
+5. Divide the total obtained in step 4 by the number of thousands of dollars of face value. 17,596.15/750 = 23.46
+
+LOS: 11-23-g, j
+
+Reference: Reading 23, Risk Management for Individuals, Sections 7 & 11.
+\end{SourceText}
+
+\section*{Question Set 6: EQUITY INVESTMENTS}
+\addcontentsline{toc}{section}{Question Set 6: EQUITY INVESTMENTS}
+% Question PDF pages 11-14; answer key pages 34-36
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: EQUITY INVESTMENTS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Stefanie Logan is a portfolio manager at Gold Coast Capital (GCC), a Chicago-based registered investment advisor. Logan manages the firm’s Equity Opportunities Fund (EOF), an actively managed, long-only, US large cap portfolio with $700 million of assets under management.
+
+GCC has decided to host a webinar featuring Logan to educate its clients regarding EOF. Logan has asked Catherine Lake, a senior analyst at GCC, for help preparing the webinar. Logan explains to Lake that she wants to speak about the fund’s investment strategy, research process, and portfolio construction. At Logan’s direction, Lake prepares several slides. The first slide details Logan’s bottom-up, fundamental approach in managing EOF and contains data on five of the fund’s current holdings. These data are provided in Exhibit 1.
+
+Exhibit 1
+Sector
+Avg.
+
+                                           EPS        Sector   EPS    Sector
+                                 Forward Growth        Avg.   Growth   Avg.
+ Holding             Sector        P/E   Forecast ROE  P/E   Forecast ROE
+ Company A          Info Tech      22x     11%    25%  28x     14%     15%
+                   Consumer
+  Company B                       17x       7%      35%      20x       7%        20%
+                     Staples
+  Company C        Healthcare     19x      12%      28%      23x      12%        17%
+  Company D        Cons Disc      16x      9%       15%      18x      10%        10%
+  Company E        Industrials    12x      10%      17%      15x      8%          9%
+
+To gather materials for the second slide, Lake approaches Logan with some questions regarding her approach to shareholder engagement with the Fund’s portfolio companies. Logan responds with the following statements.
+
+Statement 1: Shareholder engagement is an important part of my investment process. Although it can be time consuming and costly, it allows me to develop a more informed view of the companies held in EOF and the industries in which they operate. One area where EOF is particularly active on the engagement front is on ESG (environmental, social and governance) considerations. In fact, I work with a dedicated ESG analyst to engage the Fund’s portfolio companies on ESG topics. The financial benefits obtained from engagement on ESG are very easy to quantify, making it easy to explain to clients.
+
+Statement 2: Proxy voting is probably the best tool available to the Fund to engage with portfolio companies. As a minority shareholder in each of these companies, proxy voting often allows the Fund to strengthen its influence. Since proxy voting is so important to us, we do not lend shares to short sellers, since voting rights are transferred to the borrower while out on loan. Unfortunately, there’s really no way to mitigate this problem, so we miss out on the stock lending revenue we could be generating if engagement weren’t such an important part of our investment process.
+
+Lake quickly completes the second slide, then turns her attention to a third slide on portfolio construction. She believes that an analysis of EOF’s factor exposures will be a helpful way of conveying to clients how Logan’s investment philosophy influences portfolio construction. Lake runs a regression of EOF’s historical monthly returns against the US equity market, the results of which are provided in Exhibit 2.
+
+                                       Exhibit 2
+                                         β to Specified           Source of
+                                              Factor             Performance
+              Market                           0.89                 0.14%
+              Size                             –0.08               –0.02%
+              Value                            0.42                 0.24%
+              Momentum                         –0.28               –0.08%
+              Quality                          0.61                 0.18%
+              Alpha                             N/A                 0.02%
+              Total monthly performance         N/A                 0.68%
+              R2                               0.95                  N/A
+
+After placing the regression results in the third slide, Lake turns her attention to a fourth and final slide on behavioral biases. Lake approaches Logan again to ask how she keeps behavioral biases from impacting the fund. Logan’s response is provided in Statement 3.
+
+Statement 3: We have three procedures to avoid behavioral biases. First, I actively seek out the opinions of our team members and look for information from a range of sources to challenge my existing beliefs. Second, I seek contrary viewpoints from other investors and sell-side analysts, as well as set and enforce proper portfolio diversification rules. Third, I have a disciplined trading strategy with firmly established stop-loss rules to avoid holding unbalanced portfolios.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. What is the bottom-up, fundamental strategy utilized by Logan?
+
+A. Growth
+B. Deep value
+C. High-quality value
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. C
+LOS: Study Session 8-17-b
+
+Logan’s strategy is best characterized as high-quality value. A high-quality value strategy pays close attention to valuation but places an equal emphasis on financial strength and demonstrated profitability. As seen below, the five names highlighted in Exhibit 1 feature a lower P/E and higher ROE than other companies in their respective sectors, suggesting an emphasis on both attractive valuation and strong profitability.
+
+                             Forward                Sector     Sector Avg.
+               Holding         P/E        ROE      Avg. P/E       ROE
+               Company A       22x        25%        28x          15%
+               Company B       17x        35%        20x          20%
+               Company C       19x        28%        23x          17%
+               Company D       16x        15%        18x          10%
+               Company E       12x        17%        15x           9%
+
+Growth strategies focus on companies that are growing faster than their sector or the overall market. As you can see below, the five companies in Exhibit 1 are growing at about the same rate as their overall sector. In addition, growth investors are typically willing to pay an above average valuation multiple for businesses. As the evidence above demonstrates, this is not the case for Logan.
+
+                                         EPS          Sector Avg.
+                                        Growth        EPS Growth
+                       Holding         Forecast        Forecast
+                       Company A         11%             14%
+                       Company B          7%              7%
+                       Company C         12%             12%
+                       Company D          9%             10%
+                       Company E         10%              8%
+
+A deep value strategy focuses on undervalued companies that are available at extremely low valuation relative to their assets (i.e., low P/B). Such companies are often those in financial distress. While we do not have data on P/B ratio for the five companies, the high ROEs suggest that these companies are not likely in financial distress.
+
+Reference: Reading 17, Active Equity Investing: Strategies, Section 3.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. Which of Logan’s comments is(are) correct?
+
+A. Statement 1 only
+B. Statement 2 only
+C. Neither Statement is correct
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. C
+LOS: Study Session 7-15-d
+
+Statement 1 is incorrect. Shareholders that have non-financial interests, such as ESG considerations, may also benefit from shareholder engagement. However, these benefits are difficult to quantify. Empirical evidence relating shareholder returns to a company’s adherence to corporate governance and ESG practices is mixed.
+
+Statement 2 is incorrect. When an investor loans shares, the transaction is technically an assignment of title with a repurchase option. This means the voting rights are transferred to the borrower. There is a way to mitigate this problem: a stock lender can recall shares ahead of voting resolutions to enable exercise of their voting rights.
+
+Reference: Reading 15, Overview of Equity Portfolio Management, Section 5.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. Which of the following statements is correct?
+
+A. The Quality factor is the greatest rewarded factor exposure and the Value factor is the greatest source of return
+B. The Market factor is the greatest rewarded factor exposure and the Value factor is the greatest source of return
+C. The Market factor is the greatest rewarded factor exposure and the Market factor is the greatest source of return
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. B
+LOS: Study Session 8-18-a
+
+The Fund’s greatest rewarded factor exposures are those with the highest beta (β) to the specified rewarded factor as determined by the regression output. As Exhibit 2 shows, the single greatest rewarded factor exposure is the Market factor (0.89). The second greatest is the Quality factor (0.62). This result makes sense given the long-only orientation of the fund.
+
+The fund’s greatest source of return by factor exposure is also provided by the regression output in Exhibit 2. In this case, the Value factor provided 0.24% of return to the Fund, more than any other rewarded factor.
+
+Reference: Reading 18, Active Equity Investing: Portfolio Construction, Section 2.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. Logan procedures in Statement 3 would allow her to avoid some behavioral biases but not:
+
+A. confirmation bias.
+B. overconfidence bias.
+C. illusion of control bias.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. B
+LOS: Study Session 8-17-g
+
+The procedures established by Logan will not allow the fund to avoid overconfidence bias. Regularly reviewing actual investment records and seeking constructive feedback from other professionals can help investors avoid overconfidence. These steps were not signaled as part of Logan’s approach in Statement 3.
+
+Reference: Reading 17, Active Equity Investing: Strategies, Section 10.
+\end{SourceText}
+
+\section*{Question Set 7: PORTFOLIO MANAGEMENT – TRADING}
+\addcontentsline{toc}{section}{Question Set 7: PORTFOLIO MANAGEMENT – TRADING}
+% Question PDF pages 14-16; answer key pages 36-38
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – TRADING
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Sri Ramalingam is a senior portfolio manager at Daskin Mutual Funds Ltd. (Daskin). Daskin offers a variety of equity and debt open-ended mutual funds, ETFs, and managed accounts to clients. Ramalingam strives to identify security mispricings in the current market and to implement advanced trading and execution strategies to create alpha.
+
+Due to the recent global economic turmoil, Ramalingam is tracking the oil and gas sector closely and is looking to buy stocks that have the highest short-term alpha potential. Ramalingam requests Neel Kress, an equity research analyst, to find undervalued stocks that could yield quick short-term returns. Based on Neel’s recommendation, Ramalingam decides to buy 50,000 shares of Shall Corporation (SHL) and immediately releases the order for market execution when SHL is trading at $45.50. Order execution details are summarized in Exhibit 1. SHL’s share price was $48.25/share at the end of the day close.
+
+                                       Exhibit 1
+                Trades            Shares Executed            Execution Price
+                Trade 1                13,000                    $45.60
+                Trade 2                11,000                    $46.10
+                Trade 3                16,000                    $46.40
+                Trade 4                 5,000                    $47.00
+
+Ramalingam wants to reduce overall implementation costs associated with future trades and asks Kress to evaluate Daskin’s trading policy. Kress makes following recommendations.
+
+Recommendation 1: To achieve best execution, the firm should always strive for best execution price and lowest trading cost possible for every transaction.
+
+Recommendation 2: All brokers should be subjected to ongoing monitoring for execution quality, trading errors and financial stability.
+
+Ramalingam is concerned about the effects that rising interest rates may have on the housing market. Tull Construction and Housing (TCH) is a major home developer and represents one of the largest holdings in Daskin’s equity portfolio. Ramalingam would like to gradually reduce the position in TCH. Ramalingam is meeting with Monica Sama, a senior equity trader, to discuss suitable strategies to slowly liquidate the holdings in TCH. Sama conducts research on trading strategies and makes the following statements.
+
+Statement 1: To avoid significant market impact and to execute quickly, use an arrival price algorithm for large orders compared to the average daily trading volume.
+
+Statement 2: To reduce market impact and execution risk, execute a large order compared to the average daily trading volume over longer time horizons.
+
+Statement 3: To avoid significant market impact, use a liquidity-seeking algorithm for large orders.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Calculate the implementation shortfall of SHL in basis points.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Implementation Shortfall (IS) = Execution Cost + Opportunity Cost + Fees
+
+1. Execution Cost = Σs j p j − Σs j pd = [(13,000 × $45.60) + (11,000 × $46.10) + (16,000 × $46.40) + (5,000 × $47.00)] – (45,000 × $45.50) = $2,077,300 – $2,047,500 = $29,800
+
+2. Opportunity Cost = (S − Σs j )(pn − pd ) = (50,000 – 45,000) × ($48.25 – $45.50) = $13,750
+
+3. No fee is indicated.
+
+IS = $29,800 + $13,750 = $43,550
+
+The implementation shortfall is expressed in basis points as follows:
+
+Implementation shortfall (bps) = [Implementation shortfall ($) / Total shares (Pd) ] × 10,000 bps
+
+= [$43,550 / (50,000 × $45.50)] × 10,000 bps
+
+= 191.4 bps
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Discuss which recommendation by Kress is least likely correct. Justify your response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Recommendation 2 is correct.
+
+Recommendation 1 is incorrect because best execution does not always entail lowest trading cost. To ensure that clients and their portfolios are served in the best manner possible, other factors require consideration. These considerations include the speed of execution, the alignment of execution approach and execution horizon with the investment process, the likelihood of execution to be optimal, and so on. An exclusive focus on best execution price and lowest trading cost is too narrow a definition to achieve best client execution. For example, doing so could leave many trades unexecuted, which would result in increased opportunity costs from lost opportunities that could not be implemented.
+
+All brokers and execution venues used by the asset manager should be subject to ongoing monitoring for reputational risk, irregularities (such as trading errors), criminal actions, and financial stability. Brokers and execution venues that no longer meet minimum requirements should be promptly removed from the approved list.
+
+Execution quality on realized transactions through different brokers or execution venues should also be monitored continuously. Systems that allow ongoing monitoring of order execution quality should be in place. Although the specific process may vary by asset class and security type, the underlying principles remain the same. Summary reports of execution quality should be produced, examined, and evaluated on a regular basis.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Identify which one of the Sama’s statements is most likely correct. Justify your response.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+Statement 3 is correct. Liquidity-seeking algorithms are appropriate for large orders that the portfolio manager or trader would like to execute quickly without having a substantial impact on the security price.
+
+Statement 1 is incorrect. Arrival price algorithms seek to trade close to current market prices at the time the order is received for execution. These algorithms are used when the security is relatively liquid or the order is not outsized (e.g., the order is less than 15% of expected volume) such that a participatory strategy is not expected to result in significant market impact from order execution. For large orders, arrival price algorithm could potentially create a significant market impact.
+
+Statement 2 is incorrect. Trading a large order creates greater market impact than trading a smaller order, all else being equal. To minimize market impact, large orders are often traded over longer trade time horizons, which eventually increases the execution risk of the order. This strategy increases execution risk.
+
+LOS: Study Session 13-25-c, d, e, f, h, i
+
+Reference: Reading 25, Trade Strategy and Execution, Sections 4, 6, 7, 9 & 10.
+\end{SourceText}
+
+\section*{Question Set 8: ETHICAL AND PROFESSIONAL STANDARDS}
+\addcontentsline{toc}{section}{Question Set 8: ETHICAL AND PROFESSIONAL STANDARDS}
+% Question PDF pages 16-18; answer key pages 38-40
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ETHICAL AND PROFESSIONAL STANDARDS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+John Wickerstead, CFA, is the retired chief financial officer (CFO) of Consolidated Hospital Corporation (CHC), a publicly traded for-profit corporation that owns and manages a number of hospitals. Wickerstead now serves as a compensated member of CHC’s board of directors. He also serves without compensation on the boards of several religiously sponsored charities that offer free health clinics to needy families and individuals. These charities are organized as non-profit corporations (NPCs). He has consistently disclosed these affiliations to CHC. In all of his director duties, Wickerstead acts as a fiduciary.
+
+Prior to CHC’s next board meeting, Wickerstead renews his disclosures with the compliance department of CHC and then receives the agenda and materials for the meeting.
+
+One item on the agenda is a proposal to participate in a new government program that will subsidize the establishment of clinics to provide health services in underserved communities. The terms of the legislation seem straightforward:
+
+• The initial program is funded for seven years;
+• Services will be either free or subsidized depending on financial need;
+• Providers will be granted exclusive operating rights among program participants for specific underserved areas;
+• A generous startup allowance for administrative and overhead costs is given to support clinics in the first year, decreasing over the next three years to industry standard levels; and
+• To incentivize patient enrollment, eligibility for existing government benefits, such as family nutritional and child support, will be tied to participation in the new program.
+
+The CHC draft application requests that new clinics be located in at-need areas near more established health facilities. The rationale is that the initial levels of financial support under the program will allow the new clinics to offer price competitive services to families outside of the at-need population. The board has determined that the proposed rates qualify under the current reimbursement regulations and that the new program appears to be a profitable opportunity for CHC to expand its presence.
+
+During the board meeting it is suggested that Wickerstead should refrain from voting on the proposal due to a conflict of interest created by his position on the boards of the NPCs. Wickerstead responds to the suggestion with two statements:
+
+Statement 1: The goals of the NPCs are aligned with those of this legislation. I know the profiles of their current beneficiaries. The incentives built into the legislation ensure any direct competition with our new clinics will be immaterial. It will be limited to a small cohort of beneficiaries who are eligible only for subsidized, and not fully paid for, health care. Once the CHC plan is announced, I will encourage the NPCs to work with their existing beneficiaries and providers such as CHC to reach optimal outcomes tailored to each family’s situation.
+
+Statement 2: I fully intend to vote as there are significant defects in this proposal. We should not use the allowances for facilities and administration in the initial years to indirectly subsidize not-at-need clients. Even if legal, it violates the spirit of the legislation. It is unethical and opens us to a charge of misuse of grant funds. This would have a negative impact on our reputation and shareholder value. Further, this indirect subsidy of not-at-need clients in the new clinics violates our duty to deal fairly with all of our clients.
+\end{SourceText}
+
+\subsection*{Question 1}
+\textbf{Question}
+\begin{SourceText}
+1. To whom does Wickerstead have a primary duty of loyalty as an unpaid member of the board of directors of the NPCs?
+
+A. The NPCs only
+B. The beneficiaries of the NPCs
+C. The religious denominations sponsoring the various NPCs
+
+.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+1. B
+LOS: Study Session 15-32-a, b
+
+As the guidance on Standard VI – Conflicts of Interest makes clear, the position of director of a corporation has numerous potential conflicts. In this particular case, Wickerstead’s first loyalty is to the beneficiaries of the NPCs.
+
+Wickerstead does have a duty of loyalty, prudence, and care to the NPCs but this does not supersede his duties to the ultimate beneficiaries.
+
+Wickerstead has no specific duties to the religious organizations which sponsor the NPCs outside of any provisions spelled out in their governing documents.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard VI(A): Conflicts of Interest – Disclosure of Conflicts; Reading 32, Guidance of Standards I-VII, Standard III(A): Duties to Clients – Loyalty, Prudence, and Care.
+\end{SourceText}
+
+\subsection*{Question 2}
+\textbf{Question}
+\begin{SourceText}
+2. To whom does Wickerstead have a primary duty of loyalty as a paid director on the board of CHC?
+
+A. CHC as his employer
+B. The shareholders of CHC
+C. The clients and shareholders of CHC
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+2. C
+LOS: Study Session 15-32-a, b
+
+Under Standard III(A): Duties to Clients – Loyalty, Prudence, and Care, Wickerstead owes a duty of loyalty, prudence, and care to both the shareholders and the clients of CHC.
+
+Wickerstead owes a duty of loyalty to his employer (Standard IV(A): Duty to Employers – Loyalty), but it is subordinate to his duties to the clients and the shareholders.
+
+Wickerstead owes a duty of loyalty, prudence, and care to the shareholders but also to the clients of CHC.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard III(A): Duties to Clients – Loyalty, Prudence, and Care; Standard III(B): Duties to Clients – Fair Dealing.
+\end{SourceText}
+
+\subsection*{Question 3}
+\textbf{Question}
+\begin{SourceText}
+3. In Statement 1, which of the following best characterizes Wickerstead’s stance on the potential conflict of interest?
+
+A. It is reasonable and thorough
+B. It is weak because Wickerstead cannot know with certainty whether the competitive overlap will be material or not
+C. It is weak because Wickerstead cannot guarantee that the NPCs will behave in a cooperative manner
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+3. A
+LOS: Study Session 15-32-a, b
+
+As the guidance on Standard VI(A): Conflicts of Interest – Disclosure of Conflicts points out, one of the inherent potential conflicts faced by a director is between the interests of the shareholders and the interests of the clients.
+
+Wickerstead acknowledges that there will be little direct competition; he is focused on the purpose of the legislation and pursues the best interests of the NPCs beneficiaries and future CHC at-need clients. His allusion to the “spirit of the legislation” is a gentle reminder to his colleagues about their duties under Standard I(A): Professionalism – Knowledge of the Law.
+
+Wickerstead has a persuasive analysis of the competitive landscape.
+
+It would be unethical and contrary to pursue a path that would result in harm to needy families.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard VI(A): Conflicts of Interest – Disclosure of Conflicts.
+\end{SourceText}
+
+\subsection*{Question 4}
+\textbf{Question}
+\begin{SourceText}
+4. From the point of view of Wickerstead’s ethical duties, which of the following best characterizes the position in Statement 2 he has taken?
+
+A. The reputational risk is material to CHC, and Wickerstead has struck a good balance among his many duties
+B. The reputational risks and potential harms he raised are only speculative, and opposing the plan on this basis violates his duty to CHC and its shareholders
+C. Insisting that not-at-need clients should not be indirectly subsidized places the interests of these potential clients ahead of his more compelling duties to CHC and its shareholders
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+4. A
+LOS: Study Session 15-32-a, b
+
+Wickerstead appears to have analyzed and balanced the competing demands for his loyalty. His position is grounded on his ethical duties and those of CHC and the NPCs.
+
+Any opinion about future events is inherently speculative. He has already identified an unethical element in CHC’s plan. A low probability of being detected is no excuse for pursuing unethical acts. If exposed, the adverse consequences of this behavior are highly predictable.
+
+Both the shareholders and clients of CHC have compelling claims on Wickerstead’s loyalty. Here he is siding with fair and ethical treatment of all clients versus the possibility of a short-term increase in profitability. Set against this is the likelihood that this policy will harm the firm and its shareholders.
+
+Reference: Reading 32, Guidance of Standards I-VII, Standard VI(A): Conflicts of Interest – Disclosure of Conflicts; Standard III(A): Duties to Clients – Loyalty, Prudence, and Care; Standard IV(A): Duty to Employers – Loyalty.
+\end{SourceText}
+
+\section*{Question Set 9: ALTERNATIVE INVESTMENTS}
+\addcontentsline{toc}{section}{Question Set 9: ALTERNATIVE INVESTMENTS}
+% Question PDF pages 18-20; answer key pages 40-43
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: ALTERNATIVE INVESTMENTS
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Bill Ford has just been hired by the Bellevue Hill University Endowment (Bellevue). Ford previously worked as a consultant, advising clients on strategic asset allocations to alternative investments. Bellevue is attempting to further diversify the endowment, which is currently allocated 60/40 to publicly traded equities and fixed income. The CIO of Bellevue is meeting with Ford to discuss his plan for allocating available capital to alternative investment asset classes.
+
+The CIO begins the conversation by asking Ford about the functional roles that alternative investments can have in a portfolio. Ford provides a brief overview.
+
+Ford then asks the CIO for her expectations of the endowment’s portfolio performance once an allocation is made to alternative investments. The CIO states:
+
+Statement 1: I am excited about the low correlation of returns between the current portfolio and alternative investments and how that will benefit the portfolio when markets enter higher levels of volatility. The lower volatility of alternative investment returns and the resulting correlation with other asset class returns makes alternative investments a superior risk reducing addition to a portfolio.
+
+The endowment’s head of research, Stephanie McGovern, joins the meeting and begins describing the most recent macro-economic forecast, which primarily discusses increasing inflation and strong economic growth. The CIO asks Ford the following question:
+
+Question 1: Can you use a traditional approach to classify alternative investment asset classes and identify which asset classes would be most appropriate for the endowment?
+
+The endowment presently uses a risk factor approach when constructing its publicly traded equity portfolio. Before the meeting concludes, the CIO asks Ford if he has experience using risk-based approaches when making asset allocation decisions. Ford replies that he has expertise in determining the specific embedded risk factors across various alternative investment asset classes.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Identify and describe two functional roles that alternative investments can have in a portfolio.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Any of the following choices along with the description would be correct.
+
+Capital growth: This role may be a top priority for portfolios with a long-term time horizon and relatively high-return target. Usually, public and private equity investments would be the most obvious choices for this role.
+
+Income generation: Certain asset classes, like fixed income or real estate, are capable of generating reasonably steady cash flow stream for investors.
+
+Risk diversification: In the case of an equity-oriented portfolio, investors may seek assets that diversify the dominant equity risk. Real assets and several hedge fund strategies may fit here. Similarly, fixed income investors may be interested in diversifying pure yield curve risk via private credit.
+
+Safety: Certain asset classes may play the role of safe haven when most of the risky asset classes suffer. Government bonds or gold may potentially play such roles in a well-diversified portfolio with their low or negative correlation with other asset classes.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Evaluate Statement 1.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Statement 1 is too broad and general. It does not address some of the significant challenges associated with alternative investments. Ford should make the following points to the CIO:
+
+• Unlike publicly traded securities, alternative investment asset classes do not trade every day. Rather, they are usually valued/appraised with a lag and are therefore subject to smoothing of their returns. The smoothing of returns causes the correlation of alternative investments with publicly traded securities to appear lower than they actually are, especially during times of high market volatility. Unsmoothing alternative investment returns becomes necessary for proper risk and expected return estimation.
+
+• Advocates of alternative investments as risk reducers sometimes argue that alternative investments’ volatilities based on reported returns are significantly lower than the volatility of public equities. An immediate technical challenge is that reported returns of many alternative asset classes need an adjustment referred to as unsmoothing for proper risk estimation. Various approaches have been developed to unsmooth a return series that demonstrates serial correlation. Specifically, in the case of private investments, reported returns are calculated from appraisal-based valuations that may result in volatility and correlation estimates that are too low. The underlying assumptions in most appraisal models tend to lead to gradual and incremental changes in appraised value that may not accurately capture the asset’s true price realized in an actual transaction. The low volatility of the return stream may also dampen the reported correlation between the appraisal-based asset and the more volatile market-based asset.
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Describe the traditional approach that Ford should consider in response to Question 1. Identify one asset class that Ford could recommend.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+The CIO is asking Ford to take a traditional approach based on expected performance under distinct macroeconomic regimes. Specifically, investors may categorize asset classes based on how they are expected to behave under different macroeconomic environments, and investors may assign roles to them in a broad macroeconomic context.
+
+Given the expected high inflation in the economic forecast, Ford should choose an inflation-hedging asset or “real assets” such as real estate, commodities, natural resources and inflation-linked bonds. These would be expected to outperform other asset classes when inflation expectations rise or actual inflation exceeds expectations.
+\end{SourceText}
+
+\subsection*{Part D}
+\textbf{Question}
+\begin{SourceText}
+D. Justify with one reason the use of a risk-based approach rather than a traditional approach in determining the endowment’s alternative investment portfolio. Identify two factors that can be used in such an approach.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part D
+The key justifications of using a risk-based approach are:
+
+1. Common risk factor identification. Investors are able to identify common risk factors across all investments, whether public or private, passive or active.
+
+2. Integrated risk framework. Investors are able to build an integrated risk manage-ment framework, leading to more reliable portfolio-level risk quantification.
+
+Naming two of the following risk factors would receive full credit. Note: The question does not require a description.
+
+Equity market return: representative of the general direction of global equity markets, and investors may also refer to this as the best market proxy for “growth.”
+
+Size: excess return of small-cap equities over large-cap equities. Value: excess return of value versus growth stocks (negative factor sensitivity = growth bias).
+
+Liquidity: the Pastor–Stambaugh liquidity factor—a market-wide liquidity measure based on the excess returns of stocks with large sensitivity to changes in aggregate liquidity (less-liquid stocks) versus stocks with less sensitivity to changing liquidity (more-liquid stocks).
+
+Duration: sensitivity to 10-year government yield changes. Inflation: sensitivity to 10-year breakeven inflation changes obtained from the inflation-linked bond markets.
+
+Credit spread: sensitivity to changes in high-yield spread.
+
+Currency: sensitivity to changes in the domestic currency versus a basket of foreign currencies.
+
+This framework can easily be extended further to other risk factors, like momentum or volatility.
+
+LOS: 9-20-a, c
+
+Reference: Reading 20, Asset Allocation to Alternative Investments, Sections 20.1, 20.2, 20.3 & 20.4.
+\end{SourceText}
+
+\section*{Question Set 10: PORTFOLIO MANAGEMENT – PRIVATE WEALTH}
+\addcontentsline{toc}{section}{Question Set 10: PORTFOLIO MANAGEMENT – PRIVATE WEALTH}
+% Question PDF pages 20-21; answer key pages 43-44
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – PRIVATE WEALTH
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Marjorie Griffin, age 62, and her son Finn Griffin, age 25, are meeting with a financial advisor. Finn has just finished college and has accepted a job as a programmer with a starting salary of $100,000. Finn has no assets other than $5,000 in a checking account. Finn is single with no children and comfortably lives in a guest house owned by his mother.
+
+Marjorie Griffin currently works at an accounting firm where she earns $100,000 annually and is expecting 5% salary increases over the next three years. Marjorie currently has $60,000 in her checking/savings account. Her remaining investments are valued at $2,500,000 and are in a balanced portfolio within the company’s retirement plan. She has no other dependents or debts.
+
+Finn has pushed his mother to inquire about annuities and life insurance as he has recently learned about them. He thinks his mother should consider both while planning for retirement.
+
+The risk-free rate is 2%.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Identify the financial stage of life for both Marjorie and Finn.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Finn           Early career – Finn has completed college and has started a new job, which places him in the early career phase.
+
+Marjorie       Pre-retirement – consists of the few years preceding the planned retirement age. Marjorie is 62 and plans to retire in three years, which places her in the pre-retirement phase.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Calculate Marjorie Griffin’s human capital if she retires at age 65. Assume a 99% probability of survival for all periods.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+
+                                                            Probability         Probability-
+Year         Wages                PV(Wages)                 of Survival       Weighted Wages
+  1         $100,000        $98,039 = 100,000 / 1.02           99%                $97,059
+                              $100,923 = 105,000 /
+  2         $105,000                (1.02^2)                    99%                $99,913
+                              $103,891 = 110,250 /
+  3         $110,250                (1.02^3)                    99%                $102,852
+Total                                                                              $299,824
+\end{SourceText}
+
+\noindent\textit{Human capital can be calculated by using the following formula:}
+\[HC_0=\sum_{t=1}^{N}\frac{p(s_t)w_{t-1}(1+g_t)}{(1+r_f+y)^t}\]
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Identify the type of risks an annuity and life insurance would mitigate if Marjorie elected to purchase either of these contracts. Determine whether an annuity or life insurance would be more appropriate for Marjorie.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+Annuities              An annuity will mitigate longevity risk, or the risk of outliving one’s assets by providing lifetime payments.
+
+Life insurance         This product protects against the loss of human capital from future earnings.
+
+Because Marjorie is nearing retirement and as such has low human capital, an annuity would be a better choice to protect against outliving her retirement assets. Her son is grown and independent, and she has relatively little human capital to protect.
+
+LOS: 11-23-a, b, c, e
+
+Reference: Reading 23, Risk Management for Individuals, Section 2, 3 & 5.
+\end{SourceText}
+
+\section*{Question Set 11: PORTFOLIO MANAGEMENT – INSTITUTIONAL}
+\addcontentsline{toc}{section}{Question Set 11: PORTFOLIO MANAGEMENT – INSTITUTIONAL}
+% Question PDF pages 21-22; answer key pages 44-46
+\subsection*{Shared case and instructions}
+\begin{SourceText}
+TOPIC: PORTFOLIO MANAGEMENT – INSTITUTIONAL
+TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS
+
+Ralph Orbison, financial analyst at Orbit Bank, is reviewing the bank’s balance sheet and investment policy statement. Orbit Bank is a small regional bank with products that include deposits, loans, and CDs. Historically, the bank has not engaged in the sale of insurance products or annuities of any kind. Orbison is reviewing the investment policy statement and notices the IPS has not been revised for 10 years. The assets and liabilities of the bank have remained relatively consistent over that period.
+
+Management of the bank is considering asset allocation changes to raise the equity capital percentage from 11% to 15%. Orbison is tasked to determine how this will impact the bank.
+
+Duration and yield change data for Orbit Bank are presented in Exhibit 1.
+
+Exhibit 1
+Orbit Bank
+
+                 Assets duration                              2.5 years
+                 Equity capital                                 11%
+                 Liabilities duration                          1 year
+                 Yield change per 100 bps                        75
+
+Management is interested in ways to reduce the volatility of market value changes in equity capital without going outside of its core banking business. A senior manager suggests three possible approaches: selling variable annuities, increasing common stock investments, and reducing the difference between asset and liability durations.
+\end{SourceText}
+
+\subsection*{Part A}
+\textbf{Question}
+\begin{SourceText}
+A. Describe issues with using an investment policy from 10 years ago, specifically related to a banking client.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part A
+Using an old investment policy statement would not capture regulatory changes that may have occurred over the last 10 years. These changes in the regulatory framework and capital requirements could lead to mismanagement and potential penalties.
+\end{SourceText}
+
+\subsection*{Part B}
+\textbf{Question}
+\begin{SourceText}
+B. Calculate the equity capital duration for the bank.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part B
+Orbit Bank
+
+Dur(Equity) = A/E × Dur(Asset) – [(A/E) – 1) × Dur(Liabilities)] × Yield Change/100 bps where A = %Total Assets = %Liabilities + %Equity = 1.0 by definition E = %Equity A/E = %Total Assets/%Equity and therefore is a measure of leverage
+
+A/E = 1/0.11 = 9.091 (A/E) – 1 = 1/0.11 – 1 = 8.091 Duration Assets = 2.5 Duration Liabilities = 1
+
+Duration Equity = [(1/0.11) × 2.5] – [((1/0.11) – 1) × 1] × 0.75 = 16.659
+\end{SourceText}
+
+\subsection*{Part C}
+\textbf{Question}
+\begin{SourceText}
+C. Determine the impact on the equity capital duration if the equity capital percentage is raised as proposed by management.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part C
+A raise of equity capitalization to 15% would decrease the duration of the equity.
+
+A/E = 1/0.15 = 6.667 (A/E) – 1 = 1/0.15 – 1 = 5.667 Duration Assets = 2.5 Duration Liabilities = 1
+
+Duration Equity = [(1/0.15) × 2.5] – [((1/0.15) – 1) × 1] × 0.75 = 12.417
+\end{SourceText}
+
+\subsection*{Part D}
+\textbf{Question}
+\begin{SourceText}
+D. Identify the best proposed approach to reduce equity volatility. Justify your answer.
+\end{SourceText}
+
+\textbf{Answer}
+\begin{SourceText}
+Part D
+Decreasing the difference between asset and liability durations is the best approach. Maintaining reasonable balance between asset and liability durations increases correlation between percentage value changes of asset and liability claims. This in turn will stabilize the equity capital in periods of large adverse interest rate changes.
+
+Selling Annuities: While this could reduce volatility, Orbit Bank does not currently offer annuities.
+
+Common Stock Investments: This would increase the volatility.
+
+LOS: 12-24-i
+
+Reference: Reading 24, Portfolio Management for Institutional Investors, Sections 16, 20 & 21.
+
+NOTE: Addendums to this practice exam will be posted at www.cfaboston.org
+\end{SourceText}
+
+\end{document}

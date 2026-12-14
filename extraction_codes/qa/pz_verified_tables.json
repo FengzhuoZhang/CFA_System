@@ -1,0 +1,1813 @@
+{
+  "purpose": "Manual comparison of PZ LaTeX tables against the scanned source PDF, page by page",
+  "reviewed_pages": [
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "pages": [
+        18,
+        21,
+        24,
+        28,
+        32,
+        40,
+        41,
+        47,
+        49
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "pages": [
+        11,
+        44,
+        49,
+        51,
+        63
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "pages": [
+        20,
+        39,
+        40,
+        42,
+        46
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "pages": [
+        8,
+        12,
+        16,
+        20
+      ]
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "pages": [
+        3,
+        8
+      ]
+    },
+    {
+      "file_contains": "Performance-Core",
+      "pages": [
+        4,
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "pages": [
+        12,
+        18
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "pages": [
+        5,
+        10,
+        13,
+        19
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "pages": [
+        5,
+        10,
+        24
+      ]
+    },
+    {
+      "file_contains": "Equity-Pathway",
+      "pages": [
+        32,
+        41
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "pages": [
+        6
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 18,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "5-Year T-Note",
+          "10-Year T-Note"
+        ],
+        [
+          "Yield to maturity",
+          "6.02%",
+          "6.41%"
+        ],
+        [
+          "Modified duration",
+          "4.8",
+          "9.1"
+        ],
+        [
+          "BPV per 100,000 in par value",
+          "47.22",
+          "88.41"
+        ],
+        [
+          "Conversion factor for cheapest-to-deliver",
+          "0.88",
+          "0.90"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 21,
+      "table_index": 4,
+      "rows": [
+        [
+          "",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Quality",
+          "Enhanced Indexing or Active Management",
+          "Pure Indexing",
+          "Enhanced Indexing or Active Management"
+        ],
+        [
+          "Duration",
+          "Active Management",
+          "Pure Indexing or Enhanced Indexing",
+          "Enhanced Indexing or Active Management"
+        ],
+        [
+          "Credit Spread",
+          "Active Management",
+          "Pure Indexing",
+          "Enhanced Indexing"
+        ],
+        [
+          "Turnover",
+          "Active Management",
+          "Pure Indexing",
+          "Enhanced Indexing"
+        ],
+        [
+          "Country Exposure",
+          "Active Management",
+          "Pure Indexing",
+          "Enhanced Indexing"
+        ],
+        [
+          "Securities Lending",
+          "No Impact",
+          "No Impact",
+          "No Impact"
+        ],
+        [
+          "Determination",
+          "Active Management",
+          "Pure Indexing",
+          "Enhanced Indexing"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 28,
+      "table_index": 2,
+      "rows": [
+        [
+          "Tenor",
+          "Coupon",
+          "Yield",
+          "Price",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "2y",
+          "5.75%",
+          "0.28%",
+          "110.90",
+          "1.922",
+          "4.9"
+        ],
+        [
+          "4.5y",
+          "3.25%",
+          "0.55%",
+          "111.98",
+          "4.241",
+          "22.1"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 32,
+      "table_index": 3,
+      "rows": [
+        [
+          "Tenor",
+          "Coupon",
+          "Yield",
+          "Price",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "2y",
+          "5.75%",
+          "0.28%",
+          "110.90",
+          "1.922",
+          "4.9"
+        ],
+        [
+          "4.5y",
+          "3.25%",
+          "0.55%",
+          "111.98",
+          "4.241",
+          "22.1"
+        ],
+        [
+          "9y",
+          "2.50%",
+          "1.10%",
+          "111.97",
+          "8.175",
+          "85.2"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 49,
+      "table_index": 1,
+      "rows": [
+        [
+          "99%",
+          "0.3%",
+          "-0.1%",
+          "-0.7%",
+          "-1.3%"
+        ],
+        [
+          "85%",
+          "3.7%",
+          "4.3%",
+          "4.4%",
+          "4.3%"
+        ],
+        [
+          "75%",
+          "4.7%",
+          "5.6%",
+          "5.8%",
+          "5.9%"
+        ],
+        [
+          "Time Horizon",
+          "10 Years",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 49,
+      "table_index": 2,
+      "rows": [
+        [
+          "99%",
+          "2.1%",
+          "2.2%",
+          "2.0%",
+          "1.7%"
+        ],
+        [
+          "85%",
+          "4.5%",
+          "5.4%",
+          "5.6%",
+          "5.6%"
+        ],
+        [
+          "75%",
+          "5.2%",
+          "6.3%",
+          "6.6%",
+          "6.7%"
+        ],
+        [
+          "Time Horizon",
+          "25 Years",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 51,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Institutions (liability)",
+          "Individuals"
+        ],
+        [
+          "Goals",
+          "Single",
+          "Multiple"
+        ],
+        [
+          "Time horizon",
+          "Single",
+          "Multiple"
+        ],
+        [
+          "Risk measure",
+          "Volatility (return or surplus)",
+          "Probability of missing goal"
+        ],
+        [
+          "Return determination",
+          "Mathematical expectations",
+          "Minimum expectations"
+        ],
+        [
+          "Risk determination",
+          "Top-down/bottom-up",
+          "Bottom-up"
+        ],
+        [
+          "Tax status",
+          "Single, often tax-exempt",
+          "Mostly taxable"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 51,
+      "table_index": 2,
+      "rows": [
+        [
+          "Time Horizon (years): 5",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Required Success",
+          "Module A",
+          "Module B",
+          "Module C",
+          "Module D",
+          "Module E",
+          "Module F"
+        ],
+        [
+          "99%",
+          "1.5%",
+          "0.9%",
+          "0.2%",
+          "-0.6%",
+          "-2.4%",
+          "-4.3%"
+        ],
+        [
+          "95%",
+          "2.3%",
+          "2.2%",
+          "2.0%",
+          "1.7%",
+          "0.7%",
+          "-0.5%"
+        ],
+        [
+          "90%",
+          "2.7%",
+          "3.0%",
+          "3.0%",
+          "2.9%",
+          "2.3%",
+          "1.5%"
+        ],
+        [
+          "75%",
+          "3.5%",
+          "4.2%",
+          "4.6%",
+          "4.9%",
+          "5.0%",
+          "4.9%"
+        ],
+        [
+          "Time Horizon (years): 10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "99%",
+          "2.3%",
+          "2.2%",
+          "2.0%",
+          "1.7%",
+          "0.7%",
+          "-0.5%"
+        ],
+        [
+          "90%",
+          "3.2%",
+          "3.7%",
+          "4.0%",
+          "4.1%",
+          "4.0%",
+          "3.6%"
+        ],
+        [
+          "75%",
+          "3.7%",
+          "4.6%",
+          "5.1%",
+          "5.6%",
+          "5.9%",
+          "6.0%"
+        ],
+        [
+          "60%",
+          "4.1%",
+          "5.2%",
+          "5.9%",
+          "6.6%",
+          "7.2%",
+          "7.7%"
+        ],
+        [
+          "Time Horizon (years): 20",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "95%",
+          "3.3%",
+          "3.9%",
+          "4.2%",
+          "4.4%",
+          "4.4%",
+          "4.1%"
+        ],
+        [
+          "90%",
+          "3.5%",
+          "4.3%",
+          "4.7%",
+          "5.0%",
+          "5.2%",
+          "5.1%"
+        ],
+        [
+          "85%",
+          "3.7%",
+          "4.5%",
+          "5.0%",
+          "5.4%",
+          "5.7%",
+          "5.8%"
+        ],
+        [
+          "75%",
+          "3.9%",
+          "4.9%",
+          "5.5%",
+          "6.0%",
+          "6.5%",
+          "6.8%"
+        ],
+        [
+          "Time Horizon (years): 25",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "95%",
+          "3.4%",
+          "4.1%",
+          "4.4%",
+          "4.7%",
+          "4.7%",
+          "4.6%"
+        ],
+        [
+          "90%",
+          "3.6%",
+          "4.4%",
+          "4.9%",
+          "5.2%",
+          "5.5%",
+          "5.5%"
+        ],
+        [
+          "85%",
+          "3.7%",
+          "4.6%",
+          "5.2%",
+          "5.6%",
+          "6.0%",
+          "6.1%"
+        ],
+        [
+          "75%",
+          "3.9%",
+          "4.9%",
+          "5.6%",
+          "6.2%",
+          "6.7%",
+          "7.0%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 63,
+      "table_index": 1,
+      "rows": [
+        [
+          "Behavioral Biases",
+          "Description",
+          "Consequence",
+          "Overcoming"
+        ],
+        [
+          "Loss aversion",
+          "utility derived from a gain is much lower than the utility given up with an equivalent loss.",
+          "assigns a greater weight to the negative outcomes; herding behavior (institution)",
+          "framing risk in terms of shortfall probability"
+        ],
+        [
+          "The illusion of control",
+          "overestimate one’s ability to control events",
+          "more frequent trading (TAA), greater concentration, Excessive use of leverage",
+          "Use global market portfolio as starting point; A formal asset allocation process"
+        ],
+        [
+          "Mental accounting",
+          "treat one sum of money differently from another",
+          "Goals-based investing; Concentrated stock positions",
+          "Assigning the concentrated stock position to an aspirational goal"
+        ],
+        [
+          "Recency bias",
+          "overweight the importance of the most recent observations",
+          "Tactical shifts in asset allocation",
+          "an objective asset allocation process with pre-specified allowable ranges and a strong governance framework"
+        ],
+        [
+          "Framing",
+          "answer a question differently based solely on the way in which it is asked",
+          "choice of an asset allocation may be influenced merely by the manner in which the risk-to-return trade-off is presented; common in committee-oriented decision-making processes.",
+          "Presenting the possible asset allocation choices with multiple perspectives on the risk/reward trade-off"
+        ],
+        [
+          "Availability bias",
+          "Estimation based on how easily the outcome comes to mind",
+          "Familiarity bias → home bias; fall into the trap of comparing their investment decisions (and performance) to others’",
+          "Using the global market portfolio as the starting point; Avoiding comparison of investment returns or asset allocation decisions with others"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 40,
+      "table_index": 4,
+      "rows": [
+        [
+          "Expected Move in Implied Volatility",
+          "Bearish",
+          "Trading Range/Neutral View",
+          "Bullish"
+        ],
+        [
+          "Decrease",
+          "Write calls",
+          "Write straddle",
+          "Write puts"
+        ],
+        [
+          "Remain Unchanged",
+          "Write calls and buy puts",
+          "Calendar spread",
+          "Buy calls and write puts"
+        ],
+        [
+          "Increase",
+          "Buy puts",
+          "Buy straddle",
+          "Buy calls"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 24,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Pure Indexing",
+          "Enhanced Indexing",
+          "Active Management"
+        ],
+        [
+          "characteristic",
+          "replicate a bond index as closely as possible; difficult and costly because bond markets are illiquid",
+          "stratified sampling and match primary risk factor (duration)",
+          "Portfolio managers may take views on portfolio duration that differ from the benchmark"
+        ],
+        [
+          "Objective",
+          "Match benchmark return and risk as closely as possible",
+          "Modest outperformance of benchmark while active risk is kept low",
+          "Higher outperformance of benchmark and higher active risk levels"
+        ],
+        [
+          "Portfolio weights",
+          "Ideally the same as benchmark or only slight mismatch",
+          "Small deviations from underlying benchmark",
+          "Significant deviations from underlying benchmark"
+        ],
+        [
+          "Risk factor matching",
+          "Risk factors are matched exactly",
+          "Most primary risk factors are closely matched (in particular, duration)",
+          "Large risk factor deviations from benchmark (in particular, duration)"
+        ],
+        [
+          "Turnover",
+          "Similar to underlying benchmark",
+          "Slightly higher than underlying benchmark",
+          "Considerably higher turnover than the underlying benchmark"
+        ],
+        [
+          "Return & Risk",
+          "targeted active return and active risk are both zero",
+          "Modest outperformance",
+          "significant return differences"
+        ],
+        [
+          "Management fee",
+          "lowest",
+          "modest",
+          "highest"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 24,
+      "table_index": 2,
+      "rows": [
+        [
+          "Primary indexing risk factors",
+          "Description",
+          "Enhancement strategies"
+        ],
+        [
+          "Interest rate risk (parallel)",
+          "small parallel shift; Portfolio duration: D_p = w_1 D_1 + w_2 D_2 + w_3 D_3 + ... + w_i D_i; Duration contribution = w_i * D_i; large parallel changes: convexity adjustment",
+          "Lower cost enhancements; Issue selection enhancements; Yield curve enhancements; Sector/quality enhancements; Call exposure enhancements"
+        ],
+        [
+          "Yield curve risk (non-parallel)",
+          "Key rate duration; PVD: the proportion of the index’s total duration attributable to cash flows falling within the selected time periods",
+          ""
+        ],
+        [
+          "Spread risk",
+          "Spread duration_p: generally, SD = D; Contribution to SD; Treasury bond’s SD = 0; floating rate bond: SD ≠ D; Match sector and quality spread duration contribution",
+          ""
+        ],
+        [
+          "Credit risk",
+          "Percent in sector and quality",
+          ""
+        ],
+        [
+          "Option risk",
+          "Sector/coupon/maturity cell weights",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 39,
+      "table_index": 4,
+      "rows": [
+        [
+          "Spread",
+          "Option",
+          "Source formula and result"
+        ],
+        [
+          "Bull spread: long X_L + short X_H",
+          "Call",
+          "Long call at X_L + short call at X_H; debit spread. Profit = [max(0,S_T−X_L)−C_L]−[max(0,S_T−X_H)−C_H]. Max profit = X_H−X_L+C_H−C_L. Max loss = C_H−C_L (<0). Breakeven: S_T=X_L+C_L−C_H."
+        ],
+        [
+          "Bull spread: long X_L + short X_H",
+          "Put",
+          "Long put at X_L + short put at X_H; credit spread. Profit = [max(0,X_L−S_T)−P_L]−[max(0,X_H−S_T)−P_H]. Max profit = P_H−P_L. Max loss = X_L−X_H−P_L+P_H. Breakeven: S_T=X_H+P_L−P_H."
+        ],
+        [
+          "Bear spread: long X_H + short X_L",
+          "Call",
+          "Short call at X_L + long call at X_H; credit spread. Profit = −[max(0,S_T−X_L)−C_L]+[max(0,S_T−X_H)−C_H]. Max profit = C_L−C_H. Max loss = X_L−X_H+C_L−C_H. Breakeven: S_T=X_L+C_L−C_H."
+        ],
+        [
+          "Bear spread: long X_H + short X_L",
+          "Put",
+          "Short put at X_L + long put at X_H; debit spread. Profit = −[max(0,X_L−S_T)−P_L]+[max(0,X_H−S_T)−P_H]. Max profit = X_H−X_L+P_L−P_H. Max loss = P_L−P_H. Breakeven: S_T=X_H+P_L−P_H."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 42,
+      "table_index": 1,
+      "rows": [
+        [
+          "Implied Volatility",
+          "Implied volatility: expected volatility of an underlying asset’s price derived from an option pricing model when model price equals market price. Realized (historical) volatility: square root of the realized variance of returns."
+        ],
+        [
+          "Volatility Smile & Volatility Skew",
+          "Volatility Smile: implied volatilities of OTM options exceed those of ATM options. Volatility Skew: implied volatility increases for OTM puts and decreases for OTM calls. Hedging demand for puts exceeds calls. A sharp increase in skew indicates bearish sentiment. Higher implied volatility for calls indicates bullish demand for OTM calls. Shape of skew reflects fear of future market stress. Long risk reversal = long calls + short puts; short risk reversal = short calls + long puts."
+        ],
+        [
+          "Term Structure of Volatility",
+          "Often in contango: implied volatilities of longer-term options exceed near-term ones. Market stress and de-risking demand for short-term options can invert the term structure."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 46,
+      "table_index": 1,
+      "rows": [
+        [
+          "Cash flow risk: a concern with floating-rate instruments",
+          "Interest Rate Swaps",
+          "Converting Floating-Rate Securities into Fixed-Rate Securities: enter a pay-fixed, receive-floating swap to effectively fix all-in borrowing costs."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 46,
+      "table_index": 2,
+      "rows": [
+        [
+          "Risk type",
+          "Instrument",
+          "Source explanation/formula"
+        ],
+        [
+          "Cash flow risk: a concern with floating-rate instruments",
+          "Interest Rate Forwards and Futures",
+          "A forward rate agreement (FRA). Interest rate futures contracts (Eurodollar futures) commonly hedge short-term bonds."
+        ],
+        [
+          "Market value risk: a concern with fixed-rate instruments",
+          "Interest Rate Swaps",
+          "D_pay-fixed party = D_floating − D_fixed. N_S = MV_P × ((MDUR_T−MDUR_P)/MDUR_S)."
+        ],
+        [
+          "Market value risk: a concern with fixed-rate instruments",
+          "Fixed Income Futures",
+          "BPV_T=MDUR_T×0.01%×MV_P; BPV_P=MDUR_P×0.01%×MV_P; BPV_F=BPV_CTD/CF; BPV_CTD=MDUR_CTD×0.01%×MV_CTD; BPVHR=((BPV_T−BPV_P)/BPV_CTD)×CF. Hedges are imperfect because the CTD bond can change, interest-rate/bond-price relation is not linear due to convexity, and the term structure can move non-parallel."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 16,
+      "table_index": 1,
+      "rows": [
+        [
+          "Asset class",
+          "VII. Asset Allocation"
+        ],
+        [
+          "Equities",
+          "provide a long-term risk premium over bonds and cash; suitable for long-term investors."
+        ],
+        [
+          "Fixed Income",
+          "hedge the interest rate risk relative to their pension liabilities; plays a defensive role."
+        ],
+        [
+          "Alternatives",
+          "Advantages: (1) low, or negative, correlations with traditional investments; (2) produce equity-like returns over the long run with relatively low drawdowns. Disadvantages: (1) complexity and skill required to manage alternative investments (greater manager selection risk); (2) high fees; (3) attractive investment opportunities in private markets and hedge fund strategies may be scarce; (4) reduced liquidity."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 16,
+      "table_index": 2,
+      "rows": [
+        [
+          "Asset Class",
+          "Comments"
+        ],
+        [
+          "Alternative debt",
+          "Represents a diverse range of high yielding and floating-rate debt expected to return 300 bps annually over traditional fixed income (default-adjusted basis). Additional returns compensate for increased liquidity risk in private debt, added credit risk in high yield and EM debt, and non-performing loans."
+        ],
+        [
+          "Infrastructure funds",
+          "Strong income-like characteristics given contracted cash flows for most underlying infrastructure projects. Increased liquidity risk, but offers some inflation protection (many contracted cash flows are linked to inflation)."
+        ],
+        [
+          "Hedge funds",
+          "Diversifying strategies with potential gains in both rising and falling markets. Expected to return 250 bps annually over traditional long-only equities. Careful manager selection and underlying strategy selection, especially equity market beta exposure, are important."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 16,
+      "table_index": 3,
+      "rows": [
+        [
+          "Asset Class",
+          "Current Asset Allocation",
+          "Recommended Asset Allocation"
+        ],
+        [
+          "US equities",
+          "30%",
+          "25%"
+        ],
+        [
+          "International equities",
+          "30%",
+          "25%"
+        ],
+        [
+          "US fixed income",
+          "30%",
+          "15%"
+        ],
+        [
+          "International fixed income",
+          "10%",
+          "5%"
+        ],
+        [
+          "Alternative debt",
+          "–",
+          "10%"
+        ],
+        [
+          "Infrastructure funds",
+          "–",
+          "10%"
+        ],
+        [
+          "Hedge funds",
+          "–",
+          "10%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 20,
+      "table_index": 3,
+      "rows": [
+        [
+          "Asset Class",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C",
+          "Portfolio D"
+        ],
+        [
+          "Cash",
+          "40%",
+          "10%",
+          "5%",
+          "2%"
+        ],
+        [
+          "Fixed Income",
+          "30%",
+          "90%",
+          "45%",
+          "8%"
+        ],
+        [
+          "Equity",
+          "30%",
+          "–",
+          "20%",
+          "70%"
+        ],
+        [
+          "Alternatives",
+          "–",
+          "–",
+          "30%",
+          "20%"
+        ],
+        [
+          "Total",
+          "100%",
+          "100%",
+          "100%",
+          "100%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 4,
+      "table_index": 3,
+      "rows": [
+        [
+          "Factor",
+          "Portfolio sensitivity (1)",
+          "Benchmark sensitivity (2)",
+          "Difference (3)",
+          "Factor return (4)",
+          "Absolute contribution (3)×(4)",
+          "Proportion of active return"
+        ],
+        [
+          "RMRF",
+          "1.22",
+          "0.91",
+          "0.31",
+          "16.32%",
+          "5.06%",
+          "126.80%"
+        ],
+        [
+          "SMB",
+          "0.59",
+          "0.68",
+          "−0.09",
+          "−3.25%",
+          "0.29%",
+          "7.33%"
+        ],
+        [
+          "HML",
+          "−0.17",
+          "0.04",
+          "−0.21",
+          "−9.60%",
+          "2.02%",
+          "50.53%"
+        ],
+        [
+          "WML",
+          "−0.05",
+          "0.07",
+          "−0.12",
+          "3.38%",
+          "−0.41%",
+          "−10.17%"
+        ],
+        [
+          "A. Factor Tilt Return",
+          "",
+          "",
+          "",
+          "",
+          "6.96%",
+          "174.49%"
+        ],
+        [
+          "B. Security Selection",
+          "",
+          "",
+          "",
+          "",
+          "−10.95%",
+          "−274.49%"
+        ],
+        [
+          "C. Active Return (A+B)",
+          "",
+          "",
+          "",
+          "",
+          "−3.99%",
+          "100.00%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 9,
+      "table_index": 3,
+      "rows": [
+        [
+          "Country",
+          "Allocation Effect",
+          "Selection Effect"
+        ],
+        [
+          "France",
+          "Overweight underperforming country. Detracted from performance.",
+          "Performance superior to benchmark"
+        ],
+        [
+          "Germany",
+          "Underweight overperforming country. Detracted from performance.",
+          "Performance superior to benchmark"
+        ],
+        [
+          "China",
+          "Overweight underperforming country. Detracted from performance.",
+          "Performance superior to benchmark"
+        ],
+        [
+          "United States",
+          "Underweight overperforming country. Detracted from performance.",
+          "Performance superior to benchmark"
+        ],
+        [
+          "Japan",
+          "Overweight underperforming country. Detracted from performance.",
+          "Performance inferior to benchmark"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 13,
+      "table_index": 1,
+      "rows": [
+        [
+          "Investment type",
+          "Benchmark considerations"
+        ],
+        [
+          "Hedge Funds",
+          "Broad market indexes are unsuitable as hedge fund benchmarks. Risk-free rate plus a spread for arbitrage-based hedge fund strategies. Hedge fund manager universes are often used, but the peer group may not represent a single fund; survivorship and backfill bias; self-reported data typically not confirmed by the index provider."
+        ],
+        [
+          "Real Estate Investments",
+          "Open-end funds, whose contributions and withdrawals are at the investor’s discretion, generally use time-weighted returns. Closed-end funds, whose timing is at the manager’s discretion, generally report internal rates of return."
+        ],
+        [
+          "Private Equity",
+          "Return uses an internal rate of return (IRR). An appropriate peer group can be a benchmark."
+        ],
+        [
+          "Commodity",
+          "Based on performance of futures-based commodity investments."
+        ],
+        [
+          "Managed Derivatives",
+          "Benchmarks are specific to a single investment strategy (no market indexes). Other derivative benchmarks are based on peer groups."
+        ],
+        [
+          "Distressed Securities",
+          "Suitable benchmarks are difficult to find: illiquid and almost non-marketable at purchase; true market values are difficult to estimate (stale pricing is inevitable). A possible strategy is to use market indexes, such as the Barclay Distressed Securities Index."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 5,
+      "table_index": 1,
+      "rows": [
+        [
+          "",
+          "Pure Indexing",
+          "Enhanced Indexing",
+          "Active Management"
+        ],
+        [
+          "Characteristic",
+          "Replicate a bond index as closely as possible; difficult and costly because bond markets are illiquid.",
+          "Stratified sampling; match primary risk factor (duration).",
+          "Portfolio managers may take views on portfolio duration that differ from the benchmark."
+        ],
+        [
+          "Objective",
+          "Match benchmark return and risk as closely as possible.",
+          "Modest outperformance of benchmark while active risk is kept low.",
+          "Higher benchmark outperformance and higher active risk."
+        ],
+        [
+          "Portfolio weights",
+          "Ideally same as benchmark or only slight mismatch.",
+          "Small deviations from underlying benchmark.",
+          "Significant deviations from underlying benchmark."
+        ],
+        [
+          "Risk factor matching",
+          "Risk factors matched exactly.",
+          "Most primary risk factors closely matched, particularly duration.",
+          "Large risk factor deviations from benchmark, particularly duration."
+        ],
+        [
+          "Turnover",
+          "Similar to underlying benchmark.",
+          "Slightly higher than underlying benchmark.",
+          "Considerably higher turnover than underlying benchmark."
+        ],
+        [
+          "Return & Risk",
+          "Targeted active return and active risk both zero.",
+          "Modest outperformance.",
+          "Significant return differences."
+        ],
+        [
+          "Management fee",
+          "Lowest",
+          "Modest",
+          "Highest"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 10,
+      "table_index": 1,
+      "rows": [
+        [
+          "Return Component",
+          "Formula",
+          "Calculation"
+        ],
+        [
+          "Coupon income",
+          "Annual coupon payment / Current bond price",
+          "€2.25/€98.45 = 2.29%"
+        ],
+        [
+          "+ Rolldown return",
+          "(Bond price End-of-horizon period − Bond price Beginning-of-horizon period) / Bond price Beginning-of-horizon period",
+          "(€98.62 − €98.45)/€98.45 = 0.17%"
+        ],
+        [
+          "= Rolling yield",
+          "Coupon income + Rolldown return",
+          "2.29% + 0.17% = 2.46%"
+        ],
+        [
+          "+/− E(Change in price based on investor’s benchmark yield view)",
+          "(−MD × ΔYield) + [½ × Convexity × (ΔYield)²]",
+          "(−5.19 × 0.0015) + [½ × 22 × (0.0015)²] = −0.78%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 10,
+      "table_index": 2,
+      "rows": [
+        [
+          "Return Component",
+          "Formula",
+          "Calculation"
+        ],
+        [
+          "+/− E(Change in price due to investor’s view of credit spread)",
+          "(−MD × ΔSpread) + [½ × Convexity × (ΔSpread)²]",
+          "(−5.19 × 0.0013) + [½ × 22 × (0.0013)²] = −0.67%"
+        ],
+        [
+          "+/− E(Currency gains or losses)",
+          "Given",
+          "0.65%"
+        ],
+        [
+          "= Total expected return",
+          "",
+          "1.66%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 10,
+      "table_index": 3,
+      "rows": [
+        [
+          "Return Component",
+          "Description",
+          "Formula"
+        ],
+        [
+          "Coupon income",
+          "Coupon payments and reinvestment income",
+          "Annual coupon payment / Current bond price"
+        ],
+        [
+          "+/− Rolldown return",
+          "Bonds pulled to par as time to maturity decreases; assume unchanged yield curve.",
+          "(Bond price End − Bond price Beginning) / Bond price Beginning"
+        ],
+        [
+          "= Rolling yield",
+          "",
+          "Coupon income + Rolldown return"
+        ],
+        [
+          "+/− E(Δ Price due to investor’s view of benchmark yields)",
+          "Investor expectation of changes in benchmark yields",
+          "[−MD × Δyield] + [½ × Convexity × (Δyield)²]"
+        ],
+        [
+          "+/− E(Δ Price due to investor’s view of yield spreads)",
+          "Investor expectation of changes in spreads",
+          "[−MD × Δyield] + [½ × Convexity × (Δyield)²]"
+        ],
+        [
+          "+/− E(Δ Price due to investor’s view of currency value changes)",
+          "",
+          "R_DC = (1 + R_FC)(1 + R_FX) − 1"
+        ],
+        [
+          "= Total expected return",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 19,
+      "table_index": 1,
+      "rows": [
+        [
+          "Liability Type",
+          "Amount",
+          "Timing",
+          "Example",
+          "Note"
+        ],
+        [
+          "I",
+          "Known",
+          "Known",
+          "Traditional fixed-income bond having no embedded options",
+          "Yield duration statistics can be used."
+        ],
+        [
+          "II",
+          "Known",
+          "Uncertain",
+          "Callable and putable bonds; term life insurance policy",
+          "Effective duration is needed."
+        ],
+        [
+          "III",
+          "Uncertain",
+          "Known",
+          "Floating-rate note; inflation-indexed bonds",
+          "Effective duration is needed."
+        ],
+        [
+          "IV",
+          "Uncertain",
+          "Uncertain",
+          "Property and casualty insurance companies; DB pension plan",
+          "Effective duration is needed. More uncertain liabilities make liability-driven strategy more difficult."
+        ]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 24,
+      "table_index": 2,
+      "rows": [
+        [
+          "10-Year Historical",
+          "Current",
+          "Capital Market Expectations"
+        ],
+        [
+          "Average government bond yield: 2.8%",
+          "10-year government bond yield: 2.3%",
+          ""
+        ],
+        [
+          "Average annual equity return: 4.6%",
+          "Year-over-year equity return: −9.4%",
+          ""
+        ],
+        [
+          "Average annual inflation rate: 2.3%",
+          "Year-over-year inflation rate: 2.1%",
+          "Expected annual inflation: 2.3%"
+        ],
+        [
+          "Equity market P/E (beginning of period): 15×",
+          "Current equity market P/E: 14.5×",
+          "Expected equity market P/E: 14.0×"
+        ],
+        [
+          "Average annual dividend income return: 2.6%",
+          "",
+          "Expected annual income return: 2.4%"
+        ],
+        [
+          "Average annual real earnings growth: 6.0%",
+          "",
+          "Expected annual real earnings growth: 5.0%"
+        ]
+      ]
+    },
+    {
+      "file_contains": "Equity-Pathway",
+      "page": 32,
+      "table_index": 1,
+      "rows": [
+        [
+          "Fund",
+          "Fund Category",
+          "Fund Size (AUM)",
+          "Number of Securities",
+          "Description"
+        ],
+        [
+          "1",
+          "Small-cap stocks",
+          "Large",
+          "Small",
+          "Fund 1 focuses on timing exposures to factors and other asset classes. Managers opportunistically shift the portfolio to capture returns from country, asset class, and sector factors. Fund 1 prefers large trades."
+        ],
+        [
+          "2",
+          "Large-cap stocks",
+          "Large",
+          "Large",
+          "Fund 2 holds a diversified portfolio concentrated in factor terms. It targets individual securities reflecting the view that growth firms will outperform value firms. Fund 2 builds positions slowly, using unlit venues when possible."
+        ],
+        [
+          "3",
+          "Small-cap stocks",
+          "Small",
+          "Large",
+          "Fund 3 evaluates risk and return of individual securities, then builds its highly diversified portfolio from stock-specific forecasts. Fund 3 prefers large trades."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Equity-Pathway",
+      "page": 41,
+      "table_index": 1,
+      "rows": [
+        [
+          "Fund",
+          "Fund Category",
+          "Fund Size (AUM)",
+          "Number of Securities",
+          "Description"
+        ],
+        [
+          "1",
+          "Small-cap stocks",
+          "Large",
+          "Small",
+          "Fund 1 focuses on timing exposures to factors and other asset classes. Managers opportunistically shift the portfolio to capture returns from country, asset class, and sector factors. Fund 1 prefers large trades."
+        ],
+        [
+          "2",
+          "Large-cap stocks",
+          "Large",
+          "Large",
+          "Fund 2 holds a diversified portfolio concentrated in factor terms. It targets individual securities reflecting the view that growth firms will outperform value firms. Fund 2 builds positions slowly, using unlit venues when possible."
+        ],
+        [
+          "3",
+          "Small-cap stocks",
+          "Small",
+          "Large",
+          "Fund 3 evaluates risk and return of individual securities, then builds its highly diversified portfolio from stock-specific forecasts. Fund 3 prefers large trades."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 6,
+      "table_index": 1,
+      "rows": [
+        [
+          "Category",
+          "Variable",
+          "Explanation"
+        ],
+        [
+          "Plan status",
+          "Plan funded status (surplus or deficit)",
+          "Higher pension surplus or higher funded status implies potentially greater risk tolerance."
+        ],
+        [
+          "Sponsor financial status and profitability",
+          "Debt to total assets; current and expected profitability; size of plan compared to market capitalization of sponsor company",
+          "Lower debt ratios and higher current and expected profitability imply greater risk tolerance. Large sponsor size relative to pension plan size implies greater risk tolerance."
+        ]
+      ]
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 6,
+      "table_index": 2,
+      "rows": [
+        [
+          "Category",
+          "Variable",
+          "Explanation"
+        ],
+        [
+          "Sponsor and pension fund common risk exposures",
+          "Correlation of sponsor operating results with pension asset returns",
+          "Lower correlation means greater risk tolerance, all else equal."
+        ],
+        [
+          "Plan features",
+          "Provision for early retirement; lump-sum distributions",
+          "Such options reduce duration of plan liabilities, implying lower risk tolerance, all else equal."
+        ],
+        [
+          "Workforce characteristics",
+          "Age of workforce; active lives relative to retired lives; turnover",
+          "Younger workforce and more active lives increase liability duration and risk tolerance. Longer average tenure leads to more vested liabilities and reduces funded status."
+        ],
+        [
+          "External Constraints — Legal and Regulatory",
+          "Reporting and transparency; avoidance of corruption in public plans; consumer protection in private plans",
+          "US: ERISA and US Pension Protection Act of 2006."
+        ],
+        [
+          "External Constraints — Tax",
+          "Favorable tax treatment",
+          ""
+        ],
+        [
+          "External Constraints — Accounting",
+          "Corporate DB plans follow GAAP: overfunded plan appears as asset; underfunded as liability; gains, losses, and service costs in net income. Public plans follow GASB rules.",
+          "Plan assets at fair market value. Liabilities: blended discounting; funded portion at higher expected asset return, unfunded portion at lower yield on tax-exempt municipal bonds."
+        ]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 5,
+      "table_index": 1,
+      "rows": [
+        [
+          "Source of error",
+          "Selected Cooke analysis",
+          "Justification"
+        ]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 5,
+      "table_index": 2,
+      "rows": [
+        [
+          "Survivorship bias",
+          "3",
+          "Cooke’s regression data includes only economies that achieved developed status; those that failed are excluded. This makes the real GDP growth projection for Emergistan overly optimistic."
+        ]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 5,
+      "table_index": 3,
+      "rows": [
+        [
+          "Regime changes",
+          "1",
+          "Cooke’s inflation model uses the full 50-year history, though creation of a central bank 12 years ago changed the inflation regime. Earlier data are probably irrelevant for current analysis."
+        ]
+      ]
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 5,
+      "table_index": 4,
+      "rows": [
+        [
+          "Appraisal data",
+          "4",
+          "Interpolated data points used where bond prices were unavailable create a smoother price series than would actually exist, underestimating bond market volatility and overestimating risk-adjusted return."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 12,
+      "table_index": 1,
+      "rows": [
+        [
+          "Investment consideration",
+          "Source detail"
+        ],
+        [
+          "Properly defining risk characteristics",
+          "Standard deviation poorly represents alternative risk because assets are illiquid, valuations subjective, and returns not normally distributed. Capital may take years to be invested and returned. A short-only strategy has capped upside and unlimited downside risk; option payouts may have limited downside and unlimited upside."
+        ],
+        [
+          "Expected return",
+          "“Building blocks” approach."
+        ],
+        [
+          "Selection of appropriate investment vehicle",
+          "Direct private limited partnership investment suits investors with necessary scale and expertise. Funds of funds suit investors lacking scale/expertise; offer diversification and simplify accounting/reporting but have additional fees. Separately managed accounts or funds of one suit large institutions and family offices; a fund of one has a single client and easier alignment of interests when GP capital is invested alongside LPs. Mutual funds/UCITS/publicly traded funds are another choice."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 12,
+      "table_index": 2,
+      "rows": [
+        [
+          "Investment consideration",
+          "Source detail"
+        ],
+        [
+          "Operational liquidity issues",
+          "Secondary market: significant discount to NAV; GP approval required. Drawdown structures create uncertain liquidity and opportunity costs. Equity-oriented hedge funds: short positions may be less liquid than long positions; side-pocketed securities are outside general liquidity terms, with redeeming investor’s pro rata share remaining until liquidation. Leverage: lenders have first claim on assets. Event-driven hedge funds have longer horizons and realize returns in chunks. Relative-value hedge funds may restrict redemptions."
+        ],
+        [
+          "Expense and fee considerations",
+          "Gross and net returns may differ significantly. For call-down PE funds, management fees are charged on committed rather than invested capital. Additional costs include legal, custody, audit, administration, accounting, due diligence, and brokerage commissions."
+        ]
+      ]
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 18,
+      "table_index": 1,
+      "rows": [
+        [
+          "Approach",
+          "Explanation"
+        ],
+        [
+          "MVO",
+          ""
+        ],
+        [
+          "Mean–CVaR optimization",
+          "More suitable for the endowment because of concern about left-tail risk and permanent capital loss. 36% of portfolio is in alternatives (19% private equity; 17% hedge funds). Alternative returns may be non-normal, negatively skewed, and long-tailed. MVO uses standard deviation and can over-allocate to alternatives because of stale/infrequent pricing. Mean–CVaR addresses downside risk; minimizing portfolio CVaR rather than volatility can materially change allocation."
+        ]
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 18,
+      "note": "A separate genuine DB-pension/LDI diagram follows the verified numeric table; PZ builder owner is handling its image."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 21,
+      "note": "Other numeric tables on the page match the scanned source line by line."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 24,
+      "note": "Two dense text-only teaching grids have substantial OCR/layout corruption; notably portfolio-duration and duration-contribution formulas. Exact complete replacement is pending."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 28,
+      "note": "The upper methods grid is malformed, with a real total-return-swap arrow diagram embedded in its final row."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 32,
+      "note": "Text-only Cash-Based Strategies and Derivatives-Based grids are split/misaligned in OCR; numeric lower bond table is verified here."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 40,
+      "note": "Dense text-only rate-level/slope strategy grids have OCR row splits, extra blank columns, and merged cells; not a numeric exhibit."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 41,
+      "note": "Statistics table (Table 3) matches all source labels and values line by line. Upper text-only butterfly/volatility grids have OCR row/cell splits."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 47,
+      "note": "Rating example has Cyrillic confusables: source Ba3/BB-, Baa3/BBB-, Ba1/BB+; source numerical calculations 40%×5 + 60%×13 = 9.8 and 40%×70 + 60%×1,766 = 1087.6."
+    },
+    {
+      "file_contains": "Fixed Income-Pathway",
+      "page": 49,
+      "note": "VaR answer OCRs 21^(1/2) as 2142, loses minus sign/parenthesis around -9.887×0.0016, and OCRs sigma as c/o in lower text-only grid."
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 11,
+      "note": "Text-only comparison grids have several shifted cells and split labels; no numeric financial table on the page."
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 44,
+      "note": "Text-only liability-relative allocation comparison grids have several merged cells; Exhibit 3 numeric table begins on following page."
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 49,
+      "note": "25-year numeric rows match source; answer explicitly says Goal 1 Module C, Goal 2 Module B, Goal 3 Module D."
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 51,
+      "note": "Source contains two side-by-side four-block tables. Verified replacement stacks all four 7-column blocks so numeric data remains editable. Module A-F labels inferred from six modules in source; p51 only shows six values per row, no letter header in this crop."
+    },
+    {
+      "file_contains": "Asset allocation",
+      "page": 63,
+      "note": "Source is two stacked 4-column text-only grids with six bias rows; TeX Table 1 collapses into six columns and 23 fragmented rows. Verified replacement combines the six rows; no figures."
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 20,
+      "note": "Top source formula panel is text-only; current TeX severely garbled; exact formulas sent to PZ agent."
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 39,
+      "note": "Source money-spread formula grid has four call/put bull/bear strategies; current TeX Table 4 nearly entirely omits them. Verified rows forthcoming."
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 40,
+      "note": "Source 3x3 option strategy matrix is rendered in TeX as a malformed 7-column table; exact four-column rows are in verified override. Long-straddle and collar formulas in TeX also have OCR symbol errors."
+    },
+    {
+      "file_contains": "Derivatives",
+      "page": 46,
+      "note": "Formula table verified override includes source notation; answer paragraph above separately needs N_S rather than OCR Ng."
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 8,
+      "note": "Source DB/DC comparison has 3 columns and 5 feature rows; TeX creates 5 columns and fragments 18 rows; exact override pending."
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 12,
+      "note": "Liquidity and risk-tolerance grids are text-only; source has 2- and 3-column rows, TeX splits several multiline cells."
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 16,
+      "note": "All three source grids transcribed as editable rows; 300 bps alternative debt and 250 bps hedge fund premiums verified."
+    },
+    {
+      "file_contains": "机构IPS 写作题",
+      "page": 20,
+      "note": "Exhibit 1 numerical allocations match source; source dashes restored as dashes in verified override."
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 3,
+      "finding": "Text-only teaching grids, no numeric financial table; OCR split original comparison rows."
+    },
+    {
+      "file_contains": "Trading-Pathway",
+      "page": 8,
+      "finding": "Algorithmic Trading grids: source two-column labels Scheduled/POV/VWAP/TWAP; OCR split into extra columns and tables. Manual review recorded, no exact override."
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 4,
+      "finding": "Factor table source has seven columns; OCR inserted empty eighth column and omitted three total rows; Table 3 override supplies exact values."
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 9,
+      "finding": "Country table numeric values match source, but United States label split across Table 1/2. Qualitative Table 3 shifted; override supplied."
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 12,
+      "finding": "Benchmark text grids mostly OCRed but source rows split; Benchmark Properties Reflective of current opinions misread as cure priors. Needs future line-level text polish."
+    },
+    {
+      "file_contains": "Performance-Core",
+      "page": 13,
+      "finding": "Benchmarking Alternatives text grid row associations shifted and source bullets omitted; Table 1 override supplied. Exhibit 1 performance numbers in Table 2 match source."
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 12,
+      "finding": "Investment considerations text-only grids; OCR splits long rows. Source has no numeric financial table on this page."
+    },
+    {
+      "file_contains": "Alternative-Core",
+      "page": 18,
+      "finding": "Answer explanation for Mean–CVaR optimization is a two-column text-only table; no numeric financial values."
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 5,
+      "finding": "Total Return Mandates source four-column grid became five OCR columns and line fragments; Table 1 verified override supplied."
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 10,
+      "finding": "Calculation table lost Δ, superscript 2, − signs, and whole row labels; verified Tables 1–3 overrides supplied. Source model grid itself uses Δyield for spread row; preserved as printed."
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 13,
+      "finding": "Leverage formula r_p = r_I + (V_B/V_E)(r_I−r_B) and Futures leverage = (Notional value−Margin)/Margin are corrupted in OCR. Source methods text grid split across tables; PZ builder needs formula-level correction."
+    },
+    {
+      "file_contains": "Fixed Income-Core",
+      "page": 19,
+      "finding": "Liability grid lost type I/II/III/IV labels and shifted categories; Table 1 override supplied. Cash-flow and coupon tables source values match existing Tables 2–3."
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 5,
+      "finding": "Constructed-response source answer grid is split into four OCR tables. Selected answers are survivorship bias Analysis 3, regime changes Analysis 1, appraisal data Analysis 4; source explanations have OCR omissions."
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 10,
+      "finding": "Source table continuation of indicator/statistical approaches has text-only strengths/weaknesses; OCR split bullets into line fragments; no numeric table."
+    },
+    {
+      "file_contains": "CME-Core",
+      "page": 24,
+      "finding": "Emerging Market Analysis Table 1 source values match. Table 2 source three-column values match but OCR split each two-line entry into separate rows; override supplied."
+    },
+    {
+      "file_contains": "Equity-Pathway",
+      "page": 32,
+      "finding": "Exhibit 1 five-column Fund 1/2/3 assessment grid OCR fragments one source row into several and misaligns Fund 2. Verified Table 1 override supplied."
+    },
+    {
+      "file_contains": "Equity-Pathway",
+      "page": 41,
+      "finding": "Repeated Exhibit assessment source grid OCR fragments one source row into several and misaligns Fund 2. Verified Table 1 override supplied."
+    },
+    {
+      "file_contains": "机构IPS 选择题",
+      "page": 6,
+      "finding": "Risk tolerance three-column grid and external constraints two-column grid were fragmented and merged in OCR. Tables 1–2 overrides supplied."
+    }
+  ]
+}

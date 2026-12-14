@@ -1,0 +1,5938 @@
+{
+  "2026_mock_pp11": {
+    "answer_source": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "question_source": "original_files/2026_mock_exam/付费mock/mock题/1-2026mock_pm_pp11题.pdf",
+    "answer_pages": 48,
+    "question_pages": 17,
+    "source_question_markers": 41,
+    "source_question_max": 41,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 1311,
+    "low_confidence_lines": 69,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 31,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 3,
+        "lines": 24,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 4,
+        "lines": 26,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 5,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 21,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 7,
+        "lines": 39,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 26,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 10,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 27,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 26,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 13,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 14,
+        "lines": 24,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 15,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 16,
+        "lines": 33,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 65,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 20,
+        "lines": 25,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 21,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 23,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 23,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 38,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 25,
+        "lines": 42,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 26,
+        "lines": 26,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 27,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 28,
+        "lines": 35,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 29,
+        "lines": 28,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 30,
+        "lines": 24,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 31,
+        "lines": 22,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 32,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 33,
+        "lines": 46,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 34,
+        "lines": 24,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 35,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 50,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 37,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 38,
+        "lines": 27,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 39,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 40,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 41,
+        "lines": 61,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 42,
+        "lines": 25,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 43,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 44,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 19,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 46,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 47,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 48,
+        "lines": 12,
+        "low_confidence_lines": 1
+      }
+    ],
+    "question_page_ocr": [
+      {
+        "page": 1,
+        "lines": 43,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 2,
+        "lines": 55,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 3,
+        "lines": 39,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 4,
+        "lines": 36,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 5,
+        "lines": 33,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 6,
+        "lines": 34,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 59,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 8,
+        "lines": 34,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 9,
+        "lines": 55,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 10,
+        "lines": 54,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 11,
+        "lines": 43,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 12,
+        "lines": 34,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 67,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 14,
+        "lines": 58,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 15,
+        "lines": 41,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 16,
+        "lines": 37,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 17,
+        "lines": 3,
+        "low_confidence_lines": 1
+      }
+    ],
+    "question_numbers": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        0,
+        8,
+        10
+      ],
+      [
+        0,
+        9,
+        10
+      ],
+      [
+        0,
+        10,
+        13
+      ],
+      [
+        0,
+        11,
+        14
+      ],
+      [
+        0,
+        12,
+        15
+      ],
+      [
+        0,
+        13,
+        16
+      ],
+      [
+        0,
+        14,
+        17
+      ],
+      [
+        0,
+        15,
+        17
+      ],
+      [
+        0,
+        16,
+        18
+      ],
+      [
+        0,
+        17,
+        19
+      ],
+      [
+        0,
+        18,
+        21
+      ],
+      [
+        0,
+        19,
+        22
+      ],
+      [
+        0,
+        20,
+        22
+      ],
+      [
+        0,
+        21,
+        23
+      ],
+      [
+        0,
+        22,
+        25
+      ],
+      [
+        0,
+        23,
+        26
+      ],
+      [
+        0,
+        24,
+        27
+      ],
+      [
+        0,
+        25,
+        29
+      ],
+      [
+        0,
+        26,
+        30
+      ],
+      [
+        0,
+        27,
+        31
+      ],
+      [
+        0,
+        28,
+        32
+      ],
+      [
+        0,
+        29,
+        34
+      ],
+      [
+        0,
+        30,
+        34
+      ],
+      [
+        0,
+        31,
+        35
+      ],
+      [
+        0,
+        32,
+        37
+      ],
+      [
+        0,
+        33,
+        38
+      ],
+      [
+        0,
+        34,
+        39
+      ],
+      [
+        0,
+        35,
+        40
+      ],
+      [
+        0,
+        36,
+        42
+      ],
+      [
+        0,
+        37,
+        43
+      ],
+      [
+        0,
+        38,
+        44
+      ],
+      [
+        0,
+        39,
+        45
+      ],
+      [
+        0,
+        40,
+        46
+      ],
+      [
+        0,
+        41,
+        47
+      ]
+    ],
+    "answer_labels": 41,
+    "table_rows": 68,
+    "explicit_option_labels": 72,
+    "unpaired_questions": [],
+    "manual_tables_applied": 9,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/1-2026mock_pm_pp11题.tex",
+    "source_filename_stem": "1-2026mock_pm_pp11题",
+    "structured_items": 41,
+    "structured_anomalies": [],
+    "reclassified_written_response": [
+      {
+        "id": "2026_mock_pp11-s1-q13",
+        "answer_pdf_page": 16,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      },
+      {
+        "id": "2026_mock_pp11-s1-q35",
+        "answer_pdf_page": 40,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      },
+      {
+        "id": "2026_mock_pp11-s1-q37",
+        "answer_pdf_page": 43,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      }
+    ],
+    "graded_items": 24,
+    "sections": [
+      {
+        "section_id": "2026_mock_pp11-set-1",
+        "section_title": "Question Set 1: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-2",
+        "section_title": "Question Set 2: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-3",
+        "section_title": "Question Set 3: ETHICAL AND PROFESSIONAL STANDARDS",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-4",
+        "section_title": "Question Set 4: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-5",
+        "section_title": "Question Set 5: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-6",
+        "section_title": "Question Set 6: ASSET ALLOCATION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp11-set-7",
+        "section_title": "Question Set 7: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-8",
+        "section_title": "Question Set 8: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp11-set-9",
+        "section_title": "Question Set 9: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp11-set-10",
+        "section_title": "Question Set 10: PERFORMANCE MEASUREMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp11-set-11",
+        "section_title": "Question Set 11: ASSET ALLOCATION",
+        "question_count": 4
+      }
+    ],
+    "detected_questions": 41,
+    "paired_answers": 41
+  },
+  "2026_mock_pp12": {
+    "answer_source": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "question_source": "original_files/2026_mock_exam/付费mock/mock题/2-2026mock_pm_pp12题.pdf",
+    "answer_pages": 44,
+    "question_pages": 15,
+    "source_question_markers": 38,
+    "source_question_max": 38,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 1148,
+    "low_confidence_lines": 50,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 28,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 24,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 5,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 27,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 8,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 56,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 14,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 19,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 18,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 23,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 20,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 50,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 23,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 25,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 29,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 27,
+        "lines": 34,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 28,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 29,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 30,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 32,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 33,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 34,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 26,
+        "low_confidence_lines": 13
+      },
+      {
+        "page": 36,
+        "lines": 73,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 37,
+        "lines": 29,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 38,
+        "lines": 23,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 39,
+        "lines": 24,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 40,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 41,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 42,
+        "lines": 32,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 43,
+        "lines": 25,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 44,
+        "lines": 16,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [
+      {
+        "page": 1,
+        "lines": 36,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 3,
+        "lines": 46,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 4,
+        "lines": 67,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 5,
+        "lines": 28,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 65,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 48,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 10,
+        "lines": 27,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 32,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 12,
+        "lines": 28,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 13,
+        "lines": 67,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 14,
+        "lines": 39,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 15,
+        "lines": 4,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_numbers": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        5,
+        5
+      ],
+      [
+        0,
+        6,
+        6
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        0,
+        8,
+        9
+      ],
+      [
+        0,
+        9,
+        10
+      ],
+      [
+        0,
+        10,
+        12
+      ],
+      [
+        0,
+        11,
+        13
+      ],
+      [
+        0,
+        12,
+        13
+      ],
+      [
+        0,
+        13,
+        15
+      ],
+      [
+        0,
+        14,
+        16
+      ],
+      [
+        0,
+        15,
+        17
+      ],
+      [
+        0,
+        16,
+        18
+      ],
+      [
+        0,
+        17,
+        19
+      ],
+      [
+        0,
+        18,
+        19
+      ],
+      [
+        0,
+        19,
+        20
+      ],
+      [
+        0,
+        20,
+        22
+      ],
+      [
+        0,
+        21,
+        23
+      ],
+      [
+        0,
+        22,
+        24
+      ],
+      [
+        0,
+        23,
+        25
+      ],
+      [
+        0,
+        24,
+        27
+      ],
+      [
+        0,
+        25,
+        27
+      ],
+      [
+        0,
+        26,
+        28
+      ],
+      [
+        0,
+        27,
+        30
+      ],
+      [
+        0,
+        28,
+        31
+      ],
+      [
+        0,
+        29,
+        31
+      ],
+      [
+        0,
+        30,
+        32
+      ],
+      [
+        0,
+        31,
+        34
+      ],
+      [
+        0,
+        32,
+        36
+      ],
+      [
+        0,
+        33,
+        38
+      ],
+      [
+        0,
+        34,
+        39
+      ],
+      [
+        0,
+        35,
+        40
+      ],
+      [
+        0,
+        36,
+        41
+      ],
+      [
+        0,
+        37,
+        42
+      ],
+      [
+        0,
+        38,
+        43
+      ]
+    ],
+    "answer_labels": 38,
+    "table_rows": 46,
+    "explicit_option_labels": 60,
+    "unpaired_questions": [],
+    "manual_tables_applied": 11,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/2-2026mock_pm_pp12题.tex",
+    "source_filename_stem": "2-2026mock_pm_pp12题",
+    "structured_items": 38,
+    "structured_anomalies": [],
+    "reclassified_written_response": [
+      {
+        "id": "2026_mock_pp12-s1-q30",
+        "answer_pdf_page": 32,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      }
+    ],
+    "graded_items": 20,
+    "sections": [
+      {
+        "section_id": "2026_mock_pp12-set-1",
+        "section_title": "Question Set 1: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-2",
+        "section_title": "Question Set 2: ASSET ALLOCATION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-3",
+        "section_title": "Question Set 3: PORTFOLIO MANAGEMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp12-set-4",
+        "section_title": "Question Set 4: PERFORMANCE MEASUREMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-5",
+        "section_title": "Question Set 5: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp12-set-6",
+        "section_title": "Question Set 6: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-7",
+        "section_title": "Question Set 7: ASSET ALLOCATION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp12-set-8",
+        "section_title": "Question Set 8: ETHICAL AND PROFESSIONAL STANDARDS",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-9",
+        "section_title": "Question Set 9: PORTFOLIO MANAGEMENT",
+        "question_count": 2
+      },
+      {
+        "section_id": "2026_mock_pp12-set-10",
+        "section_title": "Question Set 10: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp12-set-11",
+        "section_title": "Question Set 11: PORTFOLIO MANAGEMENT",
+        "question_count": 3
+      }
+    ],
+    "detected_questions": 38,
+    "paired_answers": 38
+  },
+  "2026_mock_pp21": {
+    "answer_source": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "question_source": "original_files/2026_mock_exam/付费mock/mock题/3-2026mock_pm_pp21题.pdf",
+    "answer_pages": 46,
+    "question_pages": 16,
+    "source_question_markers": 38,
+    "source_question_max": 41,
+    "source_question_missing_ocr_markers": [
+      1,
+      6,
+      9
+    ],
+    "ocr_lines": 1229,
+    "low_confidence_lines": 44,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 40,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 3,
+        "lines": 28,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 4,
+        "lines": 31,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 5,
+        "lines": 37,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 8,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 46,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 12,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 13,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 14,
+        "lines": 42,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 15,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 49,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 19,
+        "lines": 24,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 20,
+        "lines": 28,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 21,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 27,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 27,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 25,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 27,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 45,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 29,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 30,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 33,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 32,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 33,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 34,
+        "lines": 25,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 35,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 27,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 37,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 38,
+        "lines": 33,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 39,
+        "lines": 38,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 40,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 41,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 42,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 43,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 44,
+        "lines": 46,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 26,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 46,
+        "lines": 20,
+        "low_confidence_lines": 4
+      }
+    ],
+    "question_page_ocr": [
+      {
+        "page": 1,
+        "lines": 45,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 2,
+        "lines": 50,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 3,
+        "lines": 47,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 4,
+        "lines": 39,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 51,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 6,
+        "lines": 32,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 54,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 8,
+        "lines": 35,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 9,
+        "lines": 32,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 10,
+        "lines": 44,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 11,
+        "lines": 46,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 41,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 13,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 14,
+        "lines": 64,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 15,
+        "lines": 46,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 16,
+        "lines": 22,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_numbers": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        0,
+        8,
+        9
+      ],
+      [
+        0,
+        9,
+        11
+      ],
+      [
+        0,
+        10,
+        12
+      ],
+      [
+        0,
+        11,
+        12
+      ],
+      [
+        0,
+        12,
+        13
+      ],
+      [
+        0,
+        13,
+        15
+      ],
+      [
+        0,
+        14,
+        16
+      ],
+      [
+        0,
+        15,
+        16
+      ],
+      [
+        0,
+        16,
+        17
+      ],
+      [
+        0,
+        17,
+        19
+      ],
+      [
+        0,
+        18,
+        20
+      ],
+      [
+        0,
+        19,
+        21
+      ],
+      [
+        0,
+        20,
+        21
+      ],
+      [
+        0,
+        21,
+        23
+      ],
+      [
+        0,
+        22,
+        25
+      ],
+      [
+        0,
+        23,
+        26
+      ],
+      [
+        0,
+        24,
+        27
+      ],
+      [
+        0,
+        25,
+        29
+      ],
+      [
+        0,
+        26,
+        29
+      ],
+      [
+        0,
+        27,
+        29
+      ],
+      [
+        0,
+        28,
+        30
+      ],
+      [
+        0,
+        29,
+        32
+      ],
+      [
+        0,
+        30,
+        33
+      ],
+      [
+        0,
+        31,
+        33
+      ],
+      [
+        0,
+        32,
+        35
+      ],
+      [
+        0,
+        33,
+        36
+      ],
+      [
+        0,
+        34,
+        37
+      ],
+      [
+        0,
+        35,
+        38
+      ],
+      [
+        0,
+        36,
+        40
+      ],
+      [
+        0,
+        37,
+        41
+      ],
+      [
+        0,
+        38,
+        42
+      ],
+      [
+        0,
+        39,
+        43
+      ],
+      [
+        0,
+        40,
+        45
+      ],
+      [
+        0,
+        41,
+        46
+      ]
+    ],
+    "answer_labels": 41,
+    "table_rows": 69,
+    "explicit_option_labels": 60,
+    "unpaired_questions": [],
+    "manual_tables_applied": 15,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/3-2026mock_pm_pp21题.tex",
+    "source_filename_stem": "3-2026mock_pm_pp21题",
+    "structured_items": 41,
+    "structured_anomalies": [],
+    "reclassified_written_response": [
+      {
+        "id": "2026_mock_pp21-s1-q39",
+        "answer_pdf_page": 43,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      }
+    ],
+    "graded_items": 20,
+    "sections": [
+      {
+        "section_id": "2026_mock_pp21-set-1",
+        "section_title": "Question Set 1: ASSET ALLOCATION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp21-set-2",
+        "section_title": "Question Set 2: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-3",
+        "section_title": "Question Set 3: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-4",
+        "section_title": "Question Set 4: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-5",
+        "section_title": "Question Set 5: PORTFOLIO CONSTRUCTION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-6",
+        "section_title": "Question Set 6: ETHICAL AND PROFESSIONAL STANDARDS",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-7",
+        "section_title": "Question Set 7: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-8",
+        "section_title": "Question Set 8: PERFORMANCE MEASUREMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-9",
+        "section_title": "Question Set 9: ASSET ALLOCATION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp21-set-10",
+        "section_title": "Question Set 10: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp21-set-11",
+        "section_title": "Question Set 11: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 3
+      }
+    ],
+    "detected_questions": 41,
+    "paired_answers": 41
+  },
+  "2026_mock_pp22": {
+    "answer_source": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "question_source": "original_files/2026_mock_exam/付费mock/mock题/4-2026mock_pm_pp22题.pdf",
+    "answer_pages": 48,
+    "question_pages": 15,
+    "source_question_markers": 38,
+    "source_question_max": 39,
+    "source_question_missing_ocr_markers": [
+      9
+    ],
+    "ocr_lines": 1357,
+    "low_confidence_lines": 107,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 25,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 5,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 71,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 8,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 19,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 10,
+        "lines": 28,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 20,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 14,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 32,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 25,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 17,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 18,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 20,
+        "lines": 25,
+        "low_confidence_lines": 9
+      },
+      {
+        "page": 21,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 22,
+        "lines": 40,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 23,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 35,
+        "low_confidence_lines": 7
+      },
+      {
+        "page": 25,
+        "lines": 41,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 27,
+        "lines": 22,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 28,
+        "lines": 26,
+        "low_confidence_lines": 7
+      },
+      {
+        "page": 29,
+        "lines": 25,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 30,
+        "lines": 17,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 31,
+        "lines": 43,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 32,
+        "lines": 64,
+        "low_confidence_lines": 14
+      },
+      {
+        "page": 33,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 34,
+        "lines": 46,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 20,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 36,
+        "lines": 24,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 37,
+        "lines": 25,
+        "low_confidence_lines": 7
+      },
+      {
+        "page": 38,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 39,
+        "lines": 33,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 40,
+        "lines": 29,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 41,
+        "lines": 25,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 42,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 43,
+        "lines": 33,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 44,
+        "lines": 63,
+        "low_confidence_lines": 9
+      },
+      {
+        "page": 45,
+        "lines": 43,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 46,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 47,
+        "lines": 22,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 48,
+        "lines": 13,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [
+      {
+        "page": 1,
+        "lines": 37,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 2,
+        "lines": 45,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 72,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 4,
+        "lines": 42,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 5,
+        "lines": 36,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 6,
+        "lines": 29,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 33,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 8,
+        "lines": 45,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 9,
+        "lines": 55,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 53,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 11,
+        "lines": 44,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 40,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 13,
+        "lines": 50,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 14,
+        "lines": 29,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 42,
+        "low_confidence_lines": 2
+      }
+    ],
+    "question_numbers": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        0,
+        8,
+        9
+      ],
+      [
+        0,
+        9,
+        11
+      ],
+      [
+        0,
+        10,
+        12
+      ],
+      [
+        0,
+        11,
+        13
+      ],
+      [
+        0,
+        12,
+        14
+      ],
+      [
+        0,
+        13,
+        15
+      ],
+      [
+        0,
+        14,
+        16
+      ],
+      [
+        0,
+        15,
+        17
+      ],
+      [
+        0,
+        16,
+        19
+      ],
+      [
+        0,
+        17,
+        19
+      ],
+      [
+        0,
+        18,
+        21
+      ],
+      [
+        0,
+        19,
+        22
+      ],
+      [
+        0,
+        20,
+        23
+      ],
+      [
+        0,
+        21,
+        24
+      ],
+      [
+        0,
+        22,
+        25
+      ],
+      [
+        0,
+        23,
+        26
+      ],
+      [
+        0,
+        24,
+        27
+      ],
+      [
+        0,
+        25,
+        29
+      ],
+      [
+        0,
+        26,
+        30
+      ],
+      [
+        0,
+        27,
+        32
+      ],
+      [
+        0,
+        28,
+        33
+      ],
+      [
+        0,
+        29,
+        33
+      ],
+      [
+        0,
+        30,
+        35
+      ],
+      [
+        0,
+        31,
+        36
+      ],
+      [
+        0,
+        32,
+        37
+      ],
+      [
+        0,
+        33,
+        38
+      ],
+      [
+        0,
+        34,
+        41
+      ],
+      [
+        0,
+        35,
+        41
+      ],
+      [
+        0,
+        36,
+        42
+      ],
+      [
+        0,
+        37,
+        45
+      ],
+      [
+        0,
+        38,
+        46
+      ],
+      [
+        0,
+        39,
+        47
+      ]
+    ],
+    "answer_labels": 39,
+    "table_rows": 90,
+    "explicit_option_labels": 72,
+    "unpaired_questions": [],
+    "manual_tables_applied": 17,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/4-2026mock_pm_pp22题.tex",
+    "source_filename_stem": "4-2026mock_pm_pp22题",
+    "structured_items": 39,
+    "structured_anomalies": [],
+    "reclassified_written_response": [
+      {
+        "id": "2026_mock_pp22-s1-q26",
+        "answer_pdf_page": 30,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      },
+      {
+        "id": "2026_mock_pp22-s1-q33",
+        "answer_pdf_page": 38,
+        "reason": "source requires written explanation/calculation and gives no A/B/C key"
+      }
+    ],
+    "graded_items": 24,
+    "sections": [
+      {
+        "section_id": "2026_mock_pp22-set-1",
+        "section_title": "Question Set 1: ETHICAL AND PROFESSIONAL STANDARDS",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp22-set-2",
+        "section_title": "Question Set 2: PORTFOLIO CONSTRUCTION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp22-set-3",
+        "section_title": "Question Set 3: ASSET ALLOCATION",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp22-set-4",
+        "section_title": "Question Set 4: PORTFOLIO MANAGEMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp22-set-5",
+        "section_title": "Question Set 5: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp22-set-6",
+        "section_title": "Question Set 6: PERFORMANCE MEASUREMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp22-set-7",
+        "section_title": "Question Set 7: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp22-set-8",
+        "section_title": "Question Set 8: PORTFOLIO CONSTRUCTION",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp22-set-9",
+        "section_title": "Question Set 9: PORTFOLIO MANAGEMENT",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_mock_pp22-set-10",
+        "section_title": "Question Set 10: DERIVATIVES AND RISK MANAGEMENT",
+        "question_count": 3
+      },
+      {
+        "section_id": "2026_mock_pp22-set-11",
+        "section_title": "Question Set 11: ASSET ALLOCATION",
+        "question_count": 4
+      }
+    ],
+    "detected_questions": 39,
+    "paired_answers": 39
+  },
+  "2026_pp_01": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "answer_pages": 55,
+    "question_pages": 55,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 1108,
+    "low_confidence_lines": 28,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 2,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 28,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 24,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 8,
+        "lines": 17,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 9,
+        "lines": 37,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 11,
+        "lines": 3,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 34,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 14,
+        "lines": 45,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 27,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 16,
+        "lines": 22,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 17,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 20,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 7,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 16,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 25,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 27,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 29,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 30,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 32,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 33,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 34,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 37,
+        "lines": 20,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 38,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 39,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 40,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 41,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 42,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 43,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 44,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 46,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 47,
+        "lines": 6,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 48,
+        "lines": 28,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 49,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 50,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 51,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 52,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 53,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 54,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 55,
+        "lines": 12,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        1,
+        5,
+        5
+      ],
+      [
+        1,
+        6,
+        6
+      ],
+      [
+        1,
+        7,
+        7
+      ],
+      [
+        1,
+        8,
+        8
+      ],
+      [
+        1,
+        9,
+        10
+      ],
+      [
+        2,
+        1,
+        12
+      ],
+      [
+        2,
+        2,
+        13
+      ],
+      [
+        2,
+        3,
+        14
+      ],
+      [
+        2,
+        4,
+        16
+      ],
+      [
+        2,
+        5,
+        17
+      ],
+      [
+        2,
+        6,
+        18
+      ],
+      [
+        2,
+        7,
+        19
+      ],
+      [
+        2,
+        8,
+        20
+      ],
+      [
+        3,
+        1,
+        22
+      ],
+      [
+        3,
+        2,
+        23
+      ],
+      [
+        3,
+        3,
+        24
+      ],
+      [
+        3,
+        4,
+        25
+      ],
+      [
+        3,
+        5,
+        25
+      ],
+      [
+        3,
+        6,
+        26
+      ],
+      [
+        3,
+        7,
+        27
+      ],
+      [
+        3,
+        8,
+        28
+      ],
+      [
+        3,
+        9,
+        29
+      ],
+      [
+        3,
+        10,
+        30
+      ],
+      [
+        3,
+        11,
+        31
+      ],
+      [
+        3,
+        12,
+        32
+      ],
+      [
+        3,
+        13,
+        33
+      ],
+      [
+        3,
+        14,
+        34
+      ],
+      [
+        3,
+        15,
+        35
+      ],
+      [
+        3,
+        16,
+        36
+      ],
+      [
+        3,
+        17,
+        37
+      ],
+      [
+        3,
+        18,
+        38
+      ],
+      [
+        3,
+        19,
+        39
+      ],
+      [
+        3,
+        20,
+        40
+      ],
+      [
+        3,
+        21,
+        41
+      ],
+      [
+        4,
+        1,
+        43
+      ],
+      [
+        4,
+        2,
+        44
+      ],
+      [
+        4,
+        3,
+        45
+      ],
+      [
+        4,
+        4,
+        46
+      ],
+      [
+        5,
+        1,
+        48
+      ],
+      [
+        5,
+        2,
+        49
+      ],
+      [
+        5,
+        3,
+        50
+      ],
+      [
+        5,
+        4,
+        51
+      ],
+      [
+        5,
+        5,
+        52
+      ],
+      [
+        5,
+        6,
+        53
+      ],
+      [
+        5,
+        7,
+        54
+      ]
+    ],
+    "answer_labels": 49,
+    "table_rows": 31,
+    "explicit_option_labels": 147,
+    "unpaired_questions": [],
+    "manual_tables_applied": 7,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/1资产配置pp.tex",
+    "source_filename_stem": "1资产配置pp",
+    "structured_items": 49,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 49,
+    "sections": [
+      {
+        "section_id": "2026_pp_01-section-1",
+        "section_title": "【必修】Asset Allocation Part 1: Framework and Macro Considerations",
+        "question_count": 9
+      },
+      {
+        "section_id": "2026_pp_01-section-2",
+        "section_title": "【必修】Asset Allocation Part 2: Forecasting Asset Class Returns",
+        "question_count": 8
+      },
+      {
+        "section_id": "2026_pp_01-section-3",
+        "section_title": "【必修】Asset Allocation （2026PP） Module 3: Overview of Asset Allocation",
+        "question_count": 21
+      },
+      {
+        "section_id": "2026_pp_01-section-4",
+        "section_title": "【必修】Asset Allocation （2026PP） Module 4: Principles of Asset Allocation",
+        "question_count": 4
+      },
+      {
+        "section_id": "2026_pp_01-section-5",
+        "section_title": "【必修】Asset Allocation （2026PP） Module 5: Asset Allocation with Real-World Constraints",
+        "question_count": 7
+      }
+    ],
+    "detected_questions": 49,
+    "paired_answers": 49
+  },
+  "2026_pp_02": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "answer_pages": 54,
+    "question_pages": 54,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 1067,
+    "low_confidence_lines": 31,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 13,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 16,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 9,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 23,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 11,
+        "lines": 16,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 18,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 13,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 14,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 32,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 13,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 19,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 20,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 29,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 24,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 25,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 27,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 32,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 29,
+        "lines": 2,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 30,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 32,
+        "lines": 32,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 33,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 34,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 36,
+        "lines": 7,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 37,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 38,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 39,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 40,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 41,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 42,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 43,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 44,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 16,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 46,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 47,
+        "lines": 29,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 48,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 49,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 50,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 51,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 52,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 53,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 54,
+        "lines": 12,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        1,
+        5,
+        5
+      ],
+      [
+        1,
+        6,
+        6
+      ],
+      [
+        2,
+        1,
+        8
+      ],
+      [
+        2,
+        2,
+        9
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        4,
+        11
+      ],
+      [
+        2,
+        5,
+        12
+      ],
+      [
+        2,
+        6,
+        12
+      ],
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        2,
+        8,
+        14
+      ],
+      [
+        2,
+        9,
+        15
+      ],
+      [
+        2,
+        10,
+        17
+      ],
+      [
+        3,
+        1,
+        18
+      ],
+      [
+        3,
+        2,
+        19
+      ],
+      [
+        3,
+        3,
+        20
+      ],
+      [
+        3,
+        4,
+        21
+      ],
+      [
+        3,
+        5,
+        23
+      ],
+      [
+        3,
+        6,
+        24
+      ],
+      [
+        3,
+        7,
+        25
+      ],
+      [
+        3,
+        8,
+        26
+      ],
+      [
+        3,
+        9,
+        27
+      ],
+      [
+        4,
+        1,
+        30
+      ],
+      [
+        4,
+        2,
+        31
+      ],
+      [
+        4,
+        3,
+        32
+      ],
+      [
+        4,
+        4,
+        33
+      ],
+      [
+        4,
+        5,
+        34
+      ],
+      [
+        4,
+        6,
+        35
+      ],
+      [
+        5,
+        1,
+        37
+      ],
+      [
+        5,
+        2,
+        38
+      ],
+      [
+        5,
+        3,
+        39
+      ],
+      [
+        5,
+        4,
+        40
+      ],
+      [
+        5,
+        5,
+        41
+      ],
+      [
+        5,
+        6,
+        42
+      ],
+      [
+        5,
+        7,
+        43
+      ],
+      [
+        5,
+        8,
+        44
+      ],
+      [
+        5,
+        9,
+        44
+      ],
+      [
+        6,
+        1,
+        46
+      ],
+      [
+        6,
+        2,
+        47
+      ],
+      [
+        6,
+        3,
+        48
+      ],
+      [
+        6,
+        4,
+        49
+      ],
+      [
+        6,
+        5,
+        49
+      ],
+      [
+        6,
+        6,
+        50
+      ],
+      [
+        6,
+        7,
+        51
+      ],
+      [
+        6,
+        8,
+        52
+      ],
+      [
+        6,
+        9,
+        53
+      ]
+    ],
+    "answer_labels": 49,
+    "table_rows": 22,
+    "explicit_option_labels": 147,
+    "unpaired_questions": [],
+    "manual_tables_applied": 5,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/2组合构建pp.tex",
+    "source_filename_stem": "2组合构建pp",
+    "structured_items": 49,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 49,
+    "sections": [
+      {
+        "section_id": "2026_pp_02-section-1",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 1: Overview of Equity Portfolio Management",
+        "question_count": 6
+      },
+      {
+        "section_id": "2026_pp_02-section-2",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 2: Overview of Fixed-Income Portfolio Management",
+        "question_count": 10
+      },
+      {
+        "section_id": "2026_pp_02-section-3",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 3: Asset Allocation to Alternative Investments",
+        "question_count": 9
+      },
+      {
+        "section_id": "2026_pp_02-section-4",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 4: An Overview of Private Wealth Management",
+        "question_count": 6
+      },
+      {
+        "section_id": "2026_pp_02-section-5",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 5: Portfolio Management for Institutional Investors",
+        "question_count": 9
+      },
+      {
+        "section_id": "2026_pp_02-section-6",
+        "section_title": "【必修】Portfolio Construction （2026PP） Module 6: Trading Costs and Electronic Markets",
+        "question_count": 9
+      }
+    ],
+    "detected_questions": 49,
+    "paired_answers": 49
+  },
+  "2026_pp_03": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "answer_pages": 36,
+    "question_pages": 36,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 752,
+    "low_confidence_lines": 29,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 3,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 6,
+        "lines": 42,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 7,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 12,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 25,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 14,
+        "lines": 16,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 8,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 30,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 19,
+        "lines": 31,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 20,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 21,
+        "lines": 30,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 22,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 24,
+        "lines": 20,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 25,
+        "lines": 16,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 27,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 28,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 29,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 30,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 32,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 33,
+        "lines": 19,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 34,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 8,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        1,
+        5,
+        5
+      ],
+      [
+        1,
+        6,
+        6
+      ],
+      [
+        1,
+        7,
+        7
+      ],
+      [
+        1,
+        8,
+        8
+      ],
+      [
+        1,
+        9,
+        9
+      ],
+      [
+        1,
+        10,
+        10
+      ],
+      [
+        1,
+        11,
+        10
+      ],
+      [
+        1,
+        12,
+        11
+      ],
+      [
+        1,
+        13,
+        12
+      ],
+      [
+        1,
+        14,
+        13
+      ],
+      [
+        1,
+        15,
+        14
+      ],
+      [
+        2,
+        1,
+        16
+      ],
+      [
+        2,
+        2,
+        17
+      ],
+      [
+        2,
+        3,
+        18
+      ],
+      [
+        2,
+        4,
+        19
+      ],
+      [
+        2,
+        5,
+        21
+      ],
+      [
+        2,
+        6,
+        22
+      ],
+      [
+        2,
+        7,
+        23
+      ],
+      [
+        2,
+        8,
+        24
+      ],
+      [
+        3,
+        1,
+        26
+      ],
+      [
+        3,
+        2,
+        27
+      ],
+      [
+        3,
+        3,
+        28
+      ],
+      [
+        3,
+        4,
+        29
+      ],
+      [
+        3,
+        5,
+        30
+      ],
+      [
+        3,
+        6,
+        31
+      ],
+      [
+        3,
+        7,
+        32
+      ],
+      [
+        3,
+        8,
+        33
+      ],
+      [
+        3,
+        9,
+        34
+      ],
+      [
+        3,
+        10,
+        35
+      ]
+    ],
+    "answer_labels": 33,
+    "table_rows": 26,
+    "explicit_option_labels": 99,
+    "unpaired_questions": [],
+    "manual_tables_applied": 7,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/3业绩度量pp.tex",
+    "source_filename_stem": "3业绩度量pp",
+    "structured_items": 33,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 33,
+    "sections": [
+      {
+        "section_id": "2026_pp_03-section-1",
+        "section_title": "【必修】Performance Measurement （2026PP） Module 1: Portfolio Performance Evaluation",
+        "question_count": 15
+      },
+      {
+        "section_id": "2026_pp_03-section-2",
+        "section_title": "【必修】Performance Measurement （2026PP） Module 2: Investment Manager Selection",
+        "question_count": 8
+      },
+      {
+        "section_id": "2026_pp_03-section-3",
+        "section_title": "【必修】Performance Measurement （2026PP） Module 3: Overview of the Global Investment Performance Standards",
+        "question_count": 10
+      }
+    ],
+    "detected_questions": 33,
+    "paired_answers": 33
+  },
+  "2026_pp_04": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "answer_pages": 37,
+    "question_pages": 37,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 747,
+    "low_confidence_lines": 25,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 16,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 3,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 6,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 20,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 8,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 17,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 11,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 12,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 13,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 14,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 0,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 25,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 17,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 18,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 30,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 20,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 18,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 22,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 24,
+        "lines": 32,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 25,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 20,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 27,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 29,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 30,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 32,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 33,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 34,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 35,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 18,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 37,
+        "lines": 15,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        3
+      ],
+      [
+        1,
+        5,
+        4
+      ],
+      [
+        1,
+        6,
+        5
+      ],
+      [
+        1,
+        7,
+        6
+      ],
+      [
+        1,
+        8,
+        7
+      ],
+      [
+        1,
+        9,
+        8
+      ],
+      [
+        1,
+        10,
+        9
+      ],
+      [
+        1,
+        11,
+        10
+      ],
+      [
+        1,
+        12,
+        11
+      ],
+      [
+        1,
+        13,
+        11
+      ],
+      [
+        1,
+        14,
+        13
+      ],
+      [
+        1,
+        15,
+        14
+      ],
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        1,
+        17,
+        17
+      ],
+      [
+        1,
+        18,
+        18
+      ],
+      [
+        1,
+        19,
+        20
+      ],
+      [
+        1,
+        20,
+        21
+      ],
+      [
+        1,
+        21,
+        22
+      ],
+      [
+        1,
+        22,
+        23
+      ],
+      [
+        1,
+        23,
+        25
+      ],
+      [
+        2,
+        1,
+        27
+      ],
+      [
+        2,
+        2,
+        28
+      ],
+      [
+        2,
+        3,
+        29
+      ],
+      [
+        2,
+        4,
+        30
+      ],
+      [
+        2,
+        5,
+        31
+      ],
+      [
+        2,
+        6,
+        32
+      ],
+      [
+        2,
+        7,
+        33
+      ],
+      [
+        2,
+        8,
+        34
+      ],
+      [
+        2,
+        9,
+        36
+      ],
+      [
+        2,
+        10,
+        36
+      ]
+    ],
+    "answer_labels": 33,
+    "table_rows": 17,
+    "explicit_option_labels": 99,
+    "unpaired_questions": [],
+    "manual_tables_applied": 4,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/4衍生品pp.tex",
+    "source_filename_stem": "4衍生品pp",
+    "structured_items": 33,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 33,
+    "sections": [
+      {
+        "section_id": "2026_pp_04-section-1",
+        "section_title": "【必修】Derivatives and Risk Management （2026PP） Module 1: Options Strategies",
+        "question_count": 23
+      },
+      {
+        "section_id": "2026_pp_04-section-2",
+        "section_title": "【必修】Derivatives and Risk Management （2026PP）Module 3: Currency Management: An Introduction",
+        "question_count": 10
+      }
+    ],
+    "detected_questions": 33,
+    "paired_answers": 33
+  },
+  "2026_pp_05": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/5道德pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/5道德pp.pdf",
+    "answer_pages": 45,
+    "question_pages": 45,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 947,
+    "low_confidence_lines": 13,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 3,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 26,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 7,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 9,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 12,
+        "lines": 24,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 24,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 14,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 18,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 24,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 20,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 22,
+        "lines": 26,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 23,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 24,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 25,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 30,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 27,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 29,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 30,
+        "lines": 23,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 31,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 32,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 33,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 34,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 35,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 36,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 37,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 38,
+        "lines": 0,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 39,
+        "lines": 16,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 40,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 41,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 42,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 43,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 44,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 15,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        1,
+        8,
+        9
+      ],
+      [
+        1,
+        9,
+        10
+      ],
+      [
+        1,
+        10,
+        11
+      ],
+      [
+        1,
+        11,
+        13
+      ],
+      [
+        1,
+        12,
+        14
+      ],
+      [
+        1,
+        13,
+        15
+      ],
+      [
+        1,
+        14,
+        16
+      ],
+      [
+        1,
+        15,
+        18
+      ],
+      [
+        1,
+        16,
+        19
+      ],
+      [
+        1,
+        17,
+        20
+      ],
+      [
+        1,
+        18,
+        21
+      ],
+      [
+        1,
+        19,
+        23
+      ],
+      [
+        1,
+        20,
+        24
+      ],
+      [
+        1,
+        21,
+        25
+      ],
+      [
+        1,
+        22,
+        27
+      ],
+      [
+        1,
+        23,
+        28
+      ],
+      [
+        1,
+        24,
+        29
+      ],
+      [
+        1,
+        25,
+        31
+      ],
+      [
+        1,
+        26,
+        32
+      ],
+      [
+        1,
+        27,
+        33
+      ],
+      [
+        1,
+        28,
+        34
+      ],
+      [
+        1,
+        29,
+        35
+      ],
+      [
+        1,
+        30,
+        37
+      ],
+      [
+        2,
+        1,
+        39
+      ],
+      [
+        2,
+        2,
+        40
+      ],
+      [
+        2,
+        3,
+        41
+      ],
+      [
+        2,
+        4,
+        42
+      ],
+      [
+        2,
+        5,
+        43
+      ],
+      [
+        2,
+        6,
+        44
+      ]
+    ],
+    "answer_labels": 36,
+    "table_rows": 0,
+    "explicit_option_labels": 108,
+    "unpaired_questions": [],
+    "manual_tables_applied": 0,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/5道德pp.tex",
+    "source_filename_stem": "5道德pp",
+    "structured_items": 36,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 36,
+    "sections": [
+      {
+        "section_id": "2026_pp_05-section-1",
+        "section_title": "【必修】Ethical and Professional Standards （2026PP） Module 2: Guidance for Standards I-VII",
+        "question_count": 30
+      },
+      {
+        "section_id": "2026_pp_05-section-2",
+        "section_title": "【必修】Ethical and Professional Standards （2026PP） Module 3: Application of the Code and Standards: Leve |l",
+        "question_count": 6
+      }
+    ],
+    "detected_questions": 36,
+    "paired_answers": 36
+  },
+  "2026_pp_06": {
+    "answer_source": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "question_source": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "answer_pages": 108,
+    "question_pages": 108,
+    "source_question_markers": null,
+    "source_question_max": null,
+    "source_question_missing_ocr_markers": [],
+    "ocr_lines": 2337,
+    "low_confidence_lines": 106,
+    "answer_page_ocr": [
+      {
+        "page": 1,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 2,
+        "lines": 19,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 3,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 4,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 5,
+        "lines": 30,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 6,
+        "lines": 31,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 7,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 8,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 9,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 10,
+        "lines": 15,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 11,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 12,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 13,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 14,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 15,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 16,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 17,
+        "lines": 25,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 18,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 19,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 20,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 21,
+        "lines": 43,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 22,
+        "lines": 22,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 23,
+        "lines": 45,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 24,
+        "lines": 19,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 25,
+        "lines": 25,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 26,
+        "lines": 18,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 27,
+        "lines": 7,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 28,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 29,
+        "lines": 24,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 30,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 31,
+        "lines": 15,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 32,
+        "lines": 29,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 33,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 34,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 35,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 36,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 37,
+        "lines": 22,
+        "low_confidence_lines": 7
+      },
+      {
+        "page": 38,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 39,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 40,
+        "lines": 26,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 41,
+        "lines": 30,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 42,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 43,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 44,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 45,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 46,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 47,
+        "lines": 27,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 48,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 49,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 50,
+        "lines": 33,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 51,
+        "lines": 31,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 52,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 53,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 54,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 55,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 56,
+        "lines": 12,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 57,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 58,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 59,
+        "lines": 16,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 60,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 61,
+        "lines": 17,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 62,
+        "lines": 35,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 63,
+        "lines": 38,
+        "low_confidence_lines": 7
+      },
+      {
+        "page": 64,
+        "lines": 21,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 65,
+        "lines": 40,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 66,
+        "lines": 33,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 67,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 68,
+        "lines": 21,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 69,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 70,
+        "lines": 32,
+        "low_confidence_lines": 6
+      },
+      {
+        "page": 71,
+        "lines": 34,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 72,
+        "lines": 25,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 73,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 74,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 75,
+        "lines": 23,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 76,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 77,
+        "lines": 22,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 78,
+        "lines": 20,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 79,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 80,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 81,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 82,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 83,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 84,
+        "lines": 37,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 85,
+        "lines": 15,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 86,
+        "lines": 39,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 87,
+        "lines": 17,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 88,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 89,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 90,
+        "lines": 18,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 91,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 92,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 93,
+        "lines": 18,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 94,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 95,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 96,
+        "lines": 17,
+        "low_confidence_lines": 3
+      },
+      {
+        "page": 97,
+        "lines": 22,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 98,
+        "lines": 18,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 99,
+        "lines": 17,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 100,
+        "lines": 19,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 101,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 102,
+        "lines": 21,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 103,
+        "lines": 20,
+        "low_confidence_lines": 0
+      },
+      {
+        "page": 104,
+        "lines": 21,
+        "low_confidence_lines": 2
+      },
+      {
+        "page": 105,
+        "lines": 19,
+        "low_confidence_lines": 4
+      },
+      {
+        "page": 106,
+        "lines": 23,
+        "low_confidence_lines": 5
+      },
+      {
+        "page": 107,
+        "lines": 21,
+        "low_confidence_lines": 1
+      },
+      {
+        "page": 108,
+        "lines": 0,
+        "low_confidence_lines": 0
+      }
+    ],
+    "question_page_ocr": [],
+    "question_numbers": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        1,
+        5,
+        5
+      ],
+      [
+        1,
+        6,
+        6
+      ],
+      [
+        1,
+        7,
+        7
+      ],
+      [
+        1,
+        8,
+        8
+      ],
+      [
+        1,
+        9,
+        9
+      ],
+      [
+        2,
+        1,
+        11
+      ],
+      [
+        2,
+        2,
+        12
+      ],
+      [
+        2,
+        3,
+        13
+      ],
+      [
+        2,
+        4,
+        14
+      ],
+      [
+        2,
+        5,
+        15
+      ],
+      [
+        2,
+        6,
+        16
+      ],
+      [
+        2,
+        7,
+        17
+      ],
+      [
+        2,
+        8,
+        18
+      ],
+      [
+        2,
+        9,
+        19
+      ],
+      [
+        2,
+        10,
+        20
+      ],
+      [
+        2,
+        11,
+        21
+      ],
+      [
+        2,
+        12,
+        22
+      ],
+      [
+        2,
+        13,
+        24
+      ],
+      [
+        2,
+        14,
+        25
+      ],
+      [
+        2,
+        15,
+        26
+      ],
+      [
+        3,
+        1,
+        28
+      ],
+      [
+        3,
+        2,
+        29
+      ],
+      [
+        3,
+        3,
+        30
+      ],
+      [
+        3,
+        4,
+        31
+      ],
+      [
+        3,
+        5,
+        33
+      ],
+      [
+        3,
+        6,
+        33
+      ],
+      [
+        3,
+        7,
+        34
+      ],
+      [
+        3,
+        8,
+        35
+      ],
+      [
+        3,
+        9,
+        36
+      ],
+      [
+        3,
+        10,
+        37
+      ],
+      [
+        3,
+        11,
+        38
+      ],
+      [
+        3,
+        12,
+        39
+      ],
+      [
+        3,
+        13,
+        40
+      ],
+      [
+        3,
+        14,
+        41
+      ],
+      [
+        4,
+        1,
+        43
+      ],
+      [
+        4,
+        2,
+        44
+      ],
+      [
+        4,
+        3,
+        45
+      ],
+      [
+        4,
+        4,
+        46
+      ],
+      [
+        4,
+        5,
+        46
+      ],
+      [
+        4,
+        6,
+        48
+      ],
+      [
+        4,
+        7,
+        49
+      ],
+      [
+        4,
+        8,
+        50
+      ],
+      [
+        4,
+        9,
+        51
+      ],
+      [
+        4,
+        10,
+        52
+      ],
+      [
+        4,
+        11,
+        53
+      ],
+      [
+        4,
+        12,
+        54
+      ],
+      [
+        4,
+        13,
+        55
+      ],
+      [
+        5,
+        1,
+        57
+      ],
+      [
+        5,
+        2,
+        58
+      ],
+      [
+        5,
+        3,
+        59
+      ],
+      [
+        5,
+        4,
+        60
+      ],
+      [
+        5,
+        5,
+        60
+      ],
+      [
+        5,
+        6,
+        61
+      ],
+      [
+        5,
+        7,
+        63
+      ],
+      [
+        5,
+        8,
+        64
+      ],
+      [
+        5,
+        9,
+        65
+      ],
+      [
+        5,
+        10,
+        67
+      ],
+      [
+        5,
+        11,
+        68
+      ],
+      [
+        5,
+        12,
+        69
+      ],
+      [
+        5,
+        13,
+        71
+      ],
+      [
+        6,
+        1,
+        73
+      ],
+      [
+        6,
+        2,
+        74
+      ],
+      [
+        6,
+        3,
+        75
+      ],
+      [
+        6,
+        4,
+        76
+      ],
+      [
+        6,
+        5,
+        77
+      ],
+      [
+        6,
+        6,
+        78
+      ],
+      [
+        6,
+        7,
+        79
+      ],
+      [
+        6,
+        8,
+        80
+      ],
+      [
+        6,
+        9,
+        80
+      ],
+      [
+        6,
+        10,
+        81
+      ],
+      [
+        6,
+        11,
+        82
+      ],
+      [
+        6,
+        12,
+        83
+      ],
+      [
+        6,
+        13,
+        84
+      ],
+      [
+        6,
+        14,
+        85
+      ],
+      [
+        6,
+        15,
+        87
+      ],
+      [
+        6,
+        16,
+        88
+      ],
+      [
+        6,
+        17,
+        88
+      ],
+      [
+        6,
+        18,
+        89
+      ],
+      [
+        6,
+        19,
+        90
+      ],
+      [
+        6,
+        20,
+        91
+      ],
+      [
+        7,
+        1,
+        93
+      ],
+      [
+        7,
+        2,
+        94
+      ],
+      [
+        7,
+        3,
+        95
+      ],
+      [
+        7,
+        4,
+        96
+      ],
+      [
+        7,
+        5,
+        97
+      ],
+      [
+        7,
+        6,
+        98
+      ],
+      [
+        7,
+        7,
+        98
+      ],
+      [
+        7,
+        8,
+        99
+      ],
+      [
+        7,
+        9,
+        100
+      ],
+      [
+        7,
+        10,
+        101
+      ],
+      [
+        7,
+        11,
+        102
+      ],
+      [
+        7,
+        12,
+        103
+      ],
+      [
+        7,
+        13,
+        104
+      ],
+      [
+        7,
+        14,
+        105
+      ],
+      [
+        7,
+        15,
+        106
+      ],
+      [
+        7,
+        16,
+        107
+      ]
+    ],
+    "answer_labels": 100,
+    "table_rows": 93,
+    "explicit_option_labels": 300,
+    "unpaired_questions": [],
+    "source_discrepancies": [
+      {
+        "page": 106,
+        "item_id": "2026_pp_06-s7-q15",
+        "note": "The scanned source prints 10⁴ in the correct B calculation, but the C calculation appears as 104 without a superscript; the latter is retained as printed."
+      }
+    ],
+    "manual_tables_applied": 22,
+    "manual_tables_missing": [],
+    "output": "extracted_files/2026_mock_exam/6组合管理pp.tex",
+    "source_filename_stem": "6组合管理pp",
+    "structured_items": 100,
+    "structured_anomalies": [],
+    "reclassified_written_response": [],
+    "graded_items": 100,
+    "sections": [
+      {
+        "section_id": "2026_pp_06-section-1",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP）Module 1: Index-Based Equity Strategies",
+        "question_count": 9
+      },
+      {
+        "section_id": "2026_pp_06-section-2",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP） Module 2: Active Equity Investing: Strategies",
+        "question_count": 15
+      },
+      {
+        "section_id": "2026_pp_06-section-3",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP）Module 3: Active Equity Investing: Portfolio Construction",
+        "question_count": 14
+      },
+      {
+        "section_id": "2026_pp_06-section-4",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP） Module 4: Liability-Driven and Index-Based Strategies",
+        "question_count": 13
+      },
+      {
+        "section_id": "2026_pp_06-section-5",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP） Module 5: Yield Curve Strategies",
+        "question_count": 13
+      },
+      {
+        "section_id": "2026_pp_06-section-6",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP） Module 6: Fixed-Income Active Management: Credit Strategies",
+        "question_count": 20
+      },
+      {
+        "section_id": "2026_pp_06-section-7",
+        "section_title": "【选修】Portfolio Management Pathway （2026PP） Module 7: Trade Strategy and Execution",
+        "question_count": 16
+      }
+    ],
+    "detected_questions": 100,
+    "paired_answers": 100
+  }
+}

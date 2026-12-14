@@ -1,0 +1,8390 @@
+[
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 2,
+    "candidate_rows": [
+      {
+        "y": 0.8994,
+        "cells": [
+          "Current",
+          "CDS Effective"
+        ]
+      },
+      {
+        "y": 0.8727,
+        "cells": [
+          "CDS Spread",
+          "Spread Duration"
+        ]
+      },
+      {
+        "y": 0.8439,
+        "cells": [
+          "5 years",
+          "125 bps",
+          "4.889"
+        ]
+      },
+      {
+        "y": 0.815,
+        "cells": [
+          "10 years",
+          "170 bps",
+          "8.375"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Current CDS Spread",
+        "CDS Effective Spread Duration"
+      ],
+      [
+        "5 years",
+        "125 bps",
+        "4.889"
+      ],
+      [
+        "10 years",
+        "170 bps",
+        "8.375"
+      ]
+    ],
+    "review_note": "Exhibit 1 checked cell by cell; corrected 10years to 10 years."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 7,
+    "candidate_rows": [
+      {
+        "y": 0.729,
+        "cells": [
+          "Product",
+          "（% of Total",
+          "（% of Total"
+        ]
+      },
+      {
+        "y": 0.7064,
+        "cells": [
+          "Product Revenue）",
+          "Product Revenue）"
+        ]
+      },
+      {
+        "y": 0.6817,
+        "cells": [
+          "Whole and term life insurance",
+          "28%",
+          "16%"
+        ]
+      },
+      {
+        "y": 0.653,
+        "cells": [
+          "Universal life insurance",
+          "31%",
+          "23%"
+        ]
+      },
+      {
+        "y": 0.624,
+        "cells": [
+          "Variable life insurance",
+          "7%",
+          "19%"
+        ]
+      },
+      {
+        "y": 0.5955,
+        "cells": [
+          "Fixed annuities",
+          "19%",
+          "13%"
+        ]
+      },
+      {
+        "y": 0.5644,
+        "cells": [
+          "Variable annuities",
+          "15%",
+          "29%"
+        ]
+      },
+      {
+        "y": 0.5377,
+        "cells": [
+          "Total",
+          "100%",
+          "100%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Product",
+        "Current Composition (% of Total Product Revenue)",
+        "Expected Composition (% of Total Product Revenue)"
+      ],
+      [
+        "Whole and term life insurance",
+        "28%",
+        "16%"
+      ],
+      [
+        "Universal life insurance",
+        "31%",
+        "23%"
+      ],
+      [
+        "Variable life insurance",
+        "7%",
+        "19%"
+      ],
+      [
+        "Fixed annuities",
+        "19%",
+        "13%"
+      ],
+      [
+        "Variable annuities",
+        "15%",
+        "29%"
+      ],
+      [
+        "Total",
+        "100%",
+        "100%"
+      ]
+    ],
+    "review_note": "Exhibit 1 header and six product rows checked cell by cell."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 8,
+    "candidate_rows": [
+      {
+        "y": 0.8994,
+        "cells": [
+          "Equity capital ratio",
+          "10%"
+        ]
+      },
+      {
+        "y": 0.8705,
+        "cells": [
+          "Modified duration of assets",
+          "2.2"
+        ]
+      },
+      {
+        "y": 0.8398,
+        "cells": [
+          "Modified duration of liabilities",
+          "1.6"
+        ]
+      },
+      {
+        "y": 0.7495,
+        "cells": [
+          "（Market capitalization （$ billion）",
+          "8"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Equity capital ratio",
+          "10%"
+        ],
+        [
+          "Modified duration of assets",
+          "2.2"
+        ],
+        [
+          "Modified duration of liabilities",
+          "1.6"
+        ],
+        [
+          "Change in yield on liabilities per 1% change in yield on asset portfolio",
+          "75 bps"
+        ],
+        [
+          "Market capitalization ($ billion)",
+          "8"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 16,
+    "candidate_rows": [
+      {
+        "y": 0.3838,
+        "cells": [
+          "Fund 1",
+          "Fund 2"
+        ]
+      },
+      {
+        "y": 0.3532,
+        "cells": [
+          "12-month total return",
+          "-0.60%",
+          "-0.52%"
+        ]
+      },
+      {
+        "y": 0.3224,
+        "cells": [
+          "Cash holdings",
+          "0.12%",
+          "2.13%"
+        ]
+      },
+      {
+        "y": 0.2936,
+        "cells": [
+          "Expense ratio",
+          "0.05%",
+          "0.08%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Fund 1",
+        "Fund 2"
+      ],
+      [
+        "12-month total return",
+        "−0.60%",
+        "−0.52%"
+      ],
+      [
+        "Cash holdings",
+        "0.12%",
+        "2.13%"
+      ],
+      [
+        "Expense ratio",
+        "0.05%",
+        "0.08%"
+      ]
+    ],
+    "review_note": "Exhibit 1 header and three fund rows checked cell by cell."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 19,
+    "candidate_rows": [
+      {
+        "y": 0.2378,
+        "cells": [
+          "Call",
+          "Call",
+          "Implied Call",
+          "Exercise",
+          "Put",
+          "Put",
+          "Implied Put"
+        ]
+      },
+      {
+        "y": 0.2135,
+        "cells": [
+          "Premium",
+          "Delta",
+          "Volatility",
+          "Price",
+          "Premium",
+          "Delta",
+          "Volatility"
+        ]
+      },
+      {
+        "y": 0.1868,
+        "cells": [
+          "$13.17",
+          "0.991",
+          "25%",
+          "$40",
+          "$0.31",
+          "-0.062",
+          "40%"
+        ]
+      },
+      {
+        "y": 0.1578,
+        "cells": [
+          "$8.45",
+          "0.913",
+          "26%",
+          "$45",
+          "$0.48",
+          "-0.116",
+          "30%"
+        ]
+      },
+      {
+        "y": 0.1294,
+        "cells": [
+          "$4.72",
+          "0.697",
+          "28%",
+          "$50",
+          "$1.26",
+          "-0.287",
+          "25%"
+        ]
+      },
+      {
+        "y": 0.1005,
+        "cells": [
+          "$2.59",
+          "0.448",
+          "32%",
+          "$55",
+          "$3.46",
+          "-0.593",
+          "23%"
+        ]
+      },
+      {
+        "y": 0.0719,
+        "cells": [
+          "$1.41",
+          "0.247",
+          "35%",
+          "$60",
+          "$7.14",
+          "-0.865",
+          "21%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Call Premium",
+        "Call Delta",
+        "Implied Call Volatility",
+        "Exercise Price",
+        "Put Premium",
+        "Put Delta",
+        "Implied Put Volatility"
+      ],
+      [
+        "$13.17",
+        "0.991",
+        "25%",
+        "$40",
+        "$0.31",
+        "−0.062",
+        "40%"
+      ],
+      [
+        "$8.45",
+        "0.913",
+        "26%",
+        "$45",
+        "$0.48",
+        "−0.116",
+        "30%"
+      ],
+      [
+        "$4.72",
+        "0.697",
+        "28%",
+        "$50",
+        "$1.26",
+        "−0.287",
+        "25%"
+      ],
+      [
+        "$2.59",
+        "0.448",
+        "32%",
+        "$55",
+        "$3.46",
+        "−0.593",
+        "23%"
+      ],
+      [
+        "$1.41",
+        "0.247",
+        "35%",
+        "$60",
+        "$7.14",
+        "−0.865",
+        "21%"
+      ]
+    ],
+    "review_note": "Seven-column options table checked cell by cell; removed stray OCR bar before Exercise Price."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 24,
+    "candidate_rows": [
+      {
+        "y": 0.3326,
+        "cells": [
+          "Corner",
+          "Expected",
+          "Standard"
+        ]
+      },
+      {
+        "y": 0.3079,
+        "cells": [
+          "Portfolio",
+          "Nominal Return",
+          "Deviation"
+        ]
+      },
+      {
+        "y": 0.2772,
+        "cells": [
+          "1",
+          "10.30%",
+          "21.75%"
+        ]
+      },
+      {
+        "y": 0.2464,
+        "cells": [
+          "2",
+          "9.60%",
+          "17.50%"
+        ]
+      },
+      {
+        "y": 0.2174,
+        "cells": [
+          "3",
+          "8.20%",
+          "15.25%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Corner Portfolio",
+        "Expected Nominal Return",
+        "Standard Deviation"
+      ],
+      [
+        "1",
+        "10.30%",
+        "21.75%"
+      ],
+      [
+        "2",
+        "9.60%",
+        "17.50%"
+      ],
+      [
+        "3",
+        "8.20%",
+        "15.25%"
+      ]
+    ],
+    "review_note": "Exhibit 1 header and three corner portfolios checked cell by cell."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 25,
+    "candidate_rows": [
+      {
+        "y": 0.8727,
+        "cells": [
+          "Asset Class",
+          "Weight",
+          "MCTR",
+          "ACTR"
+        ]
+      },
+      {
+        "y": 0.8296,
+        "cells": [
+          "Bonds",
+          "51%",
+          "5.00%",
+          "8.00%",
+          "4.08%"
+        ]
+      },
+      {
+        "y": 0.7984,
+        "cells": [
+          "Domestic equities",
+          "35%",
+          "14.00%",
+          "44.00%",
+          "15.40%"
+        ]
+      },
+      {
+        "y": 0.77,
+        "cells": [
+          "International equities",
+          "14%",
+          "8.00%",
+          "20.00%",
+          "2.80%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Asset Class",
+          "Weight",
+          "Expected Return",
+          "MCTR",
+          "ACTR"
+        ],
+        [
+          "Bonds",
+          "51%",
+          "5.00%",
+          "8.00%",
+          "4.08%"
+        ],
+        [
+          "Domestic equities",
+          "35%",
+          "14.00%",
+          "44.00%",
+          "15.40%"
+        ],
+        [
+          "International equities",
+          "14%",
+          "8.00%",
+          "20.00%",
+          "2.80%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 28,
+    "candidate_rows": [
+      {
+        "y": 0.8972,
+        "cells": [
+          "Average bond coupon payment （per $100 par value）",
+          "$6.75"
+        ]
+      },
+      {
+        "y": 0.8663,
+        "cells": [
+          "Coupon frequency",
+          "Annual"
+        ]
+      },
+      {
+        "y": 0.8375,
+        "cells": [
+          "|Investment horizon",
+          "1year"
+        ]
+      },
+      {
+        "y": 0.8069,
+        "cells": [
+          "Current average bond price",
+          "$94.20"
+        ]
+      },
+      {
+        "y": 0.7206,
+        "cells": [
+          "Average bond convexity in one year",
+          "18"
+        ]
+      },
+      {
+        "y": 0.692,
+        "cells": [
+          "Average bond modified duration in one year",
+          "3.70"
+        ]
+      },
+      {
+        "y": 0.6609,
+        "cells": [
+          "Expected change in average benchmark YTM",
+          "0.26%."
+        ]
+      },
+      {
+        "y": 0.6303,
+        "cells": [
+          "Expected change in spread",
+          "-0.10%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Average bond coupon payment (per $100 par value)",
+          "$6.75"
+        ],
+        [
+          "Coupon frequency",
+          "Annual"
+        ],
+        [
+          "Investment horizon",
+          "1 year"
+        ],
+        [
+          "Current average bond price",
+          "$94.20"
+        ],
+        [
+          "Expected average bond price in one year (assuming an unchanged yield curve)",
+          "$97.35"
+        ],
+        [
+          "Average bond convexity in one year",
+          "18"
+        ],
+        [
+          "Average bond modified duration in one year",
+          "3.70"
+        ],
+        [
+          "Expected change in average benchmark YTM",
+          "0.26%"
+        ],
+        [
+          "Expected change in spread",
+          "−0.10%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 33,
+    "candidate_rows": [
+      {
+        "y": 0.9134,
+        "cells": [
+          "Country X",
+          "Country Y",
+          "Country Z"
+        ]
+      },
+      {
+        "y": 0.8932,
+        "cells": [
+          "1-ycar interest rate",
+          "526",
+          "6%6",
+          "7%6"
+        ]
+      },
+      {
+        "y": 0.8579,
+        "cells": [
+          "0.5000/0.5100",
+          "0,2000/0.2100",
+          "0.0200/0.0220"
+        ]
+      },
+      {
+        "y": 0.8273,
+        "cells": [
+          "Annual exchange rate volatillity",
+          "15%",
+          "15%6",
+          "20%"
+        ]
+      },
+      {
+        "y": 0.6468,
+        "cells": [
+          "Beginning of Year",
+          "End of Year"
+        ]
+      },
+      {
+        "y": 0.616,
+        "cells": [
+          "Value of investments",
+          "GBP 100,000",
+          "GBP 110,000"
+        ]
+      },
+      {
+        "y": 0.5851,
+        "cells": [
+          "USD/GBP spot exchange rate",
+          "1.2500",
+          "1.4286"
+        ]
+      },
+      {
+        "y": 0.5544,
+        "cells": [
+          "12-month forward points",
+          "10",
+          "9"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Country X",
+          "Country Y",
+          "Country Z"
+        ],
+        [
+          "1-year interest rate",
+          "5%",
+          "6%",
+          "7%"
+        ],
+        [
+          "Exchange rate Bid/Ask (number of USD per 1 unit of local currency)",
+          "0.5000 / 0.5100",
+          "0.2000 / 0.2100",
+          "0.0200 / 0.0220"
+        ],
+        [
+          "Annual exchange rate volatility",
+          "15%",
+          "15%",
+          "20%"
+        ]
+      ],
+      [
+        [
+          "",
+          "Beginning of Year",
+          "End of Year"
+        ],
+        [
+          "Value of investments",
+          "GBP 100,000",
+          "GBP 110,000"
+        ],
+        [
+          "USD/GBP spot exchange rate",
+          "1.2500",
+          "1.4286"
+        ],
+        [
+          "12-month forward points",
+          "10",
+          "9"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 36,
+    "candidate_rows": [
+      {
+        "y": 0.747,
+        "cells": [
+          "12-month",
+          "3-year Annual EPS"
+        ]
+      },
+      {
+        "y": 0.7228,
+        "cells": [
+          "Forward EPS",
+          "Growth Forecast"
+        ]
+      },
+      {
+        "y": 0.6899,
+        "cells": [
+          "Company A",
+          "€7",
+          "€1.0",
+          "5%"
+        ]
+      },
+      {
+        "y": 0.6591,
+        "cells": [
+          "Company B",
+          "€6",
+          "€0.5",
+          "12%"
+        ]
+      },
+      {
+        "y": 0.6283,
+        "cells": [
+          "Company G",
+          "€16",
+          "€2.0",
+          "10%"
+        ]
+      },
+      {
+        "y": 0.4825,
+        "cells": [
+          "Current Allocation",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ]
+      },
+      {
+        "y": 0.4517,
+        "cells": [
+          "Absolute risk",
+          "9.5%",
+          "11.0%",
+          "7.5%",
+          "8.9%"
+        ]
+      },
+      {
+        "y": 0.4251,
+        "cells": [
+          "Active risk",
+          "2.5%",
+          "1.7%",
+          "5.6%",
+          "2.1%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Share Price",
+          "12-month Forward EPS",
+          "3-year Annual EPS Growth Forecast"
+        ],
+        [
+          "Company A",
+          "€7",
+          "€1.0",
+          "5%"
+        ],
+        [
+          "Company B",
+          "€6",
+          "€0.5",
+          "12%"
+        ],
+        [
+          "Company C",
+          "€16",
+          "€2.0",
+          "10%"
+        ]
+      ],
+      [
+        [
+          "",
+          "Current Allocation",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Absolute risk",
+          "9.5%",
+          "11.0%",
+          "7.5%",
+          "8.9%"
+        ],
+        [
+          "Active risk",
+          "2.5%",
+          "1.7%",
+          "5.6%",
+          "2.1%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp11",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf",
+    "page": 41,
+    "candidate_rows": [
+      {
+        "y": 0.7614,
+        "cells": [
+          "Factor",
+          "Return"
+        ]
+      },
+      {
+        "y": 0.7473,
+        "cells": [
+          "Portfolio",
+          "Benchmark",
+          "Difference"
+        ]
+      },
+      {
+        "y": 0.7166,
+        "cells": [
+          "RMRF",
+          "1.04",
+          "1.00",
+          "0.04",
+          "3.40%"
+        ]
+      },
+      {
+        "y": 0.6858,
+        "cells": [
+          "SMB",
+          "0.17",
+          "0.28",
+          "-0.11",
+          "-4.90%"
+        ]
+      },
+      {
+        "y": 0.655,
+        "cells": [
+          "HML",
+          "-0.12",
+          "-0.07",
+          "-0.05",
+          "5.02%"
+        ]
+      },
+      {
+        "y": 0.6263,
+        "cells": [
+          "WML",
+          "-0.10",
+          "0.21",
+          "-0.31",
+          "-7.08%"
+        ]
+      },
+      {
+        "y": 0.2009,
+        "cells": [
+          "Duration",
+          "Curve",
+          "Total Interest",
+          "Sector",
+          "Bond"
+        ]
+      },
+      {
+        "y": 0.1756,
+        "cells": [
+          "Effect",
+          "Effect",
+          "Rate Allocation",
+          "Allocation",
+          "Selection"
+        ]
+      },
+      {
+        "y": 0.1458,
+        "cells": [
+          "-0.72%",
+          "0.18%",
+          "-0.54%",
+          "0.17%",
+          "0.12%",
+          "-0.25%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Factor",
+          "Sensitivity: Portfolio",
+          "Sensitivity: Benchmark",
+          "Sensitivity: Difference",
+          "Return"
+        ],
+        [
+          "RMRF",
+          "1.04",
+          "1.00",
+          "0.04",
+          "3.40%"
+        ],
+        [
+          "SMB",
+          "0.17",
+          "0.28",
+          "−0.11",
+          "−4.90%"
+        ],
+        [
+          "HML",
+          "−0.12",
+          "−0.07",
+          "−0.05",
+          "5.02%"
+        ],
+        [
+          "WML",
+          "−0.10",
+          "0.21",
+          "−0.31",
+          "−7.08%"
+        ]
+      ],
+      [
+        [
+          "Duration Effect",
+          "Curve Effect",
+          "Total Interest Rate Allocation",
+          "Sector Allocation",
+          "Bond Selection",
+          "Total"
+        ],
+        [
+          "−0.72%",
+          "0.18%",
+          "−0.54%",
+          "0.17%",
+          "0.12%",
+          "−0.25%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 3,
+    "candidate_rows": [
+      {
+        "y": 0.4887,
+        "cells": [
+          "Discuss why Stenson'",
+          "s current portfolio is not suitable for meeting her top priority."
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Question sentence; no table on source page."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 5,
+    "candidate_rows": [
+      {
+        "y": 0.2912,
+        "cells": [
+          "Expected return",
+          "8.5%"
+        ]
+      },
+      {
+        "y": 0.2628,
+        "cells": [
+          "Expected standard deviation of returns",
+          "14.2%"
+        ]
+      },
+      {
+        "y": 0.2339,
+        "cells": [
+          "Marginal contribution to total risk （MCTR）",
+          "12.5%"
+        ]
+      },
+      {
+        "y": 0.2053,
+        "cells": [
+          "Ratio of excess return to MCTR",
+          "0.27"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Expected return",
+          "8.5%"
+        ],
+        [
+          "Expected standard deviation of returns",
+          "14.2%"
+        ],
+        [
+          "Marginal contribution to total risk (MCTR)",
+          "12.5%"
+        ],
+        [
+          "Ratio of excess return to MCTR",
+          "0.27"
+        ]
+      ]
+    ],
+    "review_note": "Exhibit 1 four rows checked against scan."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 11,
+    "candidate_rows": [
+      {
+        "y": 0.8972,
+        "cells": [
+          "Term",
+          "Coupon",
+          "Price",
+          "Yield",
+          "Modified Duration",
+          "Convexity"
+        ]
+      },
+      {
+        "y": 0.8563,
+        "cells": [
+          "2 years",
+          "0.30%",
+          "99.80",
+          "0.401%",
+          "1.99",
+          "5.94"
+        ]
+      },
+      {
+        "y": 0.8152,
+        "cells": [
+          "5 years",
+          "0.55%",
+          "98.90",
+          "0.775%",
+          "4.91",
+          "29.11"
+        ]
+      },
+      {
+        "y": 0.7777,
+        "cells": [
+          "9 years",
+          "2.50%",
+          "90.60",
+          "3.750%",
+          "7.83",
+          "72.81"
+        ]
+      },
+      {
+        "y": 0.281,
+        "cells": [
+          "Key Rate Duration",
+          "Key Rate Duration"
+        ]
+      },
+      {
+        "y": 0.2606,
+        "cells": [
+          "Client Z Portfolio",
+          "Benchmark Index"
+        ]
+      },
+      {
+        "y": 0.2279,
+        "cells": [
+          "2 years",
+          "0.66",
+          "1.22"
+        ]
+      },
+      {
+        "y": 0.197,
+        "cells": [
+          "5 years",
+          "1.63",
+          "2.44"
+        ]
+      },
+      {
+        "y": 0.1684,
+        "cells": [
+          "9 years",
+          "2.61",
+          "2.14"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Term",
+          "Coupon",
+          "Price",
+          "Yield",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "2 years",
+          "0.30%",
+          "99.80",
+          "0.401%",
+          "1.99",
+          "5.94"
+        ],
+        [
+          "5 years",
+          "0.55%",
+          "98.90",
+          "0.775%",
+          "4.91",
+          "29.11"
+        ],
+        [
+          "9 years",
+          "2.50%",
+          "90.60",
+          "3.750%",
+          "7.83",
+          "72.81"
+        ]
+      ],
+      [
+        [
+          "Term",
+          "Key Rate Duration Client Z Portfolio",
+          "Key Rate Duration Benchmark Index"
+        ],
+        [
+          "2 years",
+          "0.66",
+          "1.22"
+        ],
+        [
+          "5 years",
+          "1.63",
+          "2.44"
+        ],
+        [
+          "9 years",
+          "2.61",
+          "2.14"
+        ]
+      ]
+    ],
+    "review_note": "Both Exhibit 1 and Exhibit 2 checked row and cell by row and cell."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 21,
+    "candidate_rows": [
+      {
+        "y": 0.8377,
+        "cells": [
+          "Portfolio A",
+          "Portfolio B",
+          "PortfolioC"
+        ]
+      },
+      {
+        "y": 0.8069,
+        "cells": [
+          "Cash flow yield",
+          "4.43%",
+          "4.45%",
+          "4.49%"
+        ]
+      },
+      {
+        "y": 0.7779,
+        "cells": [
+          "Macaulay duration",
+          "6.21",
+          "6.02",
+          "6.02"
+        ]
+      },
+      {
+        "y": 0.7472,
+        "cells": [
+          "Convexity",
+          "45.40",
+          "47.50",
+          "50.00"
+        ]
+      },
+      {
+        "y": 0.5398,
+        "cells": [
+          "Portfolio D",
+          "Portfolio E",
+          "Portfolio F"
+        ]
+      },
+      {
+        "y": 0.5092,
+        "cells": [
+          "Macaulay duration",
+          "5.90",
+          "6.02",
+          "5.80"
+        ]
+      },
+      {
+        "y": 0.4784,
+        "cells": [
+          "BPV",
+          "$58,920",
+          "$61,296",
+          "$58,770"
+        ]
+      },
+      {
+        "y": 0.4476,
+        "cells": [
+          "Convexity",
+          "55.26",
+          "44.20",
+          "57.51"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Cash flow yield",
+          "4.43%",
+          "4.45%",
+          "4.49%"
+        ],
+        [
+          "Macaulay duration",
+          "6.21",
+          "6.02",
+          "6.02"
+        ],
+        [
+          "Convexity",
+          "45.40",
+          "47.50",
+          "50.00"
+        ]
+      ],
+      [
+        [
+          "",
+          "Portfolio D",
+          "Portfolio E",
+          "Portfolio F"
+        ],
+        [
+          "Macaulay duration",
+          "5.90",
+          "6.02",
+          "5.80"
+        ],
+        [
+          "BPV",
+          "$58,920",
+          "$61,296",
+          "$58,770"
+        ],
+        [
+          "Convexity",
+          "55.26",
+          "44.20",
+          "57.51"
+        ]
+      ]
+    ],
+    "review_note": "Exhibits 1 and 2 checked; source liability text has BPV $58,911, convexity 45.54, cash-flow yield 3.76%, outside tables."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 25,
+    "candidate_rows": [
+      {
+        "y": 0.2936,
+        "cells": [
+          "Real GDP growth rate",
+          "1.7%"
+        ]
+      },
+      {
+        "y": 0.2628,
+        "cells": [
+          "Change in P/E ratio",
+          "-0.3%"
+        ]
+      },
+      {
+        "y": 0.232,
+        "cells": [
+          "Change in ratio of profts to GDP",
+          "0.0%"
+        ]
+      },
+      {
+        "y": 0.1725,
+        "cells": [
+          "Growth from labor productivity",
+          "1.5%"
+        ]
+      },
+      {
+        "y": 0.1417,
+        "cells": [
+          "Growth from labor inputs",
+          "0.9%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Historical data (5-year average)",
+          ""
+        ],
+        [
+          "Real GDP growth rate",
+          "1.7%"
+        ],
+        [
+          "Change in P/E ratio",
+          "−0.3%"
+        ],
+        [
+          "Change in ratio of profits to GDP",
+          "0.0%"
+        ],
+        [
+          "Forecast data (long-run average)",
+          ""
+        ],
+        [
+          "Growth from labor productivity",
+          "1.5%"
+        ],
+        [
+          "Growth from labor inputs",
+          "0.9%"
+        ]
+      ]
+    ],
+    "review_note": "Exhibit 1 header, two group headers, and all five data rows checked."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 26,
+    "candidate_rows": [
+      {
+        "y": 0.9011,
+        "cells": [
+          "Molatility",
+          "20%"
+        ]
+      },
+      {
+        "y": 0.8727,
+        "cells": [
+          "Correlation with the global market",
+          "0.60"
+        ]
+      },
+      {
+        "y": 0.8419,
+        "cells": [
+          "Degree of integration",
+          "0.80"
+        ]
+      },
+      {
+        "y": 0.8131,
+        "cells": [
+          "Sharpe ratio （global and segmented markets）",
+          "0.25"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Volatility",
+          "20%"
+        ],
+        [
+          "Correlation with the global market",
+          "0.60"
+        ],
+        [
+          "Degree of integration",
+          "0.80"
+        ],
+        [
+          "Sharpe ratio (global and segmented markets)",
+          "0.25"
+        ]
+      ]
+    ],
+    "review_note": "Exhibit 2 four rows checked."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 27,
+    "candidate_rows": [
+      {
+        "y": 0.922,
+        "cells": [
+          "S-Year Historical Long-Run Forecast",
+          "Effect"
+        ]
+      },
+      {
+        "y": 0.8768,
+        "cells": [
+          "Real GDPgrowth rate",
+          "1.7%",
+          "|Forecast is higher"
+        ]
+      },
+      {
+        "y": 0.8398,
+        "cells": [
+          "0.0%",
+          "Same"
+        ]
+      },
+      {
+        "y": 0.7885,
+        "cells": [
+          "Change in P/E ratlo",
+          "-0.3%",
+          "Forecastis higher"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "5-Year Historical Performance",
+          "Long-Run Forecast",
+          "Effect"
+        ],
+        [
+          "Real GDP growth rate",
+          "1.7%",
+          "2.4% (calculated as 1.5% + 0.9%)",
+          "Forecast is higher"
+        ],
+        [
+          "Change in ratio of profits to GDP",
+          "0.0%",
+          "0.0% (based on theory)",
+          "Same"
+        ],
+        [
+          "Change in P/E ratio",
+          "−0.3%",
+          "0.0% (based on theory)",
+          "Forecast is higher"
+        ]
+      ]
+    ],
+    "review_note": "Four-column source comparison table checked cell by cell; OCR dropped forecast values and the profits-to-GDP row label. OCR dropped forecast values within rows, including 2.4% real GDP growth."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 36,
+    "candidate_rows": [
+      {
+        "y": 0.6075,
+        "cells": [
+          "Trade",
+          "Time",
+          "Trade Price",
+          "Trade Size",
+          "Bid Price",
+          "Ask Price"
+        ]
+      },
+      {
+        "y": 0.5791,
+        "cells": [
+          "1",
+          "10:45 a.m.",
+          "$12.35",
+          "1,400",
+          "$12.32",
+          "$12.34"
+        ]
+      },
+      {
+        "y": 0.5503,
+        "cells": [
+          "2",
+          "12:05 a.m.",
+          "$12.47",
+          "600",
+          "$12.40",
+          "$12.46"
+        ]
+      },
+      {
+        "y": 0.3242,
+        "cells": [
+          "Bid",
+          "Ask"
+        ]
+      },
+      {
+        "y": 0.3018,
+        "cells": [
+          "Dealer",
+          "Time Entered",
+          "Price",
+          "Size",
+          "Dealer",
+          "Time Entered|",
+          "Price",
+          "Size"
+        ]
+      },
+      {
+        "y": 0.2791,
+        "cells": [
+          "C",
+          "9:04 a.m.",
+          "$45.82",
+          "900",
+          "B",
+          "9:03 a.m.",
+          "$47.06",
+          "300"
+        ]
+      },
+      {
+        "y": 0.2567,
+        "cells": [
+          "B",
+          "2:02 a.m.",
+          "$45.79",
+          "500",
+          "A",
+          "9:05 a.m.",
+          "$47.10",
+          "700"
+        ]
+      },
+      {
+        "y": 0.2341,
+        "cells": [
+          "A",
+          "9:03 a.m.",
+          "$45.74",
+          "600",
+          "C",
+          "9:07 a.m.",
+          "$47.12",
+          "100"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Trade",
+          "Time",
+          "Trade Price",
+          "Trade Size",
+          "Bid Price",
+          "Ask Price"
+        ],
+        [
+          "1",
+          "10:45 a.m.",
+          "$12.35",
+          "1,400",
+          "$12.32",
+          "$12.34"
+        ],
+        [
+          "2",
+          "12:05 a.m.",
+          "$12.47",
+          "600",
+          "$12.40",
+          "$12.46"
+        ]
+      ],
+      [
+        [
+          "Bid Dealer",
+          "Time Entered",
+          "Bid Price",
+          "Bid Size",
+          "Ask Dealer",
+          "Time Entered",
+          "Ask Price",
+          "Ask Size"
+        ],
+        [
+          "C",
+          "9:04 a.m.",
+          "$45.82",
+          "900",
+          "B",
+          "9:03 a.m.",
+          "$47.06",
+          "300"
+        ],
+        [
+          "B",
+          "9:02 a.m.",
+          "$45.79",
+          "500",
+          "A",
+          "9:05 a.m.",
+          "$47.10",
+          "700"
+        ],
+        [
+          "A",
+          "9:03 a.m.",
+          "$45.74",
+          "600",
+          "C",
+          "9:07 a.m.",
+          "$47.12",
+          "100"
+        ]
+      ]
+    ],
+    "review_note": "Both trade exhibit and dealer bid/ask book checked cell by cell; source itself prints trade 2 time as 12:05 a.m."
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp12.pdf",
+    "page": 42,
+    "candidate_rows": [
+      {
+        "y": 0.657,
+        "cells": [
+          "Active share",
+          "High",
+          "High",
+          "LoW"
+        ]
+      },
+      {
+        "y": 0.6283,
+        "cells": [
+          "Active risk",
+          "LoW",
+          "High",
+          "High"
+        ]
+      },
+      {
+        "y": 0.5955,
+        "cells": [
+          "Total risk",
+          "High",
+          "LOW",
+          "High"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Active share",
+          "High",
+          "High",
+          "Low"
+        ],
+        [
+          "Active risk",
+          "Low",
+          "High",
+          "High"
+        ],
+        [
+          "Total risk",
+          "High",
+          "Low",
+          "High"
+        ]
+      ]
+    ],
+    "review_note": "Four-column Exhibit 1 checked cell by cell."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 2,
+    "candidate_rows": [
+      {
+        "y": 0.9118,
+        "cells": [
+          "EKRIT' Module AT ModuleB",
+          "Module A",
+          "Module B",
+          "Module C"
+        ]
+      },
+      {
+        "y": 0.887,
+        "cells": [
+          "Expected return",
+          "8.56%",
+          "9.06%",
+          "9.81%"
+        ]
+      },
+      {
+        "y": 0.8624,
+        "cells": [
+          "Expected volatility",
+          "6.28%",
+          "7.33%",
+          "8.43%"
+        ]
+      },
+      {
+        "y": 0.8255,
+        "cells": [
+          "2.60%",
+          "2.10%",
+          "1.80%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Module A",
+          "Module B",
+          "Module C"
+        ],
+        [
+          "Expected return",
+          "8.56%",
+          "9.06%",
+          "9.81%"
+        ],
+        [
+          "Expected volatility",
+          "6.28%",
+          "7.33%",
+          "8.43%"
+        ],
+        [
+          "3-year annualized minimum expectation return at 95% required probability of success",
+          "2.60%",
+          "2.10%",
+          "1.80%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 4,
+    "candidate_rows": [
+      {
+        "y": 0.3121,
+        "cells": [
+          "Year 1",
+          "Year 2",
+          "Year 3"
+        ]
+      },
+      {
+        "y": 0.2812,
+        "cells": [
+          "Annual expenditure $120,000",
+          "$120,000",
+          "$120,000"
+        ]
+      },
+      {
+        "y": 0.2504,
+        "cells": [
+          "Discount factor",
+          "1/（1.0261）",
+          "1/（1.0262）",
+          "1/（1.0263）"
+        ]
+      },
+      {
+        "y": 0.2156,
+        "cells": [
+          "PV by year",
+          "$116,959.06 $113,995.19 $111,106.42"
+        ]
+      },
+      {
+        "y": 0.1882,
+        "cells": [
+          "Total PV",
+          "$342,061"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Year 1",
+          "Year 2",
+          "Year 3"
+        ],
+        [
+          "Annual expenditure",
+          "$120,000",
+          "$120,000",
+          "$120,000"
+        ],
+        [
+          "Discount factor",
+          "1/(1.026¹)",
+          "1/(1.026²)",
+          "1/(1.026³)"
+        ],
+        [
+          "PV by year",
+          "$116,959.06",
+          "$113,995.19",
+          "$111,106.42"
+        ],
+        [
+          "Total PV",
+          "$342,061",
+          "",
+          ""
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 5,
+    "candidate_rows": [
+      {
+        "y": 0.2854,
+        "cells": [
+          "Current",
+          "10-Year Projected Annual"
+        ]
+      },
+      {
+        "y": 0.2606,
+        "cells": [
+          "Allocation",
+          "Return （Nominal）"
+        ]
+      },
+      {
+        "y": 0.232,
+        "cells": [
+          "Global equity",
+          "40%",
+          "6.5%"
+        ]
+      },
+      {
+        "y": 0.2009,
+        "cells": [
+          "Private equity",
+          "20%",
+          "8.5%"
+        ]
+      },
+      {
+        "y": 0.1721,
+        "cells": [
+          "Real assets",
+          "15%",
+          "5.0%"
+        ]
+      },
+      {
+        "y": 0.1396,
+        "cells": [
+          "Hedge funds",
+          "15%",
+          "5.0%"
+        ]
+      },
+      {
+        "y": 0.1088,
+        "cells": [
+          "US Treasuries",
+          "10%",
+          "2.0%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Asset Class",
+          "Current Allocation",
+          "10-Year Projected Annual Return (Nominal)"
+        ],
+        [
+          "Global equity",
+          "40%",
+          "6.5%"
+        ],
+        [
+          "Private equity",
+          "20%",
+          "8.5%"
+        ],
+        [
+          "Real assets",
+          "15%",
+          "5.0%"
+        ],
+        [
+          "Hedge funds",
+          "15%",
+          "5.0%"
+        ],
+        [
+          "US Treasuries",
+          "10%",
+          "2.0%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 10,
+    "candidate_rows": [
+      {
+        "y": 0.7535,
+        "cells": [
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ]
+      },
+      {
+        "y": 0.7245,
+        "cells": [
+          "Market value （$millions）",
+          "845.00",
+          "851.30",
+          "853.00"
+        ]
+      },
+      {
+        "y": 0.6939,
+        "cells": [
+          "［Macaulay duration",
+          "5.10",
+          "5.01",
+          "5.04"
+        ]
+      },
+      {
+        "y": 0.6632,
+        "cells": [
+          "Convexity",
+          "25.00",
+          "29.00",
+          "35.00"
+        ]
+      },
+      {
+        "y": 0.3922,
+        "cells": [
+          "Market value of liabilities （$ millions）",
+          "729"
+        ]
+      },
+      {
+        "y": 0.3611,
+        "cells": [
+          "Market value of assets （$ millions）",
+          "687"
+        ]
+      },
+      {
+        "y": 0.3326,
+        "cells": [
+          "Modifed duration of liabilities",
+          "11.36"
+        ]
+      },
+      {
+        "y": 0.3038,
+        "cells": [
+          "Modifed duration of assets",
+          "7.02"
+        ]
+      },
+      {
+        "y": 0.269,
+        "cells": [
+          "Basis point value （BPV） of liabilities （$）",
+          "828,144"
+        ]
+      },
+      {
+        "y": 0.2402,
+        "cells": [
+          "BPV of assets （$）",
+          "482,274"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Market value ($ millions)",
+          "845.00",
+          "851.30",
+          "853.00"
+        ],
+        [
+          "Macaulay duration",
+          "5.10",
+          "5.01",
+          "5.04"
+        ],
+        [
+          "Convexity",
+          "25.00",
+          "29.00",
+          "35.00"
+        ]
+      ],
+      [
+        [
+          "Market value of liabilities ($ millions)",
+          "729"
+        ],
+        [
+          "Market value of assets ($ millions)",
+          "687"
+        ],
+        [
+          "Modified duration of liabilities",
+          "11.36"
+        ],
+        [
+          "Modified duration of assets",
+          "7.02"
+        ],
+        [
+          "Basis point value (BPV) of liabilities ($)",
+          "828,144"
+        ],
+        [
+          "BPV of assets ($)",
+          "482,274"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 14,
+    "candidate_rows": [
+      {
+        "y": 0.7637,
+        "cells": [
+          "Low Volatility",
+          "Low Volatility Europe"
+        ]
+      },
+      {
+        "y": 0.7473,
+        "cells": [
+          "Fund Name",
+          "Europe ETF",
+          "Institutional Shares"
+        ]
+      },
+      {
+        "y": 0.729,
+        "cells": [
+          "（LVEU）",
+          "Mutual Fund （LVEUX）"
+        ]
+      },
+      {
+        "y": 0.7104,
+        "cells": [
+          "Number of holding5",
+          "98",
+          "99"
+        ]
+      },
+      {
+        "y": 0.692,
+        "cells": [
+          "Purchase cost （load）",
+          "NA",
+          "0.25%"
+        ]
+      },
+      {
+        "y": 0.6711,
+        "cells": [
+          "Annual management tee",
+          "0.22%",
+          "0.24%"
+        ]
+      },
+      {
+        "y": 0.6489,
+        "cells": [
+          "3-year annualized tracking error",
+          "1.15%",
+          "0.67%"
+        ]
+      },
+      {
+        "y": 0.6324,
+        "cells": [
+          "3-vear annualized excess relumn",
+          "0.05%",
+          "-0.03%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Fund Name",
+          "Low Volatility Europe ETF (LVEU)",
+          "Low Volatility Europe Institutional Shares Mutual Fund (LVEUX)"
+        ],
+        [
+          "Number of holdings",
+          "98",
+          "99"
+        ],
+        [
+          "Purchase cost (load)",
+          "N/A",
+          "0.25%"
+        ],
+        [
+          "Annual management fee",
+          "0.22%",
+          "0.24%"
+        ],
+        [
+          "3-year annualized tracking error",
+          "1.15%",
+          "0.67%"
+        ],
+        [
+          "3-year annualized excess return",
+          "0.05%",
+          "−0.03%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 18,
+    "candidate_rows": [
+      {
+        "y": 0.5706,
+        "cells": [
+          "Characteristic",
+          "Bond X",
+          "Bond Y",
+          "Bond Z"
+        ]
+      },
+      {
+        "y": 0.5421,
+        "cells": [
+          "Credit rating",
+          "A",
+          "A",
+          "BBB"
+        ]
+      },
+      {
+        "y": 0.5092,
+        "cells": [
+          "Maturity",
+          "3 years",
+          "5 years",
+          "5 years"
+        ]
+      },
+      {
+        "y": 0.4846,
+        "cells": [
+          "Bond issues outstanding from the issuer",
+          "13",
+          "7",
+          "2"
+        ]
+      },
+      {
+        "y": 0.328,
+        "cells": [
+          "Notional principal of portfolio （in millions）",
+          "$100.00"
+        ]
+      },
+      {
+        "y": 0.3038,
+        "cells": [
+          "Investment horizon",
+          "1year"
+        ]
+      },
+      {
+        "y": 0.2752,
+        "cells": [
+          "Current bond price",
+          "$92.48"
+        ]
+      },
+      {
+        "y": 0.2464,
+        "cells": [
+          "Expected bond price in 1 year （assuming an unchanged yield curve）",
+          "$94.00"
+        ]
+      },
+      {
+        "y": 0.2197,
+        "cells": [
+          "Average annual bond coupon payment （per $100 par value）",
+          "$1.00"
+        ]
+      },
+      {
+        "y": 0.193,
+        "cells": [
+          "Average bond convexity in 1 year",
+          "25"
+        ]
+      },
+      {
+        "y": 0.1663,
+        "cells": [
+          "Average bond modified duration in 1 year",
+          "1.9"
+        ]
+      },
+      {
+        "y": 0.1374,
+        "cells": [
+          "Expected average change in benchmark yield-to-maturity",
+          "0.5%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Characteristic",
+          "Bond X",
+          "Bond Y",
+          "Bond Z"
+        ],
+        [
+          "Credit rating",
+          "A",
+          "A",
+          "BBB"
+        ],
+        [
+          "Maturity",
+          "3 years",
+          "5 years",
+          "5 years"
+        ],
+        [
+          "Bond issues outstanding from the issuer",
+          "13",
+          "7",
+          "2"
+        ]
+      ],
+      [
+        [
+          "Notional principal of portfolio (in millions)",
+          "$100.00"
+        ],
+        [
+          "Investment horizon",
+          "1 year"
+        ],
+        [
+          "Current bond price",
+          "$92.48"
+        ],
+        [
+          "Expected bond price in 1 year (assuming an unchanged yield curve)",
+          "$94.00"
+        ],
+        [
+          "Average annual bond coupon payment (per $100 par value)",
+          "$1.00"
+        ],
+        [
+          "Average bond convexity in 1 year",
+          "25"
+        ],
+        [
+          "Average bond modified duration in 1 year",
+          "1.9"
+        ],
+        [
+          "Expected average change in benchmark yield-to-maturity",
+          "0.5%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 28,
+    "candidate_rows": [
+      {
+        "y": 0.9097,
+        "cells": [
+          "Share",
+          "12-Month",
+          "3-Year EPS Growth",
+          "Dividend",
+          "|Sector Average"
+        ]
+      },
+      {
+        "y": 0.8891,
+        "cells": [
+          "Price",
+          "Forward EPS",
+          "Forecast",
+          "Yield",
+          "P/E"
+        ]
+      },
+      {
+        "y": 0.8624,
+        "cells": [
+          "1",
+          "$25.94",
+          "$3.38",
+          "9.7%6",
+          "1.7%",
+          "11.1"
+        ]
+      },
+      {
+        "y": 0.8378,
+        "cells": [
+          "2",
+          "$166.01",
+          "$5.84",
+          "13.2%",
+          "3.0%",
+          "18.3"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Company",
+          "Share Price",
+          "12-Month Forward EPS",
+          "3-Year EPS Growth Forecast",
+          "Dividend Yield",
+          "Sector Average P/E"
+        ],
+        [
+          "1",
+          "$25.94",
+          "$3.38",
+          "9.7%",
+          "1.7%",
+          "11.1"
+        ],
+        [
+          "2",
+          "$166.01",
+          "$5.84",
+          "13.2%",
+          "3.0%",
+          "18.3"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 31,
+    "candidate_rows": [
+      {
+        "y": 0.846,
+        "cells": [
+          "Selection",
+          "Allocation",
+          "Total"
+        ]
+      },
+      {
+        "y": 0.8152,
+        "cells": [
+          "Growth manager",
+          "0.87%",
+          "0.14%",
+          "1.01%"
+        ]
+      },
+      {
+        "y": 0.7841,
+        "cells": [
+          "Value manager",
+          "0.06%",
+          "0.14%",
+          "0.，20%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Selection",
+          "Allocation",
+          "Total"
+        ],
+        [
+          "Growth manager",
+          "0.87%",
+          "0.14%",
+          "1.01%"
+        ],
+        [
+          "Value manager",
+          "0.06%",
+          "0.14%",
+          "0.20%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 36,
+    "candidate_rows": [
+      {
+        "y": 0.8972,
+        "cells": [
+          "Nominal GDP",
+          "$175.00 billion"
+        ]
+      },
+      {
+        "y": 0.8705,
+        "cells": [
+          "Short-term external debt",
+          "$8.00 billion"
+        ]
+      },
+      {
+        "y": 0.8069,
+        "cells": [
+          "Foreign exchange reserves",
+          "$7.25 billion"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Nominal GDP",
+          "$175.00 billion"
+        ],
+        [
+          "Short-term external debt",
+          "$8.00 billion"
+        ],
+        [
+          "Medium- and long-term external debt",
+          "$134.00 billion"
+        ],
+        [
+          "Foreign exchange reserves",
+          "$7.25 billion"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 38,
+    "candidate_rows": [
+      {
+        "y": 0.2854,
+        "cells": [
+          "SMA 1",
+          "SMA2",
+          "SMA 3"
+        ]
+      },
+      {
+        "y": 0.2543,
+        "cells": [
+          "Short-term bond portfolio",
+          "-50%",
+          "50%",
+          "50%"
+        ]
+      },
+      {
+        "y": 0.2237,
+        "cells": [
+          "Medium-term bond portfolio",
+          "100%",
+          "-100%",
+          "0%"
+        ]
+      },
+      {
+        "y": 0.1951,
+        "cells": [
+          "Long-term bond portfolio",
+          "-50%",
+          "50%",
+          "50%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "SMA 1",
+          "SMA 2",
+          "SMA 3"
+        ],
+        [
+          "Short-term bond portfolio",
+          "−50%",
+          "50%",
+          "50%"
+        ],
+        [
+          "Medium-term bond portfolio",
+          "100%",
+          "−100%",
+          "0%"
+        ],
+        [
+          "Long-term bond portfolio",
+          "−50%",
+          "50%",
+          "50%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 39,
+    "candidate_rows": [
+      {
+        "y": 0.655,
+        "cells": [
+          "Portfolio Key Rate",
+          "|Index Key Rate"
+        ]
+      },
+      {
+        "y": 0.6446,
+        "cells": [
+          "Maturity",
+          "Difference"
+        ]
+      },
+      {
+        "y": 0.6321,
+        "cells": [
+          "Duration",
+          "Duration"
+        ]
+      },
+      {
+        "y": 0.6036,
+        "cells": [
+          "1 year",
+          "0.07",
+          "0.37",
+          "-0.30"
+        ]
+      },
+      {
+        "y": 0.5706,
+        "cells": [
+          "5 years",
+          "0.97",
+          "0.97",
+          "0.00"
+        ]
+      },
+      {
+        "y": 0.54,
+        "cells": [
+          "10 years",
+          "3.57",
+          "2.87",
+          "0.70"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Maturity",
+          "Portfolio Key Rate Duration",
+          "Index Key Rate Duration",
+          "Difference"
+        ],
+        [
+          "1 year",
+          "0.07",
+          "0.37",
+          "−0.30"
+        ],
+        [
+          "5 years",
+          "0.97",
+          "0.97",
+          "0.00"
+        ],
+        [
+          "10 years",
+          "3.57",
+          "2.87",
+          "0.70"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp21",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp21.pdf",
+    "page": 44,
+    "candidate_rows": [
+      {
+        "y": 0.9055,
+        "cells": [
+          "Call",
+          "Exercise"
+        ]
+      },
+      {
+        "y": 0.8826,
+        "cells": [
+          "Premium",
+          "Price"
+        ]
+      },
+      {
+        "y": 0.85,
+        "cells": [
+          "$9.23",
+          "$55",
+          "$0.71"
+        ]
+      },
+      {
+        "y": 0.8193,
+        "cells": [
+          "$3.26",
+          "$60",
+          "$3.11"
+        ]
+      },
+      {
+        "y": 0.7885,
+        "cells": [
+          "$0.84",
+          "$65",
+          "$8.21"
+        ]
+      },
+      {
+        "y": 0.54,
+        "cells": [
+          "trading at $3,710. Ether'",
+          "s technology is going through a major upgrade in the next six months, and"
+        ]
+      },
+      {
+        "y": 0.4025,
+        "cells": [
+          "Call Premium",
+          "Exercise Price",
+          "Put Premium"
+        ]
+      },
+      {
+        "y": 0.3713,
+        "cells": [
+          "$131.55",
+          "$3,600",
+          "$1.71"
+        ]
+      },
+      {
+        "y": 0.3408,
+        "cells": [
+          "$43.26",
+          "$3,700",
+          "$35.78"
+        ]
+      },
+      {
+        "y": 0.31,
+        "cells": [
+          "$3.48",
+          "$3,800",
+          "$112.21"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Call Premium",
+          "Exercise Price",
+          "Put Premium"
+        ],
+        [
+          "$9.23",
+          "$55",
+          "$0.71"
+        ],
+        [
+          "$3.26",
+          "$60",
+          "$3.11"
+        ],
+        [
+          "$0.84",
+          "$65",
+          "$8.21"
+        ]
+      ],
+      [
+        [
+          "Call Premium",
+          "Exercise Price",
+          "Put Premium"
+        ],
+        [
+          "$131.55",
+          "$3,600",
+          "$1.71"
+        ],
+        [
+          "$43.26",
+          "$3,700",
+          "$35.78"
+        ],
+        [
+          "$3.48",
+          "$3,800",
+          "$112.21"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "Practice Pack Level |Il",
+          "2026 Portfolio Management Mock Exam 2 - Session 2"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Cover/header text, not a table."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 6,
+    "candidate_rows": [
+      {
+        "y": 0.1743,
+        "cells": [
+          "Corporate",
+          "Hedge",
+          "Private"
+        ]
+      },
+      {
+        "y": 0.1499,
+        "cells": [
+          "Bond Fund",
+          "Fund",
+          "Equity Fund"
+        ]
+      },
+      {
+        "y": 0.1209,
+        "cells": [
+          "Equity beta",
+          "-0.05",
+          "0.40",
+          "0.85"
+        ]
+      },
+      {
+        "y": 0.0903,
+        "cells": [
+          "Correlation with public equities",
+          "-0.25",
+          "0.80",
+          "0.75"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Corporate Bond Fund",
+          "Hedge Fund",
+          "Private Equity Fund"
+        ],
+        [
+          "Equity beta",
+          "−0.05",
+          "0.40",
+          "0.85"
+        ],
+        [
+          "Correlation with public equities",
+          "−0.25",
+          "0.80",
+          "0.75"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 7,
+    "candidate_rows": [
+      {
+        "y": 0.7023,
+        "cells": [
+          "Desired Risk",
+          "Venture",
+          "Private",
+          "Public"
+        ]
+      },
+      {
+        "y": 0.6869,
+        "cells": [
+          "Risk Factor",
+          "Factor",
+          "High-yield"
+        ]
+      },
+      {
+        "y": 0.6794,
+        "cells": [
+          "Capital",
+          "Real Estate",
+          "Equity"
+        ]
+      },
+      {
+        "y": 0.6668,
+        "cells": [
+          "Adjustment",
+          "Bond Fund"
+        ]
+      },
+      {
+        "y": 0.657,
+        "cells": [
+          "Fund",
+          "Fund",
+          "Fund"
+        ]
+      },
+      {
+        "y": 0.6342,
+        "cells": [
+          "Nominal duration",
+          "Maintain",
+          "0.0",
+          "0.0",
+          "4.1",
+          "0.0"
+        ]
+      },
+      {
+        "y": 0.6077,
+        "cells": [
+          "Inflation",
+          "Decrease",
+          "0.1",
+          "2.4",
+          "0.1",
+          "0.1"
+        ]
+      },
+      {
+        "y": 0.5791,
+        "cells": [
+          "Credit spread",
+          "Maintain",
+          "0.0",
+          "0.0",
+          "4.2",
+          "0.0"
+        ]
+      },
+      {
+        "y": 0.5542,
+        "cells": [
+          "Liquidity",
+          "Maintain",
+          "0.1",
+          "0.1",
+          "0.0"
+        ]
+      },
+      {
+        "y": 0.5275,
+        "cells": [
+          "Size",
+          "Increase",
+          "0.6",
+          "0.0",
+          "0.0",
+          "0.9"
+        ]
+      },
+      {
+        "y": 0.5028,
+        "cells": [
+          "Equity",
+          "Increase",
+          "0.8",
+          "0.2",
+          "0.1",
+          "1.0"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Risk Factor",
+          "Desired Risk Factor Adjustment",
+          "Venture Capital Fund",
+          "Private Real Estate Fund",
+          "High-yield Bond Fund",
+          "Public Equity Fund"
+        ],
+        [
+          "Nominal duration",
+          "Maintain",
+          "0.0",
+          "0.0",
+          "4.1",
+          "0.0"
+        ],
+        [
+          "Inflation",
+          "Decrease",
+          "0.1",
+          "2.4",
+          "0.1",
+          "0.1"
+        ],
+        [
+          "Credit spread",
+          "Maintain",
+          "0.0",
+          "0.0",
+          "4.2",
+          "0.0"
+        ],
+        [
+          "Liquidity",
+          "Maintain",
+          "0.1",
+          "0.1",
+          "0.1",
+          "0.0"
+        ],
+        [
+          "Size",
+          "Increase",
+          "0.6",
+          "0.0",
+          "0.0",
+          "0.9"
+        ],
+        [
+          "Equity",
+          "Increase",
+          "0.8",
+          "0.2",
+          "0.1",
+          "1.0"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 10,
+    "candidate_rows": [
+      {
+        "y": 0.6591,
+        "cells": [
+          "Nominal GDPgrowth",
+          "3.2%"
+        ]
+      },
+      {
+        "y": 0.6303,
+        "cells": [
+          "Change in EPS/GDP",
+          "0.8%"
+        ]
+      },
+      {
+        "y": 0.5996,
+        "cells": [
+          "Dividend yield",
+          "1.0%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Nominal GDP growth",
+          "3.2%"
+        ],
+        [
+          "Change in EPS/GDP",
+          "0.8%"
+        ],
+        [
+          "Dividend yield",
+          "1.0%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 15,
+    "candidate_rows": [
+      {
+        "y": 0.8929,
+        "cells": [
+          "Company A",
+          "Company B",
+          "Company C"
+        ]
+      },
+      {
+        "y": 0.8642,
+        "cells": [
+          "Z-score",
+          "5%",
+          "-4%",
+          "0%"
+        ]
+      },
+      {
+        "y": 0.8336,
+        "cells": [
+          "Leverage ratio",
+          "5%",
+          "8%",
+          "-7%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Company A",
+          "Company B",
+          "Company C"
+        ],
+        [
+          "Z-score",
+          "5%",
+          "−4%",
+          "0%"
+        ],
+        [
+          "Leverage ratio",
+          "5%",
+          "8%",
+          "−7%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 22,
+    "candidate_rows": [
+      {
+        "y": 0.3672,
+        "cells": [
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ]
+      },
+      {
+        "y": 0.3367,
+        "cells": [
+          "Beginning assets",
+          "96",
+          "105",
+          "142"
+        ]
+      },
+      {
+        "y": 0.306,
+        "cells": [
+          "Total external cash flows",
+          "11",
+          "-12",
+          "-13"
+        ]
+      },
+      {
+        "y": 0.2771,
+        "cells": [
+          "Ending assets",
+          "111",
+          "97",
+          "133"
+        ]
+      },
+      {
+        "y": 0.2485,
+        "cells": [
+          "Weighted cash flows",
+          "2",
+          "-10",
+          "-11"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio A",
+          "Portfolio B",
+          "Portfolio C"
+        ],
+        [
+          "Beginning assets",
+          "96",
+          "105",
+          "142"
+        ],
+        [
+          "Total external cash flows",
+          "11",
+          "−12",
+          "−13"
+        ],
+        [
+          "Ending assets",
+          "111",
+          "97",
+          "133"
+        ],
+        [
+          "Weighted cash flows",
+          "2",
+          "−10",
+          "−11"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 24,
+    "candidate_rows": [
+      {
+        "y": 0.8747,
+        "cells": [
+          "Portfolio",
+          "A",
+          "B",
+          "C",
+          "Totals"
+        ]
+      },
+      {
+        "y": 0.8438,
+        "cells": [
+          "Beginning assets",
+          "96",
+          "105",
+          "142343"
+        ]
+      },
+      {
+        "y": 0.8152,
+        "cells": [
+          "Total external cashflows",
+          "111",
+          "-12",
+          "-13-14"
+        ]
+      },
+      {
+        "y": 0.7818,
+        "cells": [
+          "Ending assets",
+          "111 97",
+          "133341"
+        ]
+      },
+      {
+        "y": 0.7495,
+        "cells": [
+          "Weighted cash flows",
+          "2",
+          "-10-11-19"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Portfolio",
+          "A",
+          "B",
+          "C",
+          "Totals"
+        ],
+        [
+          "Beginning assets",
+          "96",
+          "105",
+          "142",
+          "343"
+        ],
+        [
+          "Total external cash flows",
+          "11",
+          "−12",
+          "−13",
+          "−14"
+        ],
+        [
+          "Ending assets",
+          "111",
+          "97",
+          "133",
+          "341"
+        ],
+        [
+          "Weighted cash flows",
+          "2",
+          "−10",
+          "−11",
+          "−19"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 25,
+    "candidate_rows": [
+      {
+        "y": 0.4867,
+        "cells": [
+          "Stock B",
+          "Index"
+        ]
+      },
+      {
+        "y": 0.4578,
+        "cells": [
+          "Previous close",
+          "$12.15",
+          "1,320"
+        ]
+      },
+      {
+        "y": 0.427,
+        "cells": [
+          "Opening price",
+          "$12.12",
+          "1,328"
+        ]
+      },
+      {
+        "y": 0.3963,
+        "cells": [
+          "Decision price",
+          "$12.10",
+          "1,318"
+        ]
+      },
+      {
+        "y": 0.3655,
+        "cells": [
+          "Arrival price",
+          "$12.23",
+          "1,326"
+        ]
+      },
+      {
+        "y": 0.3367,
+        "cells": [
+          "Execution price",
+          "$12.28",
+          "1,327"
+        ]
+      },
+      {
+        "y": 0.306,
+        "cells": [
+          "Closing price",
+          "$12.43",
+          "1,331"
+        ]
+      },
+      {
+        "y": 0.2628,
+        "cells": [
+          "$12.26",
+          "1,329"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Stock B",
+          "Index"
+        ],
+        [
+          "Previous close",
+          "$12.15",
+          "1,320"
+        ],
+        [
+          "Opening price",
+          "$12.12",
+          "1,328"
+        ],
+        [
+          "Decision price",
+          "$12.10",
+          "1,318"
+        ],
+        [
+          "Arrival price",
+          "$12.23",
+          "1,326"
+        ],
+        [
+          "Execution price",
+          "$12.28",
+          "1,327"
+        ],
+        [
+          "Closing price",
+          "$12.43",
+          "1,331"
+        ],
+        [
+          "Volume-weighted average price (VWAP)",
+          "$12.26",
+          "1,329"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 31,
+    "candidate_rows": [
+      {
+        "y": 0.6303,
+        "cells": [
+          "Time Executed",
+          "Shares Executed",
+          "Execution Price",
+          "Bid Price",
+          "Ask"
+        ]
+      },
+      {
+        "y": 0.5791,
+        "cells": [
+          "3:15p.m.",
+          "15,000",
+          "$32.45",
+          "$32.44",
+          "$32.49"
+        ]
+      },
+      {
+        "y": 0.5524,
+        "cells": [
+          "3.27 p.m.",
+          "10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41"
+        ]
+      },
+      {
+        "y": 0.5234,
+        "cells": [
+          "3:49p.m.",
+          "25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Time Executed",
+          "Shares Executed",
+          "Execution Price",
+          "Bid Price",
+          "Ask Price"
+        ],
+        [
+          "3:15 p.m.",
+          "15,000",
+          "$32.45",
+          "$32.44",
+          "$32.49"
+        ],
+        [
+          "3:27 p.m.",
+          "10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41"
+        ],
+        [
+          "3:49 p.m.",
+          "25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 32,
+    "candidate_rows": [
+      {
+        "y": 0.9301,
+        "cells": [
+          "Irade",
+          "Shares Executed Execution Price Bid Price Ask Price Total Dollar Volume"
+        ]
+      },
+      {
+        "y": 0.9055,
+        "cells": [
+          "Trade 1",
+          "15,000",
+          "$32.45",
+          "$32.44",
+          "$32.49",
+          "$486,750"
+        ]
+      },
+      {
+        "y": 0.8807,
+        "cells": [
+          "Trade 2",
+          "10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41",
+          "$323,700"
+        ]
+      },
+      {
+        "y": 0.854,
+        "cells": [
+          "Trade 3",
+          "25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99",
+          "$798,750"
+        ]
+      },
+      {
+        "y": 0.8296,
+        "cells": [
+          "Other trade 1 30,000",
+          "$32.40",
+          "$972,000"
+        ]
+      },
+      {
+        "y": 0.8029,
+        "cells": [
+          "Other trade 2 15,000",
+          "$32.25",
+          "$483,750"
+        ]
+      },
+      {
+        "y": 0.7779,
+        "cells": [
+          "TOTAL",
+          "95,000",
+          "$3,064,950"
+        ]
+      },
+      {
+        "y": 0.6694,
+        "cells": [
+          "Trade 1 15.000",
+          "$32.45",
+          "$32.49",
+          "$486,750"
+        ]
+      },
+      {
+        "y": 0.6406,
+        "cells": [
+          "Trade 2|10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41",
+          "＄323,700"
+        ]
+      },
+      {
+        "y": 0.616,
+        "cells": [
+          "Trade 3|25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99",
+          "$798,750"
+        ]
+      },
+      {
+        "y": 0.5893,
+        "cells": [
+          "TOTAL 50,000",
+          "$1,609,200"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Trade",
+          "Shares Executed",
+          "Execution Price",
+          "Bid Price",
+          "Ask Price",
+          "Total Dollar Volume"
+        ],
+        [
+          "Trade 1",
+          "15,000",
+          "$32.45",
+          "$32.44",
+          "$32.49",
+          "$486,750"
+        ],
+        [
+          "Trade 2",
+          "10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41",
+          "$323,700"
+        ],
+        [
+          "Trade 3",
+          "25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99",
+          "$798,750"
+        ],
+        [
+          "Other trade 1",
+          "30,000",
+          "$32.40",
+          "---",
+          "---",
+          "$972,000"
+        ],
+        [
+          "Other trade 2",
+          "15,000",
+          "$32.25",
+          "---",
+          "---",
+          "$483,750"
+        ],
+        [
+          "TOTAL",
+          "95,000",
+          "---",
+          "---",
+          "---",
+          "$3,064,950"
+        ]
+      ],
+      [
+        [
+          "Trade",
+          "Shares Executed",
+          "Execution Price",
+          "Bid Price",
+          "Ask Price",
+          "Total Dollar Volume"
+        ],
+        [
+          "Trade 1",
+          "15,000",
+          "$32.45",
+          "$32.44",
+          "$32.49",
+          "$486,750"
+        ],
+        [
+          "Trade 2",
+          "10,000",
+          "$32.37",
+          "$32.37",
+          "$32.41",
+          "$323,700"
+        ],
+        [
+          "Trade 3",
+          "25,000",
+          "$31.95",
+          "$31.96",
+          "$31.99",
+          "$798,750"
+        ],
+        [
+          "TOTAL",
+          "50,000",
+          "---",
+          "---",
+          "---",
+          "$1,609,200"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 34,
+    "candidate_rows": [
+      {
+        "y": 0.7495,
+        "cells": [
+          "Current Weight",
+          "Expected Post-trade"
+        ]
+      },
+      {
+        "y": 0.7268,
+        "cells": [
+          "Stock",
+          "Industry",
+          "Relative to the",
+          "Weight Relative to"
+        ]
+      },
+      {
+        "y": 0.7023,
+        "cells": [
+          "Benchmark",
+          "the Benchmark"
+        ]
+      },
+      {
+        "y": 0.6712,
+        "cells": [
+          "Electric Corp.",
+          "Utilities",
+          "Overweight by 2%",
+          "Equal"
+        ]
+      },
+      {
+        "y": 0.6423,
+        "cells": [
+          "Power Corp.",
+          "Utiities",
+          "Underweight by 2%",
+          "Equal"
+        ]
+      },
+      {
+        "y": 0.6099,
+        "cells": [
+          "Computer Co.",
+          "Technology",
+          "Equal",
+          "Overweight by 1%"
+        ]
+      },
+      {
+        "y": 0.5831,
+        "cells": [
+          "Clothes Inc.",
+          "Consumer",
+          "Equal",
+          "Underweight by 1%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Stock",
+          "Industry",
+          "Current Weight Relative to the Benchmark",
+          "Expected Post-trade Weight Relative to the Benchmark"
+        ],
+        [
+          "Electric Corp.",
+          "Utilities",
+          "Overweight by 2%",
+          "Equal"
+        ],
+        [
+          "Power Corp.",
+          "Utilities",
+          "Underweight by 2%",
+          "Equal"
+        ],
+        [
+          "Computer Co.",
+          "Technology",
+          "Equal",
+          "Overweight by 1%"
+        ],
+        [
+          "Clothes Inc.",
+          "Consumer",
+          "Equal",
+          "Underweight by 1%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 39,
+    "candidate_rows": [
+      {
+        "y": 0.657,
+        "cells": [
+          "Current value of equity market index",
+          "2,390"
+        ]
+      },
+      {
+        "y": 0.6283,
+        "cells": [
+          "6-month risk-free rate （annualized）",
+          "0.75%"
+        ]
+      },
+      {
+        "y": 0.5975,
+        "cells": [
+          "6-month equity market index futures price",
+          "2,200"
+        ]
+      },
+      {
+        "y": 0.5667,
+        "cells": [
+          "|Index futures multiplier",
+          "$250"
+        ]
+      },
+      {
+        "y": 0.5377,
+        "cells": [
+          "Index futures beta",
+          "0.98"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Current value of equity market index",
+          "2,390"
+        ],
+        [
+          "6-month risk-free rate (annualized)",
+          "0.75%"
+        ],
+        [
+          "6-month equity market index futures price",
+          "2,200"
+        ],
+        [
+          "Index futures multiplier",
+          "$250"
+        ],
+        [
+          "Index futures beta",
+          "0.98"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 40,
+    "candidate_rows": [
+      {
+        "y": 0.8953,
+        "cells": [
+          "Projected 1-year total return on S&P 500 Index",
+          "-1.20%"
+        ]
+      },
+      {
+        "y": 0.8642,
+        "cells": [
+          "Projected 1-year total return on S&P SmallCap 600 Index",
+          "2.30%"
+        ]
+      },
+      {
+        "y": 0.8336,
+        "cells": [
+          "Projected 1-year total return on existing stock portfolio",
+          "0.70%"
+        ]
+      },
+      {
+        "y": 0.8029,
+        "cells": [
+          "6-month reference rate at initiation of swaps （annualized）",
+          "0.60%"
+        ]
+      },
+      {
+        "y": 0.7739,
+        "cells": [
+          "12-month reference rate at initiation of swaps",
+          "0.75%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Projected 1-year total return on S&P 500 Index",
+          "−1.20%"
+        ],
+        [
+          "Projected 1-year total return on S&P SmallCap 600 Index",
+          "2.30%"
+        ],
+        [
+          "Projected 1-year total return on existing stock portfolio",
+          "0.70%"
+        ],
+        [
+          "6-month reference rate at initiation of swaps (annualized)",
+          "0.60%"
+        ],
+        [
+          "12-month reference rate at initiation of swaps",
+          "0.75%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 43,
+    "candidate_rows": [
+      {
+        "y": 0.7226,
+        "cells": [
+          "Expected Return",
+          "Deviation of"
+        ]
+      },
+      {
+        "y": 0.6665,
+        "cells": [
+          "Allocation A",
+          "10.0%",
+          "10.5%"
+        ]
+      },
+      {
+        "y": 0.6366,
+        "cells": [
+          "Allocation B",
+          "9.0%",
+          "9.0%"
+        ]
+      },
+      {
+        "y": 0.6057,
+        "cells": [
+          "Allocation C",
+          "6.0%",
+          "5.0%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Expected Return",
+          "Standard Deviation of Returns"
+        ],
+        [
+          "Allocation A",
+          "10.0%",
+          "10.5%"
+        ],
+        [
+          "Allocation B",
+          "9.0%",
+          "9.0%"
+        ],
+        [
+          "Allocation C",
+          "6.0%",
+          "5.0%"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 44,
+    "candidate_rows": [
+      {
+        "y": 0.9261,
+        "cells": [
+          "Assets",
+          "Liabilities and Economic Net Worth"
+        ]
+      },
+      {
+        "y": 0.8994,
+        "cells": [
+          "Equities",
+          "$1,350,000",
+          "Mortgage debt",
+          "$130,000"
+        ]
+      },
+      {
+        "y": 0.8622,
+        "cells": [
+          "Bonds",
+          "$625,000",
+          "$1,900,000"
+        ]
+      },
+      {
+        "y": 0.8273,
+        "cells": [
+          "Residence",
+          "$750,000",
+          "---"
+        ]
+      },
+      {
+        "y": 0.7762,
+        "cells": [
+          "retifement earnings",
+          "$320,000",
+          "---"
+        ]
+      },
+      {
+        "y": 0.7245,
+        "cells": [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ]
+      },
+      {
+        "y": 0.6978,
+        "cells": [
+          "Economic ner worth",
+          "$1,015,000"
+        ]
+      },
+      {
+        "y": 0.6609,
+        "cells": [
+          "Total economic assets = $1,350,000 + $625,000 + $750,000 + $320,000 =",
+          "$3,045,000"
+        ]
+      },
+      {
+        "y": 0.4186,
+        "cells": [
+          "Assets",
+          "Liabilities and Economic Net Worth"
+        ]
+      },
+      {
+        "y": 0.39,
+        "cells": [
+          "Equities",
+          "$130,000"
+        ]
+      },
+      {
+        "y": 0.3509,
+        "cells": [
+          "Bonds",
+          "$625,000",
+          "$1,900,000"
+        ]
+      },
+      {
+        "y": 0.3179,
+        "cells": [
+          "Residence",
+          "$750,000",
+          "---",
+          "---"
+        ]
+      },
+      {
+        "y": 0.2628,
+        "cells": [
+          "retirement earnings",
+          "$320,000",
+          "--"
+        ]
+      },
+      {
+        "y": 0.2135,
+        "cells": [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ]
+      },
+      {
+        "y": 0.1868,
+        "cells": [
+          "Economic net worth",
+          "$1,015,000"
+        ]
+      },
+      {
+        "y": 0.1499,
+        "cells": [
+          "Total economic assets = $1,350,000+ $625,000 + $750,000+ $320,000 =",
+          "$3,045,000"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Assets",
+          "Amount",
+          "Liabilities and Economic Net Worth",
+          "Amount"
+        ],
+        [
+          "Equities",
+          "$1,350,000",
+          "Mortgage debt",
+          "$130,000"
+        ],
+        [
+          "Bonds",
+          "$625,000",
+          "Present value of future consumption",
+          "$1,900,000"
+        ],
+        [
+          "Residence",
+          "$750,000",
+          "---",
+          "---"
+        ],
+        [
+          "PV of Nichols’s pre-retirement earnings (human capital)",
+          "$320,000",
+          "---",
+          "---"
+        ],
+        [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ],
+        [
+          "",
+          "",
+          "Economic net worth",
+          "$1,015,000"
+        ]
+      ],
+      [
+        [
+          "Assets",
+          "Amount",
+          "Liabilities and Economic Net Worth",
+          "Amount"
+        ],
+        [
+          "Equities",
+          "$1,350,000",
+          "Mortgage debt",
+          "$130,000"
+        ],
+        [
+          "Bonds",
+          "$625,000",
+          "Present value of future consumption",
+          "$1,900,000"
+        ],
+        [
+          "Residence",
+          "$750,000",
+          "---",
+          "---"
+        ],
+        [
+          "PV of Nichols’s pre-retirement earnings (human capital)",
+          "$320,000",
+          "---",
+          "---"
+        ],
+        [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ],
+        [
+          "",
+          "",
+          "Economic net worth",
+          "$1,015,000"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_mock_pp22",
+    "source_pdf": "original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp22.pdf",
+    "page": 45,
+    "candidate_rows": [
+      {
+        "y": 0.8152,
+        "cells": [
+          "Assets",
+          "Liabilities and Economic Net Worth"
+        ]
+      },
+      {
+        "y": 0.7885,
+        "cells": [
+          "Equities",
+          "$1,350,000",
+          "Mortgage debt",
+          "$130,000"
+        ]
+      },
+      {
+        "y": 0.7513,
+        "cells": [
+          "Bonds",
+          "$625,000",
+          "$1,900,000"
+        ]
+      },
+      {
+        "y": 0.7166,
+        "cells": [
+          "Residence",
+          "$750,000",
+          "---",
+          "---"
+        ]
+      },
+      {
+        "y": 0.6653,
+        "cells": [
+          "retirement earnings",
+          "--"
+        ]
+      },
+      {
+        "y": 0.6119,
+        "cells": [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ]
+      },
+      {
+        "y": 0.5852,
+        "cells": [
+          "Economic ner worth",
+          "$1,015,000"
+        ]
+      },
+      {
+        "y": 0.5502,
+        "cells": [
+          "Total economic assets = $1,350,000+ $625,000 + $750,000 + $320,000 =",
+          "$3,045,000"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Assets",
+          "Amount",
+          "Liabilities and Economic Net Worth",
+          "Amount"
+        ],
+        [
+          "Equities",
+          "$1,350,000",
+          "Mortgage debt",
+          "$130,000"
+        ],
+        [
+          "Bonds",
+          "$625,000",
+          "Present value of future consumption",
+          "$1,900,000"
+        ],
+        [
+          "Residence",
+          "$750,000",
+          "---",
+          "---"
+        ],
+        [
+          "PV of Nichols’s pre-retirement earnings (human capital)",
+          "$320,000",
+          "---",
+          "---"
+        ],
+        [
+          "Total economic assets",
+          "$3,045,000",
+          "Total economic liabilities",
+          "$2,030,000"
+        ],
+        [
+          "",
+          "",
+          "Economic net worth",
+          "$1,015,000"
+        ]
+      ]
+    ],
+    "review_note": "Every displayed header and cell transcribed from the source render; LaTeX and JSON use this override."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Asset Allocation",
+          "Part 1: Framework and Macro Considerations"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 4,
+    "candidate_rows": [
+      {
+        "y": 0.4528,
+        "cells": [
+          "Advantage",
+          "Disadvantage"
+        ]
+      },
+      {
+        "y": 0.4066,
+        "cells": [
+          "Approach",
+          "Intuitive and simple in",
+          "Historical data is subject to"
+        ]
+      },
+      {
+        "y": 0.3776,
+        "cells": [
+          "construction",
+          "frequent revision"
+        ]
+      },
+      {
+        "y": 0.2975,
+        "cells": [
+          "easily incorporated",
+          "disparate information"
+        ]
+      },
+      {
+        "y": 0.2094,
+        "cells": [
+          "3",
+          "approximate reality"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Advantage",
+          "Disadvantage"
+        ],
+        [
+          "Approach 1",
+          "Intuitive and simple in construction",
+          "Historical data is subject to frequent revision"
+        ],
+        [
+          "Approach 2",
+          "Structural changes are easily incorporated",
+          "No clear mechanism for combining disparate information"
+        ],
+        [
+          "Approach 3",
+          "Many factors included to approximate reality",
+          "Require adequate measures for the real-world activities and relationships"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 7,
+    "candidate_rows": [
+      {
+        "y": 0.4394,
+        "cells": [
+          "Expected inflation rate",
+          "4%"
+        ]
+      },
+      {
+        "y": 0.4066,
+        "cells": [
+          "Target inflation rate",
+          "3%"
+        ]
+      },
+      {
+        "y": 0.3736,
+        "cells": [
+          "Expected real GDP growth rate",
+          "5%"
+        ]
+      },
+      {
+        "y": 0.3429,
+        "cells": [
+          "Trend real GDP growth rate",
+          "3%"
+        ]
+      },
+      {
+        "y": 0.3121,
+        "cells": [
+          "Neutral real policy rate",
+          "2%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Expected inflation rate",
+          "4%"
+        ],
+        [
+          "Target inflation rate",
+          "3%"
+        ],
+        [
+          "Expected real GDP growth rate",
+          "5%"
+        ],
+        [
+          "Trend real GDP growth rate",
+          "3%"
+        ],
+        [
+          "Neutral real policy rate",
+          "2%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 9,
+    "candidate_rows": [
+      {
+        "y": 0.9,
+        "cells": [
+          "Countrv Monetary Policy and",
+          "Yield Curve"
+        ]
+      },
+      {
+        "y": 0.8805,
+        "cells": [
+          "Fiscal Policy",
+          "Yields"
+        ]
+      },
+      {
+        "y": 0.8316,
+        "cells": [
+          "1",
+          "Loose",
+          "Low",
+          "Steep"
+        ]
+      },
+      {
+        "y": 0.7864,
+        "cells": [
+          "2",
+          "Tight",
+          "High",
+          "Flat to inverted"
+        ]
+      },
+      {
+        "y": 0.7207,
+        "cells": [
+          "3",
+          "Becoming restrictive",
+          "Rising"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Country",
+          "Monetary Policy and Fiscal Policy",
+          "Bond Yields",
+          "Yield Curve"
+        ],
+        [
+          "1",
+          "Loose",
+          "Low",
+          "Steep"
+        ],
+        [
+          "2",
+          "Tight",
+          "High",
+          "Flat to inverted"
+        ],
+        [
+          "3",
+          "Becoming restrictive",
+          "Rising",
+          "Flattening from longest maturities inward"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 12,
+    "candidate_rows": [
+      {
+        "y": 0.7967,
+        "cells": [
+          "【必修】Asset Allocation",
+          "Part 2: Forecasting Asset Class Returns"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 13,
+    "candidate_rows": [
+      {
+        "y": 0.4559,
+        "cells": [
+          "Fiscal deficit to GDP",
+          "3.5%",
+          "3.9%",
+          "4.5%"
+        ]
+      },
+      {
+        "y": 0.4372,
+        "cells": [
+          "Debt-to-GDP",
+          "80%",
+          "65%",
+          "70%"
+        ]
+      },
+      {
+        "y": 0.4144,
+        "cells": [
+          "Annual real growth",
+          "8%",
+          "5%",
+          "3.5%"
+        ]
+      },
+      {
+        "y": 0.394,
+        "cells": [
+          "Foreign exchange reserve to short-term debt",
+          "100%",
+          "70%",
+          "90%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Country 1",
+          "Country 2",
+          "Country 3"
+        ],
+        [
+          "Fiscal deficit to GDP",
+          "3.5%",
+          "3.9%",
+          "4.5%"
+        ],
+        [
+          "Debt-to-GDP",
+          "80%",
+          "65%",
+          "70%"
+        ],
+        [
+          "Annual real growth",
+          "8%",
+          "5%",
+          "3.5%"
+        ],
+        [
+          "Foreign exchange reserve to short-term debt",
+          "100%",
+          "70%",
+          "90%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 14,
+    "candidate_rows": [
+      {
+        "y": 0.655,
+        "cells": [
+          "Factor",
+          "Country 1",
+          "Country 2",
+          "Country 3"
+        ]
+      },
+      {
+        "y": 0.6076,
+        "cells": [
+          "Fiscal deficit to GDP",
+          "Above 4%",
+          "Positive",
+          "Positive",
+          "Negative"
+        ]
+      },
+      {
+        "y": 0.5729,
+        "cells": [
+          "Debt-to-GDP",
+          "Exceed 70% - 80%",
+          "Negative",
+          "Positive",
+          "Negative"
+        ]
+      },
+      {
+        "y": 0.5376,
+        "cells": [
+          "Annual real growth",
+          "Less than 4%",
+          "Positive",
+          "Positive",
+          "Negative"
+        ]
+      },
+      {
+        "y": 0.4764,
+        "cells": [
+          "reserve to short-term",
+          "Less than 100%",
+          "Positive",
+          "Negative"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Factor",
+          "Indicative guideline of weak economy",
+          "Country 1",
+          "Country 2",
+          "Country 3"
+        ],
+        [
+          "Fiscal deficit to GDP",
+          "Above 4%",
+          "Positive",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Debt-to-GDP",
+          "Exceed 70% - 80%",
+          "Negative",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Annual real growth",
+          "Less than 4%",
+          "Positive",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Foreign exchange reserve to short-term debt",
+          "Less than 100%",
+          "Positive",
+          "Negative",
+          "Negative"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 15,
+    "candidate_rows": [
+      {
+        "y": 0.8336,
+        "cells": [
+          "Correlation of US share market with global market",
+          "0.60"
+        ]
+      },
+      {
+        "y": 0.8006,
+        "cells": [
+          "US market Sharpe ratio",
+          "0.40"
+        ]
+      },
+      {
+        "y": 0.7677,
+        "cells": [
+          "Global market Sharpe ratio",
+          "0.35"
+        ]
+      },
+      {
+        "y": 0.7392,
+        "cells": [
+          "Risk-free rate",
+          "1.5%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Correlation of US share market with global market",
+          "0.60"
+        ],
+        [
+          "US market Sharpe ratio",
+          "0.40"
+        ],
+        [
+          "Global market Sharpe ratio",
+          "0.35"
+        ],
+        [
+          "Risk-free rate",
+          "1.5%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 22,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【必修】Asset Allocation",
+          "（2026PP） Module 3: Overview of Asset Allocation"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 43,
+    "candidate_rows": [
+      {
+        "y": 0.7967,
+        "cells": [
+          "【必修】Asset Allocation",
+          "（2026PP） Module 4: Principles of Asset Allocation"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_01",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/1资产配置pp.pdf",
+    "page": 48,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Asset Allocation",
+          "（2026PP） Module 5: Asset Allocation with Real-World Constraints"
+        ]
+      },
+      {
+        "y": 0.4559,
+        "cells": [
+          "Interest income",
+          "25%",
+          "25%",
+          "40%",
+          "Which portfolio is most likely"
+        ]
+      },
+      {
+        "y": 0.427,
+        "cells": [
+          "Dividend income",
+          "30%",
+          "45%",
+          "30%"
+        ]
+      },
+      {
+        "y": 0.394,
+        "cells": [
+          "Long-term capital gains",
+          "45%",
+          "30%",
+          "30%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Expected Contribution to Total Return",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Interest income",
+          "25%",
+          "25%",
+          "40%"
+        ],
+        [
+          "Dividend income",
+          "30%",
+          "45%",
+          "30%"
+        ],
+        [
+          "Long-term capital gains",
+          "45%",
+          "30%",
+          "30%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7926,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 1: Overview of Equity Portfolio Management"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 8,
+    "candidate_rows": [
+      {
+        "y": 0.7926,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 2: Overview of Fixed-Income Portfolio Management"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 16,
+    "candidate_rows": [
+      {
+        "y": 0.922,
+        "cells": [
+          "Market Value",
+          "Gain/Loss",
+          "Relative Valuation"
+        ]
+      },
+      {
+        "y": 0.8929,
+        "cells": [
+          "Bond A",
+          "$1,000,000",
+          "$50,000gain",
+          "Overvalued"
+        ]
+      },
+      {
+        "y": 0.8644,
+        "cells": [
+          "Bond B",
+          "$1,000,000",
+          "$50,000 loss",
+          "Undervalued"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Market Value",
+          "Gain/Loss",
+          "Relative Valuation"
+        ],
+        [
+          "Bond A",
+          "$1,000,000",
+          "$50,000 gain",
+          "Overvalued"
+        ],
+        [
+          "Bond B",
+          "$1,000,000",
+          "$50,000 loss",
+          "Undervalued"
+        ]
+      ]
+    ],
+    "review_note": "Bond A/B four-column table checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 18,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 3: Asset Allocation to Alternative",
+          "Investments"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 28,
+    "candidate_rows": [
+      {
+        "y": 0.9176,
+        "cells": [
+          "Current NAV",
+          "$27.6 million"
+        ]
+      },
+      {
+        "y": 0.8744,
+        "cells": [
+          "Capital commitment",
+          "$50.0 million"
+        ]
+      },
+      {
+        "y": 0.8336,
+        "cells": [
+          "Contributed capital to date",
+          "：$25.0 million"
+        ]
+      },
+      {
+        "y": 0.7943,
+        "cells": [
+          "Capital to be contributed",
+          "$15.0 million"
+        ]
+      },
+      {
+        "y": 0.7512,
+        "cells": [
+          "Expected distributions",
+          "$5.5 million"
+        ]
+      },
+      {
+        "y": 0.7125,
+        "cells": [
+          "Expected growth rate",
+          "7%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Current NAV",
+          "$27.6 million"
+        ],
+        [
+          "Capital commitment",
+          "$50.0 million"
+        ],
+        [
+          "Contributed capital to date",
+          "$25.0 million"
+        ],
+        [
+          "Capital to be contributed",
+          "$15.0 million"
+        ],
+        [
+          "Expected distributions",
+          "$5.5 million"
+        ],
+        [
+          "Expected growth rate",
+          "7%"
+        ]
+      ]
+    ],
+    "review_note": "Six-row NAV table checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 30,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 4: An Overview of Private Wealth Management"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 32,
+    "candidate_rows": [
+      {
+        "y": 0.659,
+        "cells": [
+          "Description",
+          "Individual 1",
+          "Individual 2"
+        ]
+      },
+      {
+        "y": 0.6263,
+        "cells": [
+          "Liquid Investments",
+          "200,000"
+        ]
+      },
+      {
+        "y": 0.6013,
+        "cells": [
+          "Cash",
+          "---"
+        ]
+      },
+      {
+        "y": 0.5644,
+        "cells": [
+          "Primary Residence",
+          "100,000",
+          "150,000"
+        ]
+      },
+      {
+        "y": 0.5359,
+        "cells": [
+          "Human Capital",
+          "300,000"
+        ]
+      },
+      {
+        "y": 0.5071,
+        "cells": [
+          "Credit Card Debt",
+          "50,000",
+          "--"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Description",
+          "Individual 1",
+          "Individual 2"
+        ],
+        [
+          "Liquid Investments",
+          "200,000",
+          "100,000"
+        ],
+        [
+          "Cash",
+          "---",
+          "50,000"
+        ],
+        [
+          "Primary Residence",
+          "100,000",
+          "150,000"
+        ],
+        [
+          "Human Capital",
+          "350,000",
+          "300,000"
+        ],
+        [
+          "Credit Card Debt",
+          "50,000",
+          "---"
+        ]
+      ]
+    ],
+    "review_note": "Wealth table checked every cell; OCR omitted multiple Individual 2 and Human Capital entries. OCR dropped several cells but no entire source row."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 37,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 5: Portfolio Management for Institutional Investors"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 39,
+    "candidate_rows": [
+      {
+        "y": 0.6939,
+        "cells": [
+          "Do plan sponsors have a fiduciary responsibility in the case of",
+          "defined contribution plan where plan"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 42,
+    "candidate_rows": [
+      {
+        "y": 0.6565,
+        "cells": [
+          "Company",
+          "Peers"
+        ]
+      },
+      {
+        "y": 0.6283,
+        "cells": [
+          "Debt-to asset ratio",
+          "0.7",
+          "0.5"
+        ]
+      },
+      {
+        "y": 0.5955,
+        "cells": [
+          "Average proft margin （past 5 years）",
+          "9.5%",
+          "6.2%"
+        ]
+      },
+      {
+        "y": 0.5644,
+        "cells": [
+          "Plan funded status",
+          "98%",
+          "87%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Company",
+          "Peers"
+        ],
+        [
+          "Debt-to asset ratio",
+          "0.7",
+          "0.5"
+        ],
+        [
+          "Average profit margin (past 5 years)",
+          "9.5%",
+          "6.2%"
+        ],
+        [
+          "Plan funded status",
+          "98%",
+          "87%"
+        ]
+      ]
+    ],
+    "review_note": "Pension sponsor comparison checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 46,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Portfolio Construction",
+          "（2026PP） Module 6: Trading Costs and Electronic Markets"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page."
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/2组合构建pp.pdf",
+    "page": 47,
+    "candidate_rows": [
+      {
+        "y": 0.653,
+        "cells": [
+          "Trade Trade Price",
+          "Trade Size",
+          "Prevailing Bid",
+          "Prevailing Ask"
+        ]
+      },
+      {
+        "y": 0.6057,
+        "cells": [
+          "#1",
+          "$20.41",
+          "5,000",
+          "$20.38",
+          "$20.41"
+        ]
+      },
+      {
+        "y": 0.5605,
+        "cells": [
+          "#2",
+          "$20.43",
+          "7,000",
+          "$20.40",
+          "$20.43"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Trade",
+          "Trade Price",
+          "Trade Size",
+          "Prevailing Bid",
+          "Prevailing Ask"
+        ],
+        [
+          "#1",
+          "$20.41",
+          "5,000",
+          "$20.38",
+          "$20.41"
+        ],
+        [
+          "#2",
+          "$20.43",
+          "7,000",
+          "$20.40",
+          "$20.43"
+        ]
+      ]
+    ],
+    "review_note": "Two-trade table checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7864,
+        "cells": [
+          "【必修】Performance Measurement",
+          "（2026PP） Module 1: Portfolio Performance Evaluation"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Module heading, no table; source page visually checked."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 6,
+    "candidate_rows": [
+      {
+        "y": 0.5275,
+        "cells": [
+          "Duration",
+          "Duration",
+          "Curve",
+          "Sector",
+          "Bond"
+        ]
+      },
+      {
+        "y": 0.4926,
+        "cells": [
+          "Bucket",
+          "Effect （%）",
+          "Effect （%）",
+          "Allocation（%）",
+          "Selection（%）"
+        ]
+      },
+      {
+        "y": 0.462,
+        "cells": [
+          "Short",
+          "0.15",
+          "0.12",
+          "0.04",
+          "0.00"
+        ]
+      },
+      {
+        "y": 0.427,
+        "cells": [
+          "Mid",
+          "0.23",
+          "0.03",
+          "-0.05",
+          "0.00"
+        ]
+      },
+      {
+        "y": 0.3922,
+        "cells": [
+          "Long",
+          "-1.25",
+          "0.37",
+          "-0.22",
+          "0.13"
+        ]
+      },
+      {
+        "y": 0.3634,
+        "cells": [
+          "Total",
+          "-0.87",
+          "0.52",
+          "-0.23",
+          "0.13"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Duration Bucket",
+          "Duration Effect (%)",
+          "Curve Effect (%)",
+          "Sector Allocation (%)",
+          "Bond Selection (%)"
+        ],
+        [
+          "Short",
+          "0.15",
+          "0.12",
+          "0.04",
+          "0.00"
+        ],
+        [
+          "Mid",
+          "0.23",
+          "0.03",
+          "−0.05",
+          "0.00"
+        ],
+        [
+          "Long",
+          "−1.25",
+          "0.37",
+          "−0.22",
+          "0.13"
+        ],
+        [
+          "Total",
+          "−0.87",
+          "0.52",
+          "−0.23",
+          "0.13"
+        ]
+      ]
+    ],
+    "review_note": "Five-column duration attribution table checked header and all 20 numeric cells."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 12,
+    "candidate_rows": [
+      {
+        "y": 0.0651,
+        "cells": [
+          "Average return",
+          "9.5%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Average return",
+          "9.5%"
+        ]
+      ]
+    ],
+    "review_note": "First row of performance table, continued on source page 13; visually checked."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 13,
+    "candidate_rows": [
+      {
+        "y": 0.9199,
+        "cells": [
+          "Target rate of return",
+          "5.5%"
+        ]
+      },
+      {
+        "y": 0.8932,
+        "cells": [
+          "Standard deviation",
+          "16.0%"
+        ]
+      },
+      {
+        "y": 0.8249,
+        "cells": [
+          "Tracking risk",
+          "A.5%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Target rate of return",
+          "5.5%"
+        ],
+        [
+          "Standard deviation",
+          "16.0%"
+        ],
+        [
+          "Target semi-deviation",
+          "9.0%"
+        ],
+        [
+          "Tracking risk",
+          "4.5%"
+        ]
+      ]
+    ],
+    "review_note": "Four continuation rows checked; OCR missed target semi-deviation and misread 4 as A. OCR dropped entire Target semi-deviation row."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 16,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【必修】Performance Measurement",
+          "（2026PP） Module 2: Investment Manager Selection"
+        ]
+      },
+      {
+        "y": 0.5502,
+        "cells": [
+          "Manager 1",
+          "Manager2",
+          "Manager 3"
+        ]
+      },
+      {
+        "y": 0.5195,
+        "cells": [
+          "5-year Annualized Return （3 Years",
+          "3.5%",
+          "10.6%",
+          "11.7%"
+        ]
+      },
+      {
+        "y": 0.4537,
+        "cells": [
+          "Decision Made （3 Years Ago）",
+          "Fired",
+          "Hired",
+          "Not hired"
+        ]
+      },
+      {
+        "y": 0.423,
+        "cells": [
+          "5-year Annualized Return （Today",
+          "12.2%",
+          "4.2%",
+          "16.5%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Manager 1",
+          "Manager 2",
+          "Manager 3"
+        ],
+        [
+          "5-year Annualized Return (3 Years Ago)",
+          "3.5%",
+          "10.6%",
+          "11.7%"
+        ],
+        [
+          "Decision Made (3 Years Ago)",
+          "Fired",
+          "Hired",
+          "Not hired"
+        ],
+        [
+          "5-year Annualized Return (Today)",
+          "12.2%",
+          "4.2%",
+          "16.5%"
+        ]
+      ]
+    ],
+    "review_note": "Manager selection table header and every cell checked."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 19,
+    "candidate_rows": [
+      {
+        "y": 0.3265,
+        "cells": [
+          "Manager",
+          "LoW",
+          "Low",
+          "High"
+        ]
+      },
+      {
+        "y": 0.2567,
+        "cells": [
+          "Manager",
+          "High",
+          "High",
+          "High"
+        ]
+      },
+      {
+        "y": 0.1951,
+        "cells": [
+          "Manager",
+          "LOW",
+          "High",
+          "Low"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Manager",
+          "Turnover",
+          "Liquidity",
+          "Complexity"
+        ],
+        [
+          "Manager 1",
+          "Low",
+          "Low",
+          "High"
+        ],
+        [
+          "Manager 2",
+          "High",
+          "High",
+          "High"
+        ],
+        [
+          "Manager 3",
+          "Low",
+          "High",
+          "Low"
+        ]
+      ]
+    ],
+    "review_note": "Source uses loose alignment rather than borders; visually checked all three manager rows."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 21,
+    "candidate_rows": [
+      {
+        "y": 0.7228,
+        "cells": [
+          "Upside Capture （%）",
+          "Capture Ratio"
+        ]
+      },
+      {
+        "y": 0.6756,
+        "cells": [
+          "Manager 1",
+          "75",
+          "1.0"
+        ]
+      },
+      {
+        "y": 0.6427,
+        "cells": [
+          "Manager 2",
+          "120",
+          "2.0"
+        ]
+      },
+      {
+        "y": 0.6119,
+        "cells": [
+          "Manager 3",
+          "90",
+          "3.0"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Upside Capture (%)",
+          "Capture Ratio"
+        ],
+        [
+          "Manager 1",
+          "75",
+          "1.0"
+        ],
+        [
+          "Manager 2",
+          "120",
+          "2.0"
+        ],
+        [
+          "Manager 3",
+          "90",
+          "3.0"
+        ]
+      ]
+    ],
+    "review_note": "Three-manager upside table checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 23,
+    "candidate_rows": [
+      {
+        "y": 0.5257,
+        "cells": [
+          "Lockup",
+          "Lockup",
+          "Notification Period"
+        ]
+      },
+      {
+        "y": 0.4906,
+        "cells": [
+          "Type",
+          "Period",
+          "（Days）"
+        ]
+      },
+      {
+        "y": 0.462,
+        "cells": [
+          "Hedge Fund",
+          "Soft",
+          "6 years",
+          "180"
+        ]
+      },
+      {
+        "y": 0.3963,
+        "cells": [
+          "Hedge Fund Hard",
+          "3 years",
+          "360"
+        ]
+      },
+      {
+        "y": 0.3305,
+        "cells": [
+          "Hedge Fund Hard",
+          "3 years",
+          "90"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Lockup Type",
+          "Lockup Period",
+          "Notification Period (Days)"
+        ],
+        [
+          "Hedge Fund 1",
+          "Soft",
+          "6 years",
+          "180"
+        ],
+        [
+          "Hedge Fund 2",
+          "Hard",
+          "3 years",
+          "360"
+        ],
+        [
+          "Hedge Fund 3",
+          "Hard",
+          "3 years",
+          "90"
+        ]
+      ]
+    ],
+    "review_note": "Three hedge fund rows and all period values checked."
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/3业绩度量pp.pdf",
+    "page": 26,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Performance Measurement",
+          "（2026PP） Module 3: Overview of the Global Investment Performance Standards"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Module heading, no table; source page visually checked."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7926,
+        "cells": [
+          "【必修】Derivatives and Risk Management",
+          "（2026PP） Module 1: Options Strategies"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Module heading or prose continuation, no table; source page visually checked."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 16,
+    "candidate_rows": [
+      {
+        "y": 0.4906,
+        "cells": [
+          "Notional amount",
+          "$25 million"
+        ]
+      },
+      {
+        "y": 0.462,
+        "cells": [
+          "Tenor",
+          "5 years"
+        ]
+      },
+      {
+        "y": 0.4328,
+        "cells": [
+          "Payment frequency",
+          "Semiannual"
+        ]
+      },
+      {
+        "y": 0.404,
+        "cells": [
+          "Fixed rate",
+          "2.25%"
+        ]
+      },
+      {
+        "y": 0.3758,
+        "cells": [
+          "6-month reference rate at first swap settlement date",
+          "2.50%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Notional amount",
+          "$25 million"
+        ],
+        [
+          "Tenor",
+          "5 years"
+        ],
+        [
+          "Payment frequency",
+          "Semiannual"
+        ],
+        [
+          "Fixed rate",
+          "2.25%"
+        ],
+        [
+          "6-month reference rate at first swap settlement date",
+          "2.50%"
+        ]
+      ]
+    ],
+    "review_note": "Five-row swap characteristic table checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 20,
+    "candidate_rows": [
+      {
+        "y": 0.4066,
+        "cells": [
+          "Contract multiplier",
+          "$20"
+        ]
+      },
+      {
+        "y": 0.3797,
+        "cells": [
+          "Beta",
+          "1.0"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Price",
+          "$20,400"
+        ],
+        [
+          "Contract multiplier",
+          "$20"
+        ],
+        [
+          "Beta",
+          "1.0"
+        ]
+      ]
+    ],
+    "review_note": "Three-row Nasdaq futures table checked; OCR missed first Price row. OCR dropped entire Price row."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 24,
+    "candidate_rows": [
+      {
+        "y": 0.922,
+        "cells": [
+          "Total market value",
+          "£300,000,000"
+        ]
+      },
+      {
+        "y": 0.8932,
+        "cells": [
+          "Cash component",
+          "£25,000,000"
+        ]
+      },
+      {
+        "y": 0.8665,
+        "cells": [
+          "Current index level",
+          "£7,900"
+        ]
+      },
+      {
+        "y": 0.8357,
+        "cells": [
+          "Futures contract price",
+          "£8,100"
+        ]
+      },
+      {
+        "y": 0.809,
+        "cells": [
+          "Futures beta",
+          "1.0"
+        ]
+      },
+      {
+        "y": 0.7802,
+        "cells": [
+          "Contract multiplier （per index point）",
+          "£10"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Total market value",
+          "£300,000,000"
+        ],
+        [
+          "Cash component",
+          "£25,000,000"
+        ],
+        [
+          "Current index level",
+          "£7,900"
+        ],
+        [
+          "Futures contract price",
+          "£8,100"
+        ],
+        [
+          "Futures beta",
+          "1.0"
+        ],
+        [
+          "Contract multiplier (per index point)",
+          "£10"
+        ]
+      ]
+    ],
+    "review_note": "Six-row futures table checked cell by cell; preserve currency signs exactly as source."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 25,
+    "candidate_rows": [
+      {
+        "y": 0.6283,
+        "cells": [
+          "Beta Contract Multiplier",
+          "Price"
+        ]
+      },
+      {
+        "y": 0.5996,
+        "cells": [
+          "Nikkei 225 Index Futures",
+          "1.0",
+          "¥1,000",
+          "¥40,000"
+        ]
+      },
+      {
+        "y": 0.5729,
+        "cells": [
+          "JGB Bond Futures",
+          "1.0",
+          "¥100,000,000",
+          "¥144"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Beta",
+          "Contract Multiplier",
+          "Price"
+        ],
+        [
+          "Nikkei 225 Index Futures",
+          "1.0",
+          "¥1,000",
+          "¥40,000"
+        ],
+        [
+          "JGB Bond Futures",
+          "1.0",
+          "¥100,000,000",
+          "¥144"
+        ]
+      ]
+    ],
+    "review_note": "Both futures contract rows checked cell by cell."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 27,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Derivatives and Risk Management",
+          "（2026PP）Module 3: Currency Management: An Introduction"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Module heading or prose continuation, no table; source page visually checked."
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/4衍生品pp.pdf",
+    "page": 33,
+    "candidate_rows": [
+      {
+        "y": 0.3634,
+        "cells": [
+          "\"neutral”",
+          "setting."
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Module heading or prose continuation, no table; source page visually checked."
+  },
+  {
+    "bank_id": "2026_pp_05",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/5道德pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7864,
+        "cells": [
+          "【必修】Ethical and Professional Standards",
+          "（2026PP） Module 2: Guidance for Standards I-VII"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Ethics module heading and prose only, no source table; visually checked."
+  },
+  {
+    "bank_id": "2026_pp_05",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/5道德pp.pdf",
+    "page": 39,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【必修】Ethical and Professional Standards",
+          "（2026PP） Module 3: Application of the Code and Standards: Leve |l"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Ethics module heading and prose only, no source table; visually checked."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 1,
+    "candidate_rows": [
+      {
+        "y": 0.7864,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP）Module 1: Index-Based Equity Strategles"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 5,
+    "candidate_rows": [
+      {
+        "y": 0.3224,
+        "cells": [
+          "Sector",
+          "Sector Return",
+          "Sector Weight"
+        ]
+      },
+      {
+        "y": 0.2936,
+        "cells": [
+          "Financials",
+          "8%",
+          "20%"
+        ]
+      },
+      {
+        "y": 0.2645,
+        "cells": [
+          "Industrials",
+          "3%",
+          "45%"
+        ]
+      },
+      {
+        "y": 0.2361,
+        "cells": [
+          "Real Estate",
+          "5%",
+          "35%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Sector",
+          "Sector Return",
+          "Sector Weight"
+        ],
+        [
+          "Financials",
+          "8%",
+          "20%"
+        ],
+        [
+          "Industrials",
+          "3%",
+          "45%"
+        ],
+        [
+          "Real Estate",
+          "5%",
+          "35%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 6,
+    "candidate_rows": [
+      {
+        "y": 0.5729,
+        "cells": [
+          "Sector",
+          "Sector Return",
+          "Sector Weight"
+        ]
+      },
+      {
+        "y": 0.5186,
+        "cells": [
+          "Financials",
+          "8%",
+          "20%"
+        ]
+      },
+      {
+        "y": 0.4804,
+        "cells": [
+          "|Industrials",
+          "3%",
+          "45%",
+          "1.35%"
+        ]
+      },
+      {
+        "y": 0.4411,
+        "cells": [
+          "RealEstate",
+          "5%",
+          "35%",
+          "1.75%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Sector",
+          "Sector Return",
+          "Sector Weight",
+          "Contribution to Return"
+        ],
+        [
+          "Financials",
+          "8%",
+          "20%",
+          "1.60%"
+        ],
+        [
+          "Industrials",
+          "3%",
+          "45%",
+          "1.35%"
+        ],
+        [
+          "Real Estate",
+          "5%",
+          "35%",
+          "1.75%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 11,
+    "candidate_rows": [
+      {
+        "y": 0.7926,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP） Module 2: Active Equity Investing: Strategies"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 21,
+    "candidate_rows": [
+      {
+        "y": 0.3776,
+        "cells": [
+          "Dividend",
+          "Stock",
+          "Forward",
+          "Sector",
+          "Forecasted EPS"
+        ]
+      },
+      {
+        "y": 0.3586,
+        "cells": [
+          "Yield （%）",
+          "Price （$）",
+          "EPS （$）",
+          "Average P/E",
+          "Growth （%）"
+        ]
+      },
+      {
+        "y": 0.2998,
+        "cells": [
+          "2",
+          "72",
+          "6",
+          "12",
+          "2"
+        ]
+      },
+      {
+        "y": 0.2341,
+        "cells": [
+          "2",
+          "0",
+          "80",
+          "4",
+          "25",
+          "5"
+        ]
+      },
+      {
+        "y": 0.1663,
+        "cells": [
+          "3",
+          "7",
+          "54",
+          "3",
+          "18",
+          "4"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Dividend Yield (%)",
+          "Stock Price ($)",
+          "Forward EPS ($)",
+          "Sector Average P/E",
+          "Forecasted EPS Growth (%)"
+        ],
+        [
+          "Stock 1",
+          "2",
+          "72",
+          "6",
+          "12",
+          "2"
+        ],
+        [
+          "Stock 2",
+          "0",
+          "80",
+          "4",
+          "25",
+          "5"
+        ],
+        [
+          "Stock 3",
+          "7",
+          "54",
+          "3",
+          "18",
+          "4"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 23,
+    "candidate_rows": [
+      {
+        "y": 0.9153,
+        "cells": [
+          "Dividend",
+          "Stock",
+          "Forward",
+          "Sector",
+          "Forecasted EPS"
+        ]
+      },
+      {
+        "y": 0.8907,
+        "cells": [
+          "Yield （%）",
+          "Price （$）",
+          "EPS （$）",
+          "Average P/E",
+          "Growth （%）"
+        ]
+      },
+      {
+        "y": 0.8357,
+        "cells": [
+          "6",
+          "51",
+          "3",
+          "17",
+          "5"
+        ]
+      },
+      {
+        "y": 0.768,
+        "cells": [
+          "0",
+          "72",
+          "2",
+          "20",
+          "18"
+        ]
+      },
+      {
+        "y": 0.7002,
+        "cells": [
+          "2",
+          "84",
+          "7",
+          "12",
+          "15"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Dividend Yield (%)",
+          "Stock Price ($)",
+          "Forward EPS ($)",
+          "Sector Average P/E",
+          "Forecasted EPS Growth (%)"
+        ],
+        [
+          "Stock 1",
+          "6",
+          "51",
+          "3",
+          "17",
+          "5"
+        ],
+        [
+          "Stock 2",
+          "0",
+          "72",
+          "2",
+          "20",
+          "18"
+        ],
+        [
+          "Stock 3",
+          "2",
+          "84",
+          "7",
+          "12",
+          "15"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 25,
+    "candidate_rows": [
+      {
+        "y": 0.3696,
+        "cells": [
+          "EPS Growth",
+          "Corporate Governance"
+        ]
+      },
+      {
+        "y": 0.3162,
+        "cells": [
+          "Company 1",
+          "Faster",
+          "Weaker"
+        ]
+      },
+      {
+        "y": 0.2606,
+        "cells": [
+          "Company 2",
+          "Slower",
+          "Weaker"
+        ]
+      },
+      {
+        "y": 0.2051,
+        "cells": [
+          "Company 3",
+          "Slower",
+          "Stronger"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "EPS Growth",
+          "Corporate Governance"
+        ],
+        [
+          "Company 1",
+          "Faster",
+          "Weaker"
+        ],
+        [
+          "Company 2",
+          "Slower",
+          "Weaker"
+        ],
+        [
+          "Company 3",
+          "Slower",
+          "Stronger"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 28,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP）Module 3: Active Equity Investing: Portfolio Construction"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 29,
+    "candidate_rows": [
+      {
+        "y": 0.4251,
+        "cells": [
+          "Long Positions",
+          "Short Positions"
+        ]
+      },
+      {
+        "y": 0.3707,
+        "cells": [
+          "Portfolio A",
+          "120",
+          "0"
+        ]
+      },
+      {
+        "y": 0.316,
+        "cells": [
+          "Portfolio B",
+          "130",
+          "30"
+        ]
+      },
+      {
+        "y": 0.2606,
+        "cells": [
+          "PortfolioC",
+          "0",
+          "100"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Long Positions",
+          "Short Positions"
+        ],
+        [
+          "Portfolio A",
+          "120",
+          "0"
+        ],
+        [
+          "Portfolio B",
+          "130",
+          "30"
+        ],
+        [
+          "Portfolio C",
+          "0",
+          "100"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 32,
+    "candidate_rows": [
+      {
+        "y": 0.9055,
+        "cells": [
+          "Manager A",
+          "Manager B"
+        ]
+      },
+      {
+        "y": 0.854,
+        "cells": [
+          "Active Share",
+          "0.73"
+        ]
+      },
+      {
+        "y": 0.7904,
+        "cells": [
+          "6.5%",
+          "2.7%"
+        ]
+      },
+      {
+        "y": 0.7433,
+        "cells": [
+          "Number of Positions",
+          "40",
+          "36"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Manager A",
+          "Manager B"
+        ],
+        [
+          "Active Share",
+          "0.73",
+          "0.77"
+        ],
+        [
+          "Active Risk",
+          "6.5%",
+          "2.7%"
+        ],
+        [
+          "Number of Positions",
+          "40",
+          "36"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 36,
+    "candidate_rows": [
+      {
+        "y": 0.4559,
+        "cells": [
+          "Active risk （%）",
+          "3.0"
+        ]
+      },
+      {
+        "y": 0.3446,
+        "cells": [
+          "Transfer coefficient",
+          "0.6"
+        ]
+      },
+      {
+        "y": 0.2873,
+        "cells": [
+          "Expected active return （%）",
+          "1.6"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Active risk (%)",
+          "3.0"
+        ],
+        [
+          "Information coefficient",
+          "0.15"
+        ],
+        [
+          "Transfer coefficient",
+          "0.6"
+        ],
+        [
+          "Expected active return (%)",
+          "1.6"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 40,
+    "candidate_rows": [
+      {
+        "y": 0.474,
+        "cells": [
+          "Product 1",
+          "0.78",
+          "19.2",
+          "6.3"
+        ]
+      },
+      {
+        "y": 0.4284,
+        "cells": [
+          "Product 2",
+          "0.77",
+          "14.2",
+          "6.2"
+        ]
+      },
+      {
+        "y": 0.3838,
+        "cells": [
+          "Product 3",
+          "0.42",
+          "14.1",
+          "5.6"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Active Share",
+          "Annualized Volatility (%)",
+          "Expected Annualized Return (%)"
+        ],
+        [
+          "Product 1",
+          "0.78",
+          "19.2",
+          "6.3"
+        ],
+        [
+          "Product 2",
+          "0.77",
+          "14.2",
+          "6.2"
+        ],
+        [
+          "Product 3",
+          "0.42",
+          "14.1",
+          "5.6"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 41,
+    "candidate_rows": [
+      {
+        "y": 0.3799,
+        "cells": [
+          "Long Position",
+          "Short Position",
+          "Cash"
+        ]
+      },
+      {
+        "y": 0.3366,
+        "cells": [
+          "Portfolio 1",
+          "130",
+          "30",
+          "0"
+        ]
+      },
+      {
+        "y": 0.2914,
+        "cells": [
+          "Portfolio 2",
+          "90",
+          "90",
+          "100"
+        ]
+      },
+      {
+        "y": 0.2485,
+        "cells": [
+          "Portfolio 3",
+          "40",
+          "100",
+          "160"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Long Position",
+          "Short Position",
+          "Cash"
+        ],
+        [
+          "Portfolio 1",
+          "130",
+          "30",
+          "0"
+        ],
+        [
+          "Portfolio 2",
+          "90",
+          "90",
+          "100"
+        ],
+        [
+          "Portfolio 3",
+          "40",
+          "100",
+          "160"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 43,
+    "candidate_rows": [
+      {
+        "y": 0.7943,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP） Module 4: Liability-Driven and Index-Based Strategies"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 47,
+    "candidate_rows": [
+      {
+        "y": 0.8664,
+        "cells": [
+          "Benchmark",
+          "Composition",
+          "Duration"
+        ]
+      },
+      {
+        "y": 0.8234,
+        "cells": [
+          "1",
+          "Investment grade corporate bond index",
+          "5.1"
+        ]
+      },
+      {
+        "y": 0.7762,
+        "cells": [
+          "2",
+          "High yield corporate bond index",
+          "9.2"
+        ]
+      },
+      {
+        "y": 0.7331,
+        "cells": [
+          "3",
+          "Sovereign bond index",
+          "8.5"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Benchmark",
+          "Composition",
+          "Duration"
+        ],
+        [
+          "1",
+          "Investment grade corporate bond index",
+          "5.1"
+        ],
+        [
+          "2",
+          "High yield corporate bond index",
+          "9.2"
+        ],
+        [
+          "3",
+          "Sovereign bond index",
+          "8.5"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 50,
+    "candidate_rows": [
+      {
+        "y": 0.6567,
+        "cells": [
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ]
+      },
+      {
+        "y": 0.616,
+        "cells": [
+          "Market value",
+          "$549,500",
+          "$551,800",
+          "$552,970"
+        ]
+      },
+      {
+        "y": 0.5688,
+        "cells": [
+          "Macaulay duration",
+          "4.980",
+          "5.040",
+          "5.310"
+        ]
+      },
+      {
+        "y": 0.5235,
+        "cells": [
+          "Convexity",
+          "84.170",
+          "78.550",
+          "79.850"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Market value",
+          "$549,500",
+          "$551,800",
+          "$552,970"
+        ],
+        [
+          "Macaulay duration",
+          "4.980",
+          "5.040",
+          "5.310"
+        ],
+        [
+          "Convexity",
+          "84.170",
+          "78.550",
+          "79.850"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 51,
+    "candidate_rows": [
+      {
+        "y": 0.3449,
+        "cells": [
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ]
+      },
+      {
+        "y": 0.2998,
+        "cells": [
+          "Cash flow yield",
+          "2.540%",
+          "2.560%",
+          "2.554%"
+        ]
+      },
+      {
+        "y": 0.2526,
+        "cells": [
+          "Money duration",
+          "$1,541,350",
+          "$1,542,250",
+          "$1,541,900"
+        ]
+      },
+      {
+        "y": 0.2094,
+        "cells": [
+          "Convexity",
+          "92.530",
+          "98.732",
+          "95.125"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "",
+          "Portfolio 1",
+          "Portfolio 2",
+          "Portfolio 3"
+        ],
+        [
+          "Cash flow yield",
+          "2.540%",
+          "2.560%",
+          "2.554%"
+        ],
+        [
+          "Money duration",
+          "$1,541,350",
+          "$1,542,250",
+          "$1,541,900"
+        ],
+        [
+          "Convexity",
+          "92.530",
+          "98.732",
+          "95.125"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 57,
+    "candidate_rows": [
+      {
+        "y": 0.7904,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP） Module 5: Yield Curve Strategies"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 62,
+    "candidate_rows": [
+      {
+        "y": 0.9137,
+        "cells": [
+          "Active Portfolio",
+          "Index Portfolio"
+        ]
+      },
+      {
+        "y": 0.8909,
+        "cells": [
+          "Tenor （Years）",
+          "Modified Duration",
+          "Position",
+          "Position"
+        ]
+      },
+      {
+        "y": 0.8664,
+        "cells": [
+          "（in $million）",
+          "（in $million）"
+        ]
+      },
+      {
+        "y": 0.8234,
+        "cells": [
+          "2",
+          "1.68",
+          "30",
+          "30"
+        ]
+      },
+      {
+        "y": 0.7762,
+        "cells": [
+          "5",
+          "4.52",
+          "40",
+          "45"
+        ]
+      },
+      {
+        "y": 0.7308,
+        "cells": [
+          "10",
+          "8.32",
+          "30",
+          "55"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Tenor (Years)",
+          "Modified Duration",
+          "Active Portfolio Position (in $ million)",
+          "Index Portfolio Position (in $ million)"
+        ],
+        [
+          "2",
+          "1.68",
+          "30",
+          "30"
+        ],
+        [
+          "5",
+          "4.52",
+          "40",
+          "45"
+        ],
+        [
+          "10",
+          "8.32",
+          "30",
+          "55"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 63,
+    "candidate_rows": [
+      {
+        "y": 0.922,
+        "cells": [
+          "Tenor",
+          "Active key rate duration （a）",
+          "Index key rate duration （b）"
+        ]
+      },
+      {
+        "y": 0.8891,
+        "cells": [
+          "2 Year",
+          "1.68 ×30/100=0.504",
+          "1.68 × 30/ 130~0.388"
+        ]
+      },
+      {
+        "y": 0.8563,
+        "cells": [
+          "5 Year",
+          "4.52×40/100= 1.808",
+          "4.52×45/130~1.565"
+        ]
+      },
+      {
+        "y": 0.8213,
+        "cells": [
+          "10 Year",
+          "8.32×30/100~2.496",
+          "8.32× 55/130= 3.520"
+        ]
+      },
+      {
+        "y": 0.3736,
+        "cells": [
+          "Tenor （Years）",
+          "Price",
+          "Modified Duration",
+          "Convexity"
+        ]
+      },
+      {
+        "y": 0.3285,
+        "cells": [
+          "2",
+          "104.85",
+          "1.906",
+          "4.7"
+        ]
+      },
+      {
+        "y": 0.2813,
+        "cells": [
+          "6",
+          "111.26",
+          "5.378",
+          "33.4"
+        ]
+      },
+      {
+        "y": 0.2381,
+        "cells": [
+          "12",
+          "116.42",
+          "10.251",
+          "120.5"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Tenor",
+          "Active key rate duration (a)",
+          "Index key rate duration (b)"
+        ],
+        [
+          "2 Year",
+          "1.68 × 30 / 100 = 0.504",
+          "1.68 × 30 / 130 ≈ 0.388"
+        ],
+        [
+          "5 Year",
+          "4.52 × 40 / 100 = 1.808",
+          "4.52 × 45 / 130 ≈ 1.565"
+        ],
+        [
+          "10 Year",
+          "8.32 × 30 / 100 ≈ 2.496",
+          "8.32 × 55 / 130 = 3.520"
+        ]
+      ],
+      [
+        [
+          "Tenor (Years)",
+          "Price",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "2",
+          "104.85",
+          "1.906",
+          "4.7"
+        ],
+        [
+          "6",
+          "111.26",
+          "5.378",
+          "33.4"
+        ],
+        [
+          "12",
+          "116.42",
+          "10.251",
+          "120.5"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 64,
+    "candidate_rows": [
+      {
+        "y": 0.7308,
+        "cells": [
+          "using: %ΔPV Full",
+          "≈ −(ModDur × ΔYield) + [1/2 × Convexity × (ΔYield)²], where ModDur and Convexity reflect"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Formula in prose, not a table; source visibly has (ΔYield)^2."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 65,
+    "candidate_rows": [
+      {
+        "y": 0.8665,
+        "cells": [
+          "Tenor",
+          "Modified"
+        ]
+      },
+      {
+        "y": 0.8563,
+        "cells": [
+          "Coupon",
+          "Yield",
+          "Price",
+          "Convexity"
+        ]
+      },
+      {
+        "y": 0.8419,
+        "cells": [
+          "（Years）",
+          "Duration"
+        ]
+      },
+      {
+        "y": 0.7988,
+        "cells": [
+          "2",
+          "5.0%",
+          "2.5%",
+          "104.85",
+          "1.906",
+          "4.7"
+        ]
+      },
+      {
+        "y": 0.7536,
+        "cells": [
+          "6",
+          "4.0%",
+          "2.0%",
+          "111.26",
+          "5.378",
+          "33.4"
+        ]
+      },
+      {
+        "y": 0.7125,
+        "cells": [
+          "12",
+          "3.0%",
+          "1.5%",
+          "116.42",
+          "10.251",
+          "120.5"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Tenor (Years)",
+          "Coupon",
+          "Yield",
+          "Price",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "2",
+          "5.0%",
+          "2.5%",
+          "104.85",
+          "1.906",
+          "4.7"
+        ],
+        [
+          "6",
+          "4.0%",
+          "2.0%",
+          "111.26",
+          "5.378",
+          "33.4"
+        ],
+        [
+          "12",
+          "3.0%",
+          "1.5%",
+          "116.42",
+          "10.251",
+          "120.5"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 66,
+    "candidate_rows": [
+      {
+        "y": 0.7967,
+        "cells": [
+          "Tenor （Years）",
+          "Coupon",
+          "Yield",
+          "Price"
+        ]
+      },
+      {
+        "y": 0.7433,
+        "cells": [
+          "2",
+          "5.5%",
+          "4.0%",
+          "102.86"
+        ]
+      },
+      {
+        "y": 0.692,
+        "cells": [
+          "5",
+          "4.2%",
+          "3.1%",
+          "105.06"
+        ]
+      },
+      {
+        "y": 0.6405,
+        "cells": [
+          "10",
+          "3.5%",
+          "2.6%",
+          "107.88"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Tenor (Years)",
+          "Coupon",
+          "Yield",
+          "Price"
+        ],
+        [
+          "2",
+          "5.5%",
+          "4.0%",
+          "102.86"
+        ],
+        [
+          "5",
+          "4.2%",
+          "3.1%",
+          "105.06"
+        ],
+        [
+          "10",
+          "3.5%",
+          "2.6%",
+          "107.88"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 67,
+    "candidate_rows": [
+      {
+        "y": 0.4764,
+        "cells": [
+          "Portfolio",
+          "Modified Duration",
+          "Convexity"
+        ]
+      },
+      {
+        "y": 0.4251,
+        "cells": [
+          "Active （25/25/50）",
+          "6.946",
+          "69.8"
+        ]
+      },
+      {
+        "y": 0.3734,
+        "cells": [
+          "Index （Equally weighted）",
+          "5.845",
+          "52.9"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Portfolio",
+          "Modified Duration",
+          "Convexity"
+        ],
+        [
+          "Active (25/25/50)",
+          "6.946",
+          "69.8"
+        ],
+        [
+          "Index (Equally weighted)",
+          "5.845",
+          "52.9"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 70,
+    "candidate_rows": [
+      {
+        "y": 0.8296,
+        "cells": [
+          "Time",
+          "X/AUD Spot Rate"
+        ]
+      },
+      {
+        "y": 0.7575,
+        "cells": [
+          "Today",
+          "6.5%",
+          "5.80"
+        ]
+      },
+      {
+        "y": 0.7041,
+        "cells": [
+          "90 Days",
+          "6.6%",
+          "5.82"
+        ]
+      },
+      {
+        "y": 0.6485,
+        "cells": [
+          "180 Days",
+          "6.7%",
+          "5.85"
+        ]
+      },
+      {
+        "y": 0.5932,
+        "cells": [
+          "270 Days",
+          "5.90"
+        ]
+      },
+      {
+        "y": 0.5377,
+        "cells": [
+          "360 Days",
+          "5.95"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Time",
+          "90-Day Country X Rate",
+          "X/AUD Spot Rate"
+        ],
+        [
+          "Today",
+          "6.5%",
+          "5.80"
+        ],
+        [
+          "90 Days",
+          "6.6%",
+          "5.82"
+        ],
+        [
+          "180 Days",
+          "6.7%",
+          "5.85"
+        ],
+        [
+          "270 Days",
+          "7.0%",
+          "5.90"
+        ],
+        [
+          "360 Days",
+          "–",
+          "5.95"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 71,
+    "candidate_rows": [
+      {
+        "y": 0.4863,
+        "cells": [
+          "Statistic",
+          "Bullet Strategy",
+          "Barbell Strategy"
+        ]
+      },
+      {
+        "y": 0.4474,
+        "cells": [
+          "Investment horizon （years）",
+          "1.0",
+          "1.0"
+        ]
+      },
+      {
+        "y": 0.4025,
+        "cells": [
+          "Average portfolio bond price in Year O （today）",
+          "94.50",
+          "96.00"
+        ]
+      },
+      {
+        "y": 0.3611,
+        "cells": [
+          "Average portfolio bond price in Year 1 （stable yield curve）",
+          "98.00",
+          "99.00"
+        ]
+      },
+      {
+        "y": 0.3224,
+        "cells": [
+          "Expected portfolio effective duration in Year 1",
+          "5.00",
+          "5.00"
+        ]
+      },
+      {
+        "y": 0.2811,
+        "cells": [
+          "Expected portfolio convexity in Year 1",
+          "11.70",
+          "38.00"
+        ]
+      },
+      {
+        "y": 0.2418,
+        "cells": [
+          "Expected change in euro zero-coupon yields",
+          "-0.50%",
+          "-0.50%"
+        ]
+      },
+      {
+        "y": 0.2011,
+        "cells": [
+          "Expected change in the EUR against the USD",
+          "-0.40%",
+          "-0.40%"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Statistic",
+          "Bullet Strategy",
+          "Barbell Strategy"
+        ],
+        [
+          "Investment horizon (years)",
+          "1.0",
+          "1.0"
+        ],
+        [
+          "Average portfolio bond price in Year 0 (today)",
+          "94.50",
+          "96.00"
+        ],
+        [
+          "Average portfolio bond price in Year 1 (stable yield curve)",
+          "98.00",
+          "99.00"
+        ],
+        [
+          "Expected portfolio effective duration in Year 1",
+          "5.00",
+          "5.00"
+        ],
+        [
+          "Expected portfolio convexity in Year 1",
+          "11.70",
+          "38.00"
+        ],
+        [
+          "Expected change in euro zero-coupon yields",
+          "−0.50%",
+          "−0.50%"
+        ],
+        [
+          "Expected change in the EUR against the USD",
+          "−0.40%",
+          "−0.40%"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 73,
+    "candidate_rows": [
+      {
+        "y": 0.7885,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP） Module 6: Fixed-Income Active Management: Credit Strategies"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 83,
+    "candidate_rows": [
+      {
+        "y": 0.3758,
+        "cells": [
+          "Trainee 3",
+          "The EBITDA/Total Assets （or leverage） ratio takes account of working capital changes."
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Trainee 1",
+        "The Debt/Capital (or leverage) ratio is more relevant for analyzing high-yield issuers than investment-grade issuers."
+      ],
+      [
+        "Trainee 2",
+        "The EBITDA/Interest Expense (or coverage) ratio is not suitable for analyzing firms with high cash flow variability."
+      ],
+      [
+        "Trainee 3",
+        "The EBITDA/Total Assets (or leverage) ratio takes account of working capital changes."
+      ]
+    ],
+    "review_note": "Three statements checked against image; adjacent question text removed from table; answer B checked on page 84."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 84,
+    "candidate_rows": [
+      {
+        "y": 0.4208,
+        "cells": [
+          "Rating",
+          "Expected Loss"
+        ]
+      },
+      {
+        "y": 0.4105,
+        "cells": [
+          "Current OAS",
+          "Expected AOAS",
+          "Spread"
+        ]
+      },
+      {
+        "y": 0.3982,
+        "cells": [
+          "Category",
+          "（POD ×LGD）",
+          "Duration"
+        ]
+      },
+      {
+        "y": 0.345,
+        "cells": [
+          "A",
+          "0.80%",
+          "-0.20%",
+          "0.05%",
+          "6.0",
+          "Assuming no change"
+        ]
+      },
+      {
+        "y": 0.3018,
+        "cells": [
+          "Baa",
+          "1.25%",
+          "-0.50%",
+          "0.50%",
+          "5.5"
+        ]
+      },
+      {
+        "y": 0.2587,
+        "cells": [
+          "Ba",
+          "2.40%",
+          "-0.38%",
+          "0.80%",
+          "4.5"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Rating category",
+        "Current OAS",
+        "Expected change in OAS",
+        "Expected loss (POD × LGD)",
+        "Effective spread duration"
+      ],
+      [
+        "A",
+        "0.80%",
+        "-0.20%",
+        "0.05%",
+        "6.0"
+      ],
+      [
+        "Baa",
+        "1.25%",
+        "-0.50%",
+        "0.50%",
+        "5.5"
+      ],
+      [
+        "Ba",
+        "2.40%",
+        "-0.38%",
+        "0.80%",
+        "4.5"
+      ]
+    ],
+    "review_note": "Five columns and three rating rows checked cell by cell; stray 'Assuming no change' moved back into the question."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 86,
+    "candidate_rows": [
+      {
+        "y": 0.9117,
+        "cells": [
+          "Expected Loss（PODx",
+          "Effective Spread"
+        ]
+      },
+      {
+        "y": 0.9011,
+        "cells": [
+          "Rating Category",
+          "Current OAS"
+        ]
+      },
+      {
+        "y": 0.8891,
+        "cells": [
+          "LGD）",
+          "Duration"
+        ]
+      },
+      {
+        "y": 0.846,
+        "cells": [
+          "A",
+          "1.5%",
+          "0.2%",
+          "4.0"
+        ]
+      },
+      {
+        "y": 0.7988,
+        "cells": [
+          "BBB",
+          "2.0%",
+          "0.8%",
+          "5.0"
+        ]
+      },
+      {
+        "y": 0.7556,
+        "cells": [
+          "BB",
+          "3.5%",
+          "2.8%",
+          "6.0"
+        ]
+      }
+    ],
+    "status": "visually_verified",
+    "verified_tables": [
+      [
+        [
+          "Rating Category",
+          "Current OAS",
+          "Expected Loss (POD × LGD)",
+          "Effective Spread Duration"
+        ],
+        [
+          "A",
+          "1.5%",
+          "0.2%",
+          "4.0"
+        ],
+        [
+          "BBB",
+          "2.0%",
+          "0.8%",
+          "5.0"
+        ],
+        [
+          "BB",
+          "3.5%",
+          "2.8%",
+          "6.0"
+        ]
+      ]
+    ],
+    "review_note": "Every visible table row and column compared with source scan."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 93,
+    "candidate_rows": [
+      {
+        "y": 0.7926,
+        "cells": [
+          "【选修】Portfolio Management Pathway",
+          "（2026PP） Module 7: Trade Strategy and Execution"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Section header falsely classified as a table."
+  },
+  {
+    "bank_id": "2026_pp_06",
+    "source_pdf": "original_files/2026_mock_exam/付费pp/6组合管理pp.pdf",
+    "page": 106,
+    "candidate_rows": [
+      {
+        "y": 0.2276,
+        "cells": [
+          "+1 × (50.70 − 50) / 50 × 10⁴",
+          "= 17.551 217.6 bps"
+        ]
+      }
+    ],
+    "status": "false_positive",
+    "review_note": "Formula in prose, not a table; source B calculation visibly has 10^4. Source C calculation appears to print 104 without superscript."
+  }
+]

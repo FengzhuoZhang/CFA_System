@@ -1,8 +1,8 @@
 # CFA extraction code
 
-These are the scripts and OCR records used to create the 11 LaTeX files in
-`../extracted_files` from `../original_files`. The Python scripts now target the
-renamed `extracted_files` directory. The manual equation and table transcriptions
+These are the scripts and OCR records used to create LaTeX files in
+`../extracted_files` from `../original_files`. The Python scripts target the
+renamed `extracted_files` directory. Manual equation and table transcriptions
 are embedded in the conversion scripts and override files.
 
 ## Rebuild
@@ -36,6 +36,38 @@ files must retain their current names in `original_files`.
 | Core 4 `题目.docx` | Pandoc, then `docx/transform_core4.py` |
 | Core 5 `题库.docx` | Pandoc, then `docx/transform_core5.py` |
 | Pathway `题库.docx` | Pandoc, then `docx/transform_pathway.py` |
+| `2022_2025_mock_exam` PDF sessions and answer keys | `pdf/extract_2022_2025_mock_exams.py` |
+| `2026_mock_exam` scanned mock questions, answers, and PP files | `pdf/ocr_2026_exam.py`, `pdf/ocr_2026_vision.swift`, then `pdf/build_2026_exam_tex.py` |
+| `PZ_exam` scanned PDF question banks with answers | `pdf/extract_pz_exams.py`, `pdf/pz_vision_jsonl.swift` |
+
+The three exam extractors save one paired LaTeX file for each question paper or
+self-contained exam PDF. Output `.tex` and `.pdf` stems match the corresponding
+original question PDF stems, including the Chinese 2026 filenames. The
+extractors join OCR-wrapped prose into complete sentences while retaining
+separate options, questions, answers, formulas, and table rows. Their
+structured per-question records are in
+`qa/2022_2025_mock_items.json`, `qa/2026_mock_items.json`, and
+`qa/pz_exam_items.json`; `website/build_exam_questions.py` uses them to build
+the three exam pages and their shared wrong-question set. The accompanying
+`qa/*report.json` files record pairing and OCR checks. The `rebuild.py` command
+above applies to the original note and Word sources; run the matching exam
+extractor when its source PDFs change.
+Run `python3 extraction_codes/qa/check_exam_line_reflow.py` after an exam
+rebuild to flag any likely prose continuations still split across lines.
+
+The scanned-exam table audits are `qa/pz_verified_tables.json` and
+`qa/2026_mock_table_audit.json`, with the latter's cell-by-cell corrections in
+`qa/2026_table_review_root.json` and `qa/2026_table_review_agent2.json`.
+`qa/render_2026_table_crops.py` renders temporary source regions for review,
+and `qa/2026_table_review_root.py` reproduces its PP1/PP6 review record.
+`qa/2026_ocr_proofread_report.json` records the follow-up correction of
+recurring OCR errors and explicit option labels in the 2026 exams.
+The follow-up PZ visual reviews are saved in `qa/pz_remaining_*.json`.
+Each file records its reviewed source pages, exact table rows or bounded
+replacement regions, and any false table detections. `pdf/extract_pz_exams.py`
+loads these records when rebuilding the paired LaTeX and website question data.
+`qa/pz_table_proofread_coverage.json` checks dense-table page coverage and
+confirms that verified table cells reach the structured website question data.
 
 `docx/postprocess_docx.py` is imported by the Core 4, Core 5, and Pathway
 transforms and applies their page and table formatting before they write the

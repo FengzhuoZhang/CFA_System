@@ -1,0 +1,858 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage{amsmath,amssymb,graphicx,geometry,array,tabularx,longtable}
+\geometry{margin=21mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\emergencystretch=3em
+\begin{document}
+
+\section*{1-2026mock\_pm\_pp11题}
+% Answer source: original_files/2026_mock_exam/付费mock/mock答案/2026mock_pm_pp11.pdf
+% Question source: original_files/2026_mock_exam/付费mock/mock题/1-2026mock_pm_pp11题.pdf
+
+% Source PDF page 1
+
+\subsection*{案例分析题}
+\subsection*{Question 1}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent John Robinson is an investment consultant specializing in fixed-income credit strategies. He meets with his client, Ana Smith, a pension fund portfolio manager.\par
+\noindent Robinson describes a credit valuation model based on default probability and recovery rate that he uses to estimate credit spreads. Using ExtraWire Inc. as an example, he notes that the company has an outstanding second lien bank loan maturing in three years with a spread of 208 bps. ExtraWire is considering issuing a new senior unsecured bank loan with the same maturity. The average historical corporate debt recovery rate is 29\% for second lien loans and 44\% for senior unsecured bank loans. Robinson estimates the credit spread for the new loan.\par
+\noindent Next, Robinson shows how credit default swap （CDS） contracts of the same issuer can be used for portfolio strategies given a specific credit spread view. As an example, he structures a long-short duration-neutral strategy starting with a \$20 million notional, 10-year CDS contract. He estimates the return of the strategy where the 5-year CDS spread decreases by 5 bps and the 10-year CDS spread increases by 10 bps from their current levels shown in Exhibit 1.\par
+
+% Source PDF page 2
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+ & Current & CDS Effective\\
+ & CDS Spread & Spread Duration\\
+5 years & 125 bps & 4.889\\
+10 years & 170 bps & 8.375\\
+\end{tabularx}
+\end{center}
+\noindent Smith and Robinson discuss tail risk management and value-at-risk （VaR） models in the context of a defined benefit pension fund. The fund's portfolio contains embedded options, and Smith asks Robinson how to estimate the expected 1-month loss on the portfolio if losses exceed the VaR threshold.\par
+\noindent Smith considers buying a bond issued by LotsaStorage Inc. that has an effective spread duration of 7 and a credit spread of 250 bps. She wants to understand the impact of a change in the credit spread on the bond's expected return. Assuming a 40\% recovery rate and a 1.5\% annualized probability of default, Robinson computes the expected excess spread return if the bond is held for one year and the credit spread falls to 225 bps.\par
+\noindent The credit spread for ExtraWire's new senior unsecured bank loan is closest to：\par
+\noindent \textbf{A.} 1.08\%.\par
+\noindent \textbf{B.} 1.37\%.\par
+\noindent \textbf{C.} 1.64\%.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because this answer calculates the credit spread using an incorrect equation：\par
+\noindent POD = Spread x （RRsenior unsecured loan - RRsecond lien loan） / RRsecond lien loan\par
+\noindent POD = 208 bps x （44\%-29\%） / 29\% = 107.59 bps = 1.08\%\par
+\noindent B.Incorrect because this answer calculates the credit spread using an incorrect equation：\par
+\noindent POD = Spread × RRsecond lien loan / RRsenior unsecured loan\par
+\noindent POD = 208 bps X 29\% / 44\% = 137.09 bps = 1.37\%\par
+
+% Source PDF page 3
+
+\noindent C.Correct because using the probability of default （POD） approximation, the current second lien bank loan recovery rate （RR） is used to estimate ExtraWire's POD：\par
+\noindent POD = Spread /LGD, and\par
+\noindent LGD = （1 -RR）\par
+\noindent POD = 208 bps / （1-29\%）=292.96 bps\par
+\noindent With the POD estimated, the expected credit spread of the new senior unsecured bank loan is calculated as follows：\par
+\noindent Credit spread = POD × LGD = POD × (1 − RR) = 292.96 bps × 0.56 = 164.06 bps = 1.64\%\par
+\subsection*{Question 2}
+\noindent The net return of the long-short duration-neutral strategy in Robinson's CDS spread example is closest to：\par
+\noindent \textbf{A.} \$83,750.\par
+\noindent \textbf{B.} \$251,250.\par
+\noindent \textbf{C.} \$370,682.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because this answer calculates the two bonds' net portfolio return under the wrong strategy， going long protection on the 5-year bond and long protection on the 10-year bond.\par
+\noindent The return is calculated as follows：\par
+\noindent Step 1: Calculate the 5-year CDS contract notional that matches the basis point value （BPV） of a \$20 million notional as follows：\par
+\noindent BPV 5y CDS = EffSpreadDur 10y / EffSpreadDur 5y × \$20,000,000\par
+\noindent BPV 5y CDS = 8.375 / 4.889 × \$20,000,000 = \$34,260,585\par
+\noindent Step 2: Calculate portfolio net gain\par
+\noindent 5y long protection = +\$34,260,585 x （-5 bps x 4.889） = -\$83,750\par
+\noindent 10y long protection = +\$20,000,000 x （10 bps × 8.375） = \$167,500\par
+\noindent Net return =-\$83,750 + \$167,500 = \$83,750\par
+
+% Source PDF page 4
+
+\noindent B.Correct because, under Robinson's CDS spread scenario, the appropriate long-short strategy is to short protection on the 5-year bond （where the spread is expected to decrease by 5 bps） and go long protection on the 10-year bond （where the spread is expected to increase by 10 bps）.\par
+\noindent The return is calculated as follows：\par
+\noindent Step 1: Calculate the 5-year CDS contract notional that matches the basis point value （BPV） of a \$20 million notional as follows：\par
+\noindent BPV 5y CDS = EffSpreadDur 10y / EffSpreadDur 5y × \$20,000,000\par
+\noindent BPV 5y CDS = 8.375 / 4.889 × \$20,000,000 = \$34,260,585\par
+\noindent Step 2: Calculate portfolio net return\par
+\noindent 5y short protection = -\$34,260,585 x （-5 bps x 4.889）= \$83,750\par
+\noindent 10y long protection = +\$20,000,000 x （10 bps × 8.375） = \$167,500\par
+\noindent Net return = \$83,750 + \$167,500 = \$251,250\par
+\noindent C.Incorrect because this answer uses the 5-year CDS contract notional for both long and short positions as follows：\par
+\noindent Step 1: Calculate the 5-year CDS contract notional that matches the basis point value （BPV） of a \$20 million notional as follows：\par
+\noindent BPV 5y CDS = EffSpreadDur 10y / EffSpreadDur 5y x \$20,000,000\par
+\noindent BPV 5y CDS = 8.375/ 4.889 x \$20,000,000 = \$34,260,585\par
+\noindent Step 2: Calculate portfolio net return\par
+\noindent 5y short protection = -\$34,260,585 × （-5 bps x 4.889） = \$83,750\par
+\noindent 10y long protection = +\$34,260,585 × （10 bps x 8.375）= \$286,932\par
+\noindent Net return = \$83,750 +\$286,932 = \$370,682\par
+\subsection*{Question 3}
+\noindent Robinson's response to Smith regarding how to best estimate the loss for the defined benefit pension fund is that she should use：\par
+\noindent \textbf{A.} relative VaR based on historical simulation.\par
+
+% Source PDF page 5
+
+\noindent \textbf{B.} conditional VaR based on Monte Carlo analysis.\par
+\noindent \textbf{C.} incremental VaR based on the parametric method.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because relative VaR is a model used to evaluate the portfolio positions versus a benchmark index. There is no benchmark index indicated for the pension plan and relative VaR does not provide an expected loss above the VaR threshold.\par
+\noindent B.Correct because conditional value at risk （CVaR）， also referred to as expected shortfall or expected tail loss， measures the average loss over a specific time period conditional on that loss exceeding the VaR threshold. The pension plan also holds bonds with embedded options, which can be best analyzed for return using a Monte Carlo analysis.\par
+\noindent C.Incorrect because incremental VaR measures the impact of a specific portfolio position change on VaR, which is not the objective as per the vignette. In addition, the parametric method is not well suited for option-based portfolios.\par
+\subsection*{Question 4}
+\noindent The expected excess spread return on the LotsaStorage bond is closest to：\par
+\noindent \textbf{A.} 165 bps.\par
+\noindent \textbf{B.} 335 bps.\par
+\noindent \textbf{C.} 365 bps.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because this answer reverses the sign on the second and third terms for calculating the expected excess spread return as follows：\par
+\noindent E［ExcessSpread］ = SpreadO + （EffSpreadDur × Delta spread） + （POD × LGD）\par
+
+% Source PDF page 6
+
+\noindent E［ExcessSpread］ = 250 bps + （7 x （-25 bps）） + （150 bps × 60\%） = 165 bps\par
+\noindent B.Correct because the expected excess spread return is calculated with the following equation：\par
+\noindent E［ExcessSpread］ = SpreadO - （EffSpreadDur × Delta spread） - （POD × LGD） where：\par
+\noindent ElExcessSpread］ = Expected excess spread\par
+\noindent SpreadO = Initial credit spread （250 bps）\par
+\noindent EffSpreadDur = Effective spread duration （7 years）\par
+\noindent Delta spread = Change in spread （-25 bps = 225 bps - 250 bps）\par
+\noindent POD = Probability of default （150 bps）\par
+\noindent LGD = Loss given default （60\% = 1-40\% Recovery rate）\par
+\noindent Therefore：\par
+\noindent E［ExcessSpread］ = SpreadO - （EffSpreadDur × Delta spread） - （POD × LGD）\par
+\noindent E［ExcessSpread］ = 250 bps - （7 × （-25 bps）） - （150 bps × 60\%） = 335 bps\par
+\noindent C.Incorrect because this answer uses the recovery rate in place of the LGD （i.e.， 40\% instead of the correct 60\%） as follows：\par
+\noindent E［ExcessSpread］ = Spread0 - （EffSpreadDur × Delta spread） - （POD × LGD）\par
+\noindent E［ExcessSpread］ = 250 bps -（7 x （-25 bps））-（150 bps x 40\%） = 365 bps\par
+\subsection*{Question 5}
+\textbf{TOPIC: PORTFOLIO CONSTRUCTION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+
+% Source PDF page 7
+
+\noindent Kayla Maxwell is an investment consultant serving insurance companies and banks.\par
+\noindent Maxwell meets with Jason Brown, who is the chief financial officer of a publicly traded life insurance company， Safety Inc. Brown expects a significant change in the composition of total product revenue in the next two years as shown in Exhibit 1. Maxwell evaluates the effect of these changes on Safety's risk tolerance.\par
+\medskip\textbf{Exhibit 1}\par
+\noindent Current Composition Expected Composition\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Product & （\% of Total & （\% of Total\\
+ & Product Revenue） & Product Revenue）\\
+Whole and term life insurance & 28\% & 16\%\\
+Universal life insurance & 31\% & 23\%\\
+Variable life insurance & 7\% & 19\%\\
+Fixed annuities & 19\% & 13\%\\
+Variable annuities & 15\% & 29\%\\
+Total & 100\% & 100\%\\
+\end{tabularx}
+\end{center}
+\noindent Brown asks Maxwell to review Safety' s strategic financial plan for the next three years. Brown is interested whether certain items on the plan might be viewed as contributing factors to systemic risk by Safety' s regulator. He asks Maxwell to review the following three items：\par
+\noindent Item 1: Safety will liquidate 5\% of its high-yield bond holdings and use the proceeds to buy short-term US Treasuries in the next three months.\par
+\noindent Item 2: Safety will reduce off-balance-sheet guarantees by 25\% by the end of next year.\par
+\noindent Item 3: Safety plans to increase the amount of repurchases of common equity by 5\% annually.\par
+\noindent Maxwell next prepares a presentation for another client, Affiliate Bancorp, a publicly-traded bank. Maxwell calculates the interest rate sensitivity and volatility of Affiliate's equity capital using the information shown in Exhibit 2.\par
+
+% Source PDF page 8
+
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Equity capital ratio & 10\%\\
+Modified duration of assets & 2.2\\
+Modified duration of liabilities & 1.6\\
+Change in yield on liabilities per 1\% change in yield on asset portfolio & 75 bps\\
+Market capitalization (\$ billion) & 8\\
+\end{tabularx}
+\end{center}
+\noindent Affiliate's CFO is evaluating a recent proposal that increases the prepayment penalties on new commercial loans made by the bank. Maxwell researches the effect of this proposal on the volatility of Affiliate's equity capital.\par
+\noindent Determine the most likely effect on Safety's risk tolerance of the expected change in the composition of total product revenue.\par
+\noindent （Decrease, No effect, Increase） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Exhibit 1 shows that Brown expects the total contribution of variable-rate products will increase from 22\% to 48\% （or implicitly the contribution of fixed-rate products will decrease）.\par
+\noindent Since variable-rate products shifts the investment risk from the insurance company to policyholders through separate accounts, the insurance company' s risk burden should decline resulting in higher risk tolerance.\par
+\noindent A similar argument uses the mathematical framework of equity capital volatility. Variable annuities increase the correlation between changes in liabilities and assets while diminishing the relevance of volatilities of changes in liabilities and assets. This results in lower equity volatility and greater investment flexibility provided by the insurance regulators.\par
+\subsection*{Question 6}
+\noindent Determine the item from Safety' s strategic financial plan that its regulator should view as a factor contributing to systemic risk.\par
+
+% Source PDF page 9
+
+\noindent （Item 1, Item 2, Item 3） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Regulators are intensely focused on capital adequacy, liquidity and leverage to mitigate systemic or contagion risk. Item 3 is the only item in the strategic financial plan that will most likely to contribute to systemic risk because larger repurchase amounts imply lower liquidity （since repurchases reduce the cash balance of the firm） and higher leverage （due to lower equity capital）. Consistently, one of the requirements that regulators have imposed to bolster the financial system post 2008-2009 is limiting payout of dividends and repurchases of common equity.\par
+\noindent Other items are unlikely to be contributing risk factors from Safety' s regulator's perspective because Item 1 increases the quality of Safety's holdings, implying higher liquidity and capital adequacy, and Item 2 implies lower leverage.\par
+\subsection*{Question 7}
+\noindent Calculate the market value （in \$） of Affiliate' s equity capital if the yield on its asset portfolio immediately declines by 20 bps.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Maxwell needs to calculate the modified duration of Affiliate' s equity capita （DE*）using the equation below：\par
+\noindent DE* = （A/E） DA* - （A/E -1） DL*（Ai/Ay） where DA*： modified duration of assets DL*： modified duration of liabilities Li/Ay： \% change in yield on liabilities to 1\% change in yield on asset portfolio A/E: ratio of assets to equity\par
+\noindent The vignette provides that DA* = 2.2, DL*= 1.6 and Ai/Ay = 0.75.\par
+\noindent Also, 10\% equity capital ratio （E/A）， implies\par
+\noindent 10 for ratio of assets to equity （1/10\% = 10）.\par
+
+% Source PDF page 10
+
+\noindent Therefore\par
+\noindent DE* = （A/E） DA* - （A/E -1） DL*（Ai/Ay）\par
+\noindent DE* = 10*2.2-9*1.6*0.75 = 11.2\par
+\noindent For a 20 bps decline in the yield of asset portfolio, the market value of expected to increase by 2.24\%\par
+\noindent （11.2*0.2\%= 2.24\%）.\par
+\noindent Therefore, the market value of Affiliate's equity will become \$8,179,200,000（\$8b*1.0224 = \$8.1792b）\par
+\subsection*{Question 8}
+\noindent Determine the most likely effect of the prepayment penalty proposal on the volatility of Affiliate' s equity capital.\par
+\noindent （Decrease, No effect, Increase） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Loan prepayments accelerate when interest rates decline. All else constant, declining interest rates will increase the value of fixed-rate liabilities of the bank and reduce the value of the bank's equity. Banks can offset this reduction by requiring prepayment penalties on its loans. In other words, increase in the value of liabilities will be offset （at least partially） by an increase in assets of the bank （prepayment penalty）. Imposing prepayment penalties strengthens the correlation between the value of Affiliate's assets and the value of its liabilities, which will lower the volatility of Affiliate' s equity.\par
+\subsection*{Question 9}
+
+% Source PDF page 11
+
+\textbf{TOPIC: ETHICAL AND PROFESSIONAL STANDARDS}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Adrianne Grayson, CFA, is an equity analyst covering the energy sector for Ellivro Bank. Grayson writes both company research reports and industry sector reports. She is recognized as an expert on the sustainable energy industry.\par
+\noindent An energy industry trade group that publishes a newsletter on sustainable energy offers Grayson an assignment to write articles, independent of her work at Ellivro. Grayson would receive compensation for each article she writes but the articles would not include stock recommendations.\par
+\noindent Ellivro allows each equity analyst to trade the securities of the companies they individually cover, provided the analyst does not trade during a 5-day blackout period beginning at the time the analyst's research report on the company is published. Employees are also required to submit all securities holdings for compliance review at the end of each quarter.\par
+\noindent Moclon Power is a large-cap company covered by Grayson's colleague, Scott Meero, a widely respected analyst. Meero publishes a report in which he changes his recommendation on Moclon to "sell". Two days after Meero's report is published, Grayson purchases shares of Moclon in her personal account.\par
+\noindent Grayson decides to leave Ellivro to start her own independent research firm. At her new firm, Grayson is approached separately by three energy companies to author issuer-paid research reports. The companies make the following compensation offers： Company A： €6,000 per quarter for publishing a minimum of one report each quarter Company B： €1,000 per published report, provided the report is approved by the energy company Company C： €3,000 plus company stock warrants per published report, regardless of the recommendation Grayson notices that there is a lack of coverage on penny stocks in the energy sector, and she wants to increase the visibility of such lesser-known and cheaply priced companies. She creates a weekly newsletter for paid subscribers, providing both fundamental and technical analysis of penny stocks. In the newsletter， Grayson also provides facts and opinions about "hot" penny stock picks and other topics that are commonly discussed on popular online trading forums. She notices that, as her subscriber numbers grow, the trading volume of the penny stocks she covers increases.\par
+
+% Source PDF page 12
+
+\noindent According to the Standards, must Grayson obtain written consent from Ellivro to accept the offer from the industry trade group？\par
+\noindent \textbf{A.} Yes\par
+\noindent \textbf{B.} No, because the industry trade group is not a competitor of Ellivro\par
+\noindent \textbf{C.} No, because she will not make stock recommendations in the articles\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because, according to Standard IV（B） Additional Compensation Arrangements, Members and Candidates must not accept gifts, benefits, compensation, or consideration that competes with or might reasonably be expected to create a conflict of interest with their employer's interest unless they obtain written consent from all parties involved. The assignment for the industry trade group would create a conflict of interest with Ellivro's interest because Grayson would be compensated and the time spent writing articles could detract from her ability to fulfill her responsibilities at Ellivro. Therefore, Grayson must obtain written consent from Ellivro before she can accept the offer.\par
+\noindent B.Incorrect because Standard IV（B） requires members and candidates to obtain written permission from their employer before accepting compensation or other benefits from third parties for any services that might create a conflict with their employer's interest. The assignment for the industry trade group would create a conflict of interest with Ellivro's interest because Grayson would be compensated and the time spent writing articles could detract from her ability to fulfill her responsibilities at Ellivro. The fact that the energy industry trade group is not a competitor of Ellivro is irrelevant in this case—without written consent from Ellivro， Grayson cannot accept the offer.\par
+\noindent C.Incorrect because Standard IV（B） requires members and candidates to obtain written permission from their employer before accepting compensation or other benefits from third parties for any services that might create a conflict with their employer's interest. The assignment for the industry trade group would create a conflict of interest with Ellivro's interest because Grayson would be compensated and the time spent writing articles could detract from her ability to fulfill her responsibilities at Ellivro. Even though Grayson's articles will not include stock recommendations, without written consent from Ellivro she cannot accept the offer.\par
+
+% Source PDF page 13
+
+\subsection*{Question 10}
+\noindent Did Grayson comply with the Standards with regard to her recent purchase of Moclon Power shares？\par
+\noindent \textbf{A.} Yes\par
+\noindent \textbf{B.} No, because her trade was contrary to Ellivro's recommendation\par
+\noindent \textbf{C.} No, because she purchased the shares less than five days after Meero's report was published\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because, according to Standard VI（B） Priority of Transactions, investment transactions for clients and employers must have priority over investment transactions in which a member or candidate is the beneficial owner. In the case, as per Ellivro's policy, Grayson does not cover Moclon and therefore the blackout period does not apply to her. Furthermore, cllents are not disadvantaged by Grayson's purchase when the firm's recommendation is changing to sell.\par
+\noindent B.Incorrect because the Standards do not prohibit members and candidates from trading against their employer's recommendation. Standard VI（B） states that nothing is inherently unethical about individual managers, advisers, or mutual fund employees making money from personal investments as long as the client is not disadvantaged by the trade. In this case, clients are not disadvantaged by Grayson's purchase when the firm's recommendation is changing to sell.\par
+\noindent C.Incorrect because, according to Standard VI（B） Priority of Transactions, investment transactions for clients and employers must have priority over investment transactions in which a member or candidate is the beneficial owner. In the case, as per Ellivro's policy, Grayson does not cover Moclon and therefore the blackout period does not apply to her. Furthermore, clients are not disadvantaged by Grayson's purchase when the firm's recommendation is changing to sell.\par
+
+% Source PDF page 14
+
+\subsection*{Question 11}
+\noindent According to the Standards, which company's issuer-paid research offer is Grayson permitted to accept？\par
+\noindent \textbf{A.} Company A\par
+\noindent \textbf{B.} Company B\par
+\noindent \textbf{C.} Company C\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because, according to Standard I（B） Independence and Objectivity, members and candidates must not offer, solicit, or accept any gift, benefit, compensation, or consideration that reasonably could be expected to compromise their own or another's independence and objectivity. Independent analysts must strictly limit the type of compensation that they accept for conducting issuer-paid research. Best practice is for independent analysts, prior to writing their reports, to negotiate only a flat fee for their work that is not Iinked to their conclusions or recommendations. In the case, the offer from Company A of a flat quarterly fee has no direct or indirect influence on the conclusions or recommendations of the report.\par
+\noindent B.Incorrect because, according to Standard I（B）， independent analysts must strictly limit the type of compensation that they accept for conducting issuer-paid research. Compensation that might influence the research report could be direct, such as payment based on the conclusions of the report. In the case， Company B requires approval of the report, which may incentivize Grayson to avoid negative coverage in order to continue being paid by Company B.\par
+\noindent C.Incorrect because, according to Standard I（B）， independent analysts must strictly limit the type of compensation that they accept for conducting issuer-paid research. Compensation that might influence the research report could be indirect, such as stock warrants or other equity instruments that could increase in value on the basis of positive coverage in the report. Even though the compensation is not linked to the recommendation, the stock warrants provide an incentive for a positive recommendation that could cause the value of Grayson's warrants to increase.\par
+
+% Source PDF page 15
+
+\subsection*{Question 12}
+\noindent With respect to her newsletter covering penny stocks, does Grayson violate the Standard relating to market manipulation？\par
+\noindent \textbf{A.} No\par
+\noindent \textbf{B.} Yes, because she engages in transaction-based manipulation\par
+\noindent \textbf{C.} Yes, because she engages in information-based manipulation\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because, according to Standard II（B） Market Manipulation, members and candidates must not engage in practices that distort prices or artificially inflate trading volume with the intent to mislead market participants. In the case, Grayson does not have an intent to mislead market participants. She does not disseminate false or misleading information （information-based manipulation）， as she only provides facts and opinions on the stock picks and related topics found on the trading forums. She also does not engage in transactions that deceive or would be likely to mislead market participants （transaction-based manipulation）， even though her newsletter may have led subscribers to trade more in penny stocks.\par
+\noindent B.Incorrect because Grayson does not engage in transactions that deceive or would be likely to mislead market participants （transaction-based manipulation）. She does not have the intent to mislead market participants, even though her newsletter may have led subscribers to trade more in penny stocks.\par
+\noindent C.Incorrect because Grayson does not disseminate false or misleading information （information-based manipulation）， as she only provides facts and opinions on the stock picks and related topics found on the trading forums.\par
+
+% Source PDF page 16
+
+\subsection*{Question 13}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Shubhi Dash advises institutional investors on index-based equity strategies. She meets with two clients： Sonir Insurance and Kasmi Asset Management.\par
+\noindent Sonir Insurance is a company with incorporation and operations in a jurisdiction that requires realized capital gains and losses in pooled investment vehicles to be passed through to investors. Sonir would like to add a pooled investment vehicle to their investment portfolio that would offer high tax efficiency. Dash considers Sonir using either a mutual fund or an ETF.\par
+\noindent Kasmi Asset Management manages several developed and emerging market index-based equity funds. Dash reviews the performance of Fund 1 and Fund 2.\par
+\noindent Both use full replication and are benchmarked to the S\&P 500.\par
+\noindent The S\&P 500 index had a return of -0.54\% over the last 12-month period. Dash gathers the relevant information regarding the two funds in Exhibit 1 to evaluate the outperformance of Fund 2 relative to Fund 1.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+ & Fund 1 & Fund 2\\
+12-month total return & -0.60\% & -0.52\%\\
+Cash holdings & 0.12\% & 2.13\%\\
+Expense ratio & 0.05\% & 0.08\%\\
+\end{tabularx}
+\end{center}
+\noindent Kasmi would like to create a new global fund benchmarked to the FTSE Global All Cap Index. The index has over 9,000 constituents and Dash models a full replication of the index. He observes that the tracking error has a pattern where it initially decreases as more stocks are added to the fund, but increases as the fund's portfolio approaches full replication.\par
+\noindent Kasmi's emerging markets index-based equity fund is benchmarked to the MSCI Emerging Markets Index and has built up a cash surplus. The portfolio's beta has drifted away from its target and Dash proposes using one of the following derivatives overlay strategies to fix this deviation：\par
+
+% Source PDF page 17
+
+\noindent Strategy 1: A futures contract on the MSCl Emerging Markets Index\par
+\noindent Strategy 2: An equity index swap, tailored to the MSCI Emerging Markets Index\par
+\noindent Determine the most suitable pooled investment vehicle for Sonir.\par
+\noindent （Mutual fund, ETF Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent All else equal, for jurisdictions that require capital gains and losses to be passed through to investors like the US, an ETF has greater tax efficiency than a similarly managed mutual fund. Managers of mutual funds must sell their portfolio holdings to fulfill shareholder redemptions, creating a taxable event where gains and losses are realized. ETFs have the advantage of accommodating those redemptions through an in-kind delivery of stock, which is the redemption process. Capital gains are not recorded when a redemption is fulfilled through an in-kind delivery of securities, so the taxable gain/loss passed to the investor becomes smaller.\par
+\subsection*{Question 14}
+\noindent Explain the most likely reason for Fund 2 outperforming Fund 1.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Fund 2 holds significantly more cash （2.13\%） compared to Fund 1 （0.12\%）. During a period where the S\&P 500 generated a negative return （-0.54\%）， holding a larger proportion of cash would reduce the negative mpact on the fund's performance. The effect of cash drag on portfolio value is negative when the market is rising and positive when it is talling.\par
+\noindent The ditterence in expense ratios between Fund 1 （0.05\%） and Fund 2 （0.08\%） Is minimal and unlikely to significantly affect performance. The slightly higher expense ratio of Fund 2 would actually slightly reduce its returns, making it an unlikely reason for the outperformance.\par
+\subsection*{Question 15}
+
+% Source PDF page 18
+
+\noindent Explain the most likely reason for the tracking error pattern observed in modeling Kasmi's global fund.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent With respect to the choice between index replication versus sampling, as the number of securities held increases, tracking error decreases because the portfolio gets closer to replicating the index perfectly. Yet as the portfolio manager adds index constituent stocks that are smaller and more thinly traded than average， trading costs increase. The trading costs can take the form of brokerage fees and upward price pressure as a result of the portfolio' s purchases. These transaction costs can depress performance and start to impose a small negative effect on tracking effectiveness. As the portfolio manager moves to the least liquid stocks in the index， transaction costs begin to dominate and tracking error increases again. Thus, for an index that has some constituent securities that are relatively illiquid, the conceptual relationship between tracking error and the number of securities hed is U-shaped.\par
+\noindent Despite their preference to realize the benefits of pure replication of an index, portfolio managers often find it impractical to hold all the constituent securities. Some equity indexes have a large number of constituents， and not all constituents offer high trading liquidity. This can make trading expensive, especially if a portfolio manager needs to scale up the portfolio. Brokerage fees can also become excessive if the number of constituents is large.\par
+\subsection*{Question 16}
+\noindent Determine which derivatives overlay strategy has the lowest liquidity risk.\par
+\noindent （Strategy 1,\par
+\noindent Strategy 2） Justify your response.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Equity index swaps are less liquid than futures contracts because they are customized OTC instruments.\par
+\noindent Equity swaps tend to be non-marketable instruments, so once the agreement is made there is not a highly liquid market that allows them to be sold to another party （though it is usually possible to go back to the dealer and enter into an offsetting position）.\par
+
+% Source PDF page 19
+
+\noindent Futures contracts are highly liquid, with active trading on public exchanges. Among other benefits of futures is the high degree of liquidity in the market, as evidenced by low bid-ask spreads.\par
+\subsection*{Question 17}
+\textbf{TOPIC: DERIVATIVES AND RISK MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Anna Chen is a US-based private wealth advisor. She works with clients to see how they can use derivatives in managing their portfolios.\par
+\noindent Gary Swan is one of Chen's clients. Swan holds 100,000 shares of RLB Inc. The shares were bought at \$53 per share and the stock is currently trading at that same level. Chen has a 3-month price target of \$58 per share for RLB. The stock is not expected to pay dividends over the investment horizon. Chen gathers the information on 3-month European-style RLB options in Exhibit 1. Option premiums are stated on a per-share basis.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{7}{>{\raggedright\arraybackslash}X}}
+Call & Call & Implied Call & Exercise & Put & Put & Implied Put\\
+Premium & Delta & Volatility & Price & Premium & Delta & Volatility\\
+\$13.17 & 0.991 & 25\% & \$40 & \$0.31 & -0.062 & 40\%\\
+\$8.45 & 0.913 & 26\% & \$45 & \$0.48 & -0.116 & 30\%\\
+\$4.72 & 0.697 & 28\% & \$50 & \$1.26 & -0.287 & 25\%\\
+\$2.59 & 0.448 & 32\% & \$55 & \$3.46 & -0.593 & 23\%\\
+\$1.41 & 0.247 & 35\% & \$60 & \$7.14 & -0.865 & 21\%\\
+\end{tabularx}
+\end{center}
+
+% Source PDF page 20
+
+\noindent Chen would like to use RLB options to enhance income. She considers the following option strategies in conjunction with the Swan's position in RLB stock：\par
+\noindent Strategy 1: A short position in a 3-month call with an exercise price of \$60\par
+\noindent Strategy 2: A short position in a 3-month put with an exercise price of \$50\par
+\noindent Strategy 3: A short position in a 3-month put with an exercise price of \$50 and a long position in a 3-month put with an exercise price of \$40.\par
+\noindent Chen also works with Jennifer Long, a separate client that is interested in executing Strategy 3. Long does not hold any RLB stock and asks Chen to determines the breakeven point of the strategy.\par
+\noindent Long is also looking to establish a new option position on the stock of Yellow Spider Corp. Based on her expectations of the volatility of its stock price returns, she decides to buy a 3-month straddle on Yellow Spider stock.\par
+\noindent Assuming RLB is at Chen's target price in three months, what is the gain to the Swan's position if he uses Strategy 1？\par
+\noindent \textbf{A.} \$5.00\par
+\noindent \textbf{B.} \$6.41\par
+\noindent \textbf{C.} \$8.41\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because it does not consider the premium of the call option as part of the overall position gain, as follows：\par
+\noindent Gain per share （incorrect） = \$58- \$53 = \$5\par
+\noindent B.Correct because the gain in Strategy 1 is calculated as：\par
+\noindent Gain per share = \$58- \$53 + \$1.41 = \$6.41\par
+\noindent The gain consists of a premium of \$1.41 on the short call option position plus the increase in the value of the stock. Since the value of the stock at expiration （\$58） is lower than the call strike price of \$60, the option expires worthless. The gain per share on the covered call is therefore \$6.41.\par
+
+% Source PDF page 21
+
+\noindent At expiration, Swan still holds the security and has been able to generate an additional \$1.41 in cash proceeds from the option premium.\par
+\noindent C.Incorrect because this is calculated as the difference between the strike price and the current price of the stock plus the option premium, as follows：\par
+\noindent Gain per share （incorrect） = \$60 -\$53 + \$1.41 = \$8.41\par
+\subsection*{Question 18}
+\noindent Which strategy considered by Chen is most sensitive to changes in the price of RLB stock？\par
+\noindent \textbf{A.} Strategy 1\par
+\noindent \textbf{B.} Strategy 2\par
+\noindent \textbf{C.} Strategy 3\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the delta of the combined position can be calculated as：\par
+\noindent Delta RLB - Delta call option = 1-0.247 = 0.753\par
+\noindent B.Correct because of the three strategies, Strategy 2 （selling a put option on RLB shares） will maximize the sensitivity of the combined position to changes in the price of RLB, as represented by the delta of the combined position. The delta of the combined position can be calculated as：\par
+\noindent Delta RLB - Delta put option = 1- （-0.287） = 1.287\par
+\noindent C.Incorrect because entering into a bull spread with put options will increase the delta of the combined position, since the short put option （higher strike） will have a higher delta （less negative） than the long put option （lower strike）.\par
+\noindent The delta of the combined position can be calculated as：\par
+\noindent Delta of RLB + Delta Strategy 3 = 1+ 0.287-0.062 = 1.225\par
+\noindent However, the increase will be less than the increase under Strategy 2, since Strategy 3 also includes the offsetting delta exposure of the long put option. Therefore Strategy 2, not Strategy 3, will maximize the delta of the combined position.\par
+
+% Source PDF page 22
+
+\subsection*{Question 19}
+\noindent What is the breakeven price per share at expiration if Long executes Strategy 3？\par
+\noindent \textbf{A.} \$49.05\par
+\noindent \textbf{B.} \$50.95\par
+\noindent \textbf{C.} \$51.43\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because a bull spread with put options consists of buying a put option with a lower strike price and writing a put option with a higher strike price. In this case, the bull spread consists of buying a put option with a strike price of \$40 and writing a put option with a strike price of \$50.\par
+\noindent The breakeven price of the combined position is calculated as：\par
+\noindent Breakeven price （correct） = \$50 - 1.26 + \$0.31 = \$49.05\par
+\noindent B.Incorrect because it subtracts the premium of the long put at \$40 and adds the premium of the short put at \$50 as follows：\par
+\noindent Breakeven price （incorrect） = \$50 +1.26-\$0.31 = \$50.95\par
+\noindent C.Incorrect because it subtracts the premia on both put options from the current price of RLB as follows：\par
+\noindent Breakeven price （incorrect） = \$53 -\$1.26 - \$0.31 = \$51.43\par
+\subsection*{Question 20}
+\noindent Chen's option strategy for Yellow Spider is consistent with an expectation that the volatility of its stock returns will be：\par
+
+% Source PDF page 23
+
+\noindent \textbf{A.} below the market consensus.\par
+\noindent \textbf{B.} equal to the market consensus.\par
+\noindent \textbf{C.} above the market consensus.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a straddle consists of an option combination in which one buys both puts and calls with the same exercise price and same expiration date, on the same underlying asset. A long straddle expresses the view that volatility will increase more than the market consensus （i.e.， market participants are underestimating volatility）. A long straddle would be an appropriate strategy if the investor is neutral on market direction and there is an expectation that volatility will increase more than the market consensus.\par
+\noindent B.Incorrect because a long straddle expresses the view that volatility will increase more than the market consensus over the term of the option （i.e.， the market is underestimating volatility）， rather than a view in which the expected change in volatility is already embedded in market prices for the straddle.\par
+\noindent C.Correct because a straddle consists of an option combination in which one buys both puts and calls with the same exercise price and same expiration date, on the same underlying asset. A long straddle expresses the view that volatility will increase more than the market consensus. A long straddle would be an appropriate strategy if there is an expectation that underlying stock return volatility will increase more than the market consensus.\par
+\subsection*{Question 21}
+
+% Source PDF page 24
+
+\textbf{TOPIC: ASSET ALLOCATION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Fabrice McNeal is an investment consultant. McNeal is meeting with representatives of two clients, DBF Foundation ana JMK Endowment Fund.\par
+\noindent DBF Foundation DBF is a charitable foundation that uses external managers for investment management. McNeal evaluates the following three governance practices of the foundation： Practice 1: External managers provide input on the asset allocation policy; the policy is drafted by DBF's investment staff and approved by DBF's investment committee.\par
+\noindent Practice 2: External managers provide risk management infrastructure to DBF, including reporting of key indicators that show when risk limits are breached.\par
+\noindent Practice 3: For governance audit purposes, an external auditor evaluates the investment portfolio for its efficiency given any constraints within DBF's governing documents.\par
+\noindent BF's investment objective is to achieve an expected nominal return of 7.50\% per year, while minimizing the standard deviation of returns. The nominal risk-free rate is 3.00\%.\par
+\noindent After separating out the risk-free asset， McNeal uses mean-variance optimization to determine an efficient frontier of risky assets. Corner portfolios on the risky-asset efficient frontier are shown in Exhibit 1.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+Corner & Expected & Standard\\
+Portfolio & Nominal Return & Deviation\\
+1 & 10.30\% & 21.75\%\\
+2 & 9.60\% & 17.50\%\\
+3 & 8.20\% & 15.25\%\\
+\end{tabularx}
+\end{center}
+\noindent JMK Endowment Fund McNeal prepares a risk-budgeting analysis for JMK's investment portfolio. He calculates the marginal contribution to total risk （MCTR） and the absolute contribution to total risk （ACTR） for each asset class.\par
+\noindent Results are shown in Exhibit 2.\par
+\noindent The nominal risk-free rate is 3.00\% and the Sharpe ratio of the tangency portfolio from a mean-variance optimization is 0.25.\par
+
+% Source PDF page 25
+
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\scriptsize
+\begin{tabularx}{\linewidth}{*{5}{>{\raggedright\arraybackslash}X}}
+Asset Class & Weight & Expected Return & MCTR & ACTR\\
+Bonds & 51\% & 5.00\% & 8.00\% & 4.08\%\\
+Domestic equities & 35\% & 14.00\% & 44.00\% & 15.40\%\\
+International equities & 14\% & 8.00\% & 20.00\% & 2.80\%\\
+\end{tabularx}
+\end{center}
+\noindent Determine one practice of DBF that is not consistent with effective investment governance.\par
+\noindent （Practice 1, Practice 2, Practice 3）\par
+\noindent Explain how this governance practice should be changed.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Practice 2 is not consistent with effective investment governance because DBF's investment staff, not external managers, should create the risk management infrastructure and design risk reporting. Regarding responsibility for risk management, effective investment governance is that a third-party resource （i.e.， an external manager） manages the portfolio within established risk guidelines, consultants may provide input and support, and the investment staff should create the risk management infrastructure and design reporting.\par
+\noindent Practice 1 is consistent with effective investment governance because the governance layers are respected： investment staff drafts the asset allocation policy with input from external managers, and the investment committee approves the policy.\par
+\noindent Practice 3 is consistent with effective investment governance because the governance auditor examines the fund' s governing documents, assesses the capacity of the organization to execute effectively within the confines of those governing documents, and evaluates the existing portfolio for its efficiency given the governance constraints.\par
+\subsection*{Question 22}
+\noindent Determine the corner portfolio McNeal should use to meet DBF's investment objective.\par
+\noindent （Portfolio 1,\par
+\noindent Portfolio 2,\par
+\noindent Portfolio 3）\par
+
+% Source PDF page 26
+
+\noindent Calculate the percentage of DBF's assets that should be allocated to this corner portfolio.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Portfolio 2 has the highest Sharpe ratio of the three corner portfolios in Exhibit 1：\par
+\noindent Portfolio 1 = （10.3\% - 3.0\%） / 21.75\% = 0.336\par
+\noindent Portfolio 2= （9.6\% -3.0\%） / 17.50\% = 0.377\par
+\noindent Portfolio 3 = （8.2\% -3.0\%） / 15.25\% = 0.341\par
+\noindent Therefore, Portfolio 2, when combined with the risk-free asset, will create an optimal portfolio which minimizes standard deviation at a given level of expected return. The alocation to Portfolio 2 is calculated as follows：\par
+\noindent 7.5\% = 9.6\% xw +3.0\% × （1-W） where\par
+\noindent 7.5\% = the expected return objective\par
+\noindent 9.6\% = the expected return on Portfolio 2\par
+\noindent w= weight of Portfolio 2 in the optimal asset allocation\par
+\noindent （1- w） = weight of the risk-free asset in the optimal asset allocation Therefore：\par
+\noindent 7.5= 9.6w +3.0-3.0w\par
+\noindent 4.5 = 6.6W\par
+\noindent w= 4.5/6.6 = 0.6818 \textasciitilde{}0.682\par
+\noindent The optimal portfolio will have a 68.2\% allocation to Portfolio 2 and a 31.8\% allocation to the risk-free asset （1- 0.682）.\par
+\noindent It will have an expected return of 7.5\% and a standard deviation of 11.93\% （0.6818 x 17.5\%）， as the risk-free asset has zero standard deviation.\par
+\subsection*{Question 23}
+\noindent Determine if the asset allocation of JMK's portfolio is optimal from a risk-budgeting perspective.\par
+\noindent （Optimal, Not optimal） Justify your response.\par
+
+% Source PDF page 27
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The ratio of excess return to MCTR is calculated for each asset class as follows：\par
+\noindent Bonds： （5.00\% -3.00\%）/ 0.08 = 0.25\par
+\noindent Domestic equities：（14.00\% -3.00\%）/ 0.44 = 0.25\par
+\noindent International equities：（8.00\% - 3.00\%） / 0.20 = 0.25\par
+\noindent The vignette states that the Sharpe ratio of the tangency portfolio from a mean-variance optimization is also 0.25.\par
+\noindent Therefore, the asset allocation is optimal from a risk-budgeting perspective because the ratio of excess return to MCTR is the same for all three asset classes and matches the Sharpe ratio of the tangency portfolio.\par
+\noindent An asset allocation is optimal from a risk-budgeting perspective when the ratio of excess return （over the risk-free rate） to MCTR is the same for all assets and matches the Sharpe ratio of the tangency portfolio.\par
+\subsection*{Question 24}
+\textbf{TOPIC: PORTFOLIO CONSTRUCTION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Jim Wayne is a portfolio manager at Global Investment Advisors （GIA）. Recently, Wayne hired Sara Brown， who just completed her 12-month rotational program. Wayne and Brown are meeting to discuss the fixed-income markets and how their team will be advising clients.\par
+\noindent During the meeting, Brown inquires about Wayne' s method for calculating the expected return of a bond portfolio. Wayne explains the various return components that contribute to the total expected return of a bond portfolio and then provides an example using the portfolio of a client, the EZ Company. Selected data for EZ Company' s bond portfolio is provided in Exhibit 1.\par
+
+% Source PDF page 28
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.20\linewidth}}
+Average bond coupon payment (per \$100 par value) & \$6.75\\
+Coupon frequency & Annual\\
+Investment horizon & 1 year\\
+Current average bond price & \$94.20\\
+Expected average bond price in one year (assuming an unchanged yield curve) & \$97.35\\
+Average bond convexity in one year & 18\\
+Average bond modified duration in one year & 3.70\\
+Expected change in average benchmark YTM & 0.26\%\\
+Expected change in spread & −0.10\%\\
+\end{tabularx}
+\end{center}
+\noindent Market volatility has increased over the past several months due to the expectation that the central bank will raise interest rates. Wayne wants to discuss a portfolio strategy he could use to best balance his clients' portfolios against the two main sources of interest rate risk: cash flow reinvestment risk and market price risk.\par
+\noindent Wayne states that many of GIA' s clients have fixed-income portfolios that are constructed to immunize future liabilities. Brown tells Wayne that she recalls this topic from her rotational program and makes the following comments： Comment 1: Effective duration must be used to estimate the interest rate sensitivity of Type Il, Ill, ana IV liabilities.\par
+\noindent Comment 2: To maximize convexity, a manager should use a laddered strategy rather than a bullet or a barbell strategy to build a client's fixed-income portfolio.\par
+\noindent The expected rolling yield of EZ Company’s bond portfolio over the one-year investment horizon is closest to：\par
+\noindent \textbf{A.} 9.17\%.\par
+\noindent \textbf{B.} 10.09\%.\par
+\noindent \textbf{C.} 10.51\%.\par
+
+% Source PDF page 29
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect. The correct answer is C the rolling yield is the sum of the coupon income （return） and the rolldown return：\par
+\noindent Rolling yield = Coupon income （current yield） + Rolldown return\par
+\noindent Coupon income = Annual coupon payment / Current bond price = \$6.75 / \$94.20 = 7.17\%\par
+\noindent Rolldown return = Change in bond price over the one-year investment horizon （assuming an unchanged yield curve） / Current bond price = \$97.35- \$94.20/ \$94.20 = 3.34\%\par
+\noindent Rolling yield = 7.17\% + 3.34\% = 10.51\%\par
+\noindent B.Incorrect. The correct answer is C the rolling yield is the sum of the coupon income （return） and the rolldown return：\par
+\noindent Rolling yield = Coupon income （current yield） + Rolldown return\par
+\noindent Coupon income = Annual coupon payment / Current bond price = \$6.75/ \$94.20 = 7.17\%\par
+\noindent Rolldown return = Change in bond price over the one-year investment horizon （assuming an unchanged yield curve） / Current bond price = \$97.35-\$94.20/ \$94.20 = 3.34\%\par
+\noindent Rolling yield = 7.17\% + 3.34\% = 10.51\%\par
+\noindent C.Correct. The rolling yield is the sum of the coupon income （return） and the rolldown return：\par
+\noindent Rolling yield = Coupon income （current yield） + Rolldown return\par
+\noindent Coupon income = Annual coupon payment / Current bond price = \$6.75 / \$94.20 = 7.17\%\par
+\noindent Rolldown return = Change in bond price over the one-year investment horizon （assuming an unchanged yield curve）/ Current bond price =\$97.35-\$94.20 / \$94.20 = 3.34\%\par
+\noindent Rolling yield = 7.17\% + 3.34\% = 10.51\%\par
+\subsection*{Question 25}
+
+% Source PDF page 30
+
+\noindent The combined expected return for EZ Company s bond portfolio due to the expected changes in benchmark YTM and spread is closest to：\par
+\noindent \textbf{A.} -1.49\%.\par
+\noindent \textbf{B.} -0.59\%.\par
+\noindent \textbf{C.} 0.60\%.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because ASpread is not squared.\par
+\noindent B.Correct because the components of expected return due to the expected changes in benchmark YTM and spread are calculated as follows：\par
+\noindent Expected return due to change in benchmark YTM = （-ModDur × AYield） + ［0.5 x Convexity x （AVield） =（-3.70 × 0.0026） + ［0.5 x 18 x （0.0026） ］ = -0.96\%\par
+\noindent Expected return due to change in spread = （-ModDur x ASpread） + ［0.5 x Convexity x （ASpread） =（-3.70 x -0.0010） + ［0.5 x 18 x （-0.0010）3］ = 0.37\%\par
+\noindent Combined expected return due to expected changes in benchmark YTM and spread = -0.96\% + 0.37\% =-0.59\%\par
+\noindent C.Incorrect because the negative sign on modified duration is omitted\par
+\subsection*{Question 26}
+\noindent Given his objective related to the two main sources of interest rate risk, which of the following strategies should Wayne recommend to his clients？\par
+
+% Source PDF page 31
+
+\noindent \textbf{A.} Bullet portfolio\par
+\noindent \textbf{B.} Barbell portfolio\par
+\noindent \textbf{C.} Laddered portfolio\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect. The correct answer is C the benefit of using a laddered portfolio is the “diversification" that it provides over time. In comparison to a bullet or a barbell portfolio, the investor gains a balanced position between the two sources of interest rate risk: reinvestment risk （for interest and principal payments received） and market price risk.\par
+\noindent B.Incorrect. The correct answer is C the benefit of using a laddered portfolio is the “diversification" that it provides over time. In comparison to a bullet or a barbell portfolio, the investor gains a balanced position between the two sources of interest rate risk: reinvestment risk （for interest and principal payments received） and market price risk.\par
+\noindent C.Correct. The benefit of using a laddered portfolio is the “diversification" that it provides over time. In comparison to a bullet or a barbell portfolio, the investor gains a balanced position between the two sources of interest rate risk: reinvestment risk （for interest and principal payments received） and market price risk.\par
+\subsection*{Question 27}
+\noindent Is either of Brown's comments most likely correct？\par
+\noindent \textbf{A.} No\par
+\noindent \textbf{B.} Yes, Comment 1 is correct\par
+\noindent \textbf{C.} Yes, Comment 2is correct\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 32
+
+\noindent A.Incorrect because Comment 1 is correct. Effective duration must be used when modeling Type II, IIl, ana IV liabilities.\par
+\noindent B.Correct because Comment 1 is correct. Effective duration must be used when modeling Type Il, Ill, and IV liabilities.\par
+\noindent C.Incorrect because Comment 2 is incorrect. A barbell strategy, not a laddered strategy, would maximize onvexity. The cash flows associated with a barbell strategy have a wider dispersion from the portfolid' s calculated duration than a bullet strategy or a laddered strategy.\par
+\subsection*{Question 28}
+\textbf{TOPIC: DERIVATIVES AND RISK MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Jacob Smith is a financial advisor meeting with two US-based clients. Both clients have a global equity mandate and most of their non-US investments are denominated in EUR and GBP.\par
+\noindent Client A Client A has inherited USD 100,000 and wants to use these assets to invest in an emerging market. Smith tells the client that carry trades between the USD and certain emerging market countries currently appear attractive. He revlews the data for three emerging countries in Exhibit 1 and recommends implementing a carry trade between one of the countries' currencies and the USD. The 1-year US interest rate is 1\%.\par
+
+% Source PDF page 33
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Country X & Country Y & Country Z\\
+1-year interest rate & 5\% & 6\% & 7\%\\
+Exchange rate Bid/Ask (number of USD per 1 unit of local currency) & 0.5000 / 0.5100 & 0.2000 / 0.2100 & 0.0200 / 0.0220\\
+Annual exchange rate volatility & 15\% & 15\% & 20\%\\
+\end{tabularx}
+\end{center}
+\noindent Smith and Client A next discuss the performance of the client's UK equity investments. The beginning and ending values of Client A's GBP-denominated investments for the most recent year, along with selected market data, are shown in Exhibit 2.\par
+\noindent There were no cash flows into or out of the portfolio during the year.\par
+\noindent Client A asks what his return would have been for the year if the GBP was unhedged.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{3}{>{\raggedright\arraybackslash}X}}
+ & Beginning of Year & End of Year\\
+Value of investments & GBP 100,000 & GBP 110,000\\
+USD/GBP spot exchange rate & 1.2500 & 1.4286\\
+12-month forward points & 10 & 9\\
+\end{tabularx}
+\end{center}
+\noindent Client B Client B has a GBP-denominated equity portfolio. Given the volatility of this portfolio, Smith rebalances the currency hedge each month using forward contracts. Smith chooses between hedge ratios of 90\%， 100\%， and 110\% each month to best take advantage of his short-term USD/GBP forecast. Today, last month's hedge settles and the portfolio is valued at GBP 1,100,000. Smith believes that the GBP will appreciate against the USD over the next month and decides what new hedge to put in place.\par
+\noindent Identify which emerging market's currency is most appropriate for Client A's carry trade with the USD.\par
+\noindent （Country X, Country Y, Country Z） Justify your response with two reasons.\par
+\noindent Note: Each justification should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent Smith should select Country X for the carry trade. With a US rate of 1\% per year and a Country X rate of 5\%， there is the potential for a 4\% excess return on the carry trade （if the exchange rate does not change）.\par
+
+% Source PDF page 34
+
+\noindent Country X has the lowest bid/ask spread （0.50/0.51 or 0.01/0.50 = 2\%） of the three countries, and there would still be a 2\% potential excess return after deducting the spread from the interest rate differential.\par
+\noindent While the other two countries have higher potential returns from the carry trade （Country Y has a rate of 6\% and a potential excess return of 5\%， Country Z has a rate of 7\% and a potential excess return of 6\%）， their respective bid-ask spreads of 5\% and 10\% would easily wipe out any potential profit on the trade - after accounting for the spread, the potential excess return would be 0\% for Country Y and -4\% for Country Z.\par
+\noindent Country X also has the lowest annual volatility （tied with Y and ower than Z）， and this is important as a carry trade exposes Smith to currency risk.\par
+\subsection*{Question 29}
+\noindent Calculate the USD return of Client A's GBP-denominated investments for the most recent year if the GBP were unhedged.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent In foreign currency （GBP） terms, the portfolio return is （110,000-100,000）/100,000 = 10\%.\par
+\noindent The currency return （P/B）， where the price currency, P, is the USD, and the base currency, B, is the GBP, is：\par
+\noindent （1.4286-1.25）/1.25 = 14.288\%\par
+\noindent RDC = （1 + RFC）（1+RFX） - 1\par
+\noindent RDC = （1.10）（1.14288） -1 = 0.257168 or 25.72\%\par
+\noindent Alternatively, candidates might add the currency return and the GBP asset return as follows：\par
+\noindent 14.288\% + 10\% = 24.288\% 24.29\%\par
+\subsection*{Question 30}
+\noindent Determine which of the following hedge ratios Smith should use to rebalance Client B's GBP-denominated equity portfolio.\par
+\noindent （90\%， 100\%， 110\%） Justify your response.\par
+
+% Source PDF page 35
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A hedge ratio of 90\% （i.e.， sell less than GBP 1,100,000 forward） will profit from an appreciating GBP. Client B is long GBP in his equity investment and a hedge ratio of 90\% will lock in the current 1-month forward rate on only 90\% × 1,100,000 = GBP 990,000, and the remaining exposure of GBP 110,000 will be valued at a higher exchange rate against the USD in one month if Smith' s forecast is correct. Relative to a full hedge （100\% hedge ratio）， Client B's equity portfolio will outperform.\par
+\noindent If Smith uses a hedge ratio of 100\%， the entire portfolio would be locked in at the current 1-month forward rate and thus would not benefit from the appreciation in the GBP. A hedge ratio of 110\% would lock in 110\% of the portfolio value at the current 1-month forward rate, which would be ower than the rate Smith expects at the end of the month - so a 110\% hedge ratio would underperform relative to a full hedge.\par
+\subsection*{Question 31}
+\textbf{TOPIC: PORTFOLIO MANAGEMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Leah Pham is a portfolio manager at a large UK-based asset management firm. She is reviewing the firm's long-only Equities Fund （the EQ Fund） and the new market-neutral Long/Short Fund （the LS Fund）.\par
+\noindent The EQ Fund has €2.2 billion of assets under management （AUM）.\par
+\noindent The maximum position size in an individual stock is determined by three independent constraints： Allocation: 0.4\% of the fund's AUM Liquidity: 10\% of the stock's average daily trading volume Index weight: 10 times the stock's weight in the benchmark index Pham is reviewing Slava Corporation, which has a market capitalization of €1.2 billion and a weight in the EQ Fund's benchmark index of 0.017\%.\par
+
+% Source PDF page 36
+
+\noindent The average daily trading volume is 1\% of Slava's market capitalization.\par
+\noindent Pham determines the EQ Fund's maximum position size in Slava.\par
+\noindent Next, Pham examines the three companies in Exhibit 1 based on a growth-at-a-reasonable-price （GARP） approach.\par
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\footnotesize
+\begin{tabularx}{\linewidth}{*{4}{>{\raggedright\arraybackslash}X}}
+ & Share Price & 12-month Forward EPS & 3-year Annual EPS Growth Forecast\\
+Company A & €7 & €1.0 & 5\%\\
+Company B & €6 & €0.5 & 12\%\\
+Company C & €16 & €2.0 & 10\%\\
+\end{tabularx}
+\end{center}
+\noindent The EQ Fund is fully invested in equities, but is considering an allocation to cash. Pham collects in Exhibit 2 the absolute risk and active risk of the current portfolio and three alternative portfolios. Each alternative portfolio has the same relative weighting of individual equities and differs only in its allocation to cash.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\scriptsize
+\begin{tabularx}{\linewidth}{*{5}{>{\raggedright\arraybackslash}X}}
+ & Current Allocation & Portfolio 1 & Portfolio 2 & Portfolio 3\\
+Absolute risk & 9.5\% & 11.0\% & 7.5\% & 8.9\%\\
+Active risk & 2.5\% & 1.7\% & 5.6\% & 2.1\%\\
+\end{tabularx}
+\end{center}
+\noindent Pham is preparing marketing materials for the LS Fund. She wishes to include investment characteristics that would be achieved by this fund, and considers the following list：\par
+\noindent Characteristic 1: A net exposure that is greater than 100\%\par
+\noindent Characteristic 2:Lower implementation costs than for a long-only portfolio\par
+\noindent Characteristic 3: A greater ability to diversify across risk factors than with a long-only portfolio\par
+\noindent Given the three constraints, the EQ Fund's maximum position size in Slava is：\par
+\noindent \textbf{A.} €1.2 million.\par
+\noindent \textbf{B.} €3.7 million.\par
+
+% Source PDF page 37
+
+\noindent \textbf{C.} €8.8 million.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because the liquidity condition （average daily volume or ADV） gives the lowest amount for the maximum position size. Under the conditions of each of the constraints, the maximum position size is determined as follows： Liquidity: 10\% of the ADV. The ADV is 1\% of Slava's market cap, i.e.， 1\% of EUR 1.2 billion, so EUR 12 million.\par
+\noindent 10\% of the ADV is therefore EUR 1.2 million.\par
+\noindent Allocation: 0.4\% of AUM. AUM is EUR 2.2 billion, and 0.4\% of this amount is EUR 8.8 million.\par
+\noindent Index weight: The security's weight in the index is 0.017\%.\par
+\noindent Therefore, the maximum is given by （10 times\par
+\noindent 0.017\%） × EUR 2.2 billion = EUR 3.74 or approximately 3.7 million.\par
+\noindent Therefore, since liquidity gives the lowest amount, EUR 1.2 million is the correct answer.\par
+\noindent B.Incorrect because this is not the constraint that gives the lowest maximum position size. This figure is based on the maximum investment allowed by the index weight constraint, which is higher than the EUR 1.2 million allowed by the liquidity constraint.\par
+\noindent C.Incorrect because this is not the constraint that gives the lowest maximum position size. This figure is based on the maximum investment allowed by the allocation constraint, which is higher than the EUR 1.2 million allowed by the liquidity constraint.\par
+\subsection*{Question 32}
+\noindent Based on the PEG ratio, which of the following stocks that Pham examines would be most attractive？\par
+\noindent \textbf{A.} Company A\par
+\noindent \textbf{B.} Company B\par
+\noindent \textbf{C.} Company C\par
+
+% Source PDF page 38
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because Company A does not have the lowest PEG ratio.The P/E ratio for Company A is 7/1 = 7.\par
+\noindent The expected earnings growth rate is 5\%， so the PEG ratio is 7/5 = 1.4, which is higher than the 0.8 for Company C.\par
+\noindent B.Incorrect because Company B does not have the lowest PEG ratio. The P/E ratio for Company Bis 6/0.5 = 12.\par
+\noindent The expected earnings growth rate is 12\%， so the PEG ratio is 12/12 = 1.0, which is higher than the 0.8 for Company C\par
+\noindent C.Correct because Company C has the lowest P/E to growth （PEG） ratio of the three. The PEG ratio is the stock's P/E divided by the expected earnings growth rate.\par
+\noindent For Company C the P/E is 16/2 = 8.\par
+\noindent The expected earnings growth rate is 10\%， so the PEG ratio is 8/10 = 0.8.\par
+\noindent The P/E ratio for Company A is 7/1 = 7.\par
+\noindent The expected earnings growth rate is 5\%， so the PEG ratio is 7/5 = 1.4.\par
+\noindent The P/E ratio for Company B is 6/0.5 = 12.\par
+\noindent The expected earnings growth rate is 12\%， so the PEG ratio is\par
+\noindent 12/12=1.0.\par
+\noindent Therefore, Company C has the lowest PEG ratio.\par
+\subsection*{Question 33}
+\noindent Which of the alternative portfolios for the EQ Fund likely has the highest allocation to cash？\par
+\noindent \textbf{A.} Portfolio 1\par
+\noindent \textbf{B.} Portfolio 2\par
+\noindent \textbf{C.} Portfolio 3\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because a significant new allocation to cash would lead to lower absolute risk （as compared with the original allocation） and higher active risk. In this scenario, however, the opposite happens: active risk has fallen and absolute risk has risen. Therefore, this scenario would not arise if there was a significant new allocation to cash.\par
+
+% Source PDF page 39
+
+\noindent B.Correct because cash has a low volatility and a low correlation of returns with any asset. Therefore, it will contribute to a reduction in absolute risk （as compared with the original allocation）； however, because of the low correlation with the equity benchmark of the portfolio, it will contribute to higher active risk. Allocation 2 is the only of the three where the absolute risk has fallen and the active risk has risen, which is exactly what a significant new cash allocation would result in.\par
+\noindent C.Incorrect because a significant new allocation to cash would lead to lower absolute risk （as compared with the original allocation） and higher active risk. In this scenario, however, active risk has also fallen （along with the absolute risk）.\par
+\noindent Therefore, this scenario would not arise if there was a significant new allocation to cash.\par
+\subsection*{Question 34}
+\noindent Which of the characteristics from Pham's list would most likely be achieved by the LS Fund？\par
+\noindent \textbf{A.} Characteristic 1\par
+\noindent \textbf{B.} Characteristic 2\par
+\noindent \textbf{C.} Characteristic 3\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the net exposure of a market-neutral long/short portfolio is zero.\par
+\noindent The absolute value of the longs minus the absolute value of the shorts is called the portfolios net exposure. If the portfolio were to have a net exposure of greater than zero, this would imply a positive exposure to the Market factor, which contradicts the fact that this is a market-neutral portfolio.\par
+\noindent B.Incorrect because there are costs associated with borrowing securities and collateral requirements which do not apply to long-only portfolios.\par
+\noindent C.Correct because, unlike a long-only manager, a long/short manager is able to profit from stocks which they believe will decline. Long/short strategies do not impose a limit to how much they can underweight stocks and sectors relative to a benchmark. Being able to take short positions enables a greater degree of freedom in underweighting. This ability to use both positive and negative insights more fully is a significant benefit.\par
+
+% Source PDF page 40
+
+\noindent Advantages of long/short investing are： efficient use of leverage and of the benefits of diversification and the combination of long and short positions that allow for a greater diversification potential.\par
+\noindent The ability to tilt a portfolio in favor of these other factors （other than the Market factor） or diversify efficiently across factors is structurally restricted in a long-only portfolio. Because the average of cross correlations among rewarded factors is close to zero or even negative, efficiently allocating across factors could bring significant diversification benefits. But the ability to reduce overall risk and to distribute sources of risk more evenly cannot be optimally achieved without short selling.\par
+\noindent In addition, if the manager is able to use long and short positions to reduce the overall volatility of the portfolio, they would raise the information ratio （by lowering the denominator）.\par
+\subsection*{Question 35}
+\textbf{TOPIC: PERFORMANCE MEASUREMENT}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Lucas Toldo is an investment consultant for an endowment that supports marine life research. He is evaluating two portfolios held by the endowment: an equity portfolio （Atlantic） and a fixed income portfolio （Pacific）.\par
+\noindent Both are actively managed by external managers. Toldo prepares a macro attribution analysis for each portfolio to explain to the endowment's board how performance was achieved over the past year.\par
+\noindent Atlantic Portfolio Toldo uses the Carhart model to quantify the impact of investment decisions by considering the sensitivity of Atlantic to market （RMRF）， size （SMB）， value （HML）， and momentum （WML） factors. He determines the active return for the portfolio was 3.12\%. Toldo presents factor attribution results in Exhibit 1 to the endowment's board.\par
+
+% Source PDF page 41
+
+\medskip\textbf{Exhibit 1}\par
+\begin{center}\scriptsize
+\begin{tabularx}{\linewidth}{*{5}{>{\raggedright\arraybackslash}X}}
+Factor & Sensitivity: Portfolio & Sensitivity: Benchmark & Sensitivity: Difference & Return\\
+RMRF & 1.04 & 1.00 & 0.04 & 3.40\%\\
+SMB & 0.17 & 0.28 & −0.11 & −4.90\%\\
+HML & −0.12 & −0.07 & −0.05 & 5.02\%\\
+WML & −0.10 & 0.21 & −0.31 & −7.08\%\\
+\end{tabularx}
+\end{center}
+\noindent Toldo explains that the Atlantic manager's strategy relies on a market pricing inefficiency. The board asks whether the inefficiency can last long enough to support future investment performance. To address the board's question, Toldo considers what characteristics he should evaluate in assessing the manager's capacity to use the market pricing inefficiency in its strategy.\par
+\noindent Pacific Portfolio Next, Toldo analyzes the interest rate and sector allocation decisions made by Pacific's manager during a period when the yield curve was upward sloping. During the evaluation period： The portfolio held only government and corporate bonds.\par
+\noindent The manager was overweight the short end of the curve and the corporate sector.\par
+\noindent The portfolio benchmark had positive returns in each duration bucket.\par
+\noindent The portfolio's duration is 8.32 and the benchmark's duration is 9.15. Toldo presents the attribution results in Exhibit 2.\par
+\medskip\textbf{Exhibit 2}\par
+\begin{center}\scriptsize
+\begin{tabularx}{\linewidth}{*{6}{>{\raggedright\arraybackslash}X}}
+Duration Effect & Curve Effect & Total Interest Rate Allocation & Sector Allocation & Bond Selection & Total\\
+−0.72\% & 0.18\% & −0.54\% & 0.17\% & 0.12\% & −0.25\%\\
+\end{tabularx}
+\end{center}
+
+% Source PDF page 42
+
+\noindent Determine whether each of the following factors had a positive or negative contribution to the active return of the Atlantic portfolio： i.HML il.WML （Positive, Negative） Justify your response for each factor.\par
+\noindent Note: Each justification should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The value factor or HML （High Minus Low） has negative sensitivities for both the portfolio （-0.12） and the benchmark （-0.07）.\par
+\noindent This means that the portfolio and the benchmark had a growth bias. However, the portfolio's orientation to growth stocks was 0.05 higher than that of the benchmark in absolute terms. In other words, the manager had less exposure to the value factor relative to the benchmark. Therefore, the manager subtracted value from the portfolio （0.05 x 5.02\% = -0.25\%） by weighting ess toward value stocks which had a positive factor return （5.02\%）.\par
+\noindent The momentum factor or WML （Winners Minus Losers） has a negative sensitivity for the portfolio （-0.10） but a positive sensitivity for the benchmark （0.21）.\par
+\noindent This means that the portfolio had a contrarian bias whereas the benchmark had a momentum bias. The difference between both biases was 0.31 in absolute terms. In other words, the manager had less exposure to the momentum factor relative to the benchmark. Therefore，\par
+\noindent the manager added value to the portfolio （0.31 x 7.08\% = 2.19\%） by weighting ess toward winners which had a negative factor return （-7.08\%）.\par
+\subsection*{Question 36}
+\noindent Discuss two characteristics that Toldo should evaluate in assessing the manager's capacity to use the inefficiency in its strategy.\par
+\noindent Note: Each discussion should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+
+% Source PDF page 43
+
+\noindent Inefficiencies can be behavioral or structura.A behavioral inefficiency is a perceived mispricing （temporary） created by the actions of other market participants. A structural inefficiency （permanent） is a perceived mispricing created by external or internal rules and regulations.\par
+\noindent To address the board's question regarding whether the market inefficiency will last long enough, Toldo's analysis needs to consider three aspects of capacity related to the inefficiency： The level of assets the portfolio can absorb without a dilution of returns: Does the inefficiency provide a sufficient frequency of opportunity and level of return to cover costs and fees？\par
+\noindent The number of opportunities or securities available: Does the inefficiency generate a repeatable source of return without requiring a different process of skill set？\par
+\noindent The ability to transact in a timely manner at or near market price: Is the inefficiency sustainable to allow the ability to trade in a timely manner at or near market price？\par
+\subsection*{Question 37}
+\noindent Describe, based on the attribution analysis and the Pacific manager's decisions, how each of the following most likely changed during the evaluation period： i.The shape of the yield curve ii.Credit spreads Note: Each description should be in a separate paragraph.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent The portfolio benefited from changes in the shape of the yield curve. Given the manager's overweighting in the short end of the curve, we can infer that the curve steepened. The slope steepening caused short-term yields to decrease more than long-term yields. Therefore, 18 bps were gained as a result of the manager's decision to overweight the short end of the curve.\par
+\noindent The portfolio also benefited from changes in the level of credit spreads. Given the manager's overweighting in the corporate sector, we can infer that credit spreads narrowed. The spread narrowing reduced the cost of capital which, in turn, improved earnings and caused corporate bonds to outperform government bonds.\par
+\noindent Therefore, 17 bps were gained as a result of the manager's decision to overweight the corporate sector.\par
+
+% Source PDF page 44
+
+\subsection*{Question 38}
+\textbf{TOPIC: ASSET ALLOCATION}\par
+\textbf{TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS}\par
+\noindent Sally Wilson is a market strategist for a global asset manager. She meets with a portfolio manager at her firm to discuss her forecast for fixed-income assets.\par
+\noindent Wilson and the manager first discuss Country A's economic outlook. Wilson forecasts that Country A's output gap has closed which she believes will lead to an overheating economy. Based on Wilson's forecast of the changing business cycle, the portfolio manager considers if they should change their portfolio's allocation to Country A high-yield corporate bonds.\par
+\noindent The portfolio manager also owns Country B default-free government bonds. Wilson notes that Country B is in the late stage of a contraction and there is downward pressure on wages and prices. Country B's central bank policy rate target is viewed as credible.\par
+\noindent The portfolio manager tells Wilson that they are concerned about the effect of anticipated persistent loose monetary and fiscal policies on real rates and expected inflation in Country B. Wilson considers the combined impact of Country B's monetary and fiscal policies.\par
+\noindent Lastly, Wilson reviews her estimates for Country Z. She anticipates a change in monetary policy for Country Z in the coming year and uses the Taylor rule to project the path of future policy rates. The estimates Wilson uses for the neutral real policy rate, target inflation rate, expected real GDP growth, and trend real GDP growth rates have not changed. She does though change her estimate for the expected inflation rate and now forecasts it to increase by 50 bps. She recalculates the target nominal policy rate under the Taylor rule using her new estimate.\par
+
+% Source PDF page 45
+
+\noindent Based on Wilson's forecast for Country A, the portfolio manager's allocation to Country A's high-yield bonds should be：\par
+\noindent \textbf{A.} decreased.\par
+\noindent \textbf{B.} unchanged.\par
+\noindent \textbf{C.} increased.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Correct because an output gap that has closed is associated with moving into the late expansion phase of the business cycle. In this phase, debt coverage ratios may deteriorate as balance sheets expand and interest rates rise. High-yield bonds are considered a cyclical asset and in an overheating economy, Cyclical assets typically underperform.\par
+\noindent B.Incorrect because managers should decrease their allocation to high yield. In the late expansion stage of the business cycle, cydlical assets such as high-yield bonds typically underperform.\par
+\noindent C.Incorrect because managers should decrease their allocation to high yield. In the late expansion stage of the business cycle, cyclical assets such as high-yield bonds typically underperform.\par
+\subsection*{Question 39}
+\noindent The yield curve for Country B's default-free government bonds is most likely：\par
+\noindent \textbf{A.} downward sloping.\par
+\noindent \textbf{B.} flat.\par
+\noindent \textbf{C.} upward sloping.\par
+
+% Source PDF page 46
+
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the slope of the yield curve is countercyclical and at the trough of the business cycle it would be upward sloping.\par
+\noindent B.Incorrect because the slope of the yield curve is countercyclical and at the trough of the business cycle it would be upward sloping.\par
+\noindent C.Correct because the slope of the yield curve is countercyclical and at the trough of the business cycle it would be upward sloping. The pattern just described implies a horizon structure of inflation expectations that is countercyclical—upward sloping at the trough of the business cycle and inverted at the peak. Because inflation expectations are an important component of bond yields, this countercyclical pattern is one of the reasons that the yield curve' s slope is countercyclical.\par
+\noindent Wilson states that Country B is in the late stage of a contraction and there is downward pressure on wages and prices. Country B's central bank target is credible, implying that over the cycle the average rate of inflation should be near target. Country B is at the trough of the business cycle, and at the trough the slope of the yield curve is positive.\par
+\subsection*{Question 40}
+\noindent Which of the following is most likely to occur if the portfolio manager's concerns about monetary and fiscal policies for Country B are realized？\par
+\noindent \textbf{A.} High real rates and low expected inflation\par
+\noindent \textbf{B.} Low real rates and high expected inflation\par
+\noindent \textbf{C.} High real rates and high expected inflation\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because loose monetary policy is associated with high expected inflation.\par
+
+% Source PDF page 47
+
+\noindent B.Incorrect because loose fiscal policy is associated with high real rates.\par
+\noindent C.Correct because loose fiscal and monetary policies will lead to high real rates and high expected inflation.\par
+\noindent All else the same, loose fiscal policies （large deficits） increase the level of real interest rates because the domestic private sector must be induced to save more/invest less and/or additional capital must be attracted from abroad. Conversely, persistently tight monetary policy ultimately reduces actual and expected inflation resulting in lower, rather than higher, nominal rates. In this case, with loose monetary policy we would expect high inflation.\par
+\subsection*{Question 41}
+\noindent Given Wilson's new estimate for the expected inflation rate, the change in Country Z's target nominal policy rate under the Taylor rule is：\par
+\noindent \textbf{A.} less than 50 bps.\par
+\noindent \textbf{B.} equal to 50 bps.\par
+\noindent \textbf{C.} greater than 50 bps.\par
+\par\medskip\noindent\textbf{答案解析 / Answer and explanation}\par
+\noindent A.Incorrect because the 50 basis point increase in the expected inflation rate, ne, will impact two terms in the calculation of the target nominal policy rate, leading to a recalculated value that is 75 basis points higher than the previous calculation.\par
+\noindent B.Incorrect because the 50 basis point increase in the expected inflation rate, n e, will impact two terms in the calculation of the target nominal policy rate, leading to a recalculated value that is 75 basis points higher than the previous calculation.\par
+\noindent C.Correct because Wilson is recalculating the target nominal policy rate, not the real, inflation-adjusted target rate. The increase in the expected inflation rate, n e, will impact two terms in the calculation of the target nominal policy rate， leading to a recalculated value that is 75 basis points higher than the previous calculation. The Taylor rule is expressed as follows：\par
+
+% Source PDF page 48
+
+\noindent i* = mneutral + ne + 0.5（Ye - Ytrend） + 0.5（me - n target） where\par
+\noindent i* = target nominal policy rate\par
+\noindent rneutral = real policy rate that would be targeted if growth is expected to be at trend and inflation on target m e, n target = respectively, the expected and target inflation rates Ye, Ytrend = respectively, the expected and trend real GDP growth rates In this recalculation n e is 50 basis points higher. As all of the remaining variables remain constant, the first term will remain unchanged, the second term will increase by 50 basis points, the third term will remain unchanged, and the fourth term will increase by 25 basis points, resulting in a net change of 75 basis points.\par
+\end{document}

@@ -1,0 +1,1836 @@
+[
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 3,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Question sentence; no table on source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 5,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Expected return",
+        "8.5%"
+      ],
+      [
+        "Expected standard deviation of returns",
+        "14.2%"
+      ],
+      [
+        "Marginal contribution to total risk (MCTR)",
+        "12.5%"
+      ],
+      [
+        "Ratio of excess return to MCTR",
+        "0.27"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Exhibit 1 four rows checked against scan.",
+    "verified_tables": [
+      {
+        "top": 0.3312,
+        "bottom": 0.1653,
+        "cells": [
+          [
+            "Expected return",
+            "8.5%"
+          ],
+          [
+            "Expected standard deviation of returns",
+            "14.2%"
+          ],
+          [
+            "Marginal contribution to total risk (MCTR)",
+            "12.5%"
+          ],
+          [
+            "Ratio of excess return to MCTR",
+            "0.27"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 11,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Term",
+        "Coupon",
+        "Price",
+        "Yield",
+        "Modified Duration",
+        "Convexity"
+      ],
+      [
+        "2 years",
+        "0.30%",
+        "99.80",
+        "0.401%",
+        "1.99",
+        "5.94"
+      ],
+      [
+        "5 years",
+        "0.55%",
+        "98.90",
+        "0.775%",
+        "4.91",
+        "29.11"
+      ],
+      [
+        "9 years",
+        "2.50%",
+        "90.60",
+        "3.750%",
+        "7.83",
+        "72.81"
+      ],
+      [
+        "Term",
+        "Key Rate Duration Client Z Portfolio",
+        "Key Rate Duration Benchmark Index"
+      ],
+      [
+        "2 years",
+        "0.66",
+        "1.22"
+      ],
+      [
+        "5 years",
+        "1.63",
+        "2.44"
+      ],
+      [
+        "9 years",
+        "2.61",
+        "2.14"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Both Exhibit 1 and Exhibit 2 checked row and cell by row and cell.",
+    "verified_tables": [
+      {
+        "top": 0.94,
+        "bottom": 0.75,
+        "cells": [
+          [
+            "Term",
+            "Coupon",
+            "Price",
+            "Yield",
+            "Modified Duration",
+            "Convexity"
+          ],
+          [
+            "2 years",
+            "0.30%",
+            "99.80",
+            "0.401%",
+            "1.99",
+            "5.94"
+          ],
+          [
+            "5 years",
+            "0.55%",
+            "98.90",
+            "0.775%",
+            "4.91",
+            "29.11"
+          ],
+          [
+            "9 years",
+            "2.50%",
+            "90.60",
+            "3.750%",
+            "7.83",
+            "72.81"
+          ]
+        ]
+      },
+      {
+        "top": 0.32,
+        "bottom": 0.13,
+        "cells": [
+          [
+            "Term",
+            "Key Rate Duration Client Z Portfolio",
+            "Key Rate Duration Benchmark Index"
+          ],
+          [
+            "2 years",
+            "0.66",
+            "1.22"
+          ],
+          [
+            "5 years",
+            "1.63",
+            "2.44"
+          ],
+          [
+            "9 years",
+            "2.61",
+            "2.14"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 21,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Portfolio A",
+        "Portfolio B",
+        "Portfolio C"
+      ],
+      [
+        "Cash flow yield",
+        "4.43%",
+        "4.45%",
+        "4.49%"
+      ],
+      [
+        "Macaulay duration",
+        "6.21",
+        "6.02",
+        "6.02"
+      ],
+      [
+        "Convexity",
+        "45.40",
+        "47.50",
+        "50.00"
+      ],
+      [
+        "",
+        "Portfolio D",
+        "Portfolio E",
+        "Portfolio F"
+      ],
+      [
+        "Macaulay duration",
+        "5.90",
+        "6.02",
+        "5.80"
+      ],
+      [
+        "BPV",
+        "$58,920",
+        "$61,296",
+        "$58,770"
+      ],
+      [
+        "Convexity",
+        "55.26",
+        "44.20",
+        "57.51"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "PortfolioC",
+        "correct": "Portfolio C"
+      }
+    ],
+    "review_note": "Exhibits 1 and 2 checked; source liability text has BPV $58,911, convexity 45.54, cash-flow yield 3.76%, outside tables.",
+    "verified_tables": [
+      {
+        "top": 0.87,
+        "bottom": 0.71,
+        "cells": [
+          [
+            "",
+            "Portfolio A",
+            "Portfolio B",
+            "Portfolio C"
+          ],
+          [
+            "Cash flow yield",
+            "4.43%",
+            "4.45%",
+            "4.49%"
+          ],
+          [
+            "Macaulay duration",
+            "6.21",
+            "6.02",
+            "6.02"
+          ],
+          [
+            "Convexity",
+            "45.40",
+            "47.50",
+            "50.00"
+          ]
+        ]
+      },
+      {
+        "top": 0.57,
+        "bottom": 0.41,
+        "cells": [
+          [
+            "",
+            "Portfolio D",
+            "Portfolio E",
+            "Portfolio F"
+          ],
+          [
+            "Macaulay duration",
+            "5.90",
+            "6.02",
+            "5.80"
+          ],
+          [
+            "BPV",
+            "$58,920",
+            "$61,296",
+            "$58,770"
+          ],
+          [
+            "Convexity",
+            "55.26",
+            "44.20",
+            "57.51"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 25,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Historical data (5-year average)",
+        ""
+      ],
+      [
+        "Real GDP growth rate",
+        "1.7%"
+      ],
+      [
+        "Change in P/E ratio",
+        "−0.3%"
+      ],
+      [
+        "Change in ratio of profits to GDP",
+        "0.0%"
+      ],
+      [
+        "Forecast data (long-run average)",
+        ""
+      ],
+      [
+        "Growth from labor productivity",
+        "1.5%"
+      ],
+      [
+        "Growth from labor inputs",
+        "0.9%"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "profts",
+        "correct": "profits"
+      }
+    ],
+    "review_note": "Exhibit 1 header, two group headers, and all five data rows checked.",
+    "verified_tables": [
+      {
+        "top": 0.3336,
+        "bottom": 0.1017,
+        "cells": [
+          [
+            "Historical data (5-year average)",
+            ""
+          ],
+          [
+            "Real GDP growth rate",
+            "1.7%"
+          ],
+          [
+            "Change in P/E ratio",
+            "−0.3%"
+          ],
+          [
+            "Change in ratio of profits to GDP",
+            "0.0%"
+          ],
+          [
+            "Forecast data (long-run average)",
+            ""
+          ],
+          [
+            "Growth from labor productivity",
+            "1.5%"
+          ],
+          [
+            "Growth from labor inputs",
+            "0.9%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 26,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Volatility",
+        "20%"
+      ],
+      [
+        "Correlation with the global market",
+        "0.60"
+      ],
+      [
+        "Degree of integration",
+        "0.80"
+      ],
+      [
+        "Sharpe ratio (global and segmented markets)",
+        "0.25"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "Molatility",
+        "correct": "Volatility"
+      }
+    ],
+    "review_note": "Exhibit 2 four rows checked.",
+    "verified_tables": [
+      {
+        "top": 0.9411,
+        "bottom": 0.7731,
+        "cells": [
+          [
+            "Volatility",
+            "20%"
+          ],
+          [
+            "Correlation with the global market",
+            "0.60"
+          ],
+          [
+            "Degree of integration",
+            "0.80"
+          ],
+          [
+            "Sharpe ratio (global and segmented markets)",
+            "0.25"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 27,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "5-Year Historical Performance",
+        "Long-Run Forecast",
+        "Effect"
+      ],
+      [
+        "Real GDP growth rate",
+        "1.7%",
+        "2.4% (calculated as 1.5% + 0.9%)",
+        "Forecast is higher"
+      ],
+      [
+        "Change in ratio of profits to GDP",
+        "0.0%",
+        "0.0% (based on theory)",
+        "Same"
+      ],
+      [
+        "Change in P/E ratio",
+        "−0.3%",
+        "0.0% (based on theory)",
+        "Forecast is higher"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "S-Year Historical",
+        "correct": "5-Year Historical Performance"
+      },
+      {
+        "ocr": "ratlo",
+        "correct": "ratio"
+      }
+    ],
+    "review_note": "Four-column source comparison table checked cell by cell; OCR dropped forecast values and the profits-to-GDP row label. OCR dropped forecast values within rows, including 2.4% real GDP growth.",
+    "verified_tables": [
+      {
+        "top": 0.962,
+        "bottom": 0.7485,
+        "cells": [
+          [
+            "",
+            "5-Year Historical Performance",
+            "Long-Run Forecast",
+            "Effect"
+          ],
+          [
+            "Real GDP growth rate",
+            "1.7%",
+            "2.4% (calculated as 1.5% + 0.9%)",
+            "Forecast is higher"
+          ],
+          [
+            "Change in ratio of profits to GDP",
+            "0.0%",
+            "0.0% (based on theory)",
+            "Same"
+          ],
+          [
+            "Change in P/E ratio",
+            "−0.3%",
+            "0.0% (based on theory)",
+            "Forecast is higher"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 36,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Trade",
+        "Time",
+        "Trade Price",
+        "Trade Size",
+        "Bid Price",
+        "Ask Price"
+      ],
+      [
+        "1",
+        "10:45 a.m.",
+        "$12.35",
+        "1,400",
+        "$12.32",
+        "$12.34"
+      ],
+      [
+        "2",
+        "12:05 a.m.",
+        "$12.47",
+        "600",
+        "$12.40",
+        "$12.46"
+      ],
+      [
+        "Bid Dealer",
+        "Time Entered",
+        "Bid Price",
+        "Bid Size",
+        "Ask Dealer",
+        "Time Entered",
+        "Ask Price",
+        "Ask Size"
+      ],
+      [
+        "C",
+        "9:04 a.m.",
+        "$45.82",
+        "900",
+        "B",
+        "9:03 a.m.",
+        "$47.06",
+        "300"
+      ],
+      [
+        "B",
+        "9:02 a.m.",
+        "$45.79",
+        "500",
+        "A",
+        "9:05 a.m.",
+        "$47.10",
+        "700"
+      ],
+      [
+        "A",
+        "9:03 a.m.",
+        "$45.74",
+        "600",
+        "C",
+        "9:07 a.m.",
+        "$47.12",
+        "100"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "B | 2:02 a.m.",
+        "correct": "B | 9:02 a.m."
+      }
+    ],
+    "review_note": "Both trade exhibit and dealer bid/ask book checked cell by cell; source itself prints trade 2 time as 12:05 a.m.",
+    "verified_tables": [
+      {
+        "top": 0.64,
+        "bottom": 0.52,
+        "cells": [
+          [
+            "Trade",
+            "Time",
+            "Trade Price",
+            "Trade Size",
+            "Bid Price",
+            "Ask Price"
+          ],
+          [
+            "1",
+            "10:45 a.m.",
+            "$12.35",
+            "1,400",
+            "$12.32",
+            "$12.34"
+          ],
+          [
+            "2",
+            "12:05 a.m.",
+            "$12.47",
+            "600",
+            "$12.40",
+            "$12.46"
+          ]
+        ]
+      },
+      {
+        "top": 0.36,
+        "bottom": 0.2,
+        "cells": [
+          [
+            "Bid Dealer",
+            "Time Entered",
+            "Bid Price",
+            "Bid Size",
+            "Ask Dealer",
+            "Time Entered",
+            "Ask Price",
+            "Ask Size"
+          ],
+          [
+            "C",
+            "9:04 a.m.",
+            "$45.82",
+            "900",
+            "B",
+            "9:03 a.m.",
+            "$47.06",
+            "300"
+          ],
+          [
+            "B",
+            "9:02 a.m.",
+            "$45.79",
+            "500",
+            "A",
+            "9:05 a.m.",
+            "$47.10",
+            "700"
+          ],
+          [
+            "A",
+            "9:03 a.m.",
+            "$45.74",
+            "600",
+            "C",
+            "9:07 a.m.",
+            "$47.12",
+            "100"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_mock_pp12",
+    "page": 42,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Portfolio A",
+        "Portfolio B",
+        "Portfolio C"
+      ],
+      [
+        "Active share",
+        "High",
+        "High",
+        "Low"
+      ],
+      [
+        "Active risk",
+        "Low",
+        "High",
+        "High"
+      ],
+      [
+        "Total risk",
+        "High",
+        "Low",
+        "High"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Four-column Exhibit 1 checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.697,
+        "bottom": 0.5555,
+        "cells": [
+          [
+            "",
+            "Portfolio A",
+            "Portfolio B",
+            "Portfolio C"
+          ],
+          [
+            "Active share",
+            "High",
+            "High",
+            "Low"
+          ],
+          [
+            "Active risk",
+            "Low",
+            "High",
+            "High"
+          ],
+          [
+            "Total risk",
+            "High",
+            "Low",
+            "High"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 1,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 8,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 18,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 30,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 37,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 39,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 46,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Candidate is a module heading or prose question, not a table; visually checked source page.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 16,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Market Value",
+        "Gain/Loss",
+        "Relative Valuation"
+      ],
+      [
+        "Bond A",
+        "$1,000,000",
+        "$50,000 gain",
+        "Overvalued"
+      ],
+      [
+        "Bond B",
+        "$1,000,000",
+        "$50,000 loss",
+        "Undervalued"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Bond A/B four-column table checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.962,
+        "bottom": 0.8244,
+        "cells": [
+          [
+            "",
+            "Market Value",
+            "Gain/Loss",
+            "Relative Valuation"
+          ],
+          [
+            "Bond A",
+            "$1,000,000",
+            "$50,000 gain",
+            "Overvalued"
+          ],
+          [
+            "Bond B",
+            "$1,000,000",
+            "$50,000 loss",
+            "Undervalued"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 28,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Current NAV",
+        "$27.6 million"
+      ],
+      [
+        "Capital commitment",
+        "$50.0 million"
+      ],
+      [
+        "Contributed capital to date",
+        "$25.0 million"
+      ],
+      [
+        "Capital to be contributed",
+        "$15.0 million"
+      ],
+      [
+        "Expected distributions",
+        "$5.5 million"
+      ],
+      [
+        "Expected growth rate",
+        "7%"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Six-row NAV table checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.9576,
+        "bottom": 0.6725,
+        "cells": [
+          [
+            "Current NAV",
+            "$27.6 million"
+          ],
+          [
+            "Capital commitment",
+            "$50.0 million"
+          ],
+          [
+            "Contributed capital to date",
+            "$25.0 million"
+          ],
+          [
+            "Capital to be contributed",
+            "$15.0 million"
+          ],
+          [
+            "Expected distributions",
+            "$5.5 million"
+          ],
+          [
+            "Expected growth rate",
+            "7%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 32,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Description",
+        "Individual 1",
+        "Individual 2"
+      ],
+      [
+        "Liquid Investments",
+        "200,000",
+        "100,000"
+      ],
+      [
+        "Cash",
+        "---",
+        "50,000"
+      ],
+      [
+        "Primary Residence",
+        "100,000",
+        "150,000"
+      ],
+      [
+        "Human Capital",
+        "350,000",
+        "300,000"
+      ],
+      [
+        "Credit Card Debt",
+        "50,000",
+        "---"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "Liquid Investments | 200,000",
+        "correct": "Liquid Investments | 200,000 | 100,000"
+      },
+      {
+        "ocr": "Human Capital | 300,000",
+        "correct": "Human Capital | 350,000 | 300,000"
+      }
+    ],
+    "review_note": "Wealth table checked every cell; OCR omitted multiple Individual 2 and Human Capital entries. OCR dropped several cells but no entire source row.",
+    "verified_tables": [
+      {
+        "top": 0.699,
+        "bottom": 0.4671,
+        "cells": [
+          [
+            "Description",
+            "Individual 1",
+            "Individual 2"
+          ],
+          [
+            "Liquid Investments",
+            "200,000",
+            "100,000"
+          ],
+          [
+            "Cash",
+            "---",
+            "50,000"
+          ],
+          [
+            "Primary Residence",
+            "100,000",
+            "150,000"
+          ],
+          [
+            "Human Capital",
+            "350,000",
+            "300,000"
+          ],
+          [
+            "Credit Card Debt",
+            "50,000",
+            "---"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 42,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Company",
+        "Peers"
+      ],
+      [
+        "Debt-to asset ratio",
+        "0.7",
+        "0.5"
+      ],
+      [
+        "Average profit margin (past 5 years)",
+        "9.5%",
+        "6.2%"
+      ],
+      [
+        "Plan funded status",
+        "98%",
+        "87%"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Pension sponsor comparison checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.6965,
+        "bottom": 0.5244,
+        "cells": [
+          [
+            "",
+            "Company",
+            "Peers"
+          ],
+          [
+            "Debt-to asset ratio",
+            "0.7",
+            "0.5"
+          ],
+          [
+            "Average profit margin (past 5 years)",
+            "9.5%",
+            "6.2%"
+          ],
+          [
+            "Plan funded status",
+            "98%",
+            "87%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_02",
+    "page": 47,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Trade",
+        "Trade Price",
+        "Trade Size",
+        "Prevailing Bid",
+        "Prevailing Ask"
+      ],
+      [
+        "#1",
+        "$20.41",
+        "5,000",
+        "$20.38",
+        "$20.41"
+      ],
+      [
+        "#2",
+        "$20.43",
+        "7,000",
+        "$20.40",
+        "$20.43"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Two-trade table checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.693,
+        "bottom": 0.5205,
+        "cells": [
+          [
+            "Trade",
+            "Trade Price",
+            "Trade Size",
+            "Prevailing Bid",
+            "Prevailing Ask"
+          ],
+          [
+            "#1",
+            "$20.41",
+            "5,000",
+            "$20.38",
+            "$20.41"
+          ],
+          [
+            "#2",
+            "$20.43",
+            "7,000",
+            "$20.40",
+            "$20.43"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 1,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Module heading, no table; source page visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 26,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Module heading, no table; source page visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 6,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Duration Bucket",
+        "Duration Effect (%)",
+        "Curve Effect (%)",
+        "Sector Allocation (%)",
+        "Bond Selection (%)"
+      ],
+      [
+        "Short",
+        "0.15",
+        "0.12",
+        "0.04",
+        "0.00"
+      ],
+      [
+        "Mid",
+        "0.23",
+        "0.03",
+        "−0.05",
+        "0.00"
+      ],
+      [
+        "Long",
+        "−1.25",
+        "0.37",
+        "−0.22",
+        "0.13"
+      ],
+      [
+        "Total",
+        "−0.87",
+        "0.52",
+        "−0.23",
+        "0.13"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Five-column duration attribution table checked header and all 20 numeric cells.",
+    "verified_tables": [
+      {
+        "top": 0.5675,
+        "bottom": 0.3234,
+        "cells": [
+          [
+            "Duration Bucket",
+            "Duration Effect (%)",
+            "Curve Effect (%)",
+            "Sector Allocation (%)",
+            "Bond Selection (%)"
+          ],
+          [
+            "Short",
+            "0.15",
+            "0.12",
+            "0.04",
+            "0.00"
+          ],
+          [
+            "Mid",
+            "0.23",
+            "0.03",
+            "−0.05",
+            "0.00"
+          ],
+          [
+            "Long",
+            "−1.25",
+            "0.37",
+            "−0.22",
+            "0.13"
+          ],
+          [
+            "Total",
+            "−0.87",
+            "0.52",
+            "−0.23",
+            "0.13"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 12,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Average return",
+        "9.5%"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "First row of performance table, continued on source page 13; visually checked.",
+    "verified_tables": [
+      {
+        "top": 0.09,
+        "bottom": 0.04,
+        "cells": [
+          [
+            "Average return",
+            "9.5%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 13,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Target rate of return",
+        "5.5%"
+      ],
+      [
+        "Standard deviation",
+        "16.0%"
+      ],
+      [
+        "Target semi-deviation",
+        "9.0%"
+      ],
+      [
+        "Tracking risk",
+        "4.5%"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "Tracking risk | A.5%",
+        "correct": "Tracking risk | 4.5%"
+      },
+      {
+        "ocr": "Target semi-deviation omitted",
+        "correct": "Target semi-deviation | 9.0%"
+      }
+    ],
+    "review_note": "Four continuation rows checked; OCR missed target semi-deviation and misread 4 as A. OCR dropped entire Target semi-deviation row.",
+    "verified_tables": [
+      {
+        "top": 0.96,
+        "bottom": 0.78,
+        "cells": [
+          [
+            "Target rate of return",
+            "5.5%"
+          ],
+          [
+            "Standard deviation",
+            "16.0%"
+          ],
+          [
+            "Target semi-deviation",
+            "9.0%"
+          ],
+          [
+            "Tracking risk",
+            "4.5%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 16,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Manager 1",
+        "Manager 2",
+        "Manager 3"
+      ],
+      [
+        "5-year Annualized Return (3 Years Ago)",
+        "3.5%",
+        "10.6%",
+        "11.7%"
+      ],
+      [
+        "Decision Made (3 Years Ago)",
+        "Fired",
+        "Hired",
+        "Not hired"
+      ],
+      [
+        "5-year Annualized Return (Today)",
+        "12.2%",
+        "4.2%",
+        "16.5%"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "5-year Annualized Return (3 Years",
+        "correct": "5-year Annualized Return (3 Years Ago)"
+      },
+      {
+        "ocr": "5-year Annualized Return (Today",
+        "correct": "5-year Annualized Return (Today)"
+      }
+    ],
+    "review_note": "Manager selection table header and every cell checked.",
+    "verified_tables": [
+      {
+        "top": 0.59,
+        "bottom": 0.39,
+        "cells": [
+          [
+            "",
+            "Manager 1",
+            "Manager 2",
+            "Manager 3"
+          ],
+          [
+            "5-year Annualized Return (3 Years Ago)",
+            "3.5%",
+            "10.6%",
+            "11.7%"
+          ],
+          [
+            "Decision Made (3 Years Ago)",
+            "Fired",
+            "Hired",
+            "Not hired"
+          ],
+          [
+            "5-year Annualized Return (Today)",
+            "12.2%",
+            "4.2%",
+            "16.5%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 19,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Manager",
+        "Turnover",
+        "Liquidity",
+        "Complexity"
+      ],
+      [
+        "Manager 1",
+        "Low",
+        "Low",
+        "High"
+      ],
+      [
+        "Manager 2",
+        "High",
+        "High",
+        "High"
+      ],
+      [
+        "Manager 3",
+        "Low",
+        "High",
+        "Low"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Source uses loose alignment rather than borders; visually checked all three manager rows.",
+    "verified_tables": [
+      {
+        "top": 0.3665,
+        "bottom": 0.1551,
+        "cells": [
+          [
+            "Manager",
+            "Turnover",
+            "Liquidity",
+            "Complexity"
+          ],
+          [
+            "Manager 1",
+            "Low",
+            "Low",
+            "High"
+          ],
+          [
+            "Manager 2",
+            "High",
+            "High",
+            "High"
+          ],
+          [
+            "Manager 3",
+            "Low",
+            "High",
+            "Low"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 21,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Upside Capture (%)",
+        "Capture Ratio"
+      ],
+      [
+        "Manager 1",
+        "75",
+        "1.0"
+      ],
+      [
+        "Manager 2",
+        "120",
+        "2.0"
+      ],
+      [
+        "Manager 3",
+        "90",
+        "3.0"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Three-manager upside table checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.7628,
+        "bottom": 0.5719,
+        "cells": [
+          [
+            "",
+            "Upside Capture (%)",
+            "Capture Ratio"
+          ],
+          [
+            "Manager 1",
+            "75",
+            "1.0"
+          ],
+          [
+            "Manager 2",
+            "120",
+            "2.0"
+          ],
+          [
+            "Manager 3",
+            "90",
+            "3.0"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_03",
+    "page": 23,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Lockup Type",
+        "Lockup Period",
+        "Notification Period (Days)"
+      ],
+      [
+        "Hedge Fund 1",
+        "Soft",
+        "6 years",
+        "180"
+      ],
+      [
+        "Hedge Fund 2",
+        "Hard",
+        "3 years",
+        "360"
+      ],
+      [
+        "Hedge Fund 3",
+        "Hard",
+        "3 years",
+        "90"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Three hedge fund rows and all period values checked.",
+    "verified_tables": [
+      {
+        "top": 0.55,
+        "bottom": 0.29,
+        "cells": [
+          [
+            "",
+            "Lockup Type",
+            "Lockup Period",
+            "Notification Period (Days)"
+          ],
+          [
+            "Hedge Fund 1",
+            "Soft",
+            "6 years",
+            "180"
+          ],
+          [
+            "Hedge Fund 2",
+            "Hard",
+            "3 years",
+            "360"
+          ],
+          [
+            "Hedge Fund 3",
+            "Hard",
+            "3 years",
+            "90"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 1,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Module heading or prose continuation, no table; source page visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 27,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Module heading or prose continuation, no table; source page visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 33,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Module heading or prose continuation, no table; source page visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 16,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Notional amount",
+        "$25 million"
+      ],
+      [
+        "Tenor",
+        "5 years"
+      ],
+      [
+        "Payment frequency",
+        "Semiannual"
+      ],
+      [
+        "Fixed rate",
+        "2.25%"
+      ],
+      [
+        "6-month reference rate at first swap settlement date",
+        "2.50%"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Five-row swap characteristic table checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.5306,
+        "bottom": 0.3358,
+        "cells": [
+          [
+            "Notional amount",
+            "$25 million"
+          ],
+          [
+            "Tenor",
+            "5 years"
+          ],
+          [
+            "Payment frequency",
+            "Semiannual"
+          ],
+          [
+            "Fixed rate",
+            "2.25%"
+          ],
+          [
+            "6-month reference rate at first swap settlement date",
+            "2.50%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 20,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Price",
+        "$20,400"
+      ],
+      [
+        "Contract multiplier",
+        "$20"
+      ],
+      [
+        "Beta",
+        "1.0"
+      ]
+    ],
+    "corrections": [
+      {
+        "ocr": "Price omitted",
+        "correct": "Price | $20,400"
+      }
+    ],
+    "review_note": "Three-row Nasdaq futures table checked; OCR missed first Price row. OCR dropped entire Price row.",
+    "verified_tables": [
+      {
+        "top": 0.47,
+        "bottom": 0.34,
+        "cells": [
+          [
+            "Price",
+            "$20,400"
+          ],
+          [
+            "Contract multiplier",
+            "$20"
+          ],
+          [
+            "Beta",
+            "1.0"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 24,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "Total market value",
+        "£300,000,000"
+      ],
+      [
+        "Cash component",
+        "£25,000,000"
+      ],
+      [
+        "Current index level",
+        "£7,900"
+      ],
+      [
+        "Futures contract price",
+        "£8,100"
+      ],
+      [
+        "Futures beta",
+        "1.0"
+      ],
+      [
+        "Contract multiplier (per index point)",
+        "£10"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Six-row futures table checked cell by cell; preserve currency signs exactly as source.",
+    "verified_tables": [
+      {
+        "top": 0.962,
+        "bottom": 0.7402,
+        "cells": [
+          [
+            "Total market value",
+            "£300,000,000"
+          ],
+          [
+            "Cash component",
+            "£25,000,000"
+          ],
+          [
+            "Current index level",
+            "£7,900"
+          ],
+          [
+            "Futures contract price",
+            "£8,100"
+          ],
+          [
+            "Futures beta",
+            "1.0"
+          ],
+          [
+            "Contract multiplier (per index point)",
+            "£10"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_04",
+    "page": 25,
+    "status": "visually_verified",
+    "verified_cells": [
+      [
+        "",
+        "Beta",
+        "Contract Multiplier",
+        "Price"
+      ],
+      [
+        "Nikkei 225 Index Futures",
+        "1.0",
+        "¥1,000",
+        "¥40,000"
+      ],
+      [
+        "JGB Bond Futures",
+        "1.0",
+        "¥100,000,000",
+        "¥144"
+      ]
+    ],
+    "corrections": [],
+    "review_note": "Both futures contract rows checked cell by cell.",
+    "verified_tables": [
+      {
+        "top": 0.6683,
+        "bottom": 0.5329,
+        "cells": [
+          [
+            "",
+            "Beta",
+            "Contract Multiplier",
+            "Price"
+          ],
+          [
+            "Nikkei 225 Index Futures",
+            "1.0",
+            "¥1,000",
+            "¥40,000"
+          ],
+          [
+            "JGB Bond Futures",
+            "1.0",
+            "¥100,000,000",
+            "¥144"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "bank_id": "2026_pp_05",
+    "page": 1,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Ethics module heading and prose only, no source table; visually checked.",
+    "verified_tables": []
+  },
+  {
+    "bank_id": "2026_pp_05",
+    "page": 39,
+    "status": "false_positive",
+    "verified_cells": [],
+    "corrections": [],
+    "review_note": "Ethics module heading and prose only, no source table; visually checked.",
+    "verified_tables": []
+  }
+]
